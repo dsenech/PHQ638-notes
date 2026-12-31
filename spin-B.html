@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10.B Spineurs – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a><ol><li><a href="spin-A.html"><b>A</b> Rappel sur les rotations</a></li><li><a aria-current="page" href="spin-B.html"><b>B</b> Spineurs</a></li><li><a href="spin-C.html"><b>C</b> Spin et invariance de Lorentz</a></li><li><a href="spin-D.html"><b>D</b> Spineurs droits et gauches : équations de Weyl</a></li><li><a href="spin-E.html"><b>E</b> Hélicité</a></li><li><a href="spin-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="spin-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="spin.html">10. Spin et transformations de Lorentz</a></p>
+
+<h2 id="spineurs"><span class="num">B</span>   <a id="x57-84000B"></a>Spineurs</h2>
+<p>La théorie du moment cinétique nous apprend à construire des espaces vectoriels minimaux dans lesquels les
+composantes du moment cinétique <span class="m">\(\Jv \)</span> ont une action fermée bien définie. L’opérateur <span class="m">\(\Jv \)</span> est une abstraction
+de l’opérateur <span class="m">\(\Lv \)</span>, c’est-à-dire que ses composantes obéissent aux mêmes relations de commutation
+</p><div class="equation"><a id="x57-84001r14"></a>\begin{equation} [J_i,J_j] = i\epsilon _{ijk} J_k \tag{10.14}\end{equation}</div>
+<p>mais qu’elles ne s’appliquent pas nécessairement à des fonctions des coordonnées <span class="m">\(f(\rv )\)</span>. Les différents espaces
+vectoriels possibles sont caractérisés par un nombre <span class="m">\(j\)</span> qui prend les valeurs entières ou demi-entières positives : <span class="m">\(j=0,\hf ,1,\frac 32,\dots \)</span>.
+La dimension de l’espace est alors de <span class="m">\(2j+1\)</span>. L’action d’une rotation dans cet espace de Hilbert est donnée par
+l’opérateur </p><div class="equation" id="eq-eq-rotJ"><a id="x57-84002r15"></a>\begin{equation} R(\nv ,\t ) = \er ^{-i\t \nv \cdot \Jv } \tag{10.15}\end{equation}</div>
+<p>En particulier, le cas <span class="m">\(j=0\)</span> décrit un état unique invariant par rotation, alors que le cas <span class="m">\(j=1\)</span> décrit un espace à trois états,
+qui peut contenir en particulier les trois composantes d’un vecteur.
+</p><p>Le cas non trivial le plus simple est <span class="m">\(j=\hf \)</span>. Dans l’espace de Hilbert correspondant, de dimension <span class="m">\(2\)</span>, les composantes de <span class="m">\(\Jv \)</span>
+sont représentées par les trois matrices de Pauli : </p><div class="equation"><a id="x57-84003r16"></a>\begin{equation} \Jv = \hff \sigmav = \hff (\s _1,\s _2,\s _3) \tag{10.16}\end{equation}</div>
+<p>où </p><div class="equation"><a id="x57-84004r17"></a>\begin{equation} \s _1 = \matrixp {0&amp;1\\ 1&amp;0} \Quad \s _2 = \matrixp {0&amp;-i\\ i&amp;0} \Quad \s _3 = \matrixp {1&amp;0\\ 0&amp;-1} \tag{10.17}\end{equation}</div>
+<p>L’opérateur de rotation correspondant est </p><div class="equation" id="eq-rotspin0"><a id="x57-84005r18"></a>\begin{equation} \exp \left ( - i\frac \t 2\,\nv \cdot \sigmav \right ) \tag{10.18}\end{equation}</div>
+<p>Nous allons maintenant définir la matrice </p><div class="equation" id="eq-rotspin"><a id="x57-84006r19"></a>\begin{equation} \boxEq { R(\nv ,\t ) = \exp \left (i\frac \t 2\,\nv \cdot \sigmav \right ) = \cos \frac \t 2 + i \nv \cdot \sigmav \sin \frac \t 2 } \tag{10.19}\end{equation}</div>
+<p>où la dernière égalité se démontre simplement en appliquant le développement de Taylor de l’exponentielle, et en
+réalisant que <span class="m">\((\nv \cdot \sigmav )^2=1\)</span>.
+</p><p>Un <em>spineur </em>par définition, est un objet à deux composantes <span class="m">\(\psi =(\psi _1,\psi _2)\)</span> qui, lors d’une rotation, se transforme à l’aide de la
+matrice (<a href="#eq-rotspin">10.19</a>) : </p><div class="equation" id="eq-eq-spineurDef"><a id="x57-84007r20"></a>\begin{equation} \boxEq {\psi ' = R(\nv ,\t )\psi } \tag{10.20}\end{equation}</div>
+<p>Pourquoi la transformation (<a href="#eq-eq-spineurDef">10.20</a>), à l’aide de la matrice (<a href="#eq-rotspin">10.19</a>), est-elle définie avec un exposant de signe contraire à celui
+de l’opérateur de rotation (<a href="#eq-rotspin0">10.18</a>) ? La raison est que la transformation (<a href="#eq-eq-spineurDef">10.20</a>) est définie de manière à ce que
+la combinaison <span class="m">\(\psi ^\dg \sigmav \psi \) </span>se transforme comme un vecteur, ce qui sera démontré plus loin. C’est aussi une question
+de différence entre transformation passive et active. Prenons l’exemple d’une translation par un vecteur <span class="m">\(\av \)</span>,
+définie par un opérateur unitaire <span class="m">\(T(\av )\)</span>, donc tel que <span class="m">\(T^\dg (\av )=T^{-1}(\av ) = T(-\av )\)</span>. L’effet de cet opérateur de translation sur les états propres de
+la position est <span class="m">\(T(\av )|\rv \R = |\rv +\av \R \)</span>, au sens actif de la transformation. Par contre, l’effet sur la fonction d’onde <span class="m">\(\psi (\rv )=\L \rv |\psi \R \) </span>est le suivant :
+                                                                                         
+                                                                                         
+</p><div class="equation"><a id="x57-84008r21"></a>\begin{equation} \psi (\rv )\to \psi '(\rv ) = \L \rv |\psi '\R = \L \rv |T(\av )|\psi \R = \L T^\dg (\av )\rv |\psi \R = \L T(-\av )\rv |\psi \R = \L \rv -\av |\psi \R = \psi (\rv -\av ) \tag{10.21}\end{equation}</div>
+<p>Autrement dit, l’effet de la translation sur l’argument de la fonction d’onde est l’opposé de son effet actif sur
+la coordonnée. C’est la même chose qui se produit pour le spineur, qui joue le rôle d’une fonction d’onde
+ici : l’effet de la rotation sur le spineur est l’opposé de son effet sur un état quantique, défini par l’opérateur
+(<a href="#eq-rotspin0">10.18</a>)
+
+</p>
+<p><span class="paragraphHead" id="su2"> <a id="x57-85000"></a><strong>SU(2)</strong></span>
+Les matrices <span class="m">\(R\)</span> définies par (<a href="#eq-rotspin">10.19</a>) ont la propriété que <span class="m">\(R^{-1} = R^\dg \)</span>; autrement dit, elles sont unitaires. Cela provient
+immédiatement du fait que les composantes de <span class="m">\(\Jv \)</span> sont hermitiennes et donc que </p><div class="equation"><a id="x57-85001r22"></a>\begin{equation} R^\dg = \left ( \er ^{i\t \nv \cdot \sigmav /2}\right )^\dg = \er ^{-i\t \nv \cdot \sigmav /2} = R^{-1} \tag{10.22}\end{equation}</div>
+<p>De plus, le déterminant de <span class="m">\(R\)</span> est l’unité : <span class="m">\(\det R=1\)</span> (on dit que <span class="m">\(R\)</span> est <em>unimodulaire</em>). En effet, </p><div class="equation"><a id="x57-85002r23"></a>\begin{equation} \ln \det R = \tr \ln R = i\tr (\nv \cdot \sigmav /2) = 0 \tag{10.23}\end{equation}</div>
+<p>car les matrices de Pauli sont sans trace. Les matrices <span class="m">\(R\)</span> définies par (<a href="#eq-rotspin">10.19</a>) forment en fait un groupe appelé <span class="m">\(SU(2)\)</span>, formé
+de toutes les matrices unitaires d’ordre 2 et de déterminant unité (voir l’annexe <a href="Annexes-D.html#groupes-definis-par-des-matrices">27.D</a> à cet effet). Comme trois
+paramètres sont nécessaires pour paramétrer un élément de <span class="m">\(SU(2)\)</span>, on voit que la relation entre <span class="m">\(SU(2)\)</span> et les rotations est
+exhaustive.
+
+</p>
+<p><span class="paragraphHead" id="spineurs-et-vecteurs"> <a id="x57-86000"></a><strong>Spineurs et vecteurs</strong></span>
+La théorie du moment cinétique nous apprend que le produit tensoriel de deux espaces associés à <span class="m">\(j=\hff \)</span> est un
+espace de dimension <span class="m">\(4\)</span> qui est la somme directe de deux espaces décrits respectivement par <span class="m">\(j=0\)</span> et <span class="m">\(j=1\)</span>. Dit
+autrement, deux spins <span class="m">\(\hf \)</span> peuvent former un singulet (<span class="m">\(j=0\)</span>) et un triplet (<span class="m">\(j=1\)</span>). En fonction de deux spineurs <span class="m">\(\psi \)</span> et
+<span class="m">\(\chi \)</span>, cette affirmation revient à dire qu’on peut construire une expression quadratique en <span class="m">\(\psi \)</span> et <span class="m">\(\chi \)</span> qui est
+invariante par rotation (le singulet), et une autre expression qui se comporte comme un vecteur (le
+triplet).
+</p><p>Le singulet est évidemment le produit <span class="m">\(\psi ^\dg \chi \)</span>. Lors d’une rotation, il reste inchangé : </p><div class="equation"><a id="x57-86001r24"></a>\begin{equation} (\psi ^\dg \chi )' = \psi ^\dg R^\dg R\chi = \psi ^\dg \chi \mtext {car} R^\dg R = 1 \tag{10.24}\end{equation}</div>
+<p>Le triplet, lui, est donné par l’expression suivante : </p><div class="equation"><a id="x57-86002r25"></a>\begin{equation} \psi ^\dg \sigmav \chi \tag{10.25}\end{equation}</div>
+<p>Pour démontrer que <span class="m">\(\psi ^\dg \sigmav \chi \)</span> est bel et bien un vecteur, il nous suffit de démontrer que, étant donné un vecteur
+quelconque <span class="m">\(\Av \)</span>, l’expression <span class="m">\(\psi ^\dg \sigmav \cdot \Av \chi = \psi ^\dg \sigma _i \chi A_i\)</span> est un scalaire. Or, lors d’une rotation, cette quantité se transforme ainsi :
+</p><div class="equation"><a id="x57-86003r26"></a>\begin{equation} (\psi ^\dg \sigma _i \chi A_i )' = \psi ^\dg R^\dg \sigma _i R\chi \Rcal _{ij}A_j = \psi ^\dg R^\dg \sigma _j R\chi \Rcal _{ji}A_i \tag{10.26}\end{equation}</div>
+<p>où <span class="m">\(\Rcal (\nv ,\t )\)</span> est la matrice de rotation habituelle et où on a simplement échangé les deux indices muets dans la dernière
+égalité. Comme cette quantité doit être invariante, donc égale à <span class="m">\(\psi ^\dg \sigma _i \chi A_i\)</span>, et ce pour tout vecteur <span class="m">\(\Av \)</span> et pour tous spineurs <span class="m">\(\psi \)</span> et
+<span class="m">\(\chi \)</span>, nous avons nécessairement la relation </p><div class="equation"><a id="x57-86004r27"></a>\begin{equation} R^\dg \sigma _j R \Rcal _{ji} = \sigma _i \tag{10.27}\end{equation}</div>
+<p>Comme l’orthogonalité de la matrice <span class="m">\(\Rcal \)</span> s’exprime comme <span class="m">\(\Rcal _{ji}\Rcal _{ki}=\delta _{jk}\)</span>, on peut la mettre à profit en multipliant l’égalité
+ci-dessus par <span class="m">\(\Rcal _{ki}\)</span> pour obtenir </p><div class="equation" id="eq-eq-spineurRot"><a id="x57-86005r28"></a>\begin{equation} R^\dg \sigma _k R = \Rcal _{ki}\sigma _i \tag{10.28}\end{equation}</div>
+<p>Cette relation peut aussi être inversée, en remplaçant chaque matrice par son inverse, sachant que <span class="m">\(R^{-1} = R^\dg \)</span> et <span class="m">\(\Rcal ^{-1} = \Rcal ^T\)</span> :
+</p><div class="equation" id="eq-eq-spineurRot_inv"><a id="x57-86006r29"></a>\begin{equation} R \sigma _k R^\dg = \Rcal _{ik}\sigma _i \tag{10.29}\end{equation}</div>
+<p>Comme exemple, considérons une rotation d’angle <span class="m">\(\t \)</span> par rapport à <span class="m">\(\zh \)</span>. La matrice <span class="m">\(R\)</span> correspondante est
+</p><div class="equation" id="eq-eq-rotz"><a id="x57-86007r30"></a>\begin{equation} R = \cos \frac \t 2 + i \s _3 \sin \frac \t 2 = \matrixp {\er ^{i\t /2} &amp; 0 \\ 0 &amp; \er ^{-i\t /2}} \tag{10.30}\end{equation}</div>
+<p>Appliquons la transformation (<a href="#eq-eq-spineurRot">10.28</a>) sur chacune des matrices de Pauli : </p><div class="equation" id="eq-eq-spineurRot2"><a id="x57-86008r31"></a>\begin{align} R^\dg \s _3 R &amp;= \matrixp {\er ^{-i\t /2} &amp; 0 \\ 0 &amp; \er ^{i\t /2}} \matrixp {\er ^{i\t /2} &amp; 0 \\ 0 &amp; -\er ^{-i\t /2}} = \s _3 \notag \\ R^\dg \s _1 R &amp;= \matrixp {\er ^{-i\t /2} &amp; 0 \\ 0 &amp; \er ^{i\t /2}} \matrixp {0 &amp; \er ^{-i\t /2}\\\er ^{i\t /2} &amp; 0 } = \matrixp {0&amp; \er ^{-i\t }\\ \er ^{i\t } &amp;0} = \s _1 \cos \t + \s _2\sin \t \notag \\ R^\dg \s _2 R &amp;= \matrixp {\er ^{-i\t /2} &amp; 0 \\ 0 &amp; \er ^{i\t /2}} \matrixp {0 &amp; -i\er ^{-i\t /2}\\ i\er ^{i\t /2} &amp; 0 } = \matrixp {0&amp; -i\er ^{-i\t }\\ i\er ^{i\t } &amp;0} = \s _2 \cos \t - \s _1\sin \t \tag{10.31}\end{align}</div>
+<p>Ce qui peut encore s’écrire </p><div class="equation"><a id="x57-86009r32"></a>\begin{equation} R^\dg \matrixp {\s _1\\ \s _2\\ \s _3} R = \matrixp {\cos \t &amp; \sin \t &amp; 0 \\ -\sin \t &amp; \cos \t &amp; 0 \\ 0 &amp; 0 &amp; 1}\matrixp {\s _1\\ \s _2\\ \s _3} = \Rcal \matrixp {\s _1\\ \s _2\\ \s _3} \tag{10.32}\end{equation}</div>
+<p>où chaque composante des vecteurs en jeu est une matrice d’ordre 2. On vérifie donc la relation (<a href="#eq-eq-spineurRot">10.28</a>), à savoir
+que cette matrice <span class="m">\(R\)</span> correspond à une rotation d’angle <span class="m">\(\t \)</span> par rapport à l’axe <span class="m">\(z\)</span>.
+</p><p>En principe, ces propriétés de transformations nous permettent de suggérer des termes supplémentaires dans
+l’équation de Schrödinger, faisant intervenir le spin mais préservant l’invariance par rotation. Par exemple, les
+termes suivants : </p><div class="equation"><a id="x57-86010r33"></a>\begin{equation} \sigmav \cdot \grad \psi \qquad \sigmav \cdot (\rv \pvec \grad )\psi \qquad \Bv \cdot \sigmav \psi \tag{10.33}\end{equation}</div>
+<p>Les deux premiers sont des termes dits de « spin-orbite », le troisième une interaction de type Zeeman avec un
+champ magnétique.
+
+</p>
+<p><span class="paragraphHead" id="representation-dun-vecteur-par-une-matrice-hermitienne"> <a id="x57-87000"></a><strong>Représentation d’un vecteur par une matrice hermitienne</strong></span>
+Une autre façon de considérer la transformation (<a href="#eq-eq-spineurRot">10.28</a>) est d’établir une correspondance entre un vecteur
+(par exemple, le vecteur position <span class="m">\(\rv \)</span>) et une matrice <span class="m">\(X\)</span> (hermitienne d’ordre 2), de la manière suivante :
+</p><div class="equation"><a id="x57-87001r34"></a>\begin{equation} X = \rv \cdot \sigmav = x_i\s _i = \matrixp {z &amp; x-iy\\ x+iy &amp; -z} \tag{10.34}\end{equation}</div>
+<p>Lors d’une rotation, <span class="m">\(\rv \to \rv ' = \Rcal \rv \)</span> et donc </p><div class="equation"><a id="x57-87002r35"></a>\begin{equation} X \to X' = \rv '\cdot \sigmav = \Rcal _{ij}x_j \sigma _i = x_j R \sigma _j R^\dg = R X R^\dg \tag{10.35}\end{equation}</div>
+<p>où on a appliqué la relation (<a href="#eq-eq-spineurRot_inv">10.29</a>). On peut également écrire la relation inverse </p><div class="equation"><a id="x57-87003r36"></a>\begin{equation} X = R^\dg X' R \tag{10.36}\end{equation}</div>
+<p>Notons en passant que le déterminant de <span class="m">\(X\)</span> est invariant par rapport à cette transformation, car </p><div class="equation"><a id="x57-87004r37"></a>\begin{equation} \det X = \det R^\dg \det X' \det R = \det X' \tag{10.37}\end{equation}</div>
+<p>Or, ce déterminant n’est autre que l’opposé de la norme carrée du vecteur, donc manifestement invariant par
+rotation : </p><div class="equation"><a id="x57-87005r38"></a>\begin{equation} \det X = -(x^2+y^2+z^2) \tag{10.38}\end{equation}</div>
+
+<a id="tailtse46.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="spin-A.html">← Rappel sur les rotations</a><a class="apres" href="spin-C.html">Spin et invariance de Lorentz →</a></nav>
+</main>
+</div>
+</body>
+</html>

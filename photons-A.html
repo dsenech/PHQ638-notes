@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>14.A Quantification du champ électromagnétique – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a><ol><li><a aria-current="page" href="photons-A.html"><b>A</b> Quantification du champ électromagnétique</a></li><li><a href="photons-B.html"><b>B</b> Photons</a></li><li><a href="photons-C.html"><b>C</b> Problèmes</a></li></ol><p class="vue"><a href="photons-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="photons.html">14. Photons</a></p>
+
+<h2 id="quantification-du-champ-electromagnetique"><span class="num">A</span>   <a id="x79-121000A"></a>Quantification du champ électromagnétique</h2>
+
+<p><span class="paragraphHead" id="jauge-de-coulomb"> <a id="x79-122000"></a><strong>Jauge de Coulomb</strong></span>
+La procédure de quantification du champ scalaire, suivie à la section <a href="quantification.html#quantification-du-champ-scalaire">8</a>, peut être appliquée au champ
+électromagnétique, à la différence que l’invariance de jauge pose une difficulté particulière. Il est préférable dans
+ce cas de <em>fixer une jauge</em>, c’est-à-dire d’imposer une condition particulière au potentiel <span class="m">\(A_\mu \)</span> de manière à simplifier la
+quantification. Nous allons imposer la condition suivante : </p><div class="equation" id="eq-eq-jauge_de_coulomb"><a id="x79-122001r1"></a>\begin{equation} \diver \Av = 0 \tag{14.1}\end{equation}</div>
+<p>qu’on appelle la <em>jauge de Coulomb </em>ou encore <em>jauge transverse</em>. Si le potentiel vecteur ne respecte pas cette
+condition d’emblée, alors il faut appliquer une transformation de jauge (<a href="EM-A.html#eq-eq-transfo_jauge1">13.2</a>) telle que le nouveau potentiel <span class="m">\(\Av '\)</span> la
+respecte. Il faut donc trouver une fonction <span class="m">\(\xi \)</span> telle que </p><div class="equation"><a id="x79-122002r2"></a>\begin{equation} \diver \Av ' = \diver \Av - \lap \xi = 0 \implies \lap \xi = \diver \Av \tag{14.2}\end{equation}</div>
+<p><span class="m">\(\Av \)</span> étant une quantité connue, cette équation possède une solution explicite : </p><div class="equation"><a id="x79-122003r3"></a>\begin{equation} \xi (\rv ,t) = -\frac 1{4\pi } \int \dr ^3 r' \frac {\diver \Av (\rv ',t)}{|\rv -\rv '|} \tag{14.3}\end{equation}</div>
+<p>Il est donc toujours possible d’imposer la condition (<a href="#eq-eq-jauge_de_coulomb">14.1</a>).
+</p><p>Cette condition étant imposée, la loi de Gauss s’exprime comme suit en l’absence de sources : </p><div class="equation"><a id="x79-122004r4"></a>\begin{equation} \diver \Ev = 0 \implies \lap \Phi + \pdel {}t\diver \Av = 0 \implies \lap \Phi = 0 \tag{14.4}\end{equation}</div>
+<p>La solution à cette équation dans l’espace infini est simplement <span class="m">\(\Phi =0\)</span>.
+
+                                                                                         
+                                                                                         
+</p>
+<p><span class="paragraphHead" id="lagrangien"> <a id="x79-123000"></a><strong>Lagrangien</strong></span>
+Le lagrangien du champ électromagnétique libre, c’est-à-dire en l’absence de sources, s’écrit explicitement ainsi :
+</p><div class="equation"><a id="x79-123001r5"></a>\begin{equation} \Lcal = -\frac 1{4}F^{\mu \nu }F_{\mu \nu } = \hff (\Ev ^2-\Bv ^2) = \hff \left [ \left (\pdel \Av t\right )^2 - (\rot \Av )^2 \right ] \tag{14.5}\end{equation}</div>
+<p>Si on suit la procédure habituelle pour passer du lagrangien au hamiltonien, on trouve le moment conjugué
+</p><div class="equation"><a id="x79-123002r6"></a>\begin{equation} \piv (\rv ) = \pdel \Lcal {\dot \Av (\rv )} = \pdel \Av t \tag{14.6}\end{equation}</div>
+<p>et la densité hamiltonienne </p><div class="equation"><a id="x79-123003r7"></a>\begin{align} \Hcal &amp;= \piv (\rv )\cdot \pdel \Av t - \Lcal \notag \\ &amp;= \hff \left [ \left (\pdel \Av t\right )^2 + (\rot \Av )^2 \right ] \notag \\ &amp;= \hff \left [ \piv ^2 + (\rot \Av )^2 \right ] \notag \\ &amp;= \hff \left [ \Ev ^2 + \Bv ^2 \right ] \tag{14.7}\end{align}</div>
+<p><span class="paragraphHead" id="transformees-de-fourier"> <a id="x79-124000"></a><strong>Transformées de Fourier</strong></span>
+Introduisons maintenant les transformées de Fourier : </p><div class="equation" id="eq-eq-TdF"><a id="x79-124001r8"></a>\begin{equation} \Av (\rv ) = \frac 1{\sqrt {\vol }}\sum _\qv \Av _\qv \er ^{i\qv \cdot \rv } \Quad \Av _\qv = \frac 1{\sqrt {\vol }}\int \dr ^3r\, \Av (\rv )\er ^{-i\qv \cdot \rv } \tag{14.8}\end{equation}</div>
+<p>et de même pour toute autre quantité (<span class="m">\(\Ev \)</span>, <span class="m">\(\Bv \)</span>, etc.). Il est sous-entendu ici que <span class="m">\(\Av (\rv )\)</span> et <span class="m">\(\Av _\qv \)</span> dépendent du temps. Comme le
+potentiel vecteur est réel (par opposition à complexe), on voit aisément que </p><div class="equation"><a id="x79-124002r9"></a>\begin{equation} \Av _\qv ^* = \Av _{-\qv } \tag{14.9}\end{equation}</div>
+<p>et il en est de même de la transformée de Fourier de tout champ réel. La condition (<a href="#eq-eq-jauge_de_coulomb">14.1</a>) s’exprime simplement en
+fonction des transformées de Fourier : </p><div class="equation" id="eq-eq-jauge_de_coulomb2"><a id="x79-124003r10"></a>\begin{equation} \qv \cdot \Av _\qv = 0 \tag{14.10}\end{equation}</div>
+<p>Ceci entraine que, pour chaque vecteur d’onde <span class="m">\(\qv \)</span>, le vecteur <span class="m">\(\Av _\qv \)</span> est perpendiculaire à <span class="m">\(\qv \)</span> et donc n’a que deux
+composantes non nulles. C’est pour cette raison que la jauge de Coulomb est également appelée «jauge
+transverse».
+</p><p>En fonction des composantes de Fourier, le lagrangien s’écrit ainsi : </p><div class="equation"><a id="x79-124004r11"></a>\begin{equation} L = \hff \sum _\qv \left [ \pdel {\Av _\qv ^*}t\cdot \pdel {\Av _\qv }t - (\qv \pvec \Av _\qv )^*\cdot (\qv \pvec \Av _\qv ) \right ] \tag{14.11}\end{equation}</div>
+<p>Remarquons cependant que </p><div class="equation"><a id="x79-124005r12"></a>\begin{equation} (\qv \pvec \Av _\qv )^*\cdot (\qv \pvec \Av _\qv ) = \qv ^2 \Av _\qv ^*\cdot \Av _\qv - (\qv \cdot \Av )^*(\qv \cdot \Av ) \tag{14.12}\end{equation}</div>
+<p>La condition transverse (<a href="#eq-eq-jauge_de_coulomb2">14.10</a>) nous permet donc d’écrire le lagrangien suivant : </p><div class="equation"><a id="x79-124006r13"></a>\begin{equation} L = \hff \sum _\qv \left [ \pdel {\Av _\qv ^*}t\cdot \pdel {\Av _\qv }t - \qv ^2 \Av _\qv ^*\cdot \Av _\qv \right ] \tag{14.13}\end{equation}</div>
+<p>Nous pouvons à ce stade introduire, pour chaque vecteur d’onde, une base de trois vecteurs orthonormés <span class="m">\(\epsv _{j\qv }\)</span> (<span class="m">\(j=1,2,3\)</span>) telle
+que <span class="m">\(\epsv _{3\qv }=\hat \qv \)</span>, le vecteur unitaire dans la direction <span class="m">\(\qv \)</span>. Le potentiel vecteur <span class="m">\(\Av _\qv \)</span> admet donc un développement sur les deux
+premiers vecteurs de la base : </p><div class="equation"><a id="x79-124007r14"></a>\begin{equation} \Av _\qv = A_{1\qv }\epsv _{1\qv } + A_{2\qv }\epsv _{2\qv } \tag{14.14}\end{equation}</div>
+<p>En fonction de ces deux composantes transverses, le lagrangien s’écrit enfin </p><div class="equation"><a id="x79-124008r15"></a>\begin{equation} L = \hff \sum _\qv \sum _{j=1,2} \left [ \pdel {A_{j\qv }^*}t \pdel {A_{j\qv }}t - \om _q^2 A_{j\qv }^*A_{j\qv } \right ] \Quad \om _q\define |\qv | \tag{14.15}\end{equation}</div>
+<p>Sous cette forme, le lagrangien du champ électromagnétique est très semblable à celui d’un champ scalaire (voir
+éq. (<a href="quantification-A.html#eq-eq-lagrangien_scalaire_TdF">8.16</a>)). Si on se reporte à la section <a href="quantification.html#quantification-du-champ-scalaire">8</a>, on constate qu’on a ici l’équivalent de deux champs scalaires <span class="m">\(A_1\)</span> et <span class="m">\(A_2\)</span>, et
+qu’on peut donc introduire deux types d’opérateurs d’échelle indépendants <span class="m">\(a_{1\qv }\)</span> et <span class="m">\(a_{2\qv }\)</span>, avec les relations de commutation
+                                                                                         
+                                                                                         
+</p><div class="equation"><a id="x79-124009r16"></a>\begin{equation} [a_{j\qv },a_{j'\qv '}^\dg ] = \delta _{\qv \qv '}\delta _{jj'} \tag{14.16}\end{equation}</div>
+<p>Le hamiltonien s’exprime ainsi en fonction de ces opérateurs : </p><div class="equation"><a id="x79-124010r17"></a>\begin{equation} H = \sum _{\qv ,j} \om _q \left ( a_{j\qv }^\dg a_{j\qv } + \hff \right ) \tag{14.17}\end{equation}</div>
+<p>La composante de Fourier du potentiel vecteur s’exprime ainsi : </p><div class="equation"><a id="x79-124011r18"></a>\begin{equation} \Av _\qv = \frac 1{\sqrt {2\om _q}}\sum _{j=1,2}(a_{j\qv }\epsv _{j\qv }+a^\dg _{j-\qv }\epsv ^*_{j-\qv }) \tag{14.18}\end{equation}</div>
+<p>ce qui mène à l’expression suivante du potentiel vecteur : </p><div class="equation" id="eq-Avsa"><a id="x79-124012r19"></a>\begin{equation} \boxEq {\Av (\rv ) = \sum _{\qv ,j} \frac 1{\sqrt {2\om _q\vol }} \left ( a_{j\qv }\epsv _{j\qv }\er ^{i\qv \cdot \rv } + a^\dg _{j\qv }\epsv ^*_{j\qv }\er ^{-i\qv \cdot \rv } \right )} \tag{14.19}\end{equation}</div>
+
+<a id="tailtse64.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="photons.html">← 14. Photons</a><a class="apres" href="photons-B.html">Photons →</a></nav>
+</main>
+</div>
+</body>
+</html>

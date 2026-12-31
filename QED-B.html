@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>15.B Règles de Feynman – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a><ol><li><a href="QED-A.html"><b>A</b> Hamiltonien d’interaction électron-photon</a></li><li><a aria-current="page" href="QED-B.html"><b>B</b> Règles de Feynman</a></li><li><a href="QED-C.html"><b>C</b> Exemples de processus</a></li><li><a href="QED-D.html"><b>D</b> Interaction de Yukawa</a></li><li><a href="QED-E.html"><b>E</b> Champ scalaire chargé</a></li><li><a href="QED-F.html"><b>F</b> Théorie de Yukawa-Stückelberg de l’interaction forte</a></li><li><a href="QED-G.html"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="QED-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="QED.html">15. L’électrodynamique quantique</a></p>
+
+<h2 id="regles-de-feynman1"><span class="num">B</span>   <a id="x84-129000B"></a>Règles de Feynman</h2>
+<p>La théorie covariante des perturbations, déjà évoquée à la section <a href="interactions.html#interactions-et-diagrammes-de-feynman">9</a>, s’applique également à l’électrodynamique.
+Les règles générales de Feynman sont les mêmes. Ce sont les expressions des lignes et des vertex qui sont
+différentes. Rappelons donc la totalité des règles, adaptées au cas présent :
+</p><ol><li>Les  règles  suivantes  visent  à  construire  une  expression  mathématique  pour  <span class="m">\(i\Mcal \)</span>,  <span class="m">\(\Mcal \)</span>  étant  l’amplitude
+     invariante du processus dans la normalisation relativiste. Les facteurs entrant dans cette expression
+     sont résumés dans le tableau <a href="#facteurs-associes-aux-differents-elements-dun-diagramme-de-feynman">15.1</a> et décrits dans ce qui suit.
+     </li><li>Pour un processus donné, identifier les états initial et final et dessiner les lignes correspondantes. Les lignes
+     sont affublées de flèches pour distinguer les particules (flèches dirigées vers le haut) des antiparticules
+     (flèches dirigées vers le bas). Un photon est représenté par une ligne ondulée, sans flèche (le photon est sa
+     propre antiparticule). Ensuite on doit inscrire un facteur associé à chaque ligne externe, comme indiqué
+     dans les quatre premiers éléments du tableau <a href="#facteurs-associes-aux-differents-elements-dun-diagramme-de-feynman">15.1</a> : à un fermion initial, on associe un spineur <span class="m">\(u(\pv ,s)\)</span>
+     associé à l’impulsion <span class="m">\(\pv \)</span> et à la polarisation <span class="m">\(s\)</span>. Pour un fermion final, c’est le spineur conjugué <span class="m">\(\bar u\)</span>
+     qui apparait. Pour un antifermion, <span class="m">\(u\)</span> est remplacé par <span class="m">\(\bar v\)</span> et <span class="m">\(\bar u\)</span> par <span class="m">\(v\)</span>. Pour un photon initial, on fait
+     intervenir le vecteur de polarisation <span class="m">\(\eps _\mu \)</span>, et son conjugué pour un photon final. Ce quadrivecteur
+     polarisation dépend du vecteur d’onde et de la jauge utilisée. Par exemple, dans la jauge de Coulomb,
+     <div class="equation"><a id="x84-129003r6"></a>\begin{equation} \eps _0 = 0 \mtext {et} \epsv (\qv )\cdot \qv = 0 \tag{15.6}\end{equation}</div>
+
+     </li><li>Construire les diagrammes possibles à l’ordre <span class="m">\(N\)</span> de la théorie des perturbations en introduisant <span class="m">\(N\)</span> vertex,
+     auxquels sont reliées les lignes externes et des lignes internes (correspondant à des particules virtuelles)
+     introduites au besoin.
+     </li><li>Chaque ligne porte une certaine quadri-impulsion : notons-la <span class="m">\(p_i\)</span> pour les lignes externes, et <span class="m">\(q_i\)</span> pour les lignes
+     internes. La direction de cette quadri-impulsion est arbitraire, c’est-à-dire affaire de convention. On peut
+     faire une analogie avec les lois de Kirchhoff dans la théorie des circuits. La quadri-impulsion est conservée à
+     chaque vertex.
+     </li><li>À chaque vertex, insérer un facteur <span class="m">\(-ie(\g ^\mu )_{\b \alpha }\)</span>. L’indice <span class="m">\(\mu \)</span> est attaché à la ligne de photon reliée au vertex, l’indice <span class="m">\(\b \)</span> à la
+     ligne de fermion sortante et <span class="m">\(\alpha \)</span> à la ligne de fermion entrante. Ajouter un facteur <span class="m">\((2\pi )^4\delta (k_1+k_2+k_3)\)</span>, où <span class="m">\(k_{1,2,3}\)</span> sont les
+     quadri-impulsions <em>entrantes </em>(changer le signe s’il s’agit de quadri-impulsions sortantes). Important : chaque
+                                                                                         
+                                                                                         
+     vertex comporte deux indices de Dirac et un indice d’espace-temps.
+     </li><li>À chaque ligne interne est associé un <em>propagateur</em>. Pour un photon virtuel, ce propagateur est
+     <div class="equation">\[ -i{g_{\mu \nu }\over q^2+i0^+} \]</div>
+     <p>où <span class="m">\(q\)</span> est la 4-impulsion du photon virtuel. Les indices <span class="m">\(\mu \)</span> et <span class="m">\(\nu \)</span> sont ceux qui sont attachés aux deux vertex reliés
+     par la ligne interne. Comme dans le cas du champ scalaire, le <span class="m">\(i0^+\)</span> est une partie imaginaire infinitésimale
+     positive ajoutée au dénominateur et qui sert à lever des ambiguïtés lors d’intégrales. Pour un fermion, ce
+     propagateur est </p><div class="equation">\[ i\frac {(p_\mu \g ^\mu +m)_{\b \alpha }}{p^2-m^2+i0^+} = i\frac {(\pslash +m)_{\b \alpha }}{p^2-m^2+i0^+} \]</div>
+     <p>où les indices de Dirac <span class="m">\(\b \)</span> et <span class="m">\(\alpha \)</span> sont ceux qui sont attachés aux deux vertex reliés par la ligne interne, du côté de
+     la ligne interne (car chaque vertex comporte deux indices de Dirac, un associé à chaque ligne qui sort du
+     vertex).
+     </p></li><li>Intégrer sur toute quadri-impulsion interne <span class="m">\(q_i\)</span> : <div class="equation">\[ \int \frac {\dr ^4 q_i}{(2\pi )^4}\cdots \]</div>
+     <p>En pratique, si le diagramme ne contient pas de boucle fermée, les fonctions delta qui imposent la
+     conservation de la 4-impulsion à chaque vertex rendent ces intégrales triviales. Chaque boucle du
+     diagramme correspond à une réelle intégration. Ces intégrales constituent la principale difficulté
+     calculatoire, notamment en raison de leur caractère singulier.
+     </p></li><li>La conservation de la quadri-impulsion entre les états initial et final est une conséquence de sa conservation
+     à chaque vertex. Cependant, le facteur global <span class="m">\((2\pi )^4\delta (p_1+p_2+\cdot -p_n)\)</span> associé à la conservation de l’énergie-impulsion doit
+     être amputé, pour obtenir l’amplitude <span class="m">\(\Mcal \)</span> (par opposition à <span class="m">\(M\)</span>; voir à cet effet la discussion de la
+     section <a href="desintegration-B.html#forme-generale-du-taux-de-desintegration">5.B</a>).
+     </li><li>Les diagrammes qui diffèrent par la permutation de deux lignes externes associées à des fermions
+     indiscernables doivent être combinés avec un signe relatif. De plus, <em>toute boucle interne de fermions doit être
+     accompagnée d’un facteur </em><span class="m">\(-1\)</span><em>.</em></li></ol>
+
+<a id="x84-129011r1"></a>
+
+<div class="longtable" id="facteurs-associes-aux-differents-elements-dun-diagramme-de-feynman"> <table><caption class="longtable"><span class="id"><span class="nom">Table 15.1</span>: </span><span class="content">Facteurs associés aux différents éléments d’un diagramme de Feynman.</span></caption>
+
+<tr><td>
+ <p>fermion initial                    </p></td><td>
+ <p><span class="m">\(\style{background:url('figs/FR1.svg') center/contain no-repeat}{\Space{8.2em}{3.24em}{2.74em}}\)</span>                     </p></td>
+</tr><tr><td>
+ <p>fermion final                       </p></td><td>
+ <p><span class="m">\(\style{background:url('figs/FR2.svg') center/contain no-repeat}{\Space{8.1em}{3.24em}{2.74em}}\)</span>                     </p></td>
+</tr><tr><td>
+ <p>antifermion initial              </p></td><td>
+ <p><span class="m">\(\style{background:url('figs/FR3.svg') center/contain no-repeat}{\Space{8.1em}{3.24em}{2.74em}}\)</span>                     </p></td>
+</tr><tr><td>
+ <p>antifermion final                </p></td><td>
+ <p><span class="m">\(\style{background:url('figs/FR4.svg') center/contain no-repeat}{\Space{8.1em}{3.24em}{2.74em}}\)</span>                     </p></td>
+</tr><tr><td>
+ <p>photon initial                      </p></td><td>
+ <p><span class="m">\(\style{background:url('figs/FR5.svg') center/contain no-repeat}{\Space{5.9em}{3.15em}{2.65em}}\)</span>                     </p></td>
+</tr><tr><td>
+ <p>photon final                        </p></td><td>
+ <p><span class="m">\(\style{background:url('figs/FR6.svg') center/contain no-repeat}{\Space{5.8em}{3.25em}{2.75em}}\)</span>                     </p></td>
+</tr><tr><td>
+ <p>fermion virtuel                   </p></td><td>
+ <p><span class="m">\(\style{background:url('figs/FR7.svg') center/contain no-repeat}{\Space{8.2em}{2.63em}{2.13em}}\)</span>                     </p></td>
+</tr><tr><td>
+ <p>photon virtuel                    </p></td><td>
+ <p><span class="m">\(\style{background:url('figs/FR8.svg') center/contain no-repeat}{\Space{8.2em}{2.47em}{1.97em}}\)</span>                     </p></td>
+</tr><tr><td>
+ <p>vertex                                  </p></td><td>
+ <p><span class="m">\(\style{background:url('figs/FR9.svg') center/contain no-repeat}{\Space{9.8em}{4.29em}{3.79em}}\)</span>                     </p></td>
+</tr>
+</table></div>
+<p>Ces règles sont applicables dans la normalisation relativiste des états. Dans cette normalisation, les facteurs <span class="m">\((2E_\pv )^{-1/2}\)</span> qui
+apparaissent devant les spineurs (<a href="Dirac-C.html#eq-eq-Dirac-libre1">11.33</a>),<a href="Dirac-C.html#eq-eq-Dirac-libre2">11.35</a> disparaissent. Les spineurs associés aux ondes planes sont donc
+plutôt les suivants :
+</p>
+<div class="equation" id="eq-eq-Dirac-libre3"><a id="x84-129012r7"></a>\begin{equation} u_{\pv ,1} = \frac 1{\sqrt {E_\pv +m}}\matrixp {E_\pv +m \\ 0 \\ p_z \\ p_x+ip_y} \Quad u_{\pv ,2} = \frac 1{\sqrt {E_\pv +m}}\matrixp {0 \\ E_\pv +m \\ p_x-ip_y \\ -p_z} \tag{15.7}\end{equation}</div>
+<div class="equation" id="eq-eq-Dirac-libre4"><a id="x84-129013r8"></a>\begin{equation} v_{\pv ,1} = \frac 1{\sqrt {E_\pv +m}}\matrixp {p_x-ip_y \\ -p_z \\ 0 \\ E_\pv + m} \Quad v_{\pv ,2} = \frac 1{\sqrt {E_\pv +m}}\matrixp {p_z \\ p_x+ip_y \\ E_\pv +m \\ 0} \tag{15.8}\end{equation}</div>
+<p>Ces spineurs ont les propriétés suivantes : </p><div class="equation"><a id="x84-129014r9"></a>\begin{equation} \bar u_{\pv ,s} u_{\pv ,s'} = 2m\delta _{ss'} \qquad \bar v_{\pv ,s} v_{\pv ,s'} = -2m\delta _{ss'} \qquad \bar u_{\pv ,s} v_{\pv ,s'} = \bar v_{\pv ,s} u_{\pv ,s'} = 0 \tag{15.9}\end{equation}</div>
+<p>Les spineurs forment aussi une base complète dans l’espace des spineurs, ce qui se traduit par les relations
+</p><div class="equation" id="eq-spincompletude"><a id="x84-129015r10"></a>\begin{equation} \boxEq { \sum _{s=1,2} u_\alpha (\pv ,s) \bar u_\b (\pv ,s) = (\pslash + m)_{\alpha \b } \Quad \sum _{s=1,2} v_\alpha (\pv ,s) \bar v_\b (\pv ,s) = (\pslash - m)_{\alpha \b }} \tag{15.10}\end{equation}</div>
+<p>où nous avons introduit la notation abrégée </p><div class="equation"><a id="x84-129016r11"></a>\begin{equation} \pslash \equiv p_\mu \g ^\mu \qquad \dslash \equiv \d _\mu \g ^\mu \qquad \Aslash \equiv A_\mu \g ^\mu \tag{15.11}\end{equation}</div>
+<p>dans laquelle une barre oblique traversant un symbole signifie la contraction avec les matrices de Dirac. Cette
+abréviation est couramment utilisée dans le domaine. Nous avons aussi mis les indices de vecteur d’onde et de
+polarisation entre parenthèses, afin de laisser de la place aux indices de spineur. Ceci peut se faire selon le
+contexte.
+
+</p>
+<p><span class="paragraphHead" id="somme-sur-les-polarisations-et-formules-des-traces"> <a id="x84-130000"></a><strong>Somme sur les polarisations et formules des traces</strong></span>
+Très souvent, on doit faire la somme de la section efficace sur les polarisations possibles de l’état final (si la
+polarisation des particules finales n’est pas observée dans une expérience) et la moyenne sur les polarisations des
+particules initiales (si les particules initiales ne sont pas préparées dans un état de polarisation donnée). Il s’agit
+d’une somme des carrés des amplitudes, et elle permet généralement de simplifier considérablement les
+résultats.
+</p><p>La formule suivante, dite <em>formule de Casimir</em>, permet d’effectuer cette somme : </p><div class="equation" id="eq-Casimir"><a id="x84-130001r12"></a>\begin{equation} \sum _{s_1,s_2} [\bar u(p_1,s_1)\Gamma u(p_2,s_2)][\bar u(p_1,s_1)\Gamma ' u(p_2,s_2)]^* = \tr \left [ \Gamma (\pslash _2 + m_2)\bar \Gamma '(\pslash _1 + m_1)\right ]  \tag{15.12}\end{equation}</div>
+<p>où <span class="m">\(\Gamma \)</span> et <span class="m">\(\Gamma '\)</span> sont des matrices <span class="m">\(4\times 4\)</span>, comme des matrices de Dirac ou des combinaisons ou produits de matrices de Dirac.
+Nous avons introduit la notation </p><div class="equation"><a id="x84-130002r13"></a>\begin{equation} \bar \Gamma = \g ^0\Gamma ^\dg \g ^0 \tag{15.13}\end{equation}</div>
+<p>Si <span class="m">\(\Gamma =\gamma ^\mu \)</span>, alors <span class="m">\(\bar \Gamma = \Gamma \)</span>.
+                                                                                         
+                                                                                         
+</p><p>La démonstration de la formule de Casimir est immédiate à l’aide des relations de complétude (<a href="#eq-spincompletude">15.10</a>). Notons
+d’abord que </p><div class="equation"><a id="x84-130003r14"></a>\begin{align} [\bar u(p_1,s_1)\Gamma ' u(p_2,s_2)]{}^* &amp;= [u^\dg (p_1,s_1)\g ^0\Gamma ' u(p_2,s_2)]^\dg \notag \\ &amp;= u^\dg (p_2,s_2)(\Gamma ')^\dg \g ^0 u (p_1,s_1) \notag \\ &amp;= u^\dg (p_2,s_2) \g ^0 \g ^0 (\Gamma ')^\dg \g ^0 u (p_1,s_1) \qquad ((\g ^0)^2=1) \notag \\ &amp;= \bar u(p_2,s_2) \bar \Gamma ' u (p_1,s_1) \tag{15.14}\end{align}</div>
+<p>Ensuite, détaillons les indices de spineurs : </p><div class="equation"><a id="x84-130004r15"></a>\begin{align} &amp;\sum _{s_1,s_2} [\bar u(p_1,s_1)\Gamma u(p_2,s_2)][\bar u(p_2,s_2)\bar \Gamma ' u(p_1,s_1)] \notag \\ &amp;\Quad = \sum _{s_1,s_2} \bar u_\alpha (p_1,s_1)\Gamma _{\alpha \b } u_\b (p_2,s_2) \bar u_\g (p_2,s_2)\bar \Gamma '_{\g \delta } u_\delta (p_1,s_1) \notag \\ &amp;\Quad = (\pslash _1+m)_{\delta \alpha }(\pslash _2+m)_{\b \g }\Gamma _{\alpha \b } \bar \Gamma '_{\g \delta } \notag \\ &amp;\Quad = \tr \left [ \Gamma (\pslash _2+m_2)\bar \Gamma '(\pslash _1+m_1) \right ] \tag{15.15}\end{align}</div>
+<p>Si on a affaire à des antifermions plutôt qu’à des fermions, on obtient <span class="m">\(\pslash -m\)</span> plutôt que <span class="m">\(\pslash +m\)</span>. Ainsi, </p><div class="equation" id="eq-Casimir2"><a id="x84-130005r16"></a>\begin{equation} \sum _{s_1,s_2} [\bar v(p_1,s_1)\Gamma v(p_2,s_2)][\bar v(p_1,s_1)\Gamma ' v(p_2,s_2)]^* = \tr \left [ \Gamma (\pslash _2 - m_2)\bar \Gamma '(\pslash _1 - m_1)\right ] \tag{15.16}\end{equation}</div>
+<p>et </p><div class="equation" id="eq-Casimir3"><a id="x84-130006r17"></a>\begin{equation} \sum _{s_1,s_2} [\bar u(p_1,s_1)\Gamma v(p_2,s_2)][\bar u(p_1,s_1)\Gamma ' v(p_2,s_2)]^* = \tr \left [ \Gamma (\pslash _2 - m_2)\bar \Gamma '(\pslash _1 + m_1)\right ] \tag{15.17}\end{equation}</div>
+<p>Le calcul des traces s’effectue en utilisant les formules suivantes : </p><div class="equation" id="eq-traceGamma"><a id="x84-130007r18"></a>\begin{equation} \boxEq {\tr (\g ^\mu \g ^\nu ) = 4g^{\mu \nu } \qquad \tr (\g ^\mu \g ^\nu \g ^\rho \g ^\lambda ) = 4(g^{\mu \nu }g^{\rho \lambda }-g^{\mu \rho }g^{\nu \lambda }+g^{\mu \lambda }g^{\rho \nu })} \tag{15.18}\end{equation}</div>
+<p>La trace d’un produit d’un nombre impair de matrices de Dirac est nulle.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse68.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="QED-A.html">← Hamiltonien d’interaction électron-photon</a><a class="apres" href="QED-C.html">Exemples de processus →</a></nav>
+</main>
+</div>
+</body>
+</html>

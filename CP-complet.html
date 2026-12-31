@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>25. La symétrie CP et sa brisure – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a><ol><li><a href="#oscillation-des-kaons"><b>A</b> Oscillation des kaons</a></li><li><a href="#brisure-de-cp"><b>B</b> Brisure de CP</a></li></ol><p class="vue"><a href="CP.html">Une page par section</a></p></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<h1><a id="la-symetrie-cp-et-sa-brisure"></a><a id="x140-27200025"></a><span class="num">25</span> La symétrie CP et sa brisure</h1>
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+<div class="footnotes"></div> 
+<a id="tailtch25.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="oscillation-des-kaons"><span class="num">A</span>   <a id="x141-273000A"></a>Oscillation des kaons</h2></summary>
+
+
+<p>L’interaction faible brise la parité, car seuls les fermions gauches interviennent dans la symétrie de jauge SU(2).
+Cette violation est maximale, en ce sens qu’elle n’est pas caractérisée par un petit paramètre, mais est aussi grande
+qu’elle pourrait l’être. Cette brisure de la parité <span class="m">\(P\)</span> s’accompagne d’une brisure correspondante de la conjugaison de
+charge <span class="m">\(C\)</span>.
+</p><p>En effet, lorsqu’on applique l’opérateur de conjugaison de charge sur un spineur droit, on obtient un spineur
+gauche : </p><div class="equation"><a id="x141-273001r1"></a>\begin{equation} C\psi _R = i\g ^2 \psi _R^* = \hff i\g ^2((1+\g ^5)\psi )^* = \hff (1-\g ^5) i\g ^2\psi ^* = (\psi _c)_L \tag{25.1}\end{equation}</div>
+<p>parce que <span class="m">\(\g ^5\)</span> anticommute avec <span class="m">\(\g ^2\)</span>. En clair, l’opération de conjugaison de charge remplace la composante droite d’une
+particule par la composante gauche de son antiparticule. Or, dans la théorie électrofaible, on trouve des neutrinos
+gauches et des antineutrinos gauches, mais pas de neutrinos et d’antineutrinos droits. Donc cette théorie n’est pas
+invariante par conjugaison de charge.
+</p><p>Notons cependant qu’elle est invariante sous l’action combinée de la parité et de la conjugaison de charge.
+L’opération de parité échange les composantes droite et gauche, de sorte que l’opération <span class="m">\(CP\)</span> change un neutrino
+droit en un antineutrino droit, et la théorie est bel et bien invariante par cette opération. On dit alors qu’elle
+conserve <span class="m">\(CP\)</span>.
+</p><p>L’une des conséquences de cette conservation de <span class="m">\(CP\)</span> est le mélange des kaons neutres, expliqué par Gell-Mann et
+Pais en 1955. Les kaons neutres <span class="m">\(K^0\)</span> et <span class="m">\(\bar K^0\)</span> sont les antiparticules l’une de l’autre. Leur contenu en quarks est
+</p><div class="equation"><a id="x141-273002r2"></a>\begin{equation} K^0 = \bar sd \qquad \bar K^0 = s\bar d \tag{25.2}\end{equation}</div>
+<p>Ces particules sont, en quelque sorte, des états propres des interactions fortes, qui les créent sous cette
+forme lors de réactions hadroniques. Par contre, ces particules ne sont pas des états propres de C,
+car, symboliquement, <span class="m">\(C|K^0\R = |\bar K^0\R \)</span> et <span class="m">\(C|\bar K^0\R = |K^0\R \)</span>. Ce sont cependant des états propres de <span class="m">\(P\)</span>, avec une parité intrinsèque <span class="m">\(\eta =-1\)</span>,
+comme les pions, et pour la même raison (voir p. <span class="renvoi-page"><a href="CPT-C.html#x105-191003rdoc">18.C</a></span>). Comme la désintégration de ces particules est
+                                                                                         
+                                                                                         
+gouvernée par l’interaction faible, il est normal de chercher à les décrire par des états propres de CP,
+qui est conservé par l’interaction faible. On construit donc les combinaisons linéaires suivantes :
+</p><div class="equation"><a id="x141-273003r3"></a>\begin{equation} |K_1\R = {1\over \sqrt 2}\left ( |K^0\R - |\bar K^0\R \right ) \qquad |K_2\R = {1\over \sqrt 2}\left ( |K^0\R + |\bar K^0\R \right ) \tag{25.3}\end{equation}</div>
+<p>qui sont des états propres de <span class="m">\(CP\)</span> avec valeurs propres <span class="m">\(+1\)</span> et <span class="m">\(-1\)</span> respectivement. Par exemple, </p><div class="equation"><a id="x141-273004r4"></a>\begin{align} CP|K_1\R &amp;= {1\over \sqrt 2}\left ( CP|K^0\R - CP|\bar K^0\R \right ) \notag \\ &amp;= {1\over \sqrt 2}\eta \left ( C|K^0\R - C|\bar K^0\R \right )\notag \\ &amp;= {1\over \sqrt 2}\eta \left ( |\bar K^0\R - |K^0\R \right ) \notag \\ &amp;= |K_1\R \tag{25.4}\end{align}</div>
+<p>Les deux états <span class="m">\(K_1\)</span> et <span class="m">\(K_2\)</span> ne se désintègrent pas de la même façon. <span class="m">\(K_1\)</span> peut se désintégrer en deux pions : <span class="m">\(K_1\to \pi ^+\pi ^-\)</span> ou <span class="m">\(K_1\to \pi ^0\pi ^0\)</span>. En effet,
+plaçons-nous dans le référentiel du kaon; l’état initial et l’état final ont un spin nul et le moment cinétique orbital
+des deux pions est donc nul. La parité de la fonction d’onde des deux pions est donc <span class="m">\(+1\)</span>. Lorsqu’on applique une
+inversion de l’espace, les deux pions, qui s’en vont dans des directions opposées, sont échangés, et ils sont
+échangés de nouveau lorsqu’on applique la conjugaison de charge, car ils sont l’antiparticule l’un de l’autre (le <span class="m">\(\pi ^0\)</span>
+est, quant à lui, sa propre antiparticule, ce qui revient au même). Donc l’état final est invariant par <span class="m">\(CP\)</span>, c’est-à-dire
+qu’il est un état propre de <span class="m">\(CP\)</span> avec valeur propre <span class="m">\(+1\)</span>. La désintégration est donc permise, en vertu de la
+conservation de <span class="m">\(CP\)</span> dans l’interaction faible. Par contre, <span class="m">\(K_2\)</span> ayant <span class="m">\(CP=-1\)</span> – c’est-à-dire, une valeur propre de <span class="m">\(CP\)</span>
+égale à <span class="m">\(-1\)</span> – ne peut pas se désintégrer en deux pions, mais il peut se désintégrer en trois pions : <span class="m">\(K_2\to \pi \pi \pi \)</span>.
+Comme l’énergie cinétique disponible dans l’état final est moindre dans ce cas, l’espace des phases est
+plus restreint et le taux de désintégration est plus faible, menant à des vies moyennes différentes :
+</p><div class="equation"><a id="x141-273005r5"></a>\begin{equation} \tau _1 = {0{,}9\times 10^{-10}\,\mathrm{s}} \qquad \tau _2 = {0{,}5\times 10^{-7}\,\mathrm{s}} \tag{25.5}\end{equation}</div>
+<p>Le <span class="m">\(K_2\)</span> vit en moyenne 550 fois plus longtemps que le <span class="m">\(K_1\)</span>.
+</p>
+<figure class="cote" id="fig-25.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/kaons.svg" alt="Figure 25.1 – Évolution dans le temps de la probabilité de trouver un kaon \(K^0\) et un antikaon \(\bar K^0\) dans un faisceau ne contenant initialement que des \(K^0\)." loading="lazy" style="width:19.1em;aspect-ratio:198/141.12"><a id="x141-273006r1"></a>
+
+<figcaption><span class="fig-num"> Figure 25.1 – </span><span class="content">Évolution dans le temps de la probabilité de trouver un kaon <span class="m">\(K^0\) </span>et un antikaon <span class="m">\(\bar K^0\) </span>dans un faisceau ne contenant initialement
+ que des <span class="m">\(K^0\)</span>.                                                                                   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Nous pouvons caractériser la propagation de ces particules en spécifiant leur masse et leur vie moyenne inverse <span class="m">\(\Gamma =\tau ^{-1}\)</span>.
+En fonction du temps, l’état <span class="m">\(|K_1\R \)</span> évolue de la manière suivante : </p><div class="equation"><a id="x141-273007r6"></a>\begin{equation} |K_1(t)\R = a_1(t)|K_1\R \mtext {où} a_1(t) = a_1(0) \er ^{-im_1t - \Gamma _1 t/2} \tag{25.6}\end{equation}</div>
+<p>et pareillement pour <span class="m">\(K_2\)</span>. Les conditions initiales font que seuls les <span class="m">\(K^0\)</span> sont produits à <span class="m">\(t=0\)</span>. En effet, la production associée
+de quarks <span class="m">\(s\)</span> et <span class="m">\(\bar s\)</span> fait que l’état <span class="m">\(\bar s d\)</span> est formé, mais pas l’état <span class="m">\(s\bar d\)</span>, simplement parce qu’il n’y a pas de quark <span class="m">\(\bar d\)</span> dans la cible
+frappée par le faisceau de l’accélérateur. Le <span class="m">\(\bar s\)</span> se combine à <span class="m">\(d\)</span> (ou à <span class="m">\(u\)</span>) pour former un kaon, et le <span class="m">\(s\)</span> au reste des quarks
+pour former un baryon. Comme </p><div class="equation"><a id="x141-273008r7"></a>\begin{equation} K^0 = {1\over \sqrt 2}\left ( |K_1\R + |K_2\R \right ) \Quad \bar K^0 = {1\over \sqrt 2}\left ( |K_1\R - |K_2\R \right )~, \tag{25.7}\end{equation}</div>
+<p>les conditions initiales sont <span class="m">\(a_1(0) = a_2(0) = 1/\sqrt 2\)</span>, et la probabilité de trouver un <span class="m">\(K^0\)</span> ou un <span class="m">\(\bar K^0\)</span> au temps <span class="m">\(t\)</span> dans le faisceau de kaons ainsi créé
+est </p><div class="equation"><a id="x141-273009r8"></a>\begin{equation}\begin{aligned} I(K^0) &amp;= \hff |a_1(t)+a_2(t)|^2 = \ffrac 14\left ( \er ^{-\Gamma _1 t} +\er ^{-\Gamma _2 t} + 2\er ^{-(\Gamma _1+\Gamma _2) t/2}\cos (\Delta mt) \right )\\ I(\bar K^0) &amp;= \hff |a_1(t)-a_2(t)|^2 = \ffrac 14\left ( \er ^{-\Gamma _1 t} +\er ^{-\Gamma _2 t} - 2\er ^{-(\Gamma _1+\Gamma _2) t/2}\cos (\Delta mt) \right ) \end{aligned}\tag{25.8}\end{equation}</div>
+<p>où <span class="m">\(\Delta m = |m_1-m_2|\)</span>. Ce comportement est illustré à la fig. <a href="#fig-25.1">25.1</a>. On a mesuré que <span class="m">\(\Delta m\tau _1\ = 0,477\pm 0,002\)</span>. Ceci équivaut à une différence de masse
+<span class="m">\(\Delta m = {3{,}49\times 10^{-12}\,\mathrm{MeV}}\)</span>.
+</p><p>Nous avons vu que les <span class="m">\(K^0\)</span> sont produits par impact d’un faisceau de protons sur une cible, alors que les <span class="m">\(\bar K^0\)</span> ne
+peuvent être produits de cette façon, car ils contiennent un quark <span class="m">\(\bar d\)</span> qui n’existe pas dans la cible. Ce
+quark est généré par l’interaction faible au cours de la propagation du kaon. Lorsque le faisceau de
+kaons frappe une cible, la situation est inversée : l’antikaon <span class="m">\(\bar K^0\)</span> peut réagir facilement avec la matière
+de la cible, car le quark <span class="m">\(\bar d\)</span> qu’il contient peut facilement s’annihiler avec les quarks <span class="m">\(d\)</span> de la cible, alors
+que le quark <span class="m">\(s\)</span> du kaon ne peut pas s’annihiler avec un anti-s, absent de la cible. Donc les antikaons
+réagiront facilement avec la cible pour produire d’autre chose alors que les kaons seront beaucoup
+moins affectés par la cible et pourront la traverser intacte (ce sont toutes les deux des particules
+neutres et donc seules les interactions fortes les affectent d’une manière importante dans la cible). Ce
+phénomène est appelé régénération, même si en réalité les kaons ne sont pas régénérés : ce sont les
+antikaons qui sont éliminés du faisceau qui traverse la cible. En mesurant le flux de kaons sortant
+de la deuxième cible, en fonction de la distance entre la première cible (qui produit les kaons en
+premier lieu) et la deuxième, on arrive à mesurer l’amplitude <span class="m">\(|a_1(t)+a_2(t)|^2\)</span> et à confirmer les prédictions de la
+fig. <a href="#fig-25.1">25.1</a>.
+</p><p>La physique des kaons est une application particulièrement frappante de la mécanique quantique d’un système à
+deux niveaux, et illustre très bien la notion de particule en mécanique quantique, avec les superpositions possibles
+qu’elle implique.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse115.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="brisure-de-cp"><span class="num">B</span>   <a id="x142-274000B"></a>Brisure de CP</h2></summary>
+
+
+<p>Les kaons neutres existent donc en deux espèces, qu’on a appelé <span class="m">\(K_1\)</span> et <span class="m">\(K_2\)</span>, mais qu’on devrait de manière plus prudente
+appeler <span class="m">\(K^0_S\)</span> et <span class="m">\(K^0_L\)</span> (<span class="m">\(S\)</span> et <span class="m">\(L\)</span> pour <em>short </em>et <em>long</em>) désignant respectivement les états à vie moyenne courte et longue. Si la
+symétrie <span class="m">\(CP\)</span> est exacte, alors <span class="m">\(K_S\)</span> coïncide avec <span class="m">\(K_1\)</span> et <span class="m">\(K_L\)</span> avec <span class="m">\(K_2\)</span>.
+</p><p>En 1964, les équipes de Cronin et Fitch ont montré que le kaon <span class="m">\(K_L\)</span>, qui en principe ne devrait pas se désintégrer en
+deux pions en raison de la conservation de CP, parvient quand même à se désintégrer dans ce canal, avec un
+rapport d’embranchement toutefois assez petit : </p><div class="equation"><a id="x142-274001r9"></a>\begin{equation} {K^0_L \to \pi ^+\pi ^- \over K^0_L \to \text {modes chargés}} =0,002 \tag{25.9}\end{equation}</div>
+<p>Donc <span class="m">\(K^0_L\)</span>, un état propre de l’interaction faible, n’est pas un état propre parfait de CP; il y a une petite déviation.
+Cette révélation créa une onde de choc dans le monde de la physique des particules, comparable à celle qu’avait
+créée la découverte de la brisure de la parité en 1957.
+</p><p>Un théorème très robuste de la physique théorique des particules stipule que la combinaison des opérations C, P,
+et T doit vraiment laisser l’univers invariant. En clair, selon ce <em>théorème CPT</em>, notre univers est entièrement
+équivalent à un autre univers obtenu en inversant l’espace, en inversant le cours du temps et en remplaçant la
+matière par l’antimatière. Il découle de ce théorème, par exemple, que la masse des particules doit être
+rigoureusement identique à celle des antiparticules. Pratiquement personne ne met en doute la conservation de
+CPT.
+</p><p>La violation de <span class="m">\(CP\)</span> entraine donc que la symétrie T est violée également, c’est-à-dire que les lois microscopiques de la
+physique ne sont pas invariantes par inversion du temps. Cette asymétrie ne se manifeste que dans l’interaction
+faible, et de manière assez petite, mais elle existe tout de même.
+</p><p>L’importance de la brisure de <span class="m">\(CP\)</span> vient de la cosmologie. Notre univers comporte, heureusement, un excédent de
+matière sur l’antimatière. Le nombre de nucléons dans l’univers est environ un milliard de fois plus petit que le
+nombre de photons. Si on suppose que ces photons sont venus de l’annihilation des quarks avec les antiquarks (et
+des électrons avec les positrons), on doit supposer qu’à l’époque où le rayonnement était en équilibre
+avec la matière (c’est-à-dire qu’il y avait autant de créations de paires particule-antiparticule que
+d’annihilations), l’excédent de quarks sur les antiquarks devrait être de l’ordre d’un milliardième :
+</p><div class="equation"><a id="x142-274002r10"></a>\begin{equation} {n_q-n_{\bar q}\over n_q+n_{\bar q}} \sim 10^{-9} \tag{25.10}\end{equation}</div>
+<p>Cette petite différence a permis à la matière de survivre; autrement, l’univers ne contiendrait que des photons. En
+1967, le physicien russe A. Sakharov – plus connu en tant que père de la bombe H soviétique et plus tard comme
+le plus célèbre des dissidents soviétiques – a énoncé trois conditions qui, ensemble, peuvent expliquer l’excédent
+de matière sur l’antimatière dans notre univers :
+                                                                                         
+                                                                                         
+     </p><ol><li>Une brisure de l’inversion du temps dans les lois fondamentales.
+     </li><li>Une phase dans l’évolution de l’Univers, peu après le big bang, où l’équilibre thermodynamique était
+     rompu.
+     </li><li>Un mécanisme, dans les interactions fondamentales, qui viole la conservation du nombre de baryons,
+     c.-à-d., qui peut changer le nombre net de quarks.</li></ol>
+<p>La première condition est respectée par l’interaction faible, même si on ne connait pas explicitement la cause profonde
+de cette brisure.<span class="footnote-mark"><a href="#fn1x25" id="fn1x25-bk"><sup class="textsuperscript">1</sup></a></span><a id="x142-274006f1"></a>
+La deuxième est acquise aussi, car il suffit que l’expansion de l’univers après le big bang soit, à un moment donné,
+plus rapide que le temps moyen d’une réaction importante. La troisième nécessite d’aller au-delà du modèle
+standard, vers un modèle d’unification des forces fondamentales.
+
+</p>
+<p><span class="paragraphHead" id="mesons-b"> <a id="x142-275000"></a><strong>Mésons B</strong></span>
+La brisure de <span class="m">\(CP\)</span> n’est pas l’apanage des kaons, quoique les kaons neutres soient à ce jour le principal système
+physique où la brisure de <span class="m">\(CP\)</span> (ou de T) a été observée. La violation de <span class="m">\(CP\)</span> a été observée plusieurs fois depuis 2001 dans
+des expériences impliquant des mésons <span class="m">\(B\)</span>. Les mésons <span class="m">\(B^0\)</span> et <span class="m">\(\bar B^0\)</span> sont formés d’un quark <span class="m">\(b\)</span> et d’un antiquark <span class="m">\(d\)</span>, ou l’inverse,
+et sont des cousins massifs des kaons. Les expériences dédiées à la production de mésons <span class="m">\(B\)</span> sont appelées des
+« usines à <span class="m">\(B\)</span> » (<em>B-factories</em>, en anglais). Une usine à <span class="m">\(B\)</span> se base sur un collisionneur électron-positron. La masse
+invariante de la paire <span class="m">\(e\bar e\)</span> est ajustée juste à la valeur de la résonance <span class="m">\(\Upsilon (4s)\)</span>, soit un état excité du quarkonium
+<span class="m">\(\bar b b\)</span> ayant une énergie juste au-dessus du seuil de la désintégration <span class="m">\(\Upsilon \to B\bar B\)</span>. La production des mésons <span class="m">\(B\)</span> est
+alors abondante. Afin de produire un faisceau de mésons <span class="m">\(B\)</span>, on donne aux faisceaux d’électrons et de
+positrons des énergies différentes (on dit que les deux faisceaux sont « asymétriques »), de sorte que le
+référentiel du centre de masse se déplace à une certaine vitesse, qui est grosso modo celle des mésons <span class="m">\(B\)</span>
+produits.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>L’interaction faible viole la parité de façon <em>maximale</em>, puisque seuls les fermions gauches participent
+     à la symétrie de jauge <span class="m">\(SU(2)\)</span>. Elle viole du même coup la conjugaison de charge : <span class="m">\(C\)</span> transforme la composante
+     droite d’une particule en la composante gauche de son antiparticule, or il n’existe ni neutrino ni
+     antineutrino droit. Mais le produit <span class="m">\(CP\)</span>, lui, change un neutrino gauche en antineutrino droit : la théorie
+     électrofaible conserve <span class="m">\(CP\)</span>.
+     </li><li>Les kaons neutres <span class="m">\(K^0=\bar sd\)</span> et <span class="m">\(\bar K^0=s\bar d\)</span> sont des états propres de l’interaction forte qui les crée, mais non de <span class="m">\(C\)</span>. Comme
+     leur désintégration relève de l’interaction faible, il est naturel de les recombiner en états propres de
+                                                                                         
+                                                                                         
+     <span class="m">\(CP\)</span>, <span class="m">\(|K_{1,2}\R \)</span>, de valeurs propres <span class="m">\(+1\)</span> et <span class="m">\(-1\)</span> – mélange expliqué par <span class="nom">Gell-Mann </span>et <span class="nom">Pais </span>dès 1955.
+     </li><li>Ces deux états ne se désintègrent pas de la même façon. L’état à deux pions a <span class="m">\(CP=+1\)</span> : seul <span class="m">\(K_1\)</span> peut y accéder.
+     Le <span class="m">\(K_2\)</span> doit passer par trois pions, canal dont l’espace des phases est bien plus restreint, d’où une vie
+     moyenne 550 fois plus longue.
+     </li><li>Un faisceau ne contenant initialement que des <span class="m">\(K^0\)</span> – la cible ne contenant aucun quark <span class="m">\(\bar d\)</span>, seul l’état <span class="m">\(\bar sd\)</span>
+     peut se former – développe donc une composante <span class="m">\(\bar K^0\)</span> oscillante, les probabilités battant à la fréquence
+     <span class="m">\(\Delta m\)</span> (fig. <a href="#fig-25.1">25.1</a>). La mesure donne <span class="m">\(\Delta m\tau _1=0{,}477\)</span>, soit <span class="m">\(\Delta m={3{,}49\times 10^{-12}\,\mathrm{MeV}}\)</span>.
+     </li><li>La  <em>régénération  </em>le  confirme  :  en  traversant  une  seconde  cible,  les  <span class="m">\(\bar K^0\)</span>  sont  absorbés  –  leur  quark  <span class="m">\(\bar d\)</span>
+     s’annihile  avec  les  <span class="m">\(d\)</span>  de  la  cible  –,  alors  que  les  <span class="m">\(K^0\)</span>  passent  presque  intacts.  Le  nom  est  trompeur  :
+     rien n’est régénéré, c’est l’autre composante qui disparait. Toute cette physique est une illustration
+     remarquable d’un système quantique à deux niveaux, et de ce qu’est une « particule » en mécanique
+     quantique.
+     </li><li>En 1964, <span class="nom">Cronin </span>et <span class="nom">Fitch </span>observèrent que le <span class="m">\(K^0_L\)</span> – l’état de longue vie – se désintègre malgré tout en
+     deux pions, avec un rapport d’embranchement de <span class="m">\(0{,}002\)</span> : il n’est donc pas un état propre exact de <span class="m">\(CP\)</span>. La
+     révélation fit l’effet d’un choc comparable à celui de la violation de la parité sept ans plus tôt.
+     </li><li>Le <em>théorème CPT  </em>n’étant pratiquement pas contesté, une violation de <span class="m">\(CP\)</span> équivaut à une violation
+     de <span class="m">\(T\)</span> : les lois microscopiques ne sont pas invariantes par inversion du temps. L’effet est confiné à
+     l’interaction faible et reste petit, mais il existe.
+     </li><li>Son  importance  est  cosmologique.  L’univers  compte  un  milliard  de  fois  plus  de  photons  que  de
+     nucléons,  ce  qui  suppose  qu’à  l’époque  de  l’équilibre  thermique  l’excédent  de  quarks  sur  les
+     antiquarks  n’était  que  de  <span class="m">\(\sim 10^{-9}\)</span>  –  excédent  auquel  la  matière  doit  sa  survie.  <span class="nom">Sakharov  </span>énonça  en
+     1967  les  trois  conditions  nécessaires  :  violation  de  <span class="m">\(T\)</span>,  rupture  de  l’équilibre  thermodynamique,  et
+     non-conservation du nombre baryonique. Les deux premières sont acquises – la violation de <span class="m">\(T\)</span> se
+     paramètre par une phase complexe de la matrice CKM, sans qu’on sache d’où elle vient –, mais la
+     troisième exige de sortir du modèle standard, vers une théorie d’unification.
+     </li><li>La violation de <span class="m">\(CP\)</span> n’est pas propre aux kaons : elle est observée depuis 2001 dans les mésons <span class="m">\(B\)</span>, cousins
+     massifs des kaons. Les « usines à <span class="m">\(B\)</span> » sont des collisionneurs <span class="m">\(e^+e^-\)</span> réglés sur la résonance <span class="m">\(\Upsilon (4s)\)</span>, juste au-dessus
+     du seuil <span class="m">\(\Upsilon \to B\bar B\)</span>; l’asymétrie des deux faisceaux donne au centre de masse – et donc aux mésons produits
+     – une vitesse d’ensemble.</li></ol>
+</div>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x142-275010r1"></a>
+<a id="x142-275011x1"></a>
+<p><span class="boite-num">Problème 25.1</span> Oscillation des kaons neutres
+</p>
+</div>
+<p>Le processus d’oscillation entre <span class="m">\(K_0\)</span> et <span class="m">\(\bar K_0\)</span> peut être décrit par un diagramme d’interactions impliquant le <span class="m">\(W\)</span>. Dessinez ce
+diagramme.
+                                                                                         
+                                                                                         
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Le méson <span class="m">\(K^0\)</span> a le contenu en quarks <span class="m">\(d\bar s\)</span>, et son antiparticule <span class="m">\(\bar K^0\)</span> le contenu <span class="m">\(s\bar d\)</span>. Le passage de l’un à l’autre change l’étrangeté
+de deux unités (<span class="m">\(\Delta S=2\)</span>). Or un vertex de l’interaction faible (courant chargé) ne change la saveur que d’une unité, et le
+modèle standard ne comporte pas de courant neutre changeant la saveur. Le processus ne peut donc se produire
+qu’au deuxième ordre en interaction faible, par l’échange de deux bosons <span class="m">\(W\)</span> : c’est le <em>diagramme en
+boite</em>.
+</p><p>Le quark <span class="m">\(d\)</span> du <span class="m">\(K^0\)</span> émet un <span class="m">\(W^-\)</span> et devient un quark de type <em>up </em>(<span class="m">\(u\)</span>, <span class="m">\(c\)</span> ou <span class="m">\(t\)</span>), qui émet ensuite un <span class="m">\(W^+\)</span> pour devenir un
+quark <span class="m">\(s\)</span>. Simultanément, l’antiquark <span class="m">\(\bar s\)</span> devient un antiquark <span class="m">\(\bar u\)</span>, <span class="m">\(\bar c\)</span> ou <span class="m">\(\bar t\)</span>, puis un <span class="m">\(\bar d\)</span>, en absorbant le <span class="m">\(W^-\)</span> puis le <span class="m">\(W^+\)</span> :
+</p>
+<div class="center">
+<img src="figs/t0x.svg" alt="Figure" loading="lazy" style="width:34.1em;aspect-ratio:355.242/132.723"></div>
+<p>Il existe un deuxième diagramme du même ordre, obtenu en faisant tourner la boite de \(90\)\(\mathrm {{}^{\circ}}\) : les deux <span class="m">\(W\)</span> y sont échangés
+dans le canal «horizontal» (le <span class="m">\(d\)</span> et le <span class="m">\(\bar s\)</span> s’annihilent en une paire <span class="m">\(W^-W^+\)</span> virtuelle par l’échange d’un quark de type <em>up</em>, paire
+qui produit ensuite le <span class="m">\(s\)</span> et le <span class="m">\(\bar d\)</span> de la même façon), les lignes verticales de la boite étant cette fois les quarks <span class="m">\(u\)</span>, <span class="m">\(c\)</span> ou
+<span class="m">\(t\)</span>.
+</p><p>Chaque vertex comporte un élément de la matrice CKM, de sorte que l’amplitude totale est une somme sur
+les quarks intermédiaires <span class="m">\(i,j=u,c,t\)</span> de termes proportionnels à <span class="m">\(V_{id}V_{is}^*V_{jd}V_{js}^*\)</span>. En raison de l’unitarité de la matrice CKM,
+ces contributions se compenseraient exactement si les quarks <span class="m">\(u\)</span>, <span class="m">\(c\)</span> et <span class="m">\(t\)</span> avaient la même masse (c’est
+le mécanisme de GIM). L’amplitude dépend donc des différences de masse entre ces quarks : elle
+est dominée par le quark charmé et, pour la partie qui viole la symétrie <span class="m">\(CP\)</span>, par le quark top. C’est
+ce processus qui mélange <span class="m">\(K^0\)</span> et <span class="m">\(\bar K^0\)</span> et qui donne lieu à la différence de masse entre les états propres <span class="m">\(K_L\)</span> et
+<span class="m">\(K_S\)</span>.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x142-274007xB"></a><span class="note-num"><a href="#fn1x25-bk" id="fn1x25">1.</a></span>On sait cependant comment la paramétrer : un élément complexe de la matrice CKM suffit. Mais cela n’explique pas comment une telle
+phase dans la matrice CKM est apparue.</p></aside> 
+                                                             </div> 
+<a id="tailtse116.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="neutrinos-complet.html">← 24. Physique des neutrinos</a><a class="apres" href="unification-complet.html">26. L’unification des forces →</a></nav>
+</main>
+</div>
+</body>
+</html>

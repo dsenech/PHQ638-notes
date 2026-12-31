@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7.D Invariance de Lorentz de la théorie du champ scalaire – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a><ol><li><a href="champ_scalaire-A.html"><b>A</b> Un modèle simple en dimension 1</a></li><li><a href="champ_scalaire-B.html"><b>B</b> Limite continue</a></li><li><a href="champ_scalaire-C.html"><b>C</b> Équation de Klein-Gordon</a></li><li><a aria-current="page" href="champ_scalaire-D.html"><b>D</b> Invariance de Lorentz de la théorie du champ scalaire</a></li><li><a href="champ_scalaire-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="champ_scalaire-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="champ_scalaire.html">7. Le champ scalaire</a></p>
+
+<h2 id="invariance-de-lorentz-de-la-theorie-du-champ-scalaire"><span class="num">D</span>   <a id="x40-61000D"></a>Invariance de Lorentz de la théorie du champ scalaire</h2>
+<p>Retournons à l’action (<a href="champ_scalaire-B.html#eq-eq-action_scalaire1">7.25</a>), cette fois en adoptant un langage covariant en dimension 3+1 et en posant <span class="m">\(c=1\)</span> :
+</p><div class="equation" id="eq-eq-action_scalaire2"><a id="x40-61001r39"></a>\begin{equation} S = \hf \int \dr ^4 x \left (\d _\mu \phi \d ^\mu \phi - m^2\phi ^2 \right ) \tag{7.39}\end{equation}</div>
+<p>On constate que cette expression est invariante lors des transformations de Lorentz, pourvu que le champ <span class="m">\(\phi \)</span>
+lui-même soit un invariant. Que veut-on dire par cette dernière condition? Le fait que le champ <span class="m">\(\phi \)</span> soit un invariant
+de Lorentz signifie que <span class="m">\(\phi (x)\)</span>, considéré comme fonction de l’espace-temps, se transforme comme suit lorsqu’on
+procède à une transformation de Lorentz <span class="m">\(x^\mu \to x'{}^\mu = \Lambda ^\mu {}_\nu x^\nu \)</span> : </p><div class="equation">\[ \phi (x) \to \phi '(x') = \phi (x) \]</div>
+<p>Autrement dit, à un évènement de l’espace-temps défini par la quadriposition <span class="m">\(x\)</span> dans le référentiel <span class="m">\(S\)</span>, le champ <span class="m">\(\phi \)</span>
+prend une valeur scalaire précise, qui ne dépend que de cet évènement et non pas du référentiel utilisé pour le
+repérer dans l’espace-temps. En passant à un autre référentiel <span class="m">\(S'\)</span>, la valeur <span class="m">\(\phi '\)</span> du champ au même évènement est la
+même que dans <span class="m">\(S\)</span>, c’est-à-dire que <span class="m">\(\phi '=\phi \)</span>.
+</p><p>Le champ <span class="m">\(\phi \)</span> étant un invariant de Lorentz, il est alors clair que <span class="m">\(\d _\mu \phi \)</span> est un quadrivecteur covariant et que les différents
+termes de l’action (<a href="#eq-eq-action_scalaire2">7.39</a>) sont invariants de Lorentz, incluant la mesure d’intégration <span class="m">\(\dr ^4x\)</span> sur l’espace-temps. Donc
+l’action <span class="m">\(S\)</span> elle-même est un invariant de Lorentz. Comme les équations classiques du mouvement sont
+obtenues de la variation de l’action <span class="m">\(S\)</span>, l’invariance de <span class="m">\(S\)</span> entraine nécessairement que les équations du
+mouvement ont la même forme dans tous les référentiels. C’est le cas de l’équation de Klein-Gordon
+(<a href="champ_scalaire-C.html#eq-eq-Klein-Gordon1">7.30</a>).
+
+</p>
+<p><span class="paragraphHead" id="application-covariante-du-principe-variationnel"> <a id="x40-62000"></a><strong>Application covariante du principe variationnel</strong></span>
+Voyons comment l’équation de Klein-Gordon, dans sa forme covariante (<a href="champ_scalaire-C.html#eq-eq-Klein-Gordon1">7.30</a>), dérive du principe variationnel. Il
+n’y a rien de nouveau ici, sauf dans la notation. En appliquant une variation <span class="m">\(\delta \phi \)</span> du champ, la variation de l’action est,
+au premier ordre en <span class="m">\(\delta \phi \)</span>, </p><div class="equation"><a id="x40-62001r40"></a>\begin{equation} \delta S = \int \dr ^4x\, \left ( \d _\mu \phi \d ^\mu \delta \phi - m^2\phi \delta \phi \right ) \tag{7.40}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>En intégrant par parties le premier terme, on trouve </p><div class="equation"><a id="x40-62002r41"></a>\begin{equation} \delta S = \int \dr ^4x\, \left ( -\d ^\mu \d _\mu \phi - m^2\phi \right )\delta \phi + \int \dr ^4x\, \d _\mu \left (\d ^\mu \phi \delta \phi \right ) \tag{7.41}\end{equation}</div>
+<p>Le deuxième terme est l’intégrale sur l’espace-temps d’une quadridivergence. Le théorème de la divergence en
+dimension 4 s’applique et cette intégrale peut être ramenée à une intégrale sur une hypersurface dans
+l’espace-temps : </p><div class="equation"><a id="x40-62003r42"></a>\begin{equation} \int \dr ^4x\, \d _\mu \left (\d ^\mu \phi \delta \phi \right ) = \oint \dr a_\mu \left (\d ^\mu \phi \delta \phi \right ) \tag{7.42}\end{equation}</div>
+<p>Cette dernière intégrale pourrait prendre la forme d’une intégrale sur tout l’espace aux temps extrêmes <span class="m">\(t_1\)</span> et <span class="m">\(t_2\)</span>
+(comme ci-haut), plus une intégrale sur tous les temps, évaluée à la frontière spatiale du domaine considéré, à
+moins qu’on utilise des conditions aux limites périodiques qui font que le domaine spatial n’a pas de frontières.
+Dans tous les cas, on suppose que la variation <span class="m">\(\delta \phi \)</span> s’annule sur la frontière : cette condition fait partie du principe
+variationnel lui-même, qui est «local» dans l’espace-temps, en dépit des apparences. On peut par exemple
+supposer que le domaine d’intégration dans l’espace-temps est infini dans toutes les directions et
+que la variation <span class="m">\(\delta \phi \)</span> s’annule suffisamment rapidement à l’infini pour que le terme de surface puisse
+toujours être ignoré. Pour que la variation <span class="m">\(\delta S\)</span> s’annule, quelle que soit la variation <span class="m">\(\delta \phi \)</span>, il faut donc que
+l’expression entre parenthèses dans le premier terme soit nulle, ce qui mène précisément à l’équation de
+Klein-Gordon.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Une chaine de billes ancrées par des ressorts de fréquence <span class="m">\(\Om \)</span> et couplées entre elles par des ressorts de
+     fréquence <span class="m">\(\Gamma \)</span> (fig. <a href="champ_scalaire-A.html#fig-7.1">7.1</a>) a pour lagrangien (<a href="champ_scalaire-A.html#eq-eq-phonons1">7.1</a>) et pour équations du mouvement (<a href="champ_scalaire-A.html#eq-eq-phonons2">7.2</a>). Les conditions
+     périodiques n’autorisent que <span class="m">\(N\)</span> valeurs distinctes de <span class="m">\(q\)</span>, et les ondes progressives obéissent à la relation
+     de dispersion (<a href="champ_scalaire-A.html#eq-eq-om_q">7.6</a>). La solution générale (<a href="champ_scalaire-A.html#eq-eq-u_r-t-">7.7</a>) superpose ces modes : du point de vue classique, le
+     problème est entièrement résolu.
+     </li><li>Quantiquement, l’énergie de ces <em>modes collectifs </em>est quantifiée en multiples de <span class="m">\(\hbar \om _q\)</span>, chaque quantum se
+     comportant comme une particule. Ces particules ne sont pas les billes – qui, liées, ne se propagent
+     pas – mais des objets <em>émergents</em>.
+     </li><li>Dans la limite continue, le lagrangien devient (<a href="champ_scalaire-B.html#eq-eq-phonons3">7.9</a>) pour le champ rééchelonné <span class="m">\(\phi =u\sqrt {\mu /a}\)</span>, avec la vitesse
+     caractéristique  <span class="m">\(c=\Gamma a\)</span>;  il  s’écrit  comme  l’intégrale  d’une  densité  lagrangienne  <span class="m">\(\Lcal \)</span>.  Le  moment  conjugué
+     devient  <span class="m">\(\pi (x)=\d \Lcal /\d \phid \)</span>,  le  crochet  de  Poisson  devient  <span class="m">\([\phi (x),\pi (x')]_P=\delta (x-x')\)</span>,  et  le  hamiltonien  l’intégrale  de  la  densité (<a href="champ_scalaire-B.html#eq-eq-densi_hamil">7.24</a>).  La
+     généralisation à trois dimensions donne l’action (<a href="champ_scalaire-B.html#eq-eq-action_scalaire1">7.25</a>).
+     </li><li>Aux petits <span class="m">\(q\)</span>, la relation de dispersion devient <span class="m">\(\om =\sqrt {m^2c^4+c^2p^2}\)</span> avec <span class="m">\(p=q/a\)</span> et <span class="m">\(m=\Om /c^2\)</span> (fig. <a href="champ_scalaire-B.html#fig-7.2">7.2</a>) : c’est exactement la relation relativiste
+     entre énergie et impulsion. Les ondes du modèle se comportent donc comme des particules de masse
+     <span class="m">\(m\)</span> – masse qui n’a rien à voir avec celle des billes, mais provient de la fréquence d’ancrage <span class="m">\(\Om \)</span>.
+     </li><li>L’équation                 du                 mouvement (<a href="champ_scalaire-B.html#eq-eq-Klein-Gordon0">7.26</a>)                 est                 l’équation                 de
+     <em>Klein-Gordon</em>, qui prend la forme covariante (<a href="champ_scalaire-C.html#eq-eq-Klein-Gordon1">7.30</a>) lorsque <span class="m">\(c\)</span> est la vitesse limite. Ses solutions d’onde
+     plane imposent <span class="m">\(p_\mu p^\mu =m^2\)</span>. Le résultat est profond : partis d’un réseau discret qui, lui, privilégie un référentiel
+     – un « éther » –, nous obtenons dans la limite continue une théorie effective invariante de Lorentz.
+     Une symétrie fondamentale peut donc être émergente, ce qui invite à voir toute théorie des champs
+     continus comme l’approximation d’une théorie plus fondamentale.
+     </li><li>Historiquement,  l’équation  fut  proposée  en  1926  en  appliquant  la  correspondance  <span class="m">\(p_\mu \to i\d _\mu \)</span>  à  la  relation
+     relativiste <span class="m">\(p_\mu p^\mu =m^2\)</span>, l’équation de Schrödinger n’étant compatible qu’avec <span class="m">\(E=\pv ^2/2m\)</span>. Elle ne peut cependant décrire
+     l’électron : elle ignore le spin et ne reproduit pas la structure fine de l’atome d’hydrogène.
+     </li><li>Étant  du  second  ordre  en  temps,  elle  admet  des  énergies  des  deux  signes,  et  la  densité  <span class="m">\(\rho =i(\psi ^*\psid -\psid ^*\psi )\)</span>  du
+     quadricourant conservé n’est pas définie positive : elle ne peut donc s’interpréter comme une densité
+     de probabilité. La raison profonde est que cette équation ne peut décrire que des bosons de spin nul;
+     le spin <span class="m">\(\hf \)</span> relève de l’équation de Dirac.
+     </li><li>L’action covariante (<a href="#eq-eq-action_scalaire2">7.39</a>) est invariante de Lorentz pourvu que <span class="m">\(\phi \)</span> soit un <em>scalaire</em>, c’est-à-dire que <span class="m">\(\phi '(x')=\phi (x)\)</span> :
+     la valeur du champ en un évènement ne dépend pas du référentiel qui repère cet évènement. Alors
+     <span class="m">\(\d _\mu \phi \)</span> est un quadrivecteur, la mesure <span class="m">\(\dr ^4x\)</span> est invariante, et l’invariance de <span class="m">\(S\)</span> garantit que les équations du
+     mouvement ont la même forme dans tous les référentiels.
+     </li><li>Le principe variationnel appliqué à (<a href="#eq-eq-action_scalaire2">7.39</a>) redonne l’équation de Klein-Gordon : l’intégration par
+     parties  fait  apparaitre  une  quadridivergence,  ramenée  par  le  théorème  de  la  divergence  à  une
+     intégrale sur une hypersurface, que l’annulation de <span class="m">\(\delta \phi \)</span> sur la frontière élimine – condition qui fait
+     partie intégrante du principe variationnel.</li></ol>
+</div>
+
+
+<a id="tailtse32.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="champ_scalaire-C.html">← Équation de Klein-Gordon</a><a class="apres" href="champ_scalaire-E.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

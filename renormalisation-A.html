@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>16.A Corrections d’ordre supérieur – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a><ol><li><a aria-current="page" href="renormalisation-A.html"><b>A</b> Corrections d’ordre supérieur</a></li><li><a href="renormalisation-B.html"><b>B</b> Constante de couplage variable</a></li><li><a href="renormalisation-C.html"><b>C</b> Interprétation de la renormalisation</a></li></ol><p class="vue"><a href="renormalisation-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="renormalisation.html">16. Corrections radiatives et renormalisation</a></p>
+
+<h2 id="corrections-dordre-superieur"><span class="num">A</span>   <a id="x91-146000A"></a>Corrections d’ordre supérieur</h2>
+<p>Pour un processus donné, les diagrammes à l’ordre le plus bas de la théorie des perturbations, comme ceux
+illustrés ci-haut, ne comportent aucune boucle, c’est-à-dire qu’ils ont la topologie d’un arbre. Ces diagrammes
+sont tous relativement simples à calculer, en dépit d’un certain nombre de traces de matrices de Dirac à
+effectuer.
+</p><p>Pour un processus donné, par exemple la diffusion électron-électron, les diagrammes contribuant à l’ordre suivant
+comportent tous une boucle, comme indiqué à la figure <a href="QED-C.html#fig-15.2">15.2</a>. On montre que la présence d’une boucle entraine
+l’existence d’une quadri-impulsion libre, non déterminée par la conservation de la quadri-impulsion à chaque
+vertex. En fait, il est assez clair que la quadri-impulsion circulant dans une boucle insérée dans une ligne externe
+ou interne peut prendre une valeur arbitraire sans affecter la conservation de la quadri-impulsion le long
+de cette ligne. Le problème est que l’intégrale correspondante sur la quadri-impulsion est souvent
+divergente.
+</p><p>Ces divergences dans la théorie des perturbations sont apparues très tôt dans la théorie – avant que cette
+dernière soit formulée à l’aide de diagrammes – et en ont retardé le développement pendant presque vingt ans.
+Leur origine tient au traitement continu de l’espace-temps : ce continuum entraine que les vecteurs d’onde
+prennent toutes les valeurs jusqu’à l’infini et les divergences proviennent du comportement des intégrales sur les
+impulsions quand elles tendent vers l’infini – on dit que ce sont des divergences <em>ultraviolettes</em>. Pour donner un sens
+aux diagrammes divergents, il faut premièrement introduire une <em>régularisation</em>, c’est-à-dire une procédure
+cinématique qui rende le diagramme fini. Plusieurs procédures différentes existent, mais elles ont en commun
+d’introduire une échelle d’énergie <span class="m">\(\La \)</span>, dite <em>coupure</em>, qui représente à peu près la valeur maximale du vecteur
+d’onde.
+</p><p>On dit qu’un diagramme <span class="m">\(D\) </span>possède un <em>degré de divergence </em><span class="m">\(\zeta \) </span>s’il se comporte comme <span class="m">\(\La ^\zeta \)</span>. La présence d’une divergence ne résulte
+pas automatiquement de celle d’une boucle dans le diagramme. Elle dépend aussi de sa topologie, du nombre de pattes
+externes et de leur type (photon ou électron). Par analyse dimensionnelle, on montre facilement que <span class="m">\(\zeta \) </span>devrait avoir la valeur
+                                                                                         
+                                                                                         
+suivante, qu’on appelle le <em>degré superficiel de divergence </em>: </p><div class="equation"><a id="x91-146001r1"></a>\begin{equation} \zeta _{\rm sup.}(D) = 4-\frac 32 F - B \tag{16.1}\end{equation}</div>
+<p>où <span class="m">\(F\) </span>est le nombre de pattes (lignes externes) représentant des fermions et <span class="m">\(B\) </span>le nombre de pattes représentant des bosons. En
+électrodynamique quantique, l’invariance de jauge complique sensiblement ce calcul et le degré de divergence réel d’un
+diagramme est parfois inférieur à <span class="m">\(\zeta _{\rm sup.}\)</span>. En somme, </p>
+     <ul class="itemize1">
+     <li class="itemize">Si <span class="m">\(\zeta =0\)</span>, le diagramme diverge comme le logarithme de la coupure <span class="m">\(\La \)</span>.
+     </li>
+     <li class="itemize">Si <span class="m">\(\zeta &gt;0\)</span>, le diagramme diverge comme <span class="m">\(\La ^\zeta \)</span>.
+     </li>
+     <li class="itemize">Si <span class="m">\(\zeta &lt;0\)</span>, le diagramme peut être convergent (mais des sous-diagrammes peuvent être divergents).</li></ul>
+<p>En électrodynamique quantique, seuls trois diagrammes ou sous-diagrammes sont divergents, illustrés ci-dessous :
+</p><div class="equation"><a id="x91-146002r2"></a>\begin{equation} \style{background:url('figs/divergences.svg') center/contain no-repeat}{\Space{34.1em}{4.52em}{4.02em}} \tag{16.2}\end{equation}</div>
+<ol><li>Le diagramme (A) contribue à la polarisation du vide. Il représente l’effet sur la propagation de la lumière de
+     la présence de paires électron-positron virtuelles dans le vide.
+     </li><li>Le diagramme (B) contribue à l’énergie propre (self-énergie) de l’électron. Il représente l’effet sur un électron
+     de son propre champ électromagnétique.
+     </li><li>Le diagramme (C) porte le nom de <em>correction de vertex </em>et contribue à redéfinir la charge de l’électron et son
+     interaction avec le champ électromagnétique en général.</li></ol>
+<p>C’est le travail de Bethe, Feynman, Schwinger et Tomonaga à la fin des années 1940 qui a permis de contourner la difficulté
+posée par les diagrammes divergents (et avant eux, Stückelberg, sans impact sur la communauté scientifique,
+malheureusement). Une procédure, appelée <em>renormalisation</em>, a été élaborée afin d’absorber des quantités formellement
+infinies – mais en pratique inobservables – dans une redéfinition de la charge <span class="m">\(e\)</span>, des masses des particules et de la
+normalisation des champs (d’où le nom de renormalisation). Cette procédure est essentielle afin de donner un sens aux ordres
+plus élevés de la théorie des perturbations et permet dans quelques cas d’effectuer des calculs d’une remarquable précision.
+Les corrections aux ordres supérieurs de la théorie des perturbations portent généralement le nom de <em>corrections
+radiatives</em>.
+
+</p>
+<p><span class="paragraphHead" id="deplacement-de-lamb"> <a id="x91-147000"></a><strong>Déplacement de Lamb</strong></span>
+Le phénomène physique qui a initialement stimulé la technique de renormalisation est le déplacement de Lamb. Il
+s’agit d’une petite différence d’énergie entre les niveaux <span class="m">\(2S_{1/2}\)</span> (<span class="m">\(n=2\)</span>, <span class="m">\(l=0\)</span>, <span class="m">\(j=\hff \)</span>) et <span class="m">\(2P_{1/2}\)</span> (<span class="m">\(n=2\)</span>, <span class="m">\(l=1\)</span>, <span class="m">\(j=\hff \)</span>) de l’atome d’hydrogène. Ces
+deux niveaux sont dégénérés selon la solution de l’équation de Dirac (l’énergie ne dépend que de <span class="m">\(n\)</span> et
+de <span class="m">\(j\)</span>, voir éq. (<a href="EM-D.html#eq-eq-hydrogene_Dirac">13.44</a>)). Par contre, une différence d’énergie d’environ \(1000\) \(\mathrm {MHz}\) est observée entre les deux
+niveaux.<span class="footnote-mark"><a href="#fn1x16" id="fn1x16-bk"><sup class="textsuperscript">1</sup></a></span><a id="x91-147001f1"></a>
+Cette différence a été expliquée par un effet des corrections radiatives en 1947 par
+H. Bethe.<span class="footnote-mark"><a href="#fn2x16" id="fn2x16-bk"><sup class="textsuperscript">2</sup></a></span><a id="x91-147003f2"></a>
+                                                                                         
+                                                                                         
+On montre que le déplacement de Lamb est donné par l’expression suivante : </p><div class="equation"><a id="x91-147005r3"></a>\begin{equation}\begin{aligned} \Delta E_{\rm Lamb}(n,0,\ffrac 12) &amp;= \alpha ^5 mc^2\frac 1{4n^3} k(n,0) \Quad &amp;(l=0) \\ \Delta E_{\rm Lamb}(n,l,j) &amp;= \alpha ^5 mc^2\frac 1{4n^3} \left ( k(n,l) \pm \frac 1{\pi (j+1/2)(l+1/2)}\right ) \Quad &amp;(l\ne 0) \\ \end{aligned} \tag{16.3}\end{equation}</div>
+<p>où <span class="m">\(k(n,l)\)</span> est un facteur numérique qui dépend de <span class="m">\(n\)</span> et <span class="m">\(l\)</span>; ce facteur est d’ordre <span class="m">\(\sim 13\)</span> dans le cas <span class="m">\(l=0\)</span>, mais beaucoup plus petit (<span class="m">\(&lt; 0,05\)</span>)
+dans le cas <span class="m">\(l\ne 0\)</span>. La valeur de <span class="m">\(j\)</span> est donnée par <span class="m">\(l\pm 1/2\)</span>, où le signe <span class="m">\(\pm \)</span> est celui qui apparait dans la deuxième équation ci-dessus.
+La différence d’énergie entre les niveaux <span class="m">\(2S_{1/2}\)</span> et <span class="m">\(2P_{1/2}\)</span> est alors </p><div class="equation"><a id="x91-147006r4"></a>\begin{equation} \Delta E_{\rm Lamb}(2,1,\ffrac 12) - \Delta E_{\rm Lamb}(2,0,\ffrac 12) \tag{16.4}\end{equation}</div>
+<figure class="cote" id="fig-16.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Aoyama.svg" alt="Figure 16.1 – Sous-ensemble typique des diagrammes impliqués dans le calcul au dixième ordre du moment magnétique anormal de l’électron. [source: Aoyama et al., PRL 109, 111807 (2012).]" loading="lazy" style="width:27.3em;aspect-ratio:584/472"><a id="x91-147007r1"></a>
+
+<figcaption><span class="fig-num"> Figure 16.1 – </span><span class="content">Sous-ensemble typique des diagrammes impliqués dans le calcul au dixième ordre du moment magnétique anormal de
+ l’électron.  [source: <a href="http://link.aps.org/doi/10.1103/PhysRevLett.109.111807">Aoyama et al., PRL 109, 111807 (2012).</a>]                                                     </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<p><span class="paragraphHead" id="moment-magnetique-de-lelectron"> <a id="x91-148000"></a><strong>Moment magnétique de l’électron</strong></span>
+L’exemple le plus remarquable de correction radiative est le calcul du moment magnétique anormal de l’électron,
+le célèbre facteur <span class="m">\(g\)</span>. Rappelons que le moment magnétique de l’électron est de grandeur <span class="m">\(g\mu _B\)</span>, où <span class="m">\(\mu _B = e/2m_e\)</span> est le magnéton de
+Bohr et <span class="m">\(g\)</span> le facteur de Landé, communément appelé « facteur <span class="m">\(g\)</span> ». Si l’électron se comportait comme une
+distribution de charge classique tournant sur elle-même, comme une microscopique boule de billard, son facteur <span class="m">\(g\)</span>
+serait l’unité. On montre que l’équation de Dirac mène à la valeur <span class="m">\(g=2\)</span>, ce qui constitue l’un des succès de cette
+équation.<span class="marge">Prob. <a href="EM-E.html#x77-119005x2">13.2</a></span> Par contre, la valeur mesurée de <span class="m">\(g\)</span> est différente de 2, même si elle en est très
+proche. La valeur expérimentale acceptée, provenant d’expériences de résonances très précises, est la
+suivante :<span class="footnote-mark"><a href="#fn3x16" id="fn3x16-bk"><sup class="textsuperscript">3</sup></a></span><a id="x91-148001f3"></a>
+</p><div class="equation"><a id="x91-148003r5"></a>\begin{equation} g/2 = 1,001~159~652~180~73~(28) \tag{16.5}\end{equation}</div>
+<p>L’électrodynamique quantique permet de calculer la déviation de <span class="m">\(g\)</span> par rapport à 2. Cette déviation provient
+exclusivement de corrections radiatives. Le premier calcul en ce sens a été effectué par Schwinger en
+1948<span class="footnote-mark"><a href="#fn4x16" id="fn4x16-bk"><sup class="textsuperscript">4</sup></a></span><a id="x91-148004f4"></a>,
+au deuxième ordre en théorie des perturbations, avec le résultat suivant : </p><div class="equation"><a id="x91-148006r6"></a>\begin{equation} \frac g2 = 1 + \frac \alpha {2\pi } = 1.001~161~410\dots \tag{16.6}\end{equation}</div>
+<p>Le calcul depuis a été mené jusqu’à l’ordre 10 en théorie des perturbations – correspondant à cinq boucles
+par diagramme. L’ordre 10 à lui seul comporte 12 672 diagrammes, presque tous générés par un
+programme et calculés par des méthodes numériques. Le résultat s’exprime en fonction de la constante de
+structure fine, dont la valeur la plus précise, obtenue par une méthode indépendante du présent calcul,
+est<span class="footnote-mark"><a href="#fn5x16" id="fn5x16-bk"><sup class="textsuperscript">5</sup></a></span><a id="x91-148007f5"></a>
+</p><div class="equation"><a id="x91-148009r7"></a>\begin{equation} \alpha ^{-1} = 137,035~999~049(90) \tag{16.7}\end{equation}</div>
+<p>La valeur de <span class="m">\(g/2\)</span> prédite par la QED est alors<span class="footnote-mark"><a href="#fn6x16" id="fn6x16-bk"><sup class="textsuperscript">6</sup></a></span><a id="x91-148010f6"></a>
+</p><div class="equation"><a id="x91-148012r8"></a>\begin{equation} g/2 = 1,001~159~652~181~78~(6)(4)(2)(77) \tag{16.8}\end{equation}</div>
+<p>où les incertitudes sur les derniers chiffres entre parenthèses proviennent de divers facteurs : calculs numériques
+d’intégrales, contributions des hadrons et incertitude sur la valeur de <span class="m">\(\alpha \)</span>, cette dernière constituant la source d’erreur
+la plus importante. La différence entre les valeurs mesurée et calculée de <span class="m">\(g/2\)</span> est compatible avec zéro dans les barres
+d’erreur et est d’ordre <span class="m">\(10^{-12}\)</span>. Ceci est souvent cité comme l’accord théorie-expérience le plus précis de toute la
+science.
+</p><p>Comme l’erreur la plus importante sur la prédiction théorique de <span class="m">\(g/2\)</span> provient de la valeur même de <span class="m">\(\alpha \)</span>, il est
+raisonnable de redéfinir la valeur acceptée de <span class="m">\(\alpha \)</span> à partir de cet accord, ce qui donne </p><div class="equation"><a id="x91-148013r9"></a>\begin{equation} \alpha ^{-1} = 137,035~999~172~7 (68)(46)(19)(331) \tag{16.9}\end{equation}</div>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x91-147002x"></a><span class="note-num"><a href="#fn1x16-bk" id="fn1x16">1.</a></span><a href="http://link.aps.org/doi/10.1103/PhysRev.72.241">W.E. Lamb et R.C. Retherford, Phys. Rev. <strong>72</strong>, 241 (1947).</a></p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x91-147004x"></a><span class="note-num"><a href="#fn2x16-bk" id="fn2x16">2.</a></span><a href="http://link.aps.org/doi/10.1103/PhysRev.72.339">H. Bethe, Phys. Rev. <strong>72 </strong>339 (1947).</a></p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x91-148002x"></a><span class="note-num"><a href="#fn3x16-bk" id="fn3x16">3.</a></span><a href="http://link.aps.org/doi/10.1103/PhysRevLett.100.120801">D. Hanneke et al., Phys. Rev. Lett. <strong>100</strong>, 120801 (2008); Phys. Rev. A <strong>83</strong>, 052122 (2012).</a></p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x91-148005x"></a><span class="note-num"><a href="#fn4x16-bk" id="fn4x16">4.</a></span><a href="http://link.aps.org/doi/10.1103/PhysRev.73.416">J. Schwinger, Phys. Rev. <strong>73</strong>, 416L (1948).</a></p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x91-148008x"></a><span class="note-num"><a href="#fn5x16-bk" id="fn5x16">5.</a></span><a href="http://link.aps.org/doi/10.1103/PhysRevLett.106.080801">R. Bouchendira et al., Phys. Rev. Lett. <strong>106</strong>, 080801 (2011).</a></p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x91-148011x"></a><span class="note-num"><a href="#fn6x16-bk" id="fn6x16">6.</a></span><a href="http://link.aps.org/doi/10.1103/PhysRevLett.109.111807">Aoyama et al., Phys. Rev. Lett. 109, 111807 (2012).</a></p></aside> 
+                                                      </div> 
+<a id="tailtse74.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="renormalisation.html">← 16. Corrections radiatives et renormalisation</a><a class="apres" href="renormalisation-B.html">Constante de couplage variable →</a></nav>
+</main>
+</div>
+</body>
+</html>

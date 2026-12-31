@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17.C Champ de jauge et générateurs – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a><ol><li><a href="QCD-A.html"><b>A</b> Symétrie de couleur</a></li><li><a href="QCD-B.html"><b>B</b> Théorie de Yang-Mills</a></li><li><a aria-current="page" href="QCD-C.html"><b>C</b> Champ de jauge et générateurs</a></li><li><a href="QCD-D.html"><b>D</b> Le tenseur de Faraday</a></li><li><a href="QCD-E.html"><b>E</b> Le lagrangien de la QCD</a></li><li><a href="QCD-F.html"><b>F</b> Propriétés de la QCD</a></li><li><a href="QCD-G.html"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="QCD-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="QCD.html">17. La chromodynamique quantique</a></p>
+
+<h2 id="champ-de-jauge-et-generateurs"><span class="num">C</span>   <a id="x97-160000C"></a>Champ de jauge et générateurs</h2>
+<p>L’objectif de cette section est de montrer que le champ de jauge <span class="m">\(A_\mu \)</span> figurant dans l’éq. (<a href="QCD-B.html#eq-eq-jaugeA">17.22</a>) doit être une matrice
+hermitienne et qu’il peut s’exprimer comme une combinaison linéaire des générateurs <span class="m">\(T_a\)</span> du groupe <span class="m">\(SU(3)\)</span> (voir l’annexe
+<a href="Annexes-D.html#groupes-definis-par-des-matrices">27.D</a>) : </p><div class="equation"><a id="x97-160001r24"></a>\begin{equation} \boxEq {A_\mu = A_\mu ^a T_a } \tag{17.24}\end{equation}</div>
+<p>Nous allons maintenant montrer que l’expression <span class="m">\(i\d _\mu U U^\dg \)</span> figurant dans l’éq. (<a href="QCD-B.html#eq-eq-jaugeA">17.22</a>) est une combinaison linéaire réelle
+des générateurs <span class="m">\(T_a\)</span>. Considérons une matrice <span class="m">\(U\)</span> appartenant à <span class="m">\(SU(n)\)</span>, ainsi qu’une légère variation de cette matrice, <span class="m">\(U+\delta U\)</span>. Cette
+nouvelle matrice peut être exprimée comme le produit d’un élément du groupe très proche de l’identité,
+postmultiplié par <span class="m">\(U\)</span> : </p><div class="equation"><a id="x97-160002r25"></a>\begin{equation} U+\delta U = \big (1+i\delta \om _a T_a\big )U \mtext {et donc} \delta U = i\delta \om _a T_a U \mtext {ou} \delta U U^\dg = i\delta \om _a T_a \tag{17.25}\end{equation}</div>
+<p>où les <span class="m">\(\delta \om _a\)</span> sont des paramètres infinitésimaux. En supposant que la variation <span class="m">\(\delta U\)</span> résulte d’un changement de position
+lors d’une transformation de jauge, on trouve simplement </p><div class="equation"><a id="x97-160003r26"></a>\begin{equation} \d _\mu U U^\dg = i\d _\mu \om _a T_a \mtext {ou} {i\over g}\d _\mu U U^\dg = -{1\over g} \d _\mu \om _a T_a \tag{17.26}\end{equation}</div>
+<p>et ce terme de la relation (<a href="QCD-B.html#eq-eq-jaugeA">17.22</a>) est donc une combinaison linéaire des générateurs. On en conclut que le champ
+de jauge <span class="m">\(A_\mu \)</span> est lui-même une combinaison <span class="m">\(A_\mu = A_\mu ^a T_a\)</span> des générateurs, où les champs <span class="m">\(A_\mu ^a\)</span> sont maintenant des champs réels non
+matriciels.
+</p><p>Cette conclusion est compatible avec le premier terme de la relation (<a href="QCD-B.html#eq-eq-jaugeA">17.22</a>). En effet, en posant <span class="m">\(H = -i\om _a T_a\)</span> et d’après la
+relation de Hausdorff, ce premier terme est </p><div class="equation"><a id="x97-160004r27"></a>\begin{equation} \er ^{-H} A_\mu \er ^{H} = A_\mu + [A_\mu ,H] + {1\over 2!}[[A_\mu ,H],H] + {1\over 3!}[[[A_\mu ,H],H],H] + \cdots \tag{17.27}\end{equation}</div>
+<p>Comme <span class="m">\(H\)</span> est une combinaison des générateurs <span class="m">\(T_a\)</span> et que le commutateur de deux combinaisons linéaires des <span class="m">\(T_a\)</span> est encore une
+combinaison linéaire des <span class="m">\(T_a\)</span>,<span class="footnote-mark"><a href="#fn1x17" id="fn1x17-bk"><sup class="textsuperscript">1</sup></a></span><a id="x97-160005f1"></a>
+toute l’expression ci-haut est encore une combinaison linéaire des générateurs.
+
+</p>
+<p><span class="paragraphHead" id="vertex-de-la-qcd"> <a id="x97-161000"></a><strong>Vertex de la QCD</strong></span>
+Le terme du lagrangien qui couple le champ de jauge aux quarks prend alors la forme </p><div class="equation"><a id="x97-161001r28"></a>\begin{equation} \Lcal _I = -g\psib A_\mu \g ^\mu \psi = -gA_\mu ^a\psib \g ^\mu T_a\psi = -gA_\mu ^a\psib _{\alpha i}(\g ^\mu )_{\alpha \b }(T_a)_{ij}\psi _{\b j} \tag{17.28}\end{equation}</div>
+<p>où, dans la dernière expression, nous avons explicité les indices de Dirac (<span class="m">\(\alpha ,\b \)</span>) et les indices de couleur (<span class="m">\(i,j\)</span>) qui étaient
+précédemment implicites. La règle de Feynman associée à cette interaction serait d’inclure un vertex accompagné
+des facteurs suivants : </p><div class="equation"><a id="x97-161002r29"></a>\begin{equation} \style{background:url('figs/FRQCD.svg') center/contain no-repeat}{\Space{14.4em}{4.47em}{3.97em}} \tag{17.29}\end{equation}</div>
+<p>Notez que le champ de jauge (appelé <em>gluon </em>dans la QCD) est représenté par une ligne en forme de ressort, pour le
+distinguer du photon et pour accentuer le caractère plus « fort » de l’interaction. Le gluon porte aussi de la
+couleur, mais en combinaisons de « couleurs » et d’« anticouleurs ». Il y a 9 combinaisons possibles, qui ne sont
+cependant pas linéairement indépendantes; les huit combinaisons linéairement indépendantes sont justement
+décrites par les matrices <span class="m">\(T_a\)</span>.
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x97-160006xC"></a><span class="note-num"><a href="#fn1x17-bk" id="fn1x17">1.</a></span>Le commutateur de deux matrices hermitiennes est une matrice antihermitienne, soit <span class="m">\(i\) </span>multiplié par une matrice hermitienne.</p></aside> 
+ </div> 
+<a id="tailtse79.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="QCD-B.html">← Théorie de Yang-Mills</a><a class="apres" href="QCD-D.html">Le tenseur de Faraday →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10.C Spin et invariance de Lorentz – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a><ol><li><a href="spin-A.html"><b>A</b> Rappel sur les rotations</a></li><li><a href="spin-B.html"><b>B</b> Spineurs</a></li><li><a aria-current="page" href="spin-C.html"><b>C</b> Spin et invariance de Lorentz</a></li><li><a href="spin-D.html"><b>D</b> Spineurs droits et gauches : équations de Weyl</a></li><li><a href="spin-E.html"><b>E</b> Hélicité</a></li><li><a href="spin-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="spin-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="spin.html">10. Spin et transformations de Lorentz</a></p>
+
+<h2 id="spin-et-invariance-de-lorentz"><span class="num">C</span>   <a id="x58-88000C"></a>Spin et invariance de Lorentz</h2>
+<p>Comment peut-on généraliser la matrice <span class="m">\(R(\nv ,\t )\in SU(2)\)</span> à une transformation de Lorentz générale au lieu d’une simple rotation?
+Une façon simple de le faire est d’associer au quadrivecteur position <span class="m">\(x^\mu \)</span> (ou en fait à tout autre quadrivecteur) la
+matrice hermitienne suivante : </p><div class="equation"><a id="x58-88001r39"></a>\begin{equation} X(x) = \matrixp {x^0-x^3 &amp; -x^1+ix^2 \\ -x^1-ix^2 &amp; x^0 + x^3} = x_\mu \s ^\mu \tag{10.39}\end{equation}</div>
+<p>où on a introduit la notation <span class="m">\(\s ^\mu =(\idmatrix ,\s _1,\s _2,\s _3)\)</span>. La matrice <span class="m">\(X\)</span> est la matrice hermitienne <span class="m">\(2\times 2\)</span> la plus générale qui soit. Son déterminant est
+</p><div class="equation"><a id="x58-88002r40"></a>\begin{equation} \det X(x) = (x^0)^2-(x^1)^2-(x^2)^2-(x^3)^2 = x_\mu x^\mu \tag{10.40}\end{equation}</div>
+<p>et est invariant de Lorentz.
+</p><p>Considérons ensuite la transformation matricielle suivante : </p><div class="equation" id="eq-splorentz1"><a id="x58-88003r41"></a>\begin{equation} N^\dg X' N = X  \tag{10.41}\end{equation}</div>
+<p>où <span class="m">\(N\)</span> est une matrice complexe unimodulaire (c’est-à-dire de déterminant
+unité).<span class="footnote-mark"><a href="#fn1x10" id="fn1x10-bk"><sup class="textsuperscript">1</sup></a></span><a id="x58-88004f1"></a>
+Notons que par définition, <span class="m">\(X'=x'_\mu \s ^\mu \)</span> et donc que la matrice <span class="m">\(N\)</span> met en correspondance un quadrivecteur <span class="m">\(x^\mu \)</span> avec un
+quadrivecteur transformé <span class="m">\(x'^\mu \)</span>. Comme le déterminant d’un produit de matrices est le produit des déterminants et que
+<span class="m">\(\det N = \det N^\dg = 1\)</span>, on trouve <span class="m">\(\det X' = \det X\)</span> et donc </p><div class="equation"><a id="x58-88006r42"></a>\begin{equation} (x'^0)^2-(x'^1)^2-(x'^2)^2-(x'^3)^2 = (x^0)^2-(x^1)^2-(x^2)^2-(x^3)^2 \tag{10.42}\end{equation}</div>
+<p>C’est donc qu’une matrice <span class="m">\(N\)</span> préserve les invariants de Lorentz et correspond donc à une transformation de Lorentz
+bien précise, spécifiée par une matrice de transformation <span class="m">\(4\times 4\) \(\La \)</span> : </p><div class="equation"><a id="x58-88007r43"></a>\begin{equation} x'^\mu = \La ^\mu {}_\nu x^\nu \mtext {ou} x'_\mu = (\La ^{-1})^\nu {}_\mu x_\nu \tag{10.43}\end{equation}</div>
+<p>Notons qu’il faut <span class="m">\(4\times 2=8\)</span> paramètres pour spécifier une matrice complexe <span class="m">\(2\times 2\)</span> générale, et que la condition de déterminant
+unité impose une contrainte complexe qui réduit le nombre de paramètres à 6. Il faut aussi six paramètres pour
+spécifier une transformation de Lorentz générale (trois composantes pour la vitesse relative des deux référentiels
+et trois pour spécifier une rotation relative des axes). La transformation (<a href="#eq-splorentz1">10.41</a>) peut aussi s’écrire
+</p><div class="equation"><a id="x58-88008r44"></a>\begin{equation} N^\dg x'_\mu \s ^\mu N = N^\dg (\La ^{-1})^\nu {}_\mu x_\nu \s ^\mu N = x_\nu \s ^\nu \tag{10.44}\end{equation}</div>
+<p>Comme cette relation vaut pour toute valeur de <span class="m">\(x\)</span>, on en déduit que <span class="m">\(\s ^\mu \)</span> se comporte comme un quadrivecteur
+contravariant, soit </p><div class="equation" id="eq-eq-spineurRotN"><a id="x58-88009r45"></a>\begin{equation} N^\dg (\La ^{-1})^\nu {}_\mu \s ^\mu N = \s ^\nu \mtext {ou} \boxEq {N^\dg \s ^\mu N = \La ^\mu {}_\nu \s ^\nu } \tag{10.45}\end{equation}</div>
+<p>Le raisonnement ci-dessus aurait tout aussi bien pu être mené en utilisant la matrice suivante : </p><div class="equation"><a id="x58-88010r46"></a>\begin{equation} \tilde X(x) = \matrixp {x^0+x^3 &amp; x^1-ix^2 \\ x^1+ix^2 &amp; x^0 - x^3} = x_\mu \tilde \s ^\mu \tag{10.46}\end{equation}</div>
+<p>où <span class="m">\(\tilde \s ^\mu =(\idmatrix ,-\s _1,-\s _2,-\s _3)\)</span>. La transformation </p><div class="equation"><a id="x58-88011r47"></a>\begin{equation} M^\dg \tilde X' M = \tilde X \tag{10.47}\end{equation}</div>
+<p>aurait alors mené à la propriété </p><div class="equation" id="eq-eq-spineurRotM"><a id="x58-88012r48"></a>\begin{equation} \boxEq {M^\dg \tilde \s ^\mu M = \La ^\mu {}_\nu \tilde \s ^\nu } \tag{10.48}\end{equation}</div>
+<p>Les matrices <span class="m">\(N\)</span> et <span class="m">\(M\)</span> sont reliées; on montrera plus bas que <span class="m">\(M=(N^{-1})^\dg \)</span>.
+
+</p>
+<p><span class="paragraphHead" id="rotations"> <a id="x58-89000"></a><strong>Rotations</strong></span>
+Considérons maintenant des exemples précis de transformations. Revenons premièrement aux rotations, plus
+précisément à la transformation (<a href="spin-B.html#eq-eq-spineurRot2">10.31</a>). Ce cas correspond à <span class="m">\(N=R\)</span>, ou à <span class="m">\(M=R\)</span>, ce qui est équivalent. Dans ce cas, <span class="m">\(R^\dg = R^{-1}\)</span> (matrice
+unitaire) et donc <span class="m">\(R^\dg \s _0 R = \s _0\)</span> : la transformation de Lorentz correspondante n’affecte pas la composante temporelle.
+L’éq. (<a href="spin-B.html#eq-rotspin">10.19</a>) donne la forme de la matrice <span class="m">\(R=M=N\)</span> correspondant à une rotation générale. Notons que les relations (<a href="#eq-eq-spineurRotN">10.45</a>)
+et (<a href="#eq-eq-spineurRotM">10.48</a>) sont identiques dans le cas d’une rotation.
+
+</p>
+<p><span class="paragraphHead" id="transformation-de-lorentz1"> <a id="x58-90000"></a><strong>Transformation de Lorentz</strong></span>
+Considérons maintenant un changement de référentiel, caractérisé par la matrice </p><div class="equation"><a id="x58-90001r49"></a>\begin{equation} N = P = \matrixp {\er ^{-\eta /2} &amp; 0 \\ 0 &amp; \er ^{\eta /2}} \tag{10.49}\end{equation}</div>
+<p>Montrons que ceci décrit une transformation de Lorentz de rapidité <span class="m">\(\eta \)</span> dans la direction <span class="m">\(z\)</span>. En effet,
+</p><div class="equation"><a id="x58-90002r50"></a>\begin{equation} \begin{aligned} P^\dg \s _0 P &amp;= \matrixp {\er ^{-\eta } &amp; 0 \\ 0 &amp; \phantom {-}\er ^{\eta }} = \matrixp {\cosh \eta -\sinh \eta &amp; 0 \\ 0 &amp; \phantom {-}\cosh \eta +\sinh \eta } = \s _0\cosh \eta - \s _3\sinh \eta \\ P^\dg \s _3 P &amp;= \matrixp {\er ^{-\eta } &amp; 0 \\ 0 &amp; -\er ^{\eta }} = \matrixp {\cosh \eta -\sinh \eta &amp; 0 \\ 0 &amp; -\cosh \eta -\sinh \eta } = \s _3\cosh \eta - \s _0 \sinh \eta \end{aligned}\tag{10.50}\end{equation}</div>
+<p>alors que </p><div class="equation"><a id="x58-90003r51"></a>\begin{equation} P^\dg \s _1 P = \matrixp {\er ^{-\eta /2} &amp; 0 \\ 0 &amp; \er ^{\eta /2}} \matrixp {0 &amp; \er ^{\eta /2} \\ \er ^{-\eta /2} &amp; 0} = \s _1 \tag{10.51}\end{equation}</div>
+<p>et pareillement pour <span class="m">\(\s _2\)</span>. On trouve donc la transformation de Lorentz, exprimée en fonction de la rapidité <span class="m">\(\eta \)</span> (voir
+éq. (<a href="relativite-A.html#eq-eq-LorentzRapidity">3.5</a>)), où la vitesse relative des deux référentiels est selon l’axe des <span class="m">\(z\)</span>.
+</p><p>On vérifie aussi que changer le signe de <span class="m">\(\s _{1,2,3}\)</span>, donc passer de <span class="m">\(N\)</span> à <span class="m">\(M\)</span>, requiert de changer le signe de <span class="m">\(\eta \)</span>, et donc que la même
+transformation de Lorentz correspond plutôt à <span class="m">\(M=P^{-1}\)</span>. Enfin, on montre qu’une transformation de Lorentz associée à
+une vitesse <span class="m">\(\vv \)</span> générale correspond plutôt à la matrice </p><div class="equation"><a id="x58-90004r52"></a>\begin{equation} P(\vh ,\eta ) = \cosh \eta /2 - \vh \cdot \sigmav \sinh \eta /2 \tag{10.52}\end{equation}</div>
+<p>Une transformation générale (changement de référentiel plus rotation) peut toujours s’écrire comme <span class="m">\(N=PR\)</span>. La matrice <span class="m">\(M\)</span>
+correspondante est alors <span class="m">\(M=P^{-1}R=(N^\dg )^{-1}\)</span>. En somme, la relation entre <span class="m">\(M\)</span> et <span class="m">\(N\)</span> est </p><div class="equation"><a id="x58-90005r53"></a>\begin{equation} M = (N^\dg )^{-1} \tag{10.53}\end{equation}</div>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x58-88005xC"></a><span class="note-num"><a href="#fn1x10-bk" id="fn1x10">1.</a></span>Les matrices complexes d’ordre <span class="m">\(n\) </span>et de déterminant unité forme un groupe noté <span class="m">\(SL(n,\CC )\) </span>(<span class="m">\(SL\) </span>pour <em>spécial linéaire</em>). Donc la matrice <span class="m">\(N\) </span>appartient à
+<span class="m">\(SL(2,\CC )\)</span>.</p></aside> 
+                                                                                         </div> 
+<a id="tailtse47.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="spin-B.html">← Spineurs</a><a class="apres" href="spin-D.html">Spineurs droits et gauches : équations de Weyl →</a></nav>
+</main>
+</div>
+</body>
+</html>

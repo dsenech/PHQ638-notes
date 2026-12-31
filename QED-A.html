@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>15.A Hamiltonien d’interaction électron-photon – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a><ol><li><a aria-current="page" href="QED-A.html"><b>A</b> Hamiltonien d’interaction électron-photon</a></li><li><a href="QED-B.html"><b>B</b> Règles de Feynman</a></li><li><a href="QED-C.html"><b>C</b> Exemples de processus</a></li><li><a href="QED-D.html"><b>D</b> Interaction de Yukawa</a></li><li><a href="QED-E.html"><b>E</b> Champ scalaire chargé</a></li><li><a href="QED-F.html"><b>F</b> Théorie de Yukawa-Stückelberg de l’interaction forte</a></li><li><a href="QED-G.html"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="QED-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="QED.html">15. L’électrodynamique quantique</a></p>
+
+<h2 id="hamiltonien-dinteraction-electronphoton"><span class="num">A</span>   <a id="x83-128000A"></a>Hamiltonien d’interaction électron-photon</h2>
+<p>Le hamiltonien d’interaction électron-photon est l’opposé du lagrangien d’interaction, soit </p><div class="equation"><a id="x83-128001r1"></a>\begin{equation} H = e\int \dr ^3r\, A_\mu \psib \g ^\mu \psi \tag{15.1}\end{equation}</div>
+<p>Dans la jauge de Coulomb, <span class="m">\(A_0=0\)</span> et donc </p><div class="equation"><a id="x83-128002r2"></a>\begin{equation} H = -e\int \dr ^3r\, \Av \cdot \psib \gammav \psi \tag{15.2}\end{equation}</div>
+<p>En substituant les développements en mode (<a href="quantif_Dirac-D.html#eq-Dirac-modes">12.36</a>) et (<a href="photons-A.html#eq-Avsa">14.19</a>), on trouve </p><div class="equation"><a id="x83-128003r3"></a>\begin{multline} H = -{e\over \vol }\int \dr ^3r\,\sum _{j,\kv }\sum _{s,s',\pv ,\pv '} \frac 1{\sqrt {2\om _k\vol }} \left ( a_{j\kv }\epsv _{j\kv }\er ^{i\kv \cdot \rv } + a^\dg _{j\kv }\epsv ^*_{j\kv }\er ^{-i\kv \cdot \rv } \right )\cdot \\ \Big ( c^\dg _{\pv ,s} \bar u_{\pv ,s}\er ^{-i\pv \cdot \rv } + d_{\pv ,s} \bar v_{\pv ,s}\er ^{i\pv \cdot \rv } \Big )\gammav \Big ( c_{\pv ',s'} u_{\pv ',s'}\er ^{i\pv '\cdot \rv } + d^\dg _{\pv ',s'} v_{\pv ',s'}\er ^{-i\pv '\cdot \rv } \Big ) \tag{15.3}\end{multline}</div>
+<p>Le développement s’effectue comme suit : </p><div class="equation"><a id="x83-128004r4"></a>\begin{align} &amp;H_I = \DISP -e\int \dr ^3r\sum _{\pv ,\pv ',\qv }\sum _{s,s',r}{1\over \vol }\frac 1{\sqrt {2\om _q\vol }} \bigg \{ &amp;&amp;\notag \\ &amp;+~ c^\dg _{\pv ,s}c_{\pv ',s'}a_{r\qv } (\bar u_{\pv ,s}\gammav u_{\pv ',s'})\cdot \epsv _{r,\qv } \er ^{i\rv \cdot (-\pv +\pv '+\qv )} &amp;&amp;+~ c^\dg _{\pv ,s}d^\dg _{\pv ',s'}a_{r\qv } (\bar u_{\pv ,s}\gammav v_{\pv ',s'})\cdot \epsv _{r,\qv } \er ^{i\rv \cdot (-\pv -\pv '+\qv )}\notag \\ &amp;+~ c^\dg _{\pv ,s}c_{\pv ',s'}a^\dg _{r\qv } (\bar u_{\pv ,s}\gammav u_{\pv ',s'})\cdot \epsv ^*_{r,\qv } \er ^{i\rv \cdot (-\pv +\pv '-\qv )} &amp;&amp;+~ c^\dg _{\pv ,s}d^\dg _{\pv ',s'}a^\dg _{r\qv } (\bar u_{\pv ,s}\gammav v_{\pv ',s'})\cdot \epsv ^*_{r,\qv } \er ^{i\rv \cdot (-\pv -\pv '-\qv )}\notag \\ &amp;+~ d_{\pv ,s}c_{\pv ',s'}a_{r\qv } (\bar v_{\pv ,s}\gammav u_{\pv ',s'})\cdot \epsv _{r,\qv } \er ^{i\rv \cdot (\pv +\pv '+\qv )} &amp;&amp;+~ d_{\pv ,s}d^\dg _{\pv ',s'}a_{r\qv } (\bar v_{\pv ,s}\gammav v_{\pv ',s'})\cdot \epsv _{r,\qv } \er ^{i\rv \cdot (\pv -\pv '+\qv )}\notag \\ &amp;+~ d_{\pv ,s}c_{\pv ',s'}a^\dg _{r\qv } (\bar v_{\pv ,s}\gammav u_{\pv ',s'})\cdot \epsv ^*_{r,\qv } \er ^{i\rv \cdot (\pv +\pv '-\qv )} &amp;&amp;+~ d_{\pv ,s}d^\dg _{\pv ',s'}a^\dg _{r\qv } (\bar v_{\pv ,s}\gammav v_{\pv ',s'})\cdot \epsv ^*_{r,\qv } \er ^{i\rv \cdot (\pv -\pv '-\qv )}\bigg \} \tag{15.4}\end{align}</div>
+<p>L’intégrale sur <span class="m">\(\rv \)</span> permet d’éliminer l’un des vecteurs d’onde : </p><div class="equation"><a id="x83-128005r5"></a>\begin{align} H_I &amp;= -e\sum _{\pv ,\qv }\sum _{s,s',r}\frac 1{\sqrt {2\om _q\vol }} \bigg \{ \notag \\ &amp;+~ c^\dg _{\pv ,s}c_{\pv -\qv ,s'}a_{r\qv } (\bar u_{\pv ,s}\gammav u_{\pv -\qv ,s'})\cdot \epsv _{r,\qv } +~ c^\dg _{\pv ,s}d^\dg _{-\pv +\qv ,s'}a_{r\qv } (\bar u_{\pv ,s}\gammav v_{-\pv +\qv ,s'})\cdot \epsv _{r,\qv }\notag \\ &amp;+~ c^\dg _{\pv ,s}c_{\pv +\qv ,s'}a^\dg _{r\qv } (\bar u_{\pv ,s}\gammav u_{\pv +\qv ,s'})\cdot \epsv ^*_{r,\qv } +~ c^\dg _{\pv ,s}d^\dg _{-\pv -\qv ,s'}a^\dg _{r\qv } (\bar u_{\pv ,s}\gammav v_{-\pv -\qv ,s'})\cdot \epsv ^*_{r,\qv }\notag \\ &amp;+~ d_{\pv ,s}c_{-\pv -\qv ,s'}a_{r\qv } (\bar v_{\pv ,s}\gammav u_{-\pv -\qv ,s'})\cdot \epsv _{r,\qv } +~ d_{\pv ,s}d^\dg _{\pv +\qv ,s'}a_{r\qv } (\bar v_{\pv ,s}\gammav v_{\pv +\qv ,s'})\cdot \epsv _{r,\qv } \notag \\ &amp;+~ d_{\pv ,s}c_{-\pv +\qv ,s'}a^\dg _{r\qv } (\bar v_{\pv ,s}\gammav u_{-\pv +\qv ,s'})\cdot \epsv ^*_{r,\qv } +~ d_{\pv ,s}d^\dg _{\pv -\qv ,s'}a^\dg _{r\qv } (\bar v_{\pv ,s}\gammav v_{\pv -\qv ,s'})\cdot \epsv ^*_{r,\qv } \bigg \} \tag{15.5}\end{align}</div>
+<figure class="cote" id="fig-15.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/vertex.svg" alt="Figure 15.1 – Les huit différents vertex associés à l’interaction électron-photon dans la théorie des perturbations ordinaire. Dans la théorie covariante des perturbations, c’est-à-dire dans les diagrammes de Feynman, tous ces vertex se fondent en un seul." loading="lazy" style="width:26.3em;aspect-ratio:323/137"><a id="x83-128006r1"></a>
+
+<figcaption><span class="fig-num"> Figure 15.1 – </span><span class="content">Les huit différents vertex associés à l’interaction électron-photon dans la théorie des perturbations ordinaire. Dans la
+ théorie covariante des perturbations, c’est-à-dire dans les diagrammes de Feynman, tous ces vertex se fondent en un seul.         </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Chacun de ces huit termes correspond à un processus particulier et à un type de vertex distinct dans la
+théorie des perturbations ordinaires. En fonction de véritables diagrammes de Feynman, ces huit
+termes ne représentent qu’un seul vertex, soit le vertex fondamental de la QED. Les huit termes sont
+illustrés à la figure <a href="#fig-15.1">15.1</a>, dans le même ordre que ci-haut. Par convention et afin de les distinguer, les
+lignes associées aux électrons sont munies d’une flèche orientée de l’état initial vers l’état final,
+alors que les lignes associées aux positrons sont munies de flèches orientées en sens contraire. Dans
+les véritables diagrammes de Feynman, ces flèches sont conservées, mais on ne distingue pas les
+électrons des positrons virtuels; on se doit cependant de conserver la continuité des flèches aux vertex.
+Selon une interprétation commune, les antiparticules sont comme des particules qui se propagent à
+l’envers dans le temps (d’où le signe négatif de l’énergie dans l’exponentielle associée à la dépendance
+temporelle).
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse67.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="QED.html">← 15. L’électrodynamique quantique</a><a class="apres" href="QED-B.html">Règles de Feynman →</a></nav>
+</main>
+</div>
+</body>
+</html>

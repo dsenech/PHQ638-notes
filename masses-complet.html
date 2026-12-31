@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>23. Masses des fermions – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a><ol><li><a href="#couplages-de-yukawa"><b>A</b> Couplages de Yukawa</a></li><li><a href="#replication-des-familles-et-melange-des-quarks"><b>B</b> Réplication des familles et mélange des quarks</a></li><li><a href="#cas-des-leptons-et-des-courants-neutres"><b>C</b> Cas des leptons et des courants neutres</a></li><li><a href="#problemes16"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="masses.html">Une page par section</a></p></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<h1><a id="masses-des-fermions"></a><a id="x129-25300023"></a><span class="num">23</span> Masses des fermions</h1>
+
+
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+<div class="footnotes"></div> 
+<a id="tailtch23.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="couplages-de-yukawa"><span class="num">A</span>   <a id="x130-254000A"></a>Couplages de Yukawa</h2></summary>
+
+
+<p>Jusqu’ici, dans notre traitement de la théorie électrofaible, les fermions sont toujours sans masse. Il est possible de
+leur conférer une masse par le mécanisme de Higgs, comme pour les bosons de jauge. Il suffit pour cela de
+postuler que le doublet de Higgs <span class="m">\(\Phi \)</span> est couplé aux fermions par un terme d’interaction simple, dit de
+<em>Yukawa</em>.
+</p><p>Rappelons qu’un champ scalaire <span class="m">\(\phi \)</span> peut interagir avec deux champs de Dirac <span class="m">\(\psi _1\)</span> et <span class="m">\(\psi _2\)</span> via un couplage simple de la forme
+suivante : </p><div class="equation"><a id="x130-254001r1"></a>\begin{equation} \Lcal _{Y} = \lambda \psib _1\psi _2 \phi ~+~ \ch \tag{23.1}\end{equation}</div>
+<p>Ce terme dans le lagrangien est invariant de Lorentz, et en plus la constante <span class="m">\(\lambda \)</span> est sans unités, ce qui en fait une
+interaction renormalisable.
+</p><p>Dans le modèle standard, les couplages de ce genre qui ne sont pas interdits par l’invariance de jauge devraient
+donc être présents. C’est un principe général de la modélisation des interactions fondamentales que si un terme
+n’est pas interdit par un principe de symétrie, alors il doit être présent dans la théorie. Les couplages de Yukawa
+possibles doivent cependant obéir aux contraintes suivantes :
+     </p><ol><li>Ils doivent être invariants lors d’une transformation de jauge <span class="m">\(SU(2)\)</span>. Comme <span class="m">\(\Phi \)</span> est un doublet d’isospin
+     faible, l’un des deux champs de Dirac impliqués dans le couplage de Yukawa doit être un doublet
+     conjugué (<span class="m">\(\ellb _L\)</span> ou <span class="m">\(\bar q_L\)</span>). Le deuxième champ de Dirac impliqué est alors nécessairement un singulet droit (<span class="m">\(e_R\)</span>,
+     <span class="m">\(u_R\)</span> ou <span class="m">\(d_R\)</span>).
+     </li><li>Ils doivent être invariants lors d’une transformation de jauge <span class="m">\(U(1)\)</span>, ce qui revient à dire que la somme
+     des hypercharges des champs présents doit être nulle. Soulignons cependant qu’un champ conjugué
+     complexe (par exemple <span class="m">\(\ellb _L\)</span> au lieu de <span class="m">\(\ell _L\)</span>) compte pour l’hypercharge opposée, car la transformation de
+     jauge du champ conjugué implique la phase opposée.</li></ol>
+<p>Cela laisse trois possibilités :
+     </p><ol><li><span class="m">\(\Phi \)</span> peut être couplé à <span class="m">\(\ellb _L\)</span> et à <span class="m">\(e_R\)</span> : <span class="m">\(f^{(e)}\ellb _L e_R\Phi \)</span>, où <span class="m">\(f^{(e)}\)</span> est une constante sans unités. À cela on doit ajouter le conjugué complexe,
+     car le lagrangien est réel : <div class="equation"><a id="x130-254005r2"></a>\begin{equation} \Lcal _Y^{(e)} = f^{(e)}\ellb _L e_R\Phi + f^{(e)} \bar e_R \Phi ^\dg \ell _L \tag{23.2}\end{equation}</div>
+
+     <p>Vérifions explicitement que ce lagrangien est invariant de jauge. Une transformation de jauge <span class="m">\(SU(2)\)</span> a l’effet
+     suivant sur les champs impliqués : </p><div class="equation"><a id="x130-254006r3"></a>\begin{equation} \ell _L \to U\ell _L \qquad \ellb _L \to \ellb _L U^\dg \qquad \Phi \to U\Phi \qquad \Phi ^\dg \to \Phi ^\dg U^\dg \qquad e_R \to e_R \tag{23.3}\end{equation}</div>
+
+     <p>où <span class="m">\(U\)</span> est une matrice de <span class="m">\(SU(2)\)</span>. Donc </p><div class="equation"><a id="x130-254007r4"></a>\begin{equation} \Lcal _Y^{(e)}\to f^{(e)}\ellb _L U^\dg e_R U\Phi + f^{(e)} \bar e_R \Phi ^\dg U^\dg U \ell _L = \Lcal _Y^{(e)} \tag{23.4}\end{equation}</div>
+
+     <p>puisque <span class="m">\(U^\dg U=1\)</span> et qu’il commute avec le champ <span class="m">\(e_R\)</span>. De même, lors d’une transformation de jauge <span class="m">\(U(1)\)</span> et selon les valeurs
+     de l’hypercharge faible des champs impliqués : </p><div class="equation"><a id="x130-254008r5"></a>\begin{align} \ell _L &amp;\to &amp; e^{-i\xi }\ell _L \qquad \ellb _L &amp;\to &amp; e^{i\xi }\ellb _L \notag \\ \Phi &amp;\to &amp; e^{i\xi }\Phi \qquad \Phi ^\dg &amp;\to &amp; e^{-i\xi }\Phi ^\dg \notag \\ e_R &amp;\to &amp; e^{-2i\xi } e_R \qquad \bar e_R &amp;\to &amp; e^{2i\xi } \bar e_R \tag{23.5}\end{align}</div>
+
+     <p>On constate alors immédiatement que <span class="m">\(\Lcal _Y^{(e)}\)</span> est invariant lors d’une telle transformation de jauge. Si on
+     développe <span class="m">\(\Lcal _Y^{(e)}\)</span> en fonction des composantes des doublets, on trouve </p><div class="equation"><a id="x130-254009r6"></a>\begin{equation} f^{(e)}(\nubar _L,\bar e_L)\matrixp {\phi ^+\\ \phi _0}e_R + \ch = f^{(e)}\left (\phi ^+\nubar _L e_R + \phi ^0\bar e_L e_R\right ) + \ch \tag{23.6}\end{equation}</div>
+
+     <p>En remplaçant le champ de Higgs par sa valeur moyenne (<span class="m">\(\phi ^+\to 0\)</span> et <span class="m">\(\phi ^0\to v/\sqrt 2\)</span>), on trouve </p><div class="equation"><a id="x130-254010r7"></a>\begin{equation} \frac {f^{(e)}v}{\sqrt 2} \left (\bar e_L e_R + \bar e_R e_L\right ) = -m_e \bar e e \tag{23.7}\end{equation}</div>
+
+     <p>Ce terme est précisément un terme de masse pour un nouveau champ de Dirac non chiral, formé de <span class="m">\(e_L\)</span> et de <span class="m">\(e_R\)</span>,
+     soit l’électron, dont la masse est <span class="m">\(m_e = -f^{(e)}v/\sqrt 2\)</span>.
+     </p></li><li><span class="m">\(\Phi \)</span> peut être couplé à <span class="m">\(\bar q_L\)</span> et à <span class="m">\(d_R\)</span> : <span class="m">\(f^{(d)}\bar q_L d_R \Phi \)</span>, où <span class="m">\(f^{(e)}\)</span> est une constante sans unités. En suivant le même chemin que pour le terme
+     précédent, on trouve une masse <span class="m">\(m_d = -f^{(d)}v/\sqrt 2\)</span> pour le quark <span class="m">\(d\)</span>.
+     </li><li>La seule autre possibilité est obtenue en considérant le champ conjugué <span class="m">\(\Phi ^c\)</span>, défini par <div class="equation"><a id="x130-254013r8"></a>\begin{equation} \Phi ^c=i\s ^2\Phi ^* = \matrixp {\phi ^0\\ -\phi ^+} \tag{23.8}\end{equation}</div>
+
+     <p>Lors d’une transformation de jauge <span class="m">\(SU(2)\)</span>, le champ <span class="m">\(\Phi ^c\)</span> se transforme exactement comme le champ <span class="m">\(\Phi \)</span>. En effet, toute
+     matrice de <span class="m">\(SU(2)\)</span> peut s’écrire comme </p><div class="equation"><a id="x130-254014r9"></a>\begin{equation} U = \cos \t /2 + i\sigmav \cdot \nv \sin \t /2 \tag{23.9}\end{equation}</div>
+
+     <p>où <span class="m">\(\nv \)</span> est le vecteur unitaire dans la direction de l’axe de rotation dans l’espace d’isospin faible, et <span class="m">\(\t \)</span> l’angle de
+     rotation. Le champ <span class="m">\(\Phi ^c\)</span> se transforme alors de la manière suivante : </p><div class="equation"><a id="x130-254015r10"></a>\begin{equation} \Phi ^c \to i\s ^2(U\Phi )^* = \s ^2 U^* \s ^2 \Phi ^c \tag{23.10}\end{equation}</div>
+
+     <p>où nous avons utilisé le fait que <span class="m">\((\s ^2)^2 = 1\)</span>. D’un autre côté, </p><div class="equation"><a id="x130-254016r11"></a>\begin{equation} \s ^2 U^* \s ^2 = \cos \t /2 - i(\s ^2\sigmav ^*\s ^2)\cdot \nv \sin \t /2 \tag{23.11}\end{equation}</div>
+
+     <p>Comme <span class="m">\(\s ^2\)</span> est purement imaginaire et <span class="m">\(\s ^1\)</span> et <span class="m">\(\s ^3\)</span> sont réels, <span class="m">\(\sigmav ^* = (\s ^1,-\s ^2,\s ^3)\)</span>. D’autre part, <span class="m">\(\s ^2\)</span> anticommute avec <span class="m">\(\s ^1\)</span> et <span class="m">\(\s ^3\)</span>, de sorte que <span class="m">\(\s ^2\sigmav ^*\s ^2 = -\sigmav \)</span>. On
+     retrouve donc </p><div class="equation"><a id="x130-254017r12"></a>\begin{equation} \s ^2 U^* \s ^2 = U \tag{23.12}\end{equation}</div>
+
+                                                                                         
+                                                                                         
+     <p>ce qui démontre que <span class="m">\(\Phi ^c\)</span> se transforme comme <span class="m">\(\Phi \)</span>. Par contre, lors d’une transformation de jauge <span class="m">\(U(1)\)</span>, <span class="m">\(\Phi ^c\)</span> se transforme
+     avec la phase opposée à celle de <span class="m">\(\Phi \)</span>, en raison du conjugué complexe. Autrement dit, le passage de <span class="m">\(\Phi \)</span> à <span class="m">\(\Phi ^c\)</span> équivaut
+     à intervertir les particules et les antiparticules décrites par le champ <span class="m">\(\Phi \)</span>. Ceci nous permet d’écrire la
+     combinaison invariante de jauge suivante : </p><div class="equation"><a id="x130-254018r13"></a>\begin{equation} \Lcal _Y^{(u)} = f^{(u)}\bar q_L u_R\Phi ^c + \ch \tag{23.13}\end{equation}</div>
+
+     <p>et cette expression mène à un terme de masse pour le quark <span class="m">\(u\)</span> lorsqu’on remplace <span class="m">\(\Phi \)</span> par sa valeur
+     moyenne.</p></li></ol>
+<p>Au total, nous avons donc trois couplages de Yukawa possibles : </p><div class="equation"><a id="x130-254019r14"></a>\begin{equation} \Lcal _{fH} = f^{(e)}\ellb _L e_R\Phi + f^{(u)}\bar q_L u_R\Phi ^c + f^{(d)}\bar q_L d_R \Phi + \ch \tag{23.14}\end{equation}</div>
+<p>où les constantes de couplage <span class="m">\(f^{(e,u,d)}\)</span> sont des paramètres supplémentaires de la théorie électrofaible. Lorsque le doublet
+de Higgs a une valeur moyenne non nulle <span class="m">\((0,v/\sqrt 2)\)</span> dans le vide, ces couplages, en première approximation, deviennent des
+termes de masse pour les fermions : </p><div class="equation"><a id="x130-254020r15"></a>\begin{equation} \Lcal _{fH} \to f^{(e)}{v\over \sqrt 2}\bar e_L e_R + f^{(u)}{v\over \sqrt 2}\bar u_L u_R + f^{(d)}{v\over \sqrt 2}\bar d_L d_R + \ch \tag{23.15}\end{equation}</div>
+<p>et les masses des fermions sont simplement </p><div class="equation"><a id="x130-254021r16"></a>\begin{equation} m_e = |f^{(e)}|{v\over \sqrt 2} \qquad m_u = |f^{(u)}|{v\over \sqrt 2} \qquad m_d = |f^{(d)}|{v\over \sqrt 2} \tag{23.16}\end{equation}</div>
+<p>ou encore, en fonction de la masse du <span class="m">\(W\)</span>, </p><div class="equation"><a id="x130-254022r17"></a>\begin{equation} m_e = \frac 1g\sqrt 2 |f^{(e)}| m_W \qquad m_u = \frac 1g\sqrt 2 |f^{(u)}| m_W \qquad m_d = \frac 1g\sqrt 2 |f^{(d)}| m_W \tag{23.17}\end{equation}</div>
+<p>Ainsi, tous les fermions – sauf les neutrinos, qui n’ont pas, dans ce modèle, de composante droite – acquièrent une
+masse par brisure spontanée de la symétrie de jauge.
+</p><p>Notons ici l’importance philosophique de cette façon de comprendre les masses des particules matérielles. Un
+terme de masse est par nature <em>super-renormalisable</em>, ce qui signifie qu’il est très difficile de comprendre, à partir
+d’une théorie définie à une échelle fondamentale comme la longueur de Planck, pourquoi les masses de toutes les
+particules ne seraient pas de l’ordre de la masse de Planck (<span class="m">\(\sim {1\times 10^{19}\,\mathrm{GeV}}\)</span>). Pour cette raison, il est philosophiquement
+désirable de ne pas avoir de termes de masse dans la théorie des champs de départ. C’est le cas du
+modèle standard. Les fermions gauches y sont indépendants des fermions droits et se transforment
+de manière différente sous <span class="m">\(SU(2)\)</span>, ce qui entraine qu’on ne peut pas écrire un terme de masse qui soit
+invariant de jauge. Cependant, les couplages de Yukawa sont permis et, comme ils sont renormalisables,
+on peut comprendre pourquoi la valeur des constantes <span class="m">\(f\)</span> pourrait être de l’ordre de l’unité, car ces
+couplages ne subissent que des renormalisations logarithmiques en fonction de l’échelle d’énergie. Par le
+mécanisme de Higgs, ces constantes <span class="m">\(f\)</span>, multipliées par la valeur <span class="m">\(v/\sqrt 2\)</span>, deviennent des masses dans une
+théorie effective aux basses énergies (la constante <span class="m">\(v\)</span> a les unités d’une masse, car c’est la valeur d’un
+champ de boson <span class="m">\(\Phi \)</span>, qui a les unités de la masse). Le fait que des masses puissent exister sans avoir
+une valeur de l’ordre de la masse de Planck trouve donc une explication naturelle. Cela est l’un des
+avantages conceptuels majeurs du modèle standard et du mécanisme de brisure spontanée de la
+symétrie.
+</p><p>Évidemment, il reste un paramètre du modèle standard qui a les unités d’une masse, soit <span class="m">\(\mu \)</span> dans le potentiel de
+Higgs (<a href="electrofaible-B.html#eq-eq-Higgspotential">22.10</a>). Ce paramètre, avec <span class="m">\(\lambda \)</span>, détermine la valeur du minimum <span class="m">\(v/\sqrt 2\)</span>, qui lui aussi a les unités d’une masse. C’est
+donc sur cet unique paramètre que repose l’odieux d’être super-renormalisable et plusieurs théories ont été
+formulées afin de le faire disparaitre. L’une de ces idées, appelée « technicolor », suppose que le champ de Higgs
+n’est pas fondamental, mais est plutôt formé d’une paire de fermions plus fondamentaux, liés par une interaction
+de jauge supplémentaire. Jusqu’ici rien ne peut confirmer ou infirmer expérimentalement la validité d’une telle
+hypothèse.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse106.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="replication-des-familles-et-melange-des-quarks"><span class="num">B</span>   <a id="x131-255000B"></a>Réplication des familles et mélange des quarks</h2></summary>
+
+
+<p>Une subtilité de la théorie électrofaible apparait lorsqu’on l’applique non seulement à une famille de particules
+élémentaires, mais aux trois familles. Rappelons l’agencement des particules élémentaires connues dans ces trois
+familles, en énumérant tous les doublets d’isospin faible et en introduisant une numérotation des doublets par
+famille comme suit : </p><div class="equation"><a id="x131-255001r18"></a>\begin{equation} \begin{array}{lll} \ell _{1L} = \matrixp {\nu _e\\ e}_L \qquad &amp; \ell _{2L} = \matrixp {\nu _\mu \\ \mu }_L \qquad &amp; \ell _{3L} = \matrixp {\nu _\tau \\ \tau }_L \end{array} \tag{23.18}\end{equation}</div>
+<div class="equation"><a id="x131-255002r19"></a>\begin{equation} \begin{array}{lll} q_{1L} = \matrixp {u\\ d}_L \qquad &amp; q_{2L} = \matrixp {c\\ s}_L \qquad &amp; q_{3L} = \matrixp {t\\ b}_L \end{array} \tag{23.19}\end{equation}</div>
+<p>Utilisons aussi une notation indicielle pour les membres des doublets : </p><div class="equation"><a id="x131-255003r20"></a>\begin{equation} \ell _a = \matrixp {\nu _a\\ e_a}_L \mtext {et} q_a = \matrixp {p_a\\ n_a}_L \tag{23.20}\end{equation}</div>
+<p>de sorte que </p><div class="equation"><a id="x131-255004r21"></a>\begin{equation} e_1 = e \quad e_2 = \mu \quad e_3 = \tau \quad p_1 = u \quad p_2 = c \quad p_3 = t \quad n_1 = d \quad n_2 = s \quad n_3 = b \tag{23.21}\end{equation}</div>
+<p>Chaque famille (c.-à-d. chaque colonne du tableau des fermions élémentaires) est couplée aux champs de jauge
+exactement de la même manière. Cependant, les couplages de Yukawa peuvent être plus généraux, et mélanger
+des fermions de familles différentes, comme suit : </p><div class="equation"><a id="x131-255005r22"></a>\begin{equation} \Lcal _{fH} = f^{(e)}_{ab}\ellb _{a,L} e_{b,R}\Phi + f^{(p)}_{ab}\bar q_{a,L} p_{b,R}\Phi ^c + f^{(n)}_{ab}\bar q_{a,L} n_{b,R} \Phi + \ch \tag{23.22}\end{equation}</div>
+<p>Les termes de masse correspondants sont </p><div class="equation"><a id="x131-255006r23"></a>\begin{equation} \Lcal _{fH} \to {v\over \sqrt 2}\left \{ f^{(e)}_{ab}\bar e_{a,L} e_{b,R} + f^{(p)}_{ab}\bar p_{a,L} p_{b,R} + f^{(n)}_{ab}\bar n_{a,L} n_{b,R}\right \} + \ch \tag{23.23}\end{equation}</div>
+<p>Nous avons donc affaire à des matrices de masse </p><div class="equation"><a id="x131-255007r24"></a>\begin{equation} M_{ab}^{(e,p,n)} = -{v\over \sqrt 2}f_{ab}^{(e,p,n)} \tag{23.24}\end{equation}</div>
+<p>qu’il faut diagonaliser afin d’identifier les états propres du hamiltonien sans interactions.
+
+</p>
+<p><span class="paragraphHead" id="transformation-biunitaire"> <a id="x131-256000"></a><strong>Transformation biunitaire</strong></span>
+Cette diagonalisation peut se faire à l’aide d’une transformation <em>biunitaire </em>(ou décomposition en valeurs
+singulières, DVS) : </p><div class="equation"><a id="x131-256001r25"></a>\begin{equation} M = SM_dT^\dg \tag{23.25}\end{equation}</div>
+<p>où la matrice <span class="m">\(M_d\)</span> est diagonale et les matrices <span class="m">\(S\)</span> et <span class="m">\(T\)</span> sont unitaires. On montre relativement facilement
+                                                                                         
+                                                                                         
+que toute matrice <span class="m">\(M\)</span> peut être diagonalisée de cette façon : la matrice <span class="m">\(MM^\dg \)</span> étant hermitienne, elle peut
+être diagonalisée par une matrice unitaire <span class="m">\(U_1\)</span> : <span class="m">\(U_1MM^\dg U_1^\dg = M_D^2\)</span>, où <span class="m">\(M_D\)</span> est une matrice diagonale. Le fait que <span class="m">\(M_D^2\)</span> soit définie
+positive (ses éléments sont tous positifs) provient de ce que <span class="m">\(MM^\dg \)</span> est aussi définie positive; ceci parce
+que <span class="m">\(x^\dg MM^\dg x = |M^\dg x|^2\)</span> est positif pour tout vecteur <span class="m">\(x\)</span>. Ensuite, définissons la matrice <span class="m">\(U_2 = M_D^{-1}U_1M\)</span>. Cette matrice est unitaire : on
+vérifie aisément que <span class="m">\(U_2^\dg U_2 = 1\)</span>. Par contre, on constate immédiatement que <span class="m">\(M=U_1^\dg M_D U_2\)</span>, ce qui prouve notre assertion
+initiale.
+</p><p>La diagonalisation est nécessaire afin de pouvoir interpréter les interactions en fonction de particules bien
+définies. Il s’agit ici de l’équivalent des modes normaux dans un système d’oscillateurs. On doit d’abord identifier
+les modes normaux avant de traiter les effets non linéaires dans un tel système, c’est-à-dire l’équivalent ici des
+interactions.
+
+</p>
+<p><span class="paragraphHead" id="etats-propres-de-jauge-et-etats-propres-de-la-masse"> <a id="x131-257000"></a><strong>États propres de jauge et états propres de la masse</strong></span>
+Effectuons un changement de notation : tous les champs considérés précédemment seront affublés d’un prime (<span class="m">\('\)</span>)
+et seront qualifiés d’« états propres de jauge », en ce sens que les courants chargés et neutres sont diagonaux en
+fonction de ces champs. Les termes de masses, cependant, ne le sont pas, et ont la structure <span class="m">\(\psib _L' M \psi '_R\)</span>, où <span class="m">\(\psi '\)</span> désigne <span class="m">\(e'\)</span>, <span class="m">\(p'\)</span> ou <span class="m">\(n'\)</span>.
+Après diagonalisation, on trouve </p><div class="equation"><a id="x131-257001r26"></a>\begin{equation} \psib '_L M \psi '_R = \psib '_L SM_d T^\dg \psi '_R = \psib _L M_d \psi _R \tag{23.26}\end{equation}</div>
+<p>où on a défini les champs diagonaux (états propres de la masse) <span class="m">\(\psi _L = S^\dg \psi '_L\)</span> et <span class="m">\(\psi _R = T^\dg \psi '_R\)</span>. En inversant ces relations, on trouve
+</p><div class="equation"><a id="x131-257002r27"></a>\begin{equation} \psi '_L = S\psi _L \mtext {et} \psi '_R = T\psi _R \mtext {ou, plus spécifiquement,}\left \{ \begin{aligned} e'_L &amp;= S^{(e)} e_L \\ p'_L &amp;= S^{(p)} p_L \\ n'_L &amp;= S^{(n)} n_L \end{aligned}\qquad \begin{aligned} e'_R &amp;= T^{(e)} e_R \\ p'_R &amp;= T^{(p)} p_R \\ n'_R &amp;= T^{(n)} n_R \end{aligned}\right . \tag{23.27}\end{equation}</div>
+<p>Notons que le terme cinétique de l’action de Dirac, soit <span class="m">\(i\psib \g ^\mu \d _\mu \psi \)</span>, n’est pas affecté par cette transformation unitaire :
+</p><div class="equation"><a id="x131-257003r28"></a>\begin{equation} i\psib _L'\g ^\mu \d _\mu \psi _L' = i\psib _L\g ^\mu \d _\mu \psi _L \Quad i\psib _R'\g ^\mu \d _\mu \psi _R' = i\psib _R\g ^\mu \d _\mu \psi _R \tag{23.28}\end{equation}</div>
+<p>Cependant les courants chargés et neutres ne sont pas diagonaux dans les nouveaux champs <span class="m">\(e\)</span>, <span class="m">\(p\)</span> et <span class="m">\(n\)</span>, c’est-à-dire que
+l’interaction faible peut effectuer des transitions entre les différentes familles. Voyons comment cela fonctionne :
+la contribution des quarks au courant chargé <span class="m">\(J^\mu \)</span> devient, en fonctions des états propres de la masse,
+</p><div class="equation"><a id="x131-257004r29"></a>\begin{equation} J^\mu _{\rm quarks} = \bar q'_L\g ^\mu \s ^+ q'_L = \bar p'_L\g ^\mu n'_L = \bar p_LS^{(p)\dg }\g ^\mu S^{(n)} n_L = \bar p_L\g ^\mu U n_L \tag{23.29}\end{equation}</div>
+<p>où la matrice <span class="m">\(U=S^{(p)\dg }S^{(n)}\)</span> est unitaire, et caractérise un mélange des quarks <span class="m">\((d,s,b)\)</span> se couplant au quark <span class="m">\(u\)</span> dans le courant
+chargé.
+</p><p>Ceci signifie, par exemple, que dans les diagrammes de la fig. <a href="electrofaible-C.html#fig-22.3">22.3</a>, le quark <span class="m">\(d\)</span> devrait être remplacé par la
+combinaison <span class="m">\(U_{11}d + U_{12}s+U_{13}b\)</span>, et donc que des processus sont possibles par lesquels un quark <span class="m">\(s\)</span> se désintègre en quark <span class="m">\(u\)</span> et en
+leptons. La matrice <span class="m">\(U\)</span> porte le nom de matrice de Cabibbo-Kobayashi-Maskawa (matrice CKM), et ses éléments
+forment aussi des paramètres du modèle standard (en fait, seuls quatre paramètres sont vraiment indépendants
+dans la spécification de cette matrice). Plusieurs paramétrisations de cette matrice ont été proposées. La plus
+utilisée est la suivante : </p><div class="equation"><a id="x131-257005r30"></a>\begin{equation} U = \matrixp { c_{12}c_{13} &amp; s_{12}c_{13} &amp; s_{13}\er ^{-i\delta _{13}} \\ -s_{12}c_{23}-c_{12}s_{23}s_{13}\er ^{i\delta _{13}} &amp; c_{12}c_{23}-s_{12}s_{23}s_{13}\er ^{i\delta _{13}} &amp; s_{23}c_{13} \\ s_{12}s_{23}-c_{12}c_{23}s_{13}\er ^{i\delta _{13}} &amp; -c_{12}s_{23}-s_{12}c_{23}s_{13}\er ^{i\delta _{13}} &amp; c_{23}c_{13} } \tag{23.30}\end{equation}</div>
+<p>où <span class="m">\(c_{ij} = \cos \t _{ij}\)</span> et <span class="m">\(s_{ij} = \sin \t _{ij}\)</span>. Les quatre paramètres utilisés ici sont <span class="m">\(\t _{12}\)</span>, <span class="m">\(\t _{13}\)</span>, <span class="m">\(\t _{23}\)</span> et <span class="m">\(\delta _{13}\)</span>. En 2020, les valeurs absolues des éléments de la matrice CKM sont
+estimées à<span class="footnote-mark"><a href="#fn1x23" id="fn1x23-bk"><sup class="textsuperscript">1</sup></a></span><a id="x131-257006f1"></a>
+</p><div class="equation"><a id="x131-257008r31"></a>\begin{equation} |U_{ij}| = \matrixp {0.97370 \pm 0.00014 &amp; 0.2245 \pm 0.0008 &amp; 0.00382 \pm 0.00024 \\ 0.221 \pm 0.004 &amp; 0.987 \pm 0.011 &amp; 0.0410 \pm 0.0014 \\ 0.0080 \pm 0.0003 &amp; 0.0388 \pm 0.0011 &amp; 1.013 \pm 0.030} \tag{23.31}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p><span class="paragraphHead" id="angle-de-cabibbo"> <a id="x131-258000"></a><strong>Angle de Cabibbo</strong></span>
+Le cas de deux familles est plus simple, et a été étudié plus tôt. Dans ce cas, la matrice CKM est <span class="m">\(2\times 2\)</span> et ne comporte
+comme paramètre indépendant qu’un angle <span class="m">\(\t _c\)</span> appelé <em>angle de Cabibbo </em>: </p><div class="equation"><a id="x131-258001r32"></a>\begin{equation} U = \matrixp {\cos \t _c &amp; \sin \t _c\\ -\sin \t _c &amp; \cos \t _c} \tag{23.32}\end{equation}</div>
+<p>ce qui donne le courant chargé hadronique suivant : </p><div class="equation"><a id="x131-258002r33"></a>\begin{equation}\begin{aligned} J^\mu &amp;= \bar p_L\g ^\mu U n_L = \matrixp {\bar u_L &amp; \bar c_L}\g ^\mu \matrixp {\cos \t _c &amp; \sin \t _c\\ -\sin \t _c &amp; \cos \t _c}\matrixp {d_L \\ s_L} \\ &amp;= \cos \t _c \bar u_L\g ^\mu d_L + \sin \t _c \bar u_L\g ^\mu s_L - \sin \t _c \bar c_L\g ^\mu d_L + \cos \t _c \bar c_L\g ^\mu s_L \end{aligned}\tag{23.33}\end{equation}</div>
+<p>De cette manière, on conclut que l’amplitude du processus de désintégration <span class="m">\(s\to ue\nu \)</span> est <span class="m">\(\tan \t _c\)</span> fois l’amplitude correspondante
+pour la désintégration du quark <span class="m">\(d\)</span>. La valeur observée de l’angle de Cabibbo est <span class="m">\(\t _c= 0,222\)</span>. Mais gardons à l’esprit que la
+matrice CKM est en réalité <span class="m">\(3\times 3\)</span> et que d’autres angles et phases interviennent. Mais le mélange entre la première et la
+deuxième famille est le plus important.
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x131-257007x"></a><span class="note-num"><a href="#fn1x23-bk" id="fn1x23">1.</a></span>Voir le compte rendu du <a href="https://academic.oup.com/ptep/article/2020/8/083C01/5891211?login=true"><em>Particle data group</em></a>.</p></aside> 
+                                                          </div> 
+<a id="tailtse107.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="cas-des-leptons-et-des-courants-neutres"><span class="num">C</span>   <a id="x132-259000C"></a>Cas des leptons et des courants neutres</h2></summary>
+
+
+<p>Les neutrinos n’ayant pas de masse (en raison de l’absence des neutrinos droits <span class="m">\(\nu _R\)</span>), la contribution des leptons au
+courant chargé s’écrit plutôt </p><div class="equation"><a id="x132-259001r34"></a>\begin{equation} J^\mu _{\rm lep.} = \bar \ell '_L\g ^\mu \s ^+ \ell '_L = \bar \nu '_L\g ^\mu e'_L = \bar \nu '_L\g ^\mu S^{(e)} e_L \tag{23.34}\end{equation}</div>
+<p>Mais les neutrinos n’ayant pas de masse, les trois espèces sont dégénérées. Donc on peut sans peine définir <span class="m">\(\nu = S^{(e)\dg }\nu '\)</span>
+sans affecter les masses (nulles) des neutrinos : <span class="m">\(\nu '\)</span> et <span class="m">\(\nu \)</span> représentent tous les deux des états propres de
+la masse. Le courant chargé leptonique reste donc diagonal en fonction des familles de leptons :
+</p><div class="equation"><a id="x132-259002r35"></a>\begin{equation} J^\mu _{\rm lep.} = \bar \nu _L\g ^\mu e_L \tag{23.35}\end{equation}</div>
+<p>Voir cependant la question <a href="electrofaible-D.html#x128-249004x2">22.2</a>.
+
+</p>
+<p><span class="paragraphHead" id="courants-neutres"> <a id="x132-260000"></a><strong>Courants neutres</strong></span>
+Les courants neutres ne sont pas non plus affectés par le changement de base dans l’espace des familles,
+c’est-à-dire que leur forme demeure la même qu’avant la transformation, simplement parce qu’ils sont diagonaux.
+En effet, </p><div class="equation"><a id="x132-260001r36"></a>\begin{align} J^{3\mu } &amp;= \hff \ellb _L'\g ^\mu \s ^3\ell _L' + \hff \bar q_L'\g ^\mu \s ^3 q_L' \notag \\ &amp;= \hff \nubar _L'\g ^\mu \nu _L' - \hff \bar e_L'\g ^\mu e_L' + \hff \bar p_L'\g ^\mu p_L' - \hff \bar n_L'\g ^\mu n_L' \notag \\ &amp;= \hff \nubar _L S^{(e)\dg } \g ^\mu S^{(e)}\nu _L - \hff \bar e_L S^{(e)\dg }\g ^\mu S^{(e)}e_L + \hff \bar p_L'S^{(p)\dg }\g ^\mu S^{(p)}p_L - \hff \bar n_L S^{(n)\dg }\g ^\mu S^{(n)}n_L \notag \\ &amp;= \hff \nubar _L\g ^\mu \nu _L - \hff \bar e_L\g ^\mu e_L + \hff \bar p_L\g ^\mu p_L - \hff \bar n_L\g ^\mu n_L \tag{23.36}\end{align}</div>
+<p>car les matrices <span class="m">\(S(e,p,n)\)</span> sont diagonales. Le résultat est donc encore diagonal dans l’espace des familles et les courants
+neutres (c’est-à-dire le <span class="m">\(Z\)</span>) ne peuvent pas induire de changement de famille. Tout phénomène découlant d’un
+courant neutre modifiant la famille (angl. <em>flavor-changing neutral current</em>) serait au-delà du modèle standard et n’a
+jamais été observé. Il en va bien sûr de même du courant électromagnétique.
+</p>
+<div class="boite encadre"><div class="boite-titre">
+<p>Résumé : Lagrangien du modèle standard avec trois familles de fermions
+</p>
+</div>
+<p>On néglige ici les fluctuations du champ de Higgs : seule la valeur moyenne est prise en compte et se retrouve
+cachée dans les masses. </p><div class="equation">\begin{align*} \Lcal &amp;= -\frac 14\left (\d _\mu A_\nu - \d _\nu A_\mu \right )\left (\d ^\mu A^\nu - \d ^\nu A^\mu \right ) -\frac 14\left (\d _\mu Z_\nu - \d _\nu Z_\mu \right )\left (\d ^\mu Z^\nu - \d ^\nu Z^\mu \right ) \tag *{\color {blue}termes de Maxwell} \\ &amp;-\frac 12\left (\d _\mu W_\nu - \d _\nu W_\mu \right )^*\left (\d ^\mu W^\nu - \d ^\nu W^\mu \right ) \\ &amp;+m_W^2 W^\mu {}^*W_\mu + \hf m_Z^2 Z^\mu Z_\mu \tag *{\color {blue}masses des champs de jauge} \\ &amp;+ \frac {g^2}4(W^*_\mu W_\nu -W^*_\nu W_\mu )(W^{*\mu } W^\nu -W^{*\nu } W^\mu ) \tag *{\color {blue}interactions entre champs de jauge} \\ &amp;-\frac {g^2}2\sin ^2\t _W\Big [ 2A_\mu A^\mu W_\nu ^* W^\nu - A^\mu A^\nu (W^*_\mu W_\nu +W^*_\nu W_\mu ) \Big ] \\ &amp;-\frac {g^2}2\cos ^2\t _W\Big [ 2Z_\mu Z^\mu W_\nu ^* W^\nu - Z^\mu Z^\nu (W^*_\mu W_\nu +W^*_\nu W_\mu ) \Big ] \\ &amp;-\frac {g^2}2\sin \t _W \cos \t _W\Big [ 4 A_\mu Z^\mu W^*_\nu W^\nu - (A^\mu Z^\nu +A^\nu Z^\mu )(W^*_\mu W_\nu +W^*_\nu W_\mu ) \Big ] \\ &amp;+g\sin \t _W \IM \Big [ (\d _\mu W_\nu - \d _\nu W_\mu )^*(A^\mu W^\nu -A^\nu W^\mu ) + (\d _\mu A_\nu - \d _\nu A_\mu )(W^{*\mu } W^\nu -W^{*\nu } W^\mu )\Big ] \\ &amp;+g\cos \t _W \IM \Big [ (\d _\mu W_\nu - \d _\nu W_\mu )^*(Z^\mu W^\nu -Z^\nu W^\mu ) + (\d _\mu Z_\nu - \d _\nu Z_\mu )(W^{*\mu } W^\nu -W^{*\nu } W^\mu )\Big ] \\ &amp; + i\bar \nu _L^a \g ^\mu \d _\mu \nu _L^a + i\bar e^a \g ^\mu \d _\mu e^a + i\bar p^a \g ^\mu \d _\mu p^a + i\bar n^a \g ^\mu \d _\mu n^a \tag *{\color {blue}termes cinétiques} \\[4pt] &amp; -m^{(e,a)}\bar e^a e^a -m^{(p,a)} \bar p^a p^a -m^{(n,a)} \bar n^a n^a \tag *{\color {blue}masses des fermions} \\ &amp;- eA\cdot J_{\rm em} - \frac {g}{\cos \t _W} Z\cdot J_0 - {g\over \sqrt 2} \left ( J\cdot W + J^*\cdot W^* \right ) \tag *{\color {blue}interactions boson-fermion} \end{align*}</div>
+                                                                                         
+                                                                                         
+<p>où les courants sont donnés par </p><div class="equation">\begin{align*} J_{\rm em}^\mu &amp;~=~ -\bar e^a\g ^\mu e^a + \ffrac 23 \bar p^a\g ^\mu p^a - \ffrac 13 \bar n^a\g ^\mu n^a \tag *{\color {blue}courant électromagnétique} \\ J^\mu &amp;~=~ \nubar ^a_L \g ^\mu e^a_L + U_{ab}\bar p^a_L \g ^\mu n^b_L \Quad \text {$U$ : matrice CKM} \tag *{\color {blue}courant chargé} \\ J^{3\mu } &amp;~=~ \hff \left ( \nubar ^a_L \g ^\mu \nu ^a_L - \bar e^a_L \g ^\mu e^a_L + \bar p^a_L \g ^\mu p^a_L - \bar n^a_L \g ^\mu n^a_L \right )\\ J_0^\mu &amp;~=~ J^{3\mu } - \sin ^2\t _W J_{\rm em}^\mu \tag *{\color {blue}courant neutre} \end{align*}</div>
+<p>On somme sur les indices répétés. Les champs de fermions représentent les particules suivantes, avec les mêmes
+symboles : </p><div class="equation">\begin{align*} \nu ^1 &amp;= \nu _e \qquad &amp;\nu ^2 &amp;= \nu _\mu \qquad &amp;\nu ^3 &amp;= \nu _\tau \tag *{\color {blue}neutrinos}\\ e^1 &amp;= e &amp;e^2 &amp;= \mu &amp;e^3 &amp;= \tau \tag *{\color {blue}leptons chargés $Q=-1$}\\ p^1 &amp;= u &amp;p^2 &amp;= c &amp;p^3 &amp;= t \tag *{\color {blue}quarks $Q=\frac 23$}\\ n^1 &amp;= d &amp;n^2 &amp;= s &amp;n^3 &amp;= b \tag *{\color {blue}quarks $Q=-\frac 13$} \end{align*}</div>
+<p>Constantes de couplage et angle de Weinberg : </p><div class="equation">\[ \sin ^2\t _W = 0,23120(15) ~~,~~ \frac {g^2}{4\pi } \approx (31,683)^{-1} ~~,~~ e = g\sin \t _W ~~,~~ m_W = {80{,}398\,\mathrm{GeV}} ~~,~~ m_Z = {91{,}19\,\mathrm{GeV}} \]</div>
+</div>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Les fermions acquièrent eux aussi leur masse du champ de Higgs, par un couplage de <em>Yukawa </em><span class="m">\(\lambda \psib _1\psi _2\phi \)</span> –
+     invariant de Lorentz et de constante adimensionnée, donc renormalisable. Le principe directeur est
+     ici que tout terme non interdit par une symétrie doit être présent.
+     </li><li>L’invariance de jauge restreint sévèrement les couplages possibles : <span class="m">\(SU(2)\)</span> impose d’associer un doublet
+     conjugué à un singulet droit, et <span class="m">\(U(1)\)</span> que la somme des hypercharges soit nulle, un champ conjugué
+     comptant  pour  l’hypercharge  opposée.  Il  ne  reste  que  trois  possibilités  :  <span class="m">\(\ellb _L e_R\Phi \)</span>,  <span class="m">\(\bar q_L d_R\Phi \)</span>,  et  <span class="m">\(\bar q_L u_R\Phi ^c\)</span>  où  <span class="m">\(\Phi ^c=i\s ^2\Phi ^*\)</span>  –  lequel  se
+     transforme comme <span class="m">\(\Phi \)</span> sous <span class="m">\(SU(2)\)</span>, en vertu de <span class="m">\(\s ^2U^*\s ^2=U\)</span>, mais avec l’hypercharge opposée.
+     </li><li>Substituer au champ de Higgs sa valeur moyenne transforme chacun de ces couplages en un terme
+     de masse liant les composantes gauche et droite : <span class="m">\(m_f=|f|v/\sqrt 2\)</span>. Tous les fermions acquièrent ainsi une masse –
+     sauf les neutrinos, faute de composante droite.
+     </li><li>L’intérêt conceptuel est considérable. Un terme de masse est <em>super-renormalisable </em>: dans une théorie
+     définie  à  l’échelle  de  Planck,  on  comprendrait  mal  que  les  masses  ne  soient  pas  de  l’ordre  de  \(1\times 10^{19}\) \(\mathrm {GeV}\).
+     Le modèle standard n’en contient aucun au départ, les fermions gauches et droits se transformant
+     différemment  sous  <span class="m">\(SU(2)\)</span>.  Les  couplages  de  Yukawa,  eux,  ne  subissent  que  des  renormalisations
+     logarithmiques et peuvent naturellement être d’ordre un : multipliés par <span class="m">\(v/\sqrt 2\)</span>, ils donnent des masses
+     raisonnables. Reste un unique paramètre dimensionné, le <span class="m">\(\mu \)</span> du potentiel de Higgs (<a href="electrofaible-B.html#eq-eq-Higgspotential">22.10</a>), sur lequel
+     pèse tout l’odieux – ce que des théories comme le « technicolor », où le Higgs serait composite,
+     cherchent à éliminer.
+     </li><li>Avec trois familles, les couplages de Yukawa peuvent mélanger les familles, et les termes de masse
+     deviennent des <em>matrices </em>qu’il faut diagonaliser pour identifier les particules physiques – exactement
+     comme on cherche les modes normaux avant de traiter les non-linéarités d’un système d’oscillateurs.
+     </li><li>Une matrice quelconque se diagonalise par une transformation <em>biunitaire </em><span class="m">\(M=SM_dT^\dg \)</span>, ce qui se démontre en
+     diagonalisant <span class="m">\(MM^\dg \)</span>, hermitienne et définie positive. On distingue dès lors les <em>états propres de jauge</em>, dans
+     lesquels les courants sont diagonaux, et les <em>états propres de la masse</em>. Le terme cinétique de Dirac,
+     lui, est insensible à ce changement de base.
+     </li><li>Les courants chargés, en revanche, cessent d’être diagonaux : la matrice unitaire <span class="m">\(U=S^{(p)\dg }S^{(n)}\)</span> – la matrice <em>CKM</em>,
+                                                                                         
+                                                                                         
+     spécifiée par quatre paramètres indépendants – couple le quark <span class="m">\(u\)</span> à la combinaison <span class="m">\(U_{11}d+U_{12}s+U_{13}b\)</span>. C’est ce qui
+     permet à un quark <span class="m">\(s\)</span> de se désintégrer en quark <span class="m">\(u\)</span>.
+     </li><li>À deux familles, la matrice se réduit à une rotation d’<em>angle de Cabibbo </em><span class="m">\(\t _c=0{,}222\)</span>, et l’amplitude de <span class="m">\(s\to ue\nu \)</span> vaut <span class="m">\(\tan \t _c\)</span> fois
+     celle du quark <span class="m">\(d\)</span>. Le mélange entre les deux premières familles reste de loin le plus important.
+     </li><li>Les  neutrinos  étant  sans  masse,  leurs  trois  espèces  sont  dégénérées  et  l’on  peut  redéfinir  <span class="m">\(\nu =S^{(e)\dg }\nu '\)</span>  sans
+     rien changer : le courant chargé leptonique demeure donc diagonal en familles. Quant aux courants
+     neutre  et  électromagnétique,  construits  sur  des  générateurs  diagonaux,  ils  sont  insensibles  au
+     changement de base : le <span class="m">\(Z\)</span> ne peut induire aucun changement de famille. Un <em>courant neutre changeant
+     la saveur </em>serait au-delà du modèle standard, et n’a jamais été observé.</li></ol>
+</div>
+
+
+<a id="tailtse108.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes16"><span class="num">D</span>   <a id="x133-261000D"></a>Problèmes</h2></summary>
+
+
+<div class="boite question"><div class="boite-titre">
+<a id="x133-261001r1"></a>
+<a id="x133-261002x1"></a>
+<p><span class="boite-num">Question 23.1</span>
+</p>
+</div>
+<p>Le nombre baryonique est défini comme le nombre de baryons moins le nombre d’antibaryons. Expliquez
+pourquoi ce nombre est strictement conservé dans le modèle standard.
+</p>
+</div>
+<div class="boite question"><div class="boite-titre">
+<a id="x133-261003r2"></a>
+<a id="x133-261004x2"></a>
+<p><span class="boite-num">Question 23.2</span>
+</p>
+</div>
+<p>Dans le modèle standard, le nombre de leptons de chaque famille est conservé séparément. Expliquez
+pourquoi.
+</p>
+</div>
+<div class="boite question"><div class="boite-titre">
+<a id="x133-261005r3"></a>
+<a id="x133-261006x3"></a>
+<p><span class="boite-num">Question 23.3</span>
+</p>
+</div>
+<p>Dans le modèle standard, le nombre de quarks de chaque espèce ne peut changer que via les interactions faibles.
+Expliquez pourquoi en fonction des vertex présents.
+                                                                                         
+                                                                                         
+</p>
+</div>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x133-261007r1"></a>
+<a id="x133-261008x1"></a>
+<p><span class="boite-num">Problème 23.1</span> Découverte du baryon <span class="m">\(\Omega ^-\)</span>
+</p>
+</div>
+<p>La figure <a href="#fig-23.1">23.1</a> reproduit les trajectoires observées et déduites de différentes particules impliquées dans la
+production du baryon <span class="m">\(\Omega ^-\)</span>. Pour chacune des réactions et désintégrations impliquées, dessinez le diagramme
+d’interaction correspondant.
+</p>
+</div>
+<figure class="cote" id="fig-23.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Omega_baryon.svg" alt="Figure 23.1 – Représentation simplifiée des trajectoires observées dans une chambre à bulles du laboratoire Brookhaven (NY) en 1964, qui démontrent l’existence du baryon \(\Omega ^-\). L’impact d’un méson \(K^-\) sur un proton crée un \(\Omega ^-\), un \(K^0\) et un \(K^+\). Le \(\Omega ^-\) se désintègre en un \(\pi ^-\) et un \(\Xi ^0\), ce dernier se désintégrant à son tour en un \(\Lambda ^0\) et un \(\pi ^0\). Le \(\Lambda ^0\) se désintègre en un proton et un \(\pi ^-\), alors que le \(\pi ^0\), dont la trace, trop courte, est invisible, se désintègre en deux photons, dont chacun produit une paire \(e\bar e\). Les lignes pointillées sont déduites, car les particules neutres ne produisent pas de trace dans une chambre à bulles. [source: wikimedia.]" loading="lazy" style="width:19.1em;aspect-ratio:2422/3082"><a id="x133-261009r1"></a>
+
+<figcaption><span class="fig-num"> Figure 23.1 – </span><span class="content">Représentation simplifiée des trajectoires observées dans une chambre à bulles du laboratoire Brookhaven (NY) en 1964,
+ qui démontrent l’existence du baryon <span class="m">\(\Omega ^-\)</span>. L’impact d’un méson <span class="m">\(K^-\) </span>sur un proton crée un <span class="m">\(\Omega ^-\)</span>, un <span class="m">\(K^0\) </span>et un <span class="m">\(K^+\)</span>. Le <span class="m">\(\Omega ^-\) </span>se désintègre en un <span class="m">\(\pi ^-\) </span>et un <span class="m">\(\Xi ^0\)</span>, ce dernier
+ se désintégrant à son tour en un <span class="m">\(\Lambda ^0\) </span>et un <span class="m">\(\pi ^0\)</span>. Le <span class="m">\(\Lambda ^0\) </span>se désintègre en un proton et un <span class="m">\(\pi ^-\)</span>, alors que le <span class="m">\(\pi ^0\)</span>, dont la trace, trop courte, est invisible, se
+ désintègre en deux photons, dont chacun produit une paire <span class="m">\(e\bar e\)</span>. Les lignes pointillées sont déduites, car les particules neutres ne produisent
+ pas de trace dans une chambre à bulles.  <span class="source">[source: <a href="https://commons.wikimedia.org/wiki/File:Omega_Baryon.svg">wikimedia</a>.]</span>                                                 </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<details class="solution"><summary>Solution</summary>
+<p>Rappelons d’abord le contenu en quarks des hadrons impliqués : </p><div class="equation">\begin{gather*} K^- = s\bar u \quad K^+ = u\bar s \quad K^0 = d\bar s \quad p = uud \quad \Omega ^- = sss \\ \Xi ^0 = uss \quad \Lambda ^0 = uds \quad \pi ^- = d\bar u \quad \pi ^0 = (u\bar u - d\bar d)/\sqrt 2 \end{gather*}</div>
+<p>Dans les diagrammes qui suivent, le temps s’écoule vers le haut et chaque ligne fléchée représente un quark
+(flèche vers le haut) ou un antiquark (flèche vers le bas). Les quarks qui ne participent pas à l’interaction (quarks
+<em>spectateurs</em>) sont représentés par des lignes verticales.
+
+</p>
+<p><span class="paragraphHead" id="production-du-"> <a id="x133-262000"></a><strong>Production du </strong><span class="m">\(\Omega ^-\)</span></span>
+La réaction <span class="m">\(K^-+p\to \Omega ^-+K^++K^0\)</span> conserve l’étrangeté (<span class="m">\(S=-1\)</span> de part et d’autre) et procède par interaction forte. Au niveau
+des quarks, l’antiquark <span class="m">\(\bar u\)</span> du <span class="m">\(K^-\)</span> s’annihile avec l’un des quarks <span class="m">\(u\)</span> du proton, et deux paires <span class="m">\(s\bar s\)</span> sont créées :
+</p><div class="equation">\begin{equation*} s\bar u + uud \to sss + u\bar s + d\bar s \end{equation*}</div>
+<p>Le quark <span class="m">\(s\)</span> du <span class="m">\(K^-\)</span> et les deux quarks <span class="m">\(s\)</span> créés forment le <span class="m">\(\Omega ^-\)</span>, alors que les deux antiquarks <span class="m">\(\bar s\)</span> se combinent aux quarks <span class="m">\(u\)</span> et <span class="m">\(d\)</span>
+restants du proton pour former le <span class="m">\(K^+\)</span> et le <span class="m">\(K^0\)</span> :
+</p>
+<div class="rangee">
+<img src="figs/SOL-Omega_baryon1.svg" alt="Figure" loading="lazy" style="width:7.0em;aspect-ratio:80.92/168.85">
+
+</div>
+<p>L’annihilation et la création des paires se font par l’intermédiaire de gluons, qui ne sont pas illustrés : comme dans
+le cas de l’hadronisation, ce processus n’est pas perturbatif et le nombre de gluons échangés est
+indéterminé.
+
+</p>
+<p><span class="paragraphHead" id="desintegrations-faibles"> <a id="x133-263000"></a><strong>Désintégrations faibles</strong></span>
+Les trois désintégrations suivantes changent l’étrangeté d’une unité : elles ne peuvent se produire que par
+interaction faible, ce qu’atteste la vie moyenne relativement longue des particules concernées (<span class="m">\(\sim {10^{-10}\,\mathrm{s}}\)</span>), qui leur permet
+de laisser une trace visible dans la chambre à bulles. Dans chaque cas, un quark <span class="m">\(s\)</span> se transforme en quark <span class="m">\(u\)</span> en
+émettant un <span class="m">\(W^-\)</span> virtuel, qui se matérialise ensuite en une paire <span class="m">\(d\bar u\)</span> : </p><div class="equation">\begin{equation*} \text {(a)}~~\Omega ^-\to \Xi ^0+\pi ^- \qquad \text {(b)}~~\Xi ^0\to \Lambda ^0+\pi ^0 \qquad \text {(c)}~~\Lambda ^0\to p+\pi ^- \end{equation*}</div>
+<div class="rangee">
+<img src="figs/SOL-Omega_baryon2.svg" alt="Figure" loading="lazy" style="width:23.6em;aspect-ratio:273.246/178.536">
+
+</div>
+<p>Dans les cas (a) et (c), le quark <span class="m">\(u\)</span> issu du <span class="m">\(s\)</span> reste dans le baryon, avec les deux spectateurs, et la paire <span class="m">\(d\bar u\)</span> forme le <span class="m">\(\pi ^-\)</span>. Dans
+le cas (b), c’est le quark <span class="m">\(d\)</span> issu du <span class="m">\(W\)</span> qui rejoint les deux spectateurs (<span class="m">\(u\)</span> et <span class="m">\(s\)</span>) pour former le <span class="m">\(\Lambda ^0\)</span>, alors que
+le quark <span class="m">\(u\)</span> issu du <span class="m">\(s\)</span> se combine avec l’antiquark <span class="m">\(\bar u\)</span> pour former le <span class="m">\(\pi ^0\)</span> (plus précisément, sa composante
+                                                                                         
+                                                                                         
+<span class="m">\(u\bar u\)</span>).
+
+</p>
+<p><span class="paragraphHead" id="desintegration-du-0"> <a id="x133-264000"></a><strong>Désintégration du </strong><span class="m">\(\pi ^0\)</span></span>
+Le <span class="m">\(\pi ^0\)</span> se désintègre par interaction électromagnétique en deux photons : le quark et l’antiquark émettent chacun un
+photon et s’annihilent (voir le problème <a href="#x133-265002x2">23.2</a>, où <span class="m">\(q=u\)</span> ou <span class="m">\(d\)</span>) :
+</p>
+<div class="rangee">
+<img src="figs/pion0_decay.svg" alt="Figure" loading="lazy" style="width:4.5em;aspect-ratio:58.626/110.419">
+
+</div>
+<p>La vie moyenne correspondante est très courte (<span class="m">\({8{,}4\times 10^{-17}\,\mathrm{s}}\)</span>), ce qui explique pourquoi la trace du <span class="m">\(\pi ^0\)</span>, en plus d’être invisible
+parce qu’il est neutre, est extrêmement courte.
+
+</p>
+<p><span class="paragraphHead" id="creation-de-paires"> <a id="x133-265000"></a><strong>Création de paires</strong></span>
+Enfin, chaque photon produit une paire électron-positron. Ce processus est impossible dans le vide pour un
+photon réel (on ne peut conserver à la fois l’énergie et la quantité de mouvement, puisque la masse invariante de
+la paire est au moins <span class="m">\(2m_e\)</span> alors que celle du photon est nulle); il se produit dans le champ électrique d’un noyau <span class="m">\(N\)</span> du
+liquide de la chambre à bulles, qui absorbe une partie de la quantité de mouvement par l’échange d’un photon
+virtuel :
+</p>
+<div class="rangee">
+<img src="figs/SOL-Omega_baryon3.svg" alt="Figure" loading="lazy" style="width:10.7em;aspect-ratio:124/111">
+
+</div>
+<p>Un second diagramme, où le photon incident est absorbé par la ligne du positron plutôt que par celle de l’électron,
+contribue également.
+</p>
+</details>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x133-265001r2"></a>
+<a id="x133-265002x2"></a>
+<p><span class="boite-num">Problème 23.2</span> Processus de désintégration
+</p>
+</div>
+                                                                                         
+                                                                                         
+<p>À l’aide d’un diagramme de flot de particules (quarks ou autres), illustrez comment peuvent se désintégrer les
+particules suivantes : essayez de donner plusieurs possibilités là où c’est possible, mais concentrez-vous sur
+les processus importants. Consultez le <a href="http://pdg.lbl.gov/2016/tables/contents_tables.html">données disponibles</a> pour vérifier que les désintégrations
+peuvent se produire comme vous le suggérez, et notez le rapport d’embranchement ainsi que la vie
+moyenne.
+</p><p><span class="partie">A</span> Le neutron  
+</p><p><span class="partie">B</span> Le muon  
+</p><p><span class="partie">C</span> Le lepton tau (<span class="m">\(\tau \)</span>)  
+</p><p><span class="partie">D</span> Le pion <span class="m">\(\pi ^+\)</span>  
+</p><p><span class="partie">E</span> Le pion neutre <span class="m">\(\pi ^0\)</span>
+</p><p><span class="partie">F</span> Le méson lourd <span class="m">\(\Upsilon \)</span> (<span class="m">\(\rm b\bar b\)</span>)  
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Le neutron se désintègre d’une seule manière : <span class="m">\(n\to p+e+\bar \nu _e\)</span>, ce qui est en fait une manifestation d’une réaction entre les
+quarks <span class="m">\(u\)</span> et <span class="m">\(d\)</span> : <span class="m">\(d\to u+e+\bar \nu _e\)</span> qui se produit par échange d’un <span class="m">\(W\)</span> : </p><div class="equation"><a id="x133-265003r260"></a>\begin{equation} \style{background:url('figs/flot-a.svg') center/contain no-repeat}{\Space{9.9em}{4.63em}{4.13em}} \tag{S.267}\end{equation}</div>
+
+<p>Le rapport d’embranchement de ce canal est donc de <span class="m">\(100\,\mathrm {\%}\)</span> (une fraction d’environ <span class="m">\({9\times 10^{-3}}\)</span> des désintégrations s’accompagne
+en outre de l’émission d’un photon). La vie moyenne du neutron libre est <span class="m">\(\tau = {878{,}4(5)\,\mathrm{s}}\)</span>, soit près de quinze minutes : c’est très
+long, car la différence de masse entre le neutron et le proton (\(1\mathord {,}29\) \(\mathrm {MeV}\)) ne laisse que très peu d’espace des
+phases.
+</p><p><span class="partie">B</span> Le muon se désintègre aussi d’une seule manière, par échange de <span class="m">\(W\)</span>, tel qu’illustré : </p><div class="equation"><a id="x133-265004r261"></a>\begin{equation} \style{background:url('figs/muon_decay.svg') center/contain no-repeat}{\Space{7.4em}{3.10em}{2.60em}} \tag{S.268}\end{equation}</div>
+
+<p>Le canal <span class="m">\(\mu ^-\to e^- + \bar \nu _e + \nu _\mu \)</span> a un rapport d’embranchement de pratiquement <span class="m">\(100\,\mathrm {\%}\)</span>, et la vie moyenne du muon est <span class="m">\(\tau = {2{,}1970\,\mathrm{\mu  s}}\)</span>.
+</p><p><span class="partie">C</span> Le tau se désintègre de plusieurs manières, par échange de <span class="m">\(W\)</span>. Par exemple : </p><div class="equation"><a id="x133-265005r262"></a>\begin{equation} \style{background:url('figs/flot-c.svg') center/contain no-repeat}{\Space{22.6em}{9.55em}{9.05em}} \tag{S.269}\end{equation}</div>
+
+<p>La masse du tau étant suffisamment grande, des hadrons peuvent être produits et plusieurs mésons
+supplémentaires peuvent accompagner le méson principal (émetteur du <span class="m">\(W\)</span>) par <em>hadronisation </em>(les gluons impliqués
+ne sont pas illustrés, car en fait leur nombre est indéterminé. Le processus étant non perturbatif).
+</p><p>La vie moyenne du tau est <span class="m">\(\tau = {2{,}903\times 10^{-13}\,\mathrm{s}}\)</span>, et les rapports d’embranchement de quelques possibilités sont les suivants :
+</p><div class="equation"><a id="x133-265006r263"></a>\begin{equation}\begin{array}{rl} \tau \to \nu _\tau + e + \bar \nu _e &amp; {17{,}8\,\mathrm {\%}} \\ \tau \to \nu _\tau + \mu + \bar \nu _\mu &amp; {17{,}4\,\mathrm {\%}} \\ \tau \to \nu _\tau + \pi ^- &amp; {10{,}8\,\mathrm {\%}} \\ \tau \to \nu _\tau + \pi ^- +\pi ^0 &amp; {25{,}5\,\mathrm {\%}} \\ \tau \to \nu _\tau + \pi ^- +2\pi ^0 &amp; {9{,}26\,\mathrm {\%}} \\ \tau \to \nu _\tau + \pi ^- +3\pi ^0 &amp; {1{,}04\,\mathrm {\%}} \end{array} \tag{S.270}\end{equation}</div>
+
+<p><span class="partie">D</span> Le pion <span class="m">\(\pi ^+\)</span> est composé des quarks <span class="m">\(u\)</span> et <span class="m">\(\bar d\)</span>. Sa vie moyenne est <span class="m">\(\tau = {2{,}603\times 10^{-8}\,\mathrm{s}}\)</span>. Il se désintègre principalement en <span class="m">\(\bar \mu + \nu _\mu \)</span> (<span class="m">\(99{,}987\,\mathrm {\%}\)</span>) et, à <span class="m">\(1{,}2\times 10^{-2}\,\mathrm {\%}\)</span>, en <span class="m">\(\bar e + \nu _e\)</span>. Ceci
+est paradoxal, car le positron, beaucoup plus léger, offre plus d’espace des phases à la désintégration et le taux
+correspondant devrait être, naïvement, plus élevé que pour l’antimuon. Mais c’est sans compter la forme précise
+du mécanisme de désintégration, par échange de <span class="m">\(W\)</span>. </p><div class="equation"><a id="x133-265007r264"></a>\begin{equation} \style{background:url('figs/flot-e.svg') center/contain no-repeat}{\Space{6.3em}{6.36em}{5.86em}} \tag{S.271}\end{equation}</div>
+
+<p>C’est précisément la petite masse du positron qui rend sa production beaucoup moins probable que celle de
+                                                                                         
+                                                                                         
+l’antimuon. On montre que le taux de désintégration est </p><div class="equation"><a id="x133-265008r265"></a>\begin{equation} {f_\pi ^2\over \pi m_\pi ^3}\pfrac {g}{4M_W}^4 m^2_\ell (m_\pi ^2-m_\ell ^2)^2 \tag{S.272}\end{equation}</div>
+
+<p>où <span class="m">\(\ell \)</span> est le lepton (<span class="m">\(\mu \)</span> ou e). Comme le muon est 200 fois plus massif que l’électron, le taux correspondant est
+beaucoup plus élevé. Le rapport entre les deux taux (positron sur antimuon) est de <span class="m">\(1,28\ala {-4}\)</span> d’après cette formule, alors
+que le rapport observé est de <span class="m">\(1,23(2)\ala {-4}\)</span>. La raison physique simple derrière ce phénomène est que le positron parait
+presque sans masse en comparaison du pion. Comme seules les composantes gauches se couplent au <span class="m">\(W\)</span>,
+le neutrino doit avoir une hélicité bien déterminée, et le positron l’hélicité opposée car c’est une
+antiparticule. Les hélicités étant opposées et les quantités de mouvement aussi, les spins de ces deux
+objets sont donc dans la même direction et doivent se combiner en un spin 1, alors que le pion a un
+spin zéro. Donc, si le positron avait une masse nulle, la désintégration dans ce canal serait interdite.
+C’est la masse non nulle du positron qui fait que son hélicité n’est pas strictement conservée, mais le
+taux de désintégration demeure faible. Il s’agit d’une confirmation supplémentaire de la théorie
+électrofaible.
+</p><p><span class="partie">E</span> Le pion neutre <span class="m">\(\pi ^0\)</span> est une superposition principalement de <span class="m">\(u\bar u\)</span> et de <span class="m">\(d\bar d\)</span>. Il se désintègre essentiellement par émission de
+deux photons. Un seul photon réel serait impossible, pour des raisons cinématiques évidentes. Un seul photon
+virtuel (devenant éventuellement une paire <span class="m">\(e\bar e\)</span>) est supprimé par un effet lié à la symétrie particule-antiparticule,
+comme expliqué à la page <span class="renvoi-page"><a href="CPT-C.html#x105-191000doc">18.C</a></span> des notes. </p><div class="equation"><a id="x133-265009r266"></a>\begin{equation} \style{background:url('figs/pion0_decay.svg') center/contain no-repeat}{\Space{4.5em}{4.49em}{3.99em}} \tag{S.273}\end{equation}</div>
+
+<p>Les rapports d’embranchement sont de <span class="m">\(98{,}82\,\mathrm {\%}\)</span> pour <span class="m">\(\pi ^0\to \g \g \)</span> et de <span class="m">\(1{,}17\,\mathrm {\%}\)</span> pour <span class="m">\(\pi ^0\to e^+e^-\g \)</span> (désintégration de Dalitz, où l’un des deux photons est
+virtuel et produit une paire). Comme il s’agit d’une désintégration électromagnétique, la vie moyenne du <span class="m">\(\pi ^0\)</span> est
+beaucoup plus courte que celle du <span class="m">\(\pi ^+\)</span> : <span class="m">\(\tau = {8{,}43\times 10^{-17}\,\mathrm{s}}\)</span>.
+</p><p><span class="partie">F</span> Le méson <span class="m">\(\Upsilon \)</span> est un état composé d’un quark <span class="m">\(b\)</span> et d’un anti-<span class="m">\(b\)</span>. Par émission d’un photon virtuel, il peut se désintégrer
+électromagnétiquement en n’importe quelle paire particule-antiparticule chargée plus légère (<span class="m">\(e\bar e\)</span>, <span class="m">\(\mu \bar \mu \)</span>, etc). Voir
+illustration à droite. La distinction importante entre ce méson et le <span class="m">\(\pi ^0\)</span> est qu’il a un spin <span class="m">\(J=1\)</span> et <span class="m">\(C=-1\)</span>, alors que le <span class="m">\(\pi ^0\)</span> a <span class="m">\((J,C)=(0,+)\)</span>. Donc la
+désintégration du <span class="m">\(\Upsilon \)</span> en une paire fermion-antifermion via un photon virtuel n’est pas interdite. D’ailleurs le <span class="m">\(\Upsilon \)</span> est
+produit expérimentalement dans les collisionneurs <span class="m">\(e^+e^-\)</span>, et se présente sous la forme d’une résonance étroite; c’est
+donc que le processus inverse <span class="m">\(\Upsilon \to e^+e^-\)</span> est possible. Pas de paire quark antiquark unique dans l’état final cependant, car
+celle-ci formerait une particule unique (un méson) et le processus ne pourrait pas conserver l’énergie et la
+quantité de mouvement, à moins qu’il y ait hadronisation. Cependant, les hadrons seront beaucoup plus
+facilement produits par le biais des interactions fortes (gluons), comme illustré à droite, où des mésons peuvent
+être produits par hadronisation, suite à l’émission de trois gluons. Notons que la conservation de <span class="m">\(C\)</span>
+entraine l’émission de trois gluons et non deux, ou encore de deux gluons et d’un photon (virtuel ou
+non).
+</p>
+<div class="equation"><a id="x133-265010r267"></a>\begin{equation} \style{background:url('figs/flot-d.svg') center/contain no-repeat}{\Space{18.4em}{6.31em}{5.81em}} \tag{S.274}\end{equation}</div>
+
+<p>Pour le <span class="m">\(\Upsilon (1S)\)</span>, l’état le plus léger, les principaux canaux sont les suivants : </p><div class="equation"><a id="x133-265011r268"></a>\begin{equation}\begin{array}{rl} \Upsilon \to ggg \to \text {hadrons} &amp; {81{,}7\,\mathrm {\%}} \\ \Upsilon \to \g gg \to \g +\text {hadrons} &amp; {2{,}2\,\mathrm {\%}} \\ \Upsilon \to \tau ^+ + \tau ^- &amp; {2{,}60\,\mathrm {\%}} \\ \Upsilon \to \mu ^+ + \mu ^- &amp; {2{,}48\,\mathrm {\%}} \\ \Upsilon \to e^+ + e^- &amp; {2{,}38\,\mathrm {\%}} \end{array} \tag{S.275}\end{equation}</div>
+
+<p>le reste étant surtout constitué de <span class="m">\(\Upsilon \to \g ^*\to q\bar q\to \)</span> hadrons. Sa largeur totale est <span class="m">\(\Gamma = {54{,}0\,\mathrm{keV}}\)</span>, ce qui correspond à une vie moyenne <span class="m">\(\tau = \hbar /\Gamma \approx {1{,}2\times 10^{-20}\,\mathrm{s}}\)</span>. Cette
+largeur est très petite pour un hadron se désintégrant par interaction forte, car les trois gluons émis doivent être
+durs, ce qui fait intervenir le cube de <span class="m">\(\alpha _s\)</span> à l’échelle de la masse du <span class="m">\(b\)</span> (règle de Zweig).
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+<div class="boite probleme"><div class="boite-titre">
+<a id="x133-265012r3"></a>
+<a id="x133-265013x3"></a>
+<p><span class="boite-num">Problème 23.3</span> Désintégration des kaons
+</p>
+</div>
+<p>Dessinez des diagrammes de Feynman illustrant les processus de désintégration suivants :
+</p><p><span class="partie">A </span><span class="m">\(K^+ \to \mu ^+ + \nu _\mu \)</span>
+</p><p><span class="partie">B </span><span class="m">\(K^0 \to \pi ^+ +\pi ^-\)</span>
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Le kaon <span class="m">\(K^+\)</span> est composé des quarks <span class="m">\(u\)</span> et <span class="m">\(\bar s\)</span>. Sa désintégration en <span class="m">\(\mu ^+ + \nu _\mu \)</span> est une simple modification du diagramme de
+désintégration du <span class="m">\(\pi ^+\)</span> (<span class="m">\(u\bar d\)</span>) : le quark <span class="m">\(u\)</span> et l’antiquark <span class="m">\(\bar s\)</span> s’annihilent en un <span class="m">\(W^+\)</span> virtuel, qui produit ensuite l’antimuon et le
+neutrino muonique : </p><div class="equation"><a id="x133-265014r269"></a>\begin{equation} \style{background:url('figs/K_to_munu.svg') center/contain no-repeat}{\Space{6.4em}{6.37em}{5.87em}} \tag{S.276}\end{equation}</div>
+
+<p>Comme sur le diagramme du pion, la flèche descendante identifie l’antiquark <span class="m">\(\bar s\)</span> et la flèche entrante
+dans le vertex leptonique identifie l’antimuon <span class="m">\(\mu ^+\)</span>. La seule différence d’avec le pion est le vertex <span class="m">\(u\bar s W\)</span>, qui
+change l’étrangeté : il est proportionnel à l’élément <span class="m">\(V_{us}\approx \sin \t _C\approx 0,22\)</span> de la matrice CKM, plutôt qu’à <span class="m">\(V_{ud}\approx \cos \t _C\)</span>. Le processus ne
+peut d’ailleurs se produire que par l’interaction faible, car le <span class="m">\(K^+\)</span> est le méson étrange chargé le plus
+léger et les interactions forte et électromagnétique conservent l’étrangeté. Pour la même raison
+d’hélicité que dans le cas du pion, le canal <span class="m">\(K^+\to e^+ + \nu _e\)</span> est fortement supprimé (<span class="m">\(\sim {1{,}6\times 10^{-5}}\)</span>) par rapport au canal <span class="m">\(\mu ^+ + \nu _\mu \)</span> (environ <span class="m">\(64\,\mathrm {\%}\)</span>). Le
+kaon étant plus massif que le pion, d’autres canaux sont toutefois ouverts, notamment <span class="m">\(K^+\to \pi ^++\pi ^0\)</span> (environ
+<span class="m">\(21\,\mathrm {\%}\)</span>).
+</p><p><span class="partie">B</span> Le <span class="m">\(K^0\)</span> (<span class="m">\(d\bar s\)</span>) se désintègre en <span class="m">\(\pi ^+\)</span> (<span class="m">\(u\bar d\)</span>) et <span class="m">\(\pi ^-\)</span> (<span class="m">\(d\bar u\)</span>) par l’émission d’un <span class="m">\(W^+\)</span> virtuel par l’antiquark <span class="m">\(\bar s\)</span>, qui devient un <span class="m">\(\bar u\)</span>, le quark <span class="m">\(d\)</span> étant un
+spectateur et formant le <span class="m">\(\pi ^-\)</span> avec le <span class="m">\(\bar u\)</span>. Le <span class="m">\(W^+\)</span> produit ensuite une paire <span class="m">\(u\bar d\)</span>, soit le <span class="m">\(\pi ^+\)</span> : </p><div class="equation"><a id="x133-265015r270"></a>\begin{equation} \style{background:url('figs/K_decay.svg') center/contain no-repeat}{\Space{8.8em}{3.83em}{3.33em}} \tag{S.277}\end{equation}</div>
+
+<p>Les deux vertex sont proportionnels à <span class="m">\(V_{us}\)</span> et <span class="m">\(V_{ud}\)</span> respectivement. En pratique, cette désintégration est celle de la
+composante <span class="m">\(K^0_S\)</span> (voir le chapitre sur la violation de <span class="m">\(CP\)</span>).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x133-265016r4"></a>
+<a id="x133-265017x4"></a>
+<p><span class="boite-num">Problème 23.4</span> Particule de Higgs
+</p>
+</div>
+<p>Écrivons le champ de Higgs <span class="m">\(\Phi \)</span> comme la somme </p><div class="equation">\[ \Phi = \Frac 1{\sqrt 2}\matrixp {0\\ v+h} \]</div>
+                                                                                         
+                                                                                         
+<p>où <span class="m">\(h\)</span> est une déviation par rapport à la valeur de <span class="m">\(\Phi \)</span> dans l’état fondamental. Le champ <span class="m">\(h\)</span> décrit justement ce qu’on
+appelle le boson de Higgs.
+</p><p><span class="partie">A</span> En appliquant cette définition au Lagrangien du modèle standard, écrivez les termes impliquant <span class="m">\(h\)</span>. Exprimez vos
+résultats en fonction des champs <span class="m">\(W^\pm \)</span> et <span class="m">\(Z\)</span>. Quelle est la masse de la particule décrite par le champ <span class="m">\(h\)</span>, en fonction des
+paramètres à votre disposition? Illustrez les vertex d’interaction impliquant le champ <span class="m">\(h\)</span> et les champs de
+jauge.
+</p><p><span class="partie">B</span> Comment la particule de Higgs, décrite par le champ <span class="m">\(h\)</span>, interagit-elle avec les fermions du modèle standard?
+Écrivez le Lagrangien d’interaction. Donnez un exemple de processus par lesquels la particule de Higgs pourrait se
+désintégrer.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La dérivée covariante du champ <span class="m">\(\Phi \)</span>, en fonction de <span class="m">\(v\)</span> et <span class="m">\(h\)</span>, est </p><div class="equation">\[\begin{aligned} \Dcal _\mu \Phi &amp;\to {1\over \sqrt 2}\matrixp {0\\ \d _\mu h} + {i\over 2\sqrt 2}(v+h)\matrixp {gA_\mu ^1 - igA^2_\mu \\ g'B_\mu - gA^3_\mu } \\ &amp;= {1\over \sqrt 2}\matrixp {0\\ \d _\mu h} + {i\over 2\sqrt 2}(v+h)\matrixp {\sqrt 2 g W_\mu \\ -g Z_\mu /\cos \t _W } \end{aligned}\]</div>
+<p>Le terme <span class="m">\(\Dcal _\mu \Phi ^\dg \Dcal ^\mu \Phi \)</span> donne donc </p><div class="equation">\[ \hf \d _\mu h\d ^\mu h + \frac 14 g^2 (v+h)^2 \left ( W^+_\mu W^{-\mu } + \frac 1{2\cos ^2\t _W}Z_\mu Z^\mu \right ) \]</div>
+<p>Les termes croisés entre <span class="m">\(\d _\mu h\)</span> et <span class="m">\((v+h)\)</span> s’annulent en raison de la conjugaison hermitienne.
+</p><p>En développant <span class="m">\((v+h)^2\)</span>, on obtient des termes linéaires et quadratiques en <span class="m">\(h\)</span>. Commençons par les termes linéaires :
+</p><div class="equation">\[ \frac 12 g^2 v h \left ( W^+_\mu W^{-\mu } + \frac 1{2\cos ^2\t _W}Z_\mu Z^\mu \right ) \]</div>
+<p>Comme la masse du <span class="m">\(W\)</span> est précisément donnée par <span class="m">\(m_W = vg/2\)</span> et que <span class="m">\(m_W = m_Z\cos \t _W\)</span>, on peut exprimer ce résultat comme </p><div class="equation">\[ g h \left ( m_W W^+_\mu W^{-\mu } + \frac 1{2\cos \t _W} m_Z Z_\mu Z^\mu \right ) \]</div>
+<p>Cette interaction correspond à des vertex d’où partent une ligne de Higgs et deux lignes de <span class="m">\(W\)</span> ou deux lignes de <span class="m">\(Z\)</span>. Les
+termes quadratiques en <span class="m">\(h\)</span> ont, quant à eux, la forme suivante : </p><div class="equation">\[ \frac 14 g^2 h^2 \left ( W^+_\mu W^{-\mu } + \frac 1{2\cos ^2\t _W}Z_\mu Z^\mu \right ) \]</div>
+<p>et correspondent à des vertex d’où partent deux lignes de Higgs et deux lignes de <span class="m">\(W\)</span> ou deux lignes de
+<span class="m">\(Z\)</span>.
+</p><p>On doit aussi tenir compte des termes qui proviennent du potentiel de Higgs : </p><div class="equation">\[ V(\Phi ) = -\hf \mu ^2(v+h)^2 + \frac 14\lambda (v+h)^4 \]</div>
+<p>Comme <span class="m">\(v\)</span> est la position du minimum de <span class="m">\(V\)</span>, il ne devrait pas y avoir de termes linéaires en <span class="m">\(h\)</span>, ce qui donne la condition
+</p><div class="equation">\[ -\mu ^2 v + \lambda v^3 = 0 \implies \lambda = \frac {\mu ^2}{v^2} \]</div>
+<p>De plus, le terme quadratique en <span class="m">\(h\)</span> dans ce potentiel est <span class="m">\(\hff m^2 h^2\)</span>, où <span class="m">\(m\)</span> est la masse du Higgs. En développant le potentiel
+ci-haut, on trouve </p><div class="equation">\[ m^2 = -\mu ^2 + 3\lambda v^2 = 2\mu ^2\]</div>
+<p>Il y a en plus des termes cubiques et quartiques en <span class="m">\(h\)</span>, qui correspondent à des vertex d’où partent trois lignes de
+Higgs, ou quatre lignes de Higgs : </p><div class="equation">\[ \frac 14\lambda h^4 \Quad \lambda v h^3 \]</div>
+<p>Mais on peut relier <span class="m">\(\lambda \)</span> à la masse du Higgs <span class="m">\(m\)</span> et à celle du <span class="m">\(W\)</span> (via <span class="m">\(v\)</span>) : </p><div class="equation">\[ \lambda = \frac {g^2 m^2}{8m_W^2} \]</div>
+<p>Donc ces termes deviennent </p><div class="equation">\[ \frac {g^2}{32}\pfrac {m}{m_W}^2 h^4 \Quad \frac 14 g \frac {m^2}{m_W} h^3 \]</div>
+<div class="rangee">
+<img src="figs/P-higgs.svg" alt="Figure" loading="lazy" style="width:33.8em;aspect-ratio:424.419/147.46">
+
+</div>
+<p><span class="partie">B</span> Dans le couplage de Yukawa entre le champ de Higgs et les fermions, il suffit de remplacer <span class="m">\(v\)</span> par <span class="m">\(v+h\)</span>, ce qui fait que
+                                                                                         
+                                                                                         
+le champ <span class="m">\(h\)</span> se couple directement aux termes de masse des différents fermions. Par exemple, pour une génération
+de fermions : </p><div class="equation">\[ \Lcal _{hf} = -\frac {m_e h}v \bar e e - \frac {m_u h}v \bar u u - \frac {m_d h}v \bar d d \]</div>
+<p>En exprimant <span class="m">\(v\)</span> en fonction de la masse du <span class="m">\(W\)</span>, on trouve plutôt </p><div class="equation">\[ \Lcal _{hf} = -\hff g \frac {m_e}{m_W} h \bar e e - \hff g \frac {m_u}{m_W} h\bar u u - \hff g \frac {m_d}{m_W} h \bar d d \]</div>
+<p>Ceci signifie que le Higgs peut se désintégrer par émission d’une paire fermion-antifermion, et que l’amplitude de
+probabilité correspondante est proportionnelle à la masse des fermions.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x133-265018r5"></a>
+<a id="x133-265019x5"></a>
+<p><span class="boite-num">Problème 23.5</span> Un univers sans matrice CKM
+</p>
+</div>
+<p>À quoi pourrait ressembler la matière qui nous environne si la matrice CKM était exactement l’unité? Il s’agit bien
+sûr d’une question ouverte, qui requiert un peu d’imagination.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Si la matrice CKM était l’unité, alors le nombre net de quarks de chaque famille (nombre de particules moins les
+antiparticules) serait conservé. Comme il y a asymétrie particule-antiparticule dans l’univers, les mêmes raisons
+qui font qu’on a un surplus de matière de la première famille feraient qu’on aurait un surplus de matière des deux
+autres familles. Via l’interaction des <span class="m">\(W\)</span> avec les courants chargés, seuls les quarks les plus légers des
+familles 2 et 3 (le <span class="m">\(s\)</span> et le <span class="m">\(b\)</span>) survivraient (comme les neutrinos muoniques survivent, mais les muons se
+désintègrent).
+</p><p>Considérons, pour simplifier, la deuxième famille seulement. Les quarks <span class="m">\(s\)</span> existants se combineraient aux quarks de
+la première famille pour former divers <em>hypérons </em>: <span class="m">\(\Lambda \)</span>, <span class="m">\(\Sigma \)</span>, etc. et peut-être aussi des kaons. Les kaons <span class="m">\(K\)</span> seraient
+stables, contrairement aux pions. Ces particules seraient les plus légères particules nucléaires stables,
+et le <span class="m">\(K^-=s\bar u\)</span> existerait à profusion, entrainant du même coup l’existence stable de l’antiquark <span class="m">\(\bar u\)</span>. Le kaon
+neutres <span class="m">\(\bar K^0\)</span> aussi existeraient, mais n’oscilleraient pas avec le <span class="m">\(K^0\)</span>, car cette oscillation se fait via la matrice
+CKM.
+</p><p>Par contre, l’existence des kaons nécessite celle d’antiquarks <span class="m">\(\bar u\)</span> et <span class="m">\(\bar d\)</span>. Comme ceux-ci n’existeraient pas a priori, il
+faudrait les créer en paires <span class="m">\(u\bar u\)</span> et <span class="m">\(d\bar d\)</span>, ce qui requiert une certaine énergie. Lors d’une collision avec un nucléon,
+ces kaons auraient avantage à se convertir en <span class="m">\(\Lambda \)</span> et pions. En comparant les masses dans la réaction
+</p><div class="equation"><a id="x133-265020r271"></a>\begin{equation} \bar K^0 + p \to \Lambda + \pi ^+ \tag{S.278}\end{equation}</div>
+
+<p>on constate un dégagement d’énergie d’environ \(180\) \(\mathrm {MeV}\). Donc rapidement tous les <span class="m">\(\bar K^0\)</span> auraient disparu au profit des
+<span class="m">\(\Lambda \)</span>.
+</p><p>Les <span class="m">\(\Lambda \)</span> auraient tendance à se lier aux noyaux pour augmenter la variété de la matière nucléaire, un peu comme des
+“super-neutrons”. Comme ils sont néanmoins distincts des neutrons, ils ne seraient pas contraints par le principe
+de Pauli conjointement aux neutrons, et donc permettraient l’existence d’un plus grand nombre d’isotopes lourds
+                                                                                         
+                                                                                         
+pour chaque élément.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse109.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="electrofaible-complet.html">← 22. Théorie électrofaible et mécanisme de Higgs</a><a class="apres" href="neutrinos-complet.html">24. Physique des neutrinos →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8.A Hamiltonien – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a><ol><li><a aria-current="page" href="quantification-A.html"><b>A</b> Hamiltonien</a></li><li><a href="quantification-B.html"><b>B</b> Opérateurs de création et d’annihilation</a></li><li><a href="quantification-C.html"><b>C</b> Particules en tant que quanta du champ</a></li><li><a href="quantification-D.html"><b>D</b> Fonctions de base générales</a></li><li><a href="quantification-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="quantification-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quantification.html">8. Quantification du champ scalaire</a></p>
+
+<h2 id="hamiltonien1"><span class="num">A</span>   <a id="x43-65000A"></a>Hamiltonien</h2>
+<p>Le lagrangien du champ scalaire en trois dimensions est </p><div class="equation" id="eq-eq-lagrangien_scalaire"><a id="x43-65001r3"></a>\begin{equation} L = \hf \int \dr ^3r\;\left [ \phid ^2 - m^2\phi ^2 - (\grad \phi )^2 \right ] \tag{8.3}\end{equation}</div>
+<p>Le moment conjugué correspondant est <span class="m">\(\pi (\rv ) = \phid (\rv )\)</span> et donc le hamiltonien du champ est </p><div class="equation"><a id="x43-65002r4"></a>\begin{equation} H = \int \dr ^3r\;\Hcal \Quad \Hcal = \hf \left [ \pi (\rv )^2 + m^2\phi ^2 + (\grad \phi )^2 \right ] \tag{8.4}\end{equation}</div>
+<p>Les quantités <span class="m">\(\phi (\rv )\)</span> et <span class="m">\(\pi (\rv )\)</span> sont maintenant des opérateurs, qui obéissent aux relations de commutation suivantes :
+</p><div class="equation"><a id="x43-65003r5"></a>\begin{equation} [\phi (\rv ), \pi (\rv ')] = i\delta (\rv -\rv ') \Quad [\phi (\rv ),\phi (\rv ')] = [\pi (\rv ),\pi (\rv ')] = 0 \tag{8.5}\end{equation}</div>
+<p>Afin de simplifier la forme de ce hamiltonien, nous allons l’exprimer en fonction des transformées de Fourier
+</p><div class="equation"><a id="x43-65004r6"></a>\begin{equation} \phi (\rv ) = \frac 1\vol \sum _\pv \phi _\pv \er ^{i\pv \cdot \rv } \Quad \phi _\pv = \int \dr ^3r\; \phi (\rv )\er ^{-i\pv \cdot \rv } \tag{8.6}\end{equation}</div>
+<p>et </p><div class="equation"><a id="x43-65005r7"></a>\begin{equation} \pi (\rv ) = \frac 1\vol \sum _\pv \pi _\pv \er ^{i\pv \cdot \rv } \Quad \pi _\pv = \int \dr ^3r\; \pi (\rv )\er ^{-i\pv \cdot \rv } \tag{8.7}\end{equation}</div>
+<p>Notons que les opérateurs <span class="m">\(\phi (\rv )\)</span> et <span class="m">\(\pi (\rv )\)</span> sont hermitiens, ce qui n’est pas le cas de leurs transformées de Fourier :
+</p><div class="equation"><a id="x43-65006r8"></a>\begin{equation} \phi _\pv ^\dg = \phi _{-\pv } \Quad \pi _\pv ^\dg = \pi _{-\pv } \tag{8.8}\end{equation}</div>
+<p>En insérant ces transformées de Fourier dans l’expression du hamiltonien, on trouve </p><div class="equation" id="eq-eq-scal_hamil0"><a id="x43-65007r9"></a>\begin{align} H &amp;= \frac 1{2\vol ^2} \sum _{\pv ,\pv '}\int \dr ^3r \; \er ^{i\rv \cdot (\pv +\pv ')} \left [ \pi _{\pv '}\pi _\pv + m^2\phi _{\pv '}\phi _\pv - \pv '\cdot \pv \phi _{\pv '}\phi _\pv \right ] \notag \\ &amp;= \frac 1{2\vol }\sum _{\pv ,\pv '}\delta _{\pv ,-\pv '} \left [ \pi _{\pv '}\pi _\pv + m^2\phi _{\pv '}\phi _\pv - \pv '\cdot \pv \phi _{\pv '}\phi _\pv \right ] \notag \\ &amp;= \frac 1{2\vol }\sum _\pv \left [ \pi _{-\pv }\pi _\pv + m^2\phi _{-\pv }\phi _\pv + \pv ^2 \phi _{-\pv }\phi _\pv \right ] \notag \\ &amp;= \frac 1{2\vol }\sum _\pv \left [ \pi ^\dg _{\pv }\pi _\pv + \om _\pv ^2\phi _{\pv }^\dg \phi _\pv \right ] \Quad \om _\pv \define \sqrt {\pv ^2+m^2}  \tag{8.9}\end{align}</div>
+<p>Cette dernière expression fait immédiatement penser au hamiltonien d’un ensemble d’oscillateurs harmoniques
+découplés (un oscillateur pour chaque valeur de <span class="m">\(\pv \)</span>) de fréquences <span class="m">\(\om _\pv \)</span> et de masse <span class="m">\(\vol \)</span>. La suite logique des choses est
+d’introduire les opérateurs d’échelle <span class="m">\(a_\pv \)</span> et <span class="m">\(a^\dg _\pv \)</span> correspondants. Mais comme les transformées de Fourier à <span class="m">\(\pv \)</span> et à <span class="m">\(-\pv \)</span> sont
+reliées par une conjugaison hermitienne, nous devons être prudents et nous assurer d’utiliser les bonnes relations
+de commutation.
+</p><p>Justement, les relations de commutation entre les transformées de Fourier sont les suivantes : </p><div class="equation"><a id="x43-65008r10"></a>\begin{align} [\phi _\pv , \pi _{\pv '}] &amp;= \int \dr ^3r\dr ^3r'\;\er ^{-i(\pv \cdot \rv +\pv '\cdot \rv ')} [\phi (\rv ),\pi (\rv ')] \tag{8.10}\\ &amp;= i\int \dr ^3r\;\er ^{-i\rv \cdot (\pv +\pv ')} \tag{8.11}\\ &amp;= i\vol \delta _{\pv ,-\pv '} \tag{8.12}\end{align}</div>
+<p>ou encore, en remplaçant <span class="m">\(\pv '\to -\pv '\)</span>, </p><div class="equation"><a id="x43-65009r11"></a>\begin{equation} [\phi _\pv , \pi ^\dg _{\pv '}] = i\vol \delta _{\pv ,\pv '} \mtext {et} [\phi ^\dg _\pv , \pi _{\pv '}] = i\vol \delta _{\pv ,\pv '} ~~, \tag{8.13}\end{equation}</div>
+<p>auquel on peut ajouter les relations triviales suivantes : </p><div class="equation"><a id="x43-65010r12"></a>\begin{equation} [\phi _\pv , \phi _{\pv '}] = [\pi _\pv , \pi _{\pv '}] = 0 \tag{8.14}\end{equation}</div>
+<p><span class="paragraphHead" id="lagrangien-et-transformees-de-fourier"> <a id="x43-66000"></a><strong>Lagrangien et transformées de Fourier</strong></span>
+Notons que le lagrangien (<a href="#eq-eq-lagrangien_scalaire">8.3</a>) pourrait aussi s’exprimer en fonction des transformées de Fourier, avec le résultat suivant :
+</p><div class="equation"><a id="x43-66001r13"></a>\begin{equation} L = \frac 1{2\vol }\sum _\pv \left [ \phid ^*_{\pv }\phid _\pv - \om _\pv ^2\phi _{\pv }^*\phi _\pv \right ] \tag{8.15}\end{equation}</div>
+<p>La raison pour laquelle nous sommes passés au hamiltonien directement dans l’espace réel au lieu de faire le passage après
+avoir exprimé le lagrangien comme ci-dessus est subtile : la transformée de Fourier <span class="m">\(\phi _\pv \) </span>est une variable complexe, de plus
+contrainte par la relation <span class="m">\(\phi ^*_\pv = \phi _{-\pv }\)</span>. Le chemin qui mène de ce lagrangien vers un hamiltonien n’est donc pas tout à fait assuré. Il
+faudrait en fait restreindre la somme sur <span class="m">\(\pv \) </span>à la moitié des valeurs admissibles, pour éviter de compter deux fois <span class="m">\(\pv \) </span>et <span class="m">\(-\pv \) </span>:
+</p><div class="equation" id="eq-eq-lagrangien_scalaire_TdF"><a id="x43-66002r14"></a>\begin{equation} L = \frac 1{\vol }\sum _{\pv *} \left [ \phid _{\pv }{}^*\phid _\pv - \om _\pv ^2\phi _{\pv }^*\phi _\pv \right ] \tag{8.16}\end{equation}</div>
+<p>où la notation <span class="m">\(\pv *\) </span>signifie que la somme est prise sur un seul vecteur d’onde de la paire <span class="m">\(\{\pv ,-\pv \}\) </span>; le cas <span class="m">\(\pv =0\) </span>est manifestement spécial, et
+devrait conserver le facteur <span class="m">\(\hff \)</span>, mais nous allons négliger ce détail dans ce qui suit. On doit alors traiter les variables <span class="m">\(\phi _\pv \) </span>et <span class="m">\(\phi ^*_\pv \) </span>comme
+indépendantes, et les moments conjugués sont alors </p><div class="equation"><a id="x43-66003r15"></a>\begin{equation} \pdel L{\phid _\pv } = \frac 1\vol \phid ^*_{\pv } \define \frac 1\vol \pi _\pv \mtext {et} \pdel L{\phid ^*_\pv } = \frac 1\vol \phid _{\pv } \define \frac 1\vol \pi ^*_\pv \tag{8.17}\end{equation}</div>
+<p>ce qui mène aux crochets de Poisson suivants : </p><div class="equation"><a id="x43-66004r16"></a>\begin{equation} [\phi _\pv , \pi _{\pv '}]_P = \vol \delta _{\pv ,\pv '} \Quad [\phi ^*_\pv , \pi ^*_{\pv '}]_P = \vol \delta _{\pv ,\pv '} \tag{8.18}\end{equation}</div>
+<p>On constate que la définition de <span class="m">\(\pi _\pv \) </span>coïncide avec celle trouvée plus haut. La définition habituelle du hamiltonien mène à
+</p><div class="equation"><a id="x43-66005r17"></a>\begin{align} H &amp;= \frac 1\vol \sum _{\pv *} \left [ \pi _\pv \phid _\pv + \pi ^*_\pv \phid ^*_\pv \right ] - L \tag{8.19}\\ &amp;= \frac 1\vol \sum _{\pv *} \left [ \hff \pi ^*_\pv \pi _\pv + \om _\pv ^2\phi _{\pv }^*\phi _\pv \right ] \tag{8.20}\\ &amp;= \frac 1{2\vol } \sum _\pv \left [ \pi ^*_\pv \pi _\pv + \om _\pv ^2\phi _{\pv }^*\phi _\pv \right ] \tag{8.21}\end{align}</div>
+<p>où on a utilisé le fait que <span class="m">\(\pi _\pv ^*=\pi _{-\pv }\)</span>. Donc en fin de compte on retrouve les mêmes résultats que ci-haut.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse34.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="quantification.html">← 8. Quantification du champ scalaire</a><a class="apres" href="quantification-B.html">Opérateurs de création et d’annihilation →</a></nav>
+</main>
+</div>
+</body>
+</html>

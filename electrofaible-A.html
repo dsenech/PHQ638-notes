@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>22.A Théorie de jauge SU(2)×U(1) – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a><ol><li><a aria-current="page" href="electrofaible-A.html"><b>A</b> Théorie de jauge SU(2)×U(1)</a></li><li><a href="electrofaible-B.html"><b>B</b> Mécanisme de Higgs</a><ol><li><a href="electrofaible-B.html#champ-de-higgs"><b>1</b> Champ de Higgs</a></li><li><a href="electrofaible-B.html#brisure-spontanee-de-la-symetrie"><b>2</b> Brisure spontanée de la symétrie</a></li></ol></li><li><a href="electrofaible-C.html"><b>C</b> Courants chargé, neutre et électromagnétique</a><ol><li><a href="electrofaible-C.html#relation-avec-la-theorie-va"><b>1</b> Relation avec la théorie V–A</a></li></ol></li><li><a href="electrofaible-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="electrofaible-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="electrofaible.html">22. Théorie électrofaible et mécanisme de Higgs</a></p>
+
+<h2 id="theorie-de-jauge-su2u1"><span class="num">A</span>   <a id="x125-238000A"></a>Théorie de jauge SU(2)×U(1)</h2>
+<p>La solution proposée aux problèmes de la théorie V–A est de la considérer comme une théorie effective, une
+approximation d’une théorie plus fondamentale qui serait, elle, renormalisable. Dès 1961, <span class="nom">Glashow </span>proposa une
+théorie incomplète qui unifiait l’interaction électromagnétique et l’interaction faible en une seule
+interaction <em>électrofaible</em>. En 1967, <span class="nom">Weinberg </span>et <span class="nom">Salam </span>ont proposé qu’il devait s’agir d’une théorie
+de jauge non abélienne, mais que l’état fondamental (le vide) ne serait pas invariant de jauge, ce
+qu’on appelle une brisure spontanée de la symétrie. En 1971, <span class="nom">t’Hooft </span>et <span class="nom">Veltman </span>démontrèrent que
+cette théorie compliquée est renormalisable. Glashow, Weinberg et Salam reçurent le prix Nobel en
+1979 pour l’élaboration de cette théorie; t’Hooft et Veltman le reçurent une vingtaine d’années plus
+tard pour avoir démontré que ladite théorie était cohérente. Nous allons maintenant décrire cette
+théorie.
+</p><p>La théorie électrofaible est une théorie de jauge basée sur le produit SU(2)<span class="m">\(\times \)</span>U(1). C’est donc qu’elle comporte trois
+champs de jauge pour SU(2) (le nombre de générateurs), qu’on notera <span class="m">\(A_\mu ^a\)</span> (<span class="m">\(a=1,2,3\)</span>) et un champ de jauge pour U(1), qu’on
+notera <span class="m">\(B_\mu \)</span>. Ce champ de jauge U(1) se comporte en principe de la même manière que le champ électromagnétique,
+sauf qu’il ne se couple pas à la charge électrique, mais à une autre quantité <span class="m">\(Y\)</span> appelée <em>hypercharge
+faible</em><span class="footnote-mark"><a href="#fn1x22" id="fn1x22-bk"><sup class="textsuperscript">1</sup></a></span><a id="x125-238001f1"></a>.
+Par analogie avec le spin, l’espace abstrait sur lequel agit le groupe SU(2) est appelé espace d’<em>isospin
+faible</em>.
+                                                                                         
+                                                                                         
+</p><p>Les fermions fondamentaux qui se couplent à ces champs de jauge doivent occuper des représentations bien
+précises de SU(2) et avoir une valeur précise de l’hypercharge <span class="m">\(Y\)</span>. Dans la théorie électrofaible, tous les fermions
+sont sans masse au départ (la masse est générée plus tard, par le mécanisme de Higgs décrit plus bas). Donc les
+composantes droite et gauche des fermions sont indépendantes à ce stade, et peuvent appartenir à des
+représentations différentes du groupe SU(2), ce qui permet d’introduire une violation maximale de la
+parité.
+</p><p>Commençons par traiter le cas d’une seule famille de particules élémentaires, soit les quarks <span class="m">\(u\)</span> et <span class="m">\(d\)</span>,
+l’électron et le neutrino électronique. Les champs associés à ces particules sont agencés comme suit :
+</p><div class="equation"><a id="x125-238003r1"></a>\begin{equation} \ell _L = \matrixp {\nu _L\\ e_L} \qquad q_L = \matrixp {u_L\\ d_L} \qquad e_R~,~ u_R~,~d_R \tag{22.1}\end{equation}</div>
+<p>où on remarque deux doublets d’isospin faible, formés des composantes gauches des leptons et des quarks,
+respectivement. Les composantes droites forment des singulets d’isospin faible, ce qui signifie qu’ils
+n’interagissent pas avec le champ de jauge SU(2). Ces différents doublets et singulets ont les valeurs suivantes de
+l’hypercharge : </p><div class="equation">\[\begin{array}{lrr} \hline \mbox {champ} &amp; \quad Y &amp; \quad Q = \hff Y+T_3 \\ \hline \ell _L = (\nu ,e)_L &amp; -1 &amp; (0,-1) \\ q_L = (u,d)_L &amp; \ffrac 13 &amp; (\ffrac 23,-\ffrac 13)\\ e_R &amp; -2 &amp; -1 \\ u_R &amp; \ffrac 43 &amp; \ffrac 23\\ d_R &amp; -\ffrac 23 &amp; -\ffrac 13 \\ \hline \end{array}\]</div>
+<p>On a aussi indiqué pour chaque champ la valeur de la charge électrique, qui est une combinaison de l’hypercharge
+et du troisième générateur de SU(2).
+</p><p>Notons tout de suite que la notation <span class="m">\(\ell _L\)</span> sous-entend deux indices : un indice d’isospin faible qui prend
+deux valeurs, en plus d’un indice de Dirac qui prend 4 valeurs : les composantes de <span class="m">\(\ell _L\)</span> peuvent donc
+s’écrire <span class="m">\(\ell _{L,\alpha ,I}\)</span> où <span class="m">\(\alpha =1,\dots ,4\)</span> et <span class="m">\(I=1,2\)</span>. De même, <span class="m">\(q_L\)</span> représente des quarks et donc comporte en plus un indice de couleur : ses
+composantes pourraient s’écrire <span class="m">\(q_{L,\alpha ,i,I}\)</span> où <span class="m">\(i=1,2,3\)</span> est l’indice de couleur. <span class="m">\(q_L\)</span> comporte donc 24 composantes, qu’il faut voir
+comme formant une espèce de tenseur de rang 3, un objet à trois indices. Les indices de Dirac et de
+couleur ne sont pas explicités dans ce qui suit, mais on utilise la notation de Dirac habituelle pour les
+spineurs.
+</p><p>Le lagrangien de la théorie est simple : l’action de Dirac s’applique à tous les champs, la dérivée covariante
+remplaçant la dérivée ordinaire : </p><div class="equation"><a id="x125-238004r2"></a>\begin{equation} \Dcal _\mu = \d _\mu + ig A_\mu ^a T^a +ig'\hff Y B_\mu \tag{22.2}\end{equation}</div>
+<p>où les <span class="m">\(T^a\)</span> sont les générateurs de SU(2) dans la représentation considérée, et où le facteur <span class="m">\(\hff \)</span> devant <span class="m">\(B_\mu \)</span> est conventionnel :
+il affirme simplement que le champ <span class="m">\(B_\mu \)</span> se couple à l’hypercharge divisée par deux, et non à l’hypercharge
+directement. Les constantes de couplage <span class="m">\(g\)</span> et <span class="m">\(g'\)</span> sont distinctes, car elles n’ont pas besoin d’être identiques pour
+garantir l’invariance de jauge de la théorie. Par exemple, sur le doublet de leptons gauches, on a
+</p><div class="equation"><a id="x125-238005r3"></a>\begin{equation} \Dcal _\mu \ell _L = \left (\d _\mu + ig\hff A_\mu ^a \s ^a -i\hff g'B_\mu \right )\ell _L \tag{22.3}\end{equation}</div>
+<p>où les générateurs de SU(2) sont les matrices de Pauli (divisées par 2), alors que pour l’électron droit, on a
+simplement </p><div class="equation"><a id="x125-238006r4"></a>\begin{equation} \Dcal _\mu e_R = \left (\d _\mu -ig'B_\mu \right )e_R \tag{22.4}\end{equation}</div>
+<p>où les générateurs de SU(2) sont nuls (correspondant à la représentation triviale de SU(2), où tous les éléments du
+groupe sont associés au nombre 1).
+</p><p>Aux lagrangiens des fermions, on doit ajouter ceux des champs de jauge : </p><div class="equation"><a id="x125-238007r5"></a>\begin{equation} \Lcal _{AB} = -{1\over 4}F_{\mu \nu }^a F^{a\mu \nu } - {1\over 4}G_{\mu \nu } G^{\mu \nu } \tag{22.5}\end{equation}</div>
+<p>où <span class="m">\(F^a_{\mu \nu }\)</span> est le tenseur de Faraday du champ de jauge SU(2) <span class="m">\(A^a_\mu \)</span>, alors que <span class="m">\(G_{\mu \nu }\)</span> est celui du champ de jauge abélien <span class="m">\(B_\mu \)</span> :
+</p><div class="equation"><a id="x125-238008r6"></a>\begin{equation} F_{\mu \nu }^a = \d _\mu A^a_\nu - \d _\nu A_\mu ^a - g \eps _{abc} A_\mu ^b A_\nu ^c \Quad G_{\mu \nu } = \d _\mu B_\nu - \d _\nu B_\mu \tag{22.6}\end{equation}</div>
+<p>Notons que les constantes de structure de SU(2) sont simplement <span class="m">\(f_{abc} = \eps _{abc}\)</span> d’après les relations de commutation des
+matrices de Pauli divisées par deux, qui sont celles des composantes du moment cinétique.
+</p><p>Ajoutons à cela le lagrangien de la QCD ainsi que le couplage du champ de jauge correspondant aux quarks. Cette
+partie du modèle standard (la QCD) est implicite dans ce chapitre et n’interfère pas avec les notions qui seront
+couvertes (mécanisme de Higgs, etc.).
+</p><p>Si cette théorie en restait là, alors nous aurions affaire à un ensemble de particules sans masse (oublions la QCD et
+le confinement pour le moment) interagissant via deux champs de jauge distincts associés à quatre bosons de spin
+1 similaires au photon. À la différence de l’électrodynamique quantique, les trois bosons associés aux
+champs SU(2) interagissent entre eux et forment ensemble une théorie non linéaire. Le lagrangien total
+décrivant les bosons de jauge et les fermions de la première famille aurait l’expression suivante :
+</p><div class="equation"><a id="x125-238009r7"></a>\begin{equation}\begin{aligned} \Lcal &amp;=&amp;&amp; -{1\over 4}F_{\mu \nu }^a F^{a\mu \nu } - {1\over 4}G_{\mu \nu } G^{\mu \nu } \\ &amp;&amp;&amp;+ i\ellb _L\g ^\mu \left (\d _\mu + ig\hff A_\mu ^a \s ^a -i\hff g'B_\mu \right )\ell _L + i\bar q_L\g ^\mu \left (\d _\mu + ig\hff A_\mu ^a \s ^a +i\ffrac 16 g'B_\mu \right )q_L \\ &amp;&amp;&amp;+ i\bar e_R\g ^\mu \left (\d _\mu - i g'B_\mu \right )e_R + i\bar u_R\g ^\mu \left (\d _\mu + i\ffrac 23 g'B_\mu \right )u_R + i\bar d_R\g ^\mu \left (\d _\mu - i\ffrac 13 g'B_\mu \right )d_R \end{aligned}\tag{22.7}\end{equation}</div>
+<p>La réalité est plus complexe, car l’interaction faible a une portée très courte et les trois bosons en question n’ont
+été découverts qu’en 1983 et ont des masses de l’ordre de \(80\) \(\mathrm {GeV}\) à \(90\) \(\mathrm {GeV}\). C’est la brisure spontanée de l’invariance de jauge
+qui explique cet état de fait.
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x125-238002xA"></a><span class="note-num"><a href="#fn1x22-bk" id="fn1x22">1.</a></span>Ne pas confondre avec l’hypercharge introduite dans la classification des hadrons, qui est une combinaison de l’étrangeté et de la charge
+électrique.</p></aside> 
+                                                                                  </div> 
+<a id="tailtse102.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="electrofaible.html">← 22. Théorie électrofaible et mécanisme de Higgs</a><a class="apres" href="electrofaible-B.html">Mécanisme de Higgs →</a></nav>
+</main>
+</div>
+</body>
+</html>

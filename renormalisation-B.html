@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>16.B Constante de couplage variable – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a><ol><li><a href="renormalisation-A.html"><b>A</b> Corrections d’ordre supérieur</a></li><li><a aria-current="page" href="renormalisation-B.html"><b>B</b> Constante de couplage variable</a></li><li><a href="renormalisation-C.html"><b>C</b> Interprétation de la renormalisation</a></li></ol><p class="vue"><a href="renormalisation-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="renormalisation.html">16. Corrections radiatives et renormalisation</a></p>
+
+<h2 id="constante-de-couplage-variable"><span class="num">B</span>   <a id="x92-149000B"></a>Constante de couplage variable</h2>
+<p>En tenant compte des corrections radiatives, on peut effectivement remplacer le vertex simple, donné
+par <span class="m">\(-ie(\g ^\mu )_{\b \alpha }\)</span> dans les règles de Feynman, par une fonction plus complexe, qu’on notera <span class="m">\(-ie\Gamma ^\mu _{\b \alpha }(p,p')\)</span> et qui dépend des
+quadrivecteurs des fermions entrant (<span class="m">\(p\)</span>) et sortant (<span class="m">\(p'\)</span>). Cette quantité, appelée « fonction de vertex », contient les
+corrections radiatives à l’interaction entre les fermions chargés et le champ électromagnétique :
+</p><div class="equation"><a id="x92-149001r10"></a>\begin{equation} \style{background:url('figs/fonction_vertex.svg') center/contain no-repeat}{\Space{32.4em}{2.54em}{2.04em}} \tag{16.10}\end{equation}</div>
+<p>Cette fonction dépend des impulsions entrante et sortante, dont deux sont indépendantes (la troisième,
+l’impulsion du photon rentrant <span class="m">\(q\)</span>, est donnée par <span class="m">\(p'-p\)</span>). On peut montrer qu’elle a la structure suivante :
+</p><div class="equation"><a id="x92-149002r11"></a>\begin{equation} \Gamma ^\mu (p,p') = \gamma ^\mu (1+F_1(q^2)) + \frac i{2m}\s ^{\mu \nu }q_\nu F_2(q^2) \quad \text {où}\quad \s ^{\mu \nu }\define \frac i2[\g ^\mu ,\g ^\nu ] \tag{16.11}\end{equation}</div>
+<p>Ici <span class="m">\(q=p'-p\)</span> et <span class="m">\(F_1\)</span> et <span class="m">\(F_2\)</span> sont des fonctions scalaires appelées « facteurs de forme ». On montre que le moment magnétique de
+l’électron est proportionnel à <span class="m">\(F_2(0)\)</span>.
+</p>
+<figure class="cote" id="fig-16.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/ecran.svg" alt="Figure 16.2 – L’effet écran. Les paires particule-antiparticule virtuelles créent des dipôles électriques qui écrantent la charge située au centre." loading="lazy" style="width:16.5em;aspect-ratio:263.948/263.948"><a id="x92-149003r2"></a>
+
+<figcaption><span class="fig-num"> Figure 16.2 – </span><span class="content">L’effet écran. Les paires particule-antiparticule virtuelles créent des dipôles électriques qui écrantent la charge située au
+ centre.                                                                                    </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Bien sûr l’évaluation précise des fonctions <span class="m">\(F_1\)</span> et <span class="m">\(F_2\)</span> est complexe, et demande un traitement des divergences par la
+procédure de renormalisation. Cependant, l’important ici n’est pas le calcul de ces fonctions, mais le fait
+qu’on pourrait, les connaissant en principe, obtenir l’interaction effective des électrons avec le champ
+électromagnétique, et que cette interaction dépend de l’échelle d’énergie <span class="m">\(q^2\)</span> du photon virtuel impliqué (notons
+qu’en général les impulsions <span class="m">\(p\)</span>, <span class="m">\(p'\)</span> et <span class="m">\(q\)</span> ne sont pas sur la couche de masse). Cela mène à la notion de « constante de
+couplage variable », par laquelle on peut définir une charge effective <span class="m">\(e(q^2) = e(1+F_1(q^2))\)</span> qui varie en fonction de l’échelle d’énergie.
+Or, en raison des divergences associées au continuum, on ne peut vraiment bien définir ce facteur <span class="m">\(F_1\)</span> que par rapport
+à un « point de soustraction », ou « point de référence ». Autrement dit, on ne peut pas connaitre <span class="m">\(F_1\)</span> (ou <span class="m">\(F_2\)</span>) dans
+l’absolu, mais seulement par rapport à une référence choisie de <span class="m">\(q^2\)</span>. La constante de structure fine <span class="m">\(\alpha =e^2/4\pi \)</span> n’est donc pas une
+véritable constante, mais une fonction <span class="m">\(\alpha (q^2)\)</span> qui varie légèrement en fonction de l’échelle d’énergie <span class="m">\(q^2\)</span> associée au
+vertex. On montre que, dans une certaine approximation (diagrammes ne comportant qu’une boucle),
+</p><div class="equation"><a id="x92-149004r12"></a>\begin{equation} \frac 1{\alpha (q^2)} = \frac 1{\alpha (q_0^2)} -4N_g \ln \frac {q^2}{q^2_0} \tag{16.12}\end{equation}</div>
+<p>où <span class="m">\(N_g=3\)</span> est le nombre de familles de particules élémentaires et où l’effet tient ici compte de toutes les particules
+chargées. Cela signifie que, quand <span class="m">\(q^2\)</span> augmente, <span class="m">\(\alpha (q^2)\)</span> augmente aussi, mais faiblement, en raison du logarithme. Cette
+augmentation de la constante de couplage avec <span class="m">\(q^2\)</span> peut être comprise par la notion d’écrantage : dans un milieu
+polarisable, la charge effective d’une source est de plus en plus grande lorsqu’on l’observe de plus en plus proche,
+car la polarisation du milieu entourant la charge tend à la masquer partiellement (voir <a href="#fig-16.2">16.2</a>). Le vide aussi est
+polarisable, car des paires virtuelles électron-positron peuvent être créées, et donc la charge élémentaire, ou la
+constante de structure fine <span class="m">\(\alpha =e^2/4\pi \)</span>, augmente avec la résolution spatiale, c’est-à-dire augmente avec l’échelle d’énergie
+associée au processus.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse75.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="renormalisation-A.html">← Corrections d’ordre supérieur</a><a class="apres" href="renormalisation-C.html">Interprétation de la renormalisation →</a></nav>
+</main>
+</div>
+</body>
+</html>

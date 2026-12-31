@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>23.A Couplages de Yukawa – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a><ol><li><a aria-current="page" href="masses-A.html"><b>A</b> Couplages de Yukawa</a></li><li><a href="masses-B.html"><b>B</b> Réplication des familles et mélange des quarks</a></li><li><a href="masses-C.html"><b>C</b> Cas des leptons et des courants neutres</a></li><li><a href="masses-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="masses-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="masses.html">23. Masses des fermions</a></p>
+
+<h2 id="couplages-de-yukawa"><span class="num">A</span>   <a id="x130-254000A"></a>Couplages de Yukawa</h2>
+<p>Jusqu’ici, dans notre traitement de la théorie électrofaible, les fermions sont toujours sans masse. Il est possible de
+leur conférer une masse par le mécanisme de Higgs, comme pour les bosons de jauge. Il suffit pour cela de
+postuler que le doublet de Higgs <span class="m">\(\Phi \)</span> est couplé aux fermions par un terme d’interaction simple, dit de
+<em>Yukawa</em>.
+</p><p>Rappelons qu’un champ scalaire <span class="m">\(\phi \)</span> peut interagir avec deux champs de Dirac <span class="m">\(\psi _1\)</span> et <span class="m">\(\psi _2\)</span> via un couplage simple de la forme
+suivante : </p><div class="equation"><a id="x130-254001r1"></a>\begin{equation} \Lcal _{Y} = \lambda \psib _1\psi _2 \phi ~+~ \ch \tag{23.1}\end{equation}</div>
+<p>Ce terme dans le lagrangien est invariant de Lorentz, et en plus la constante <span class="m">\(\lambda \)</span> est sans unités, ce qui en fait une
+interaction renormalisable.
+</p><p>Dans le modèle standard, les couplages de ce genre qui ne sont pas interdits par l’invariance de jauge devraient
+donc être présents. C’est un principe général de la modélisation des interactions fondamentales que si un terme
+n’est pas interdit par un principe de symétrie, alors il doit être présent dans la théorie. Les couplages de Yukawa
+possibles doivent cependant obéir aux contraintes suivantes :
+     </p><ol><li>Ils doivent être invariants lors d’une transformation de jauge <span class="m">\(SU(2)\)</span>. Comme <span class="m">\(\Phi \)</span> est un doublet d’isospin
+     faible, l’un des deux champs de Dirac impliqués dans le couplage de Yukawa doit être un doublet
+     conjugué (<span class="m">\(\ellb _L\)</span> ou <span class="m">\(\bar q_L\)</span>). Le deuxième champ de Dirac impliqué est alors nécessairement un singulet droit (<span class="m">\(e_R\)</span>,
+     <span class="m">\(u_R\)</span> ou <span class="m">\(d_R\)</span>).
+     </li><li>Ils doivent être invariants lors d’une transformation de jauge <span class="m">\(U(1)\)</span>, ce qui revient à dire que la somme
+     des hypercharges des champs présents doit être nulle. Soulignons cependant qu’un champ conjugué
+     complexe (par exemple <span class="m">\(\ellb _L\)</span> au lieu de <span class="m">\(\ell _L\)</span>) compte pour l’hypercharge opposée, car la transformation de
+     jauge du champ conjugué implique la phase opposée.</li></ol>
+<p>Cela laisse trois possibilités :
+     </p><ol><li><span class="m">\(\Phi \)</span> peut être couplé à <span class="m">\(\ellb _L\)</span> et à <span class="m">\(e_R\)</span> : <span class="m">\(f^{(e)}\ellb _L e_R\Phi \)</span>, où <span class="m">\(f^{(e)}\)</span> est une constante sans unités. À cela on doit ajouter le conjugué complexe,
+     car le lagrangien est réel : <div class="equation"><a id="x130-254005r2"></a>\begin{equation} \Lcal _Y^{(e)} = f^{(e)}\ellb _L e_R\Phi + f^{(e)} \bar e_R \Phi ^\dg \ell _L \tag{23.2}\end{equation}</div>
+
+     <p>Vérifions explicitement que ce lagrangien est invariant de jauge. Une transformation de jauge <span class="m">\(SU(2)\)</span> a l’effet
+     suivant sur les champs impliqués : </p><div class="equation"><a id="x130-254006r3"></a>\begin{equation} \ell _L \to U\ell _L \qquad \ellb _L \to \ellb _L U^\dg \qquad \Phi \to U\Phi \qquad \Phi ^\dg \to \Phi ^\dg U^\dg \qquad e_R \to e_R \tag{23.3}\end{equation}</div>
+
+     <p>où <span class="m">\(U\)</span> est une matrice de <span class="m">\(SU(2)\)</span>. Donc </p><div class="equation"><a id="x130-254007r4"></a>\begin{equation} \Lcal _Y^{(e)}\to f^{(e)}\ellb _L U^\dg e_R U\Phi + f^{(e)} \bar e_R \Phi ^\dg U^\dg U \ell _L = \Lcal _Y^{(e)} \tag{23.4}\end{equation}</div>
+
+     <p>puisque <span class="m">\(U^\dg U=1\)</span> et qu’il commute avec le champ <span class="m">\(e_R\)</span>. De même, lors d’une transformation de jauge <span class="m">\(U(1)\)</span> et selon les valeurs
+     de l’hypercharge faible des champs impliqués : </p><div class="equation"><a id="x130-254008r5"></a>\begin{align} \ell _L &amp;\to &amp; e^{-i\xi }\ell _L \qquad \ellb _L &amp;\to &amp; e^{i\xi }\ellb _L \notag \\ \Phi &amp;\to &amp; e^{i\xi }\Phi \qquad \Phi ^\dg &amp;\to &amp; e^{-i\xi }\Phi ^\dg \notag \\ e_R &amp;\to &amp; e^{-2i\xi } e_R \qquad \bar e_R &amp;\to &amp; e^{2i\xi } \bar e_R \tag{23.5}\end{align}</div>
+
+     <p>On constate alors immédiatement que <span class="m">\(\Lcal _Y^{(e)}\)</span> est invariant lors d’une telle transformation de jauge. Si on
+     développe <span class="m">\(\Lcal _Y^{(e)}\)</span> en fonction des composantes des doublets, on trouve </p><div class="equation"><a id="x130-254009r6"></a>\begin{equation} f^{(e)}(\nubar _L,\bar e_L)\matrixp {\phi ^+\\ \phi _0}e_R + \ch = f^{(e)}\left (\phi ^+\nubar _L e_R + \phi ^0\bar e_L e_R\right ) + \ch \tag{23.6}\end{equation}</div>
+
+     <p>En remplaçant le champ de Higgs par sa valeur moyenne (<span class="m">\(\phi ^+\to 0\)</span> et <span class="m">\(\phi ^0\to v/\sqrt 2\)</span>), on trouve </p><div class="equation"><a id="x130-254010r7"></a>\begin{equation} \frac {f^{(e)}v}{\sqrt 2} \left (\bar e_L e_R + \bar e_R e_L\right ) = -m_e \bar e e \tag{23.7}\end{equation}</div>
+
+     <p>Ce terme est précisément un terme de masse pour un nouveau champ de Dirac non chiral, formé de <span class="m">\(e_L\)</span> et de <span class="m">\(e_R\)</span>,
+     soit l’électron, dont la masse est <span class="m">\(m_e = -f^{(e)}v/\sqrt 2\)</span>.
+     </p></li><li><span class="m">\(\Phi \)</span> peut être couplé à <span class="m">\(\bar q_L\)</span> et à <span class="m">\(d_R\)</span> : <span class="m">\(f^{(d)}\bar q_L d_R \Phi \)</span>, où <span class="m">\(f^{(e)}\)</span> est une constante sans unités. En suivant le même chemin que pour le terme
+     précédent, on trouve une masse <span class="m">\(m_d = -f^{(d)}v/\sqrt 2\)</span> pour le quark <span class="m">\(d\)</span>.
+     </li><li>La seule autre possibilité est obtenue en considérant le champ conjugué <span class="m">\(\Phi ^c\)</span>, défini par <div class="equation"><a id="x130-254013r8"></a>\begin{equation} \Phi ^c=i\s ^2\Phi ^* = \matrixp {\phi ^0\\ -\phi ^+} \tag{23.8}\end{equation}</div>
+
+     <p>Lors d’une transformation de jauge <span class="m">\(SU(2)\)</span>, le champ <span class="m">\(\Phi ^c\)</span> se transforme exactement comme le champ <span class="m">\(\Phi \)</span>. En effet, toute
+     matrice de <span class="m">\(SU(2)\)</span> peut s’écrire comme </p><div class="equation"><a id="x130-254014r9"></a>\begin{equation} U = \cos \t /2 + i\sigmav \cdot \nv \sin \t /2 \tag{23.9}\end{equation}</div>
+
+     <p>où <span class="m">\(\nv \)</span> est le vecteur unitaire dans la direction de l’axe de rotation dans l’espace d’isospin faible, et <span class="m">\(\t \)</span> l’angle de
+     rotation. Le champ <span class="m">\(\Phi ^c\)</span> se transforme alors de la manière suivante : </p><div class="equation"><a id="x130-254015r10"></a>\begin{equation} \Phi ^c \to i\s ^2(U\Phi )^* = \s ^2 U^* \s ^2 \Phi ^c \tag{23.10}\end{equation}</div>
+
+     <p>où nous avons utilisé le fait que <span class="m">\((\s ^2)^2 = 1\)</span>. D’un autre côté, </p><div class="equation"><a id="x130-254016r11"></a>\begin{equation} \s ^2 U^* \s ^2 = \cos \t /2 - i(\s ^2\sigmav ^*\s ^2)\cdot \nv \sin \t /2 \tag{23.11}\end{equation}</div>
+
+     <p>Comme <span class="m">\(\s ^2\)</span> est purement imaginaire et <span class="m">\(\s ^1\)</span> et <span class="m">\(\s ^3\)</span> sont réels, <span class="m">\(\sigmav ^* = (\s ^1,-\s ^2,\s ^3)\)</span>. D’autre part, <span class="m">\(\s ^2\)</span> anticommute avec <span class="m">\(\s ^1\)</span> et <span class="m">\(\s ^3\)</span>, de sorte que <span class="m">\(\s ^2\sigmav ^*\s ^2 = -\sigmav \)</span>. On
+     retrouve donc </p><div class="equation"><a id="x130-254017r12"></a>\begin{equation} \s ^2 U^* \s ^2 = U \tag{23.12}\end{equation}</div>
+
+                                                                                         
+                                                                                         
+     <p>ce qui démontre que <span class="m">\(\Phi ^c\)</span> se transforme comme <span class="m">\(\Phi \)</span>. Par contre, lors d’une transformation de jauge <span class="m">\(U(1)\)</span>, <span class="m">\(\Phi ^c\)</span> se transforme
+     avec la phase opposée à celle de <span class="m">\(\Phi \)</span>, en raison du conjugué complexe. Autrement dit, le passage de <span class="m">\(\Phi \)</span> à <span class="m">\(\Phi ^c\)</span> équivaut
+     à intervertir les particules et les antiparticules décrites par le champ <span class="m">\(\Phi \)</span>. Ceci nous permet d’écrire la
+     combinaison invariante de jauge suivante : </p><div class="equation"><a id="x130-254018r13"></a>\begin{equation} \Lcal _Y^{(u)} = f^{(u)}\bar q_L u_R\Phi ^c + \ch \tag{23.13}\end{equation}</div>
+
+     <p>et cette expression mène à un terme de masse pour le quark <span class="m">\(u\)</span> lorsqu’on remplace <span class="m">\(\Phi \)</span> par sa valeur
+     moyenne.</p></li></ol>
+<p>Au total, nous avons donc trois couplages de Yukawa possibles : </p><div class="equation"><a id="x130-254019r14"></a>\begin{equation} \Lcal _{fH} = f^{(e)}\ellb _L e_R\Phi + f^{(u)}\bar q_L u_R\Phi ^c + f^{(d)}\bar q_L d_R \Phi + \ch \tag{23.14}\end{equation}</div>
+<p>où les constantes de couplage <span class="m">\(f^{(e,u,d)}\)</span> sont des paramètres supplémentaires de la théorie électrofaible. Lorsque le doublet
+de Higgs a une valeur moyenne non nulle <span class="m">\((0,v/\sqrt 2)\)</span> dans le vide, ces couplages, en première approximation, deviennent des
+termes de masse pour les fermions : </p><div class="equation"><a id="x130-254020r15"></a>\begin{equation} \Lcal _{fH} \to f^{(e)}{v\over \sqrt 2}\bar e_L e_R + f^{(u)}{v\over \sqrt 2}\bar u_L u_R + f^{(d)}{v\over \sqrt 2}\bar d_L d_R + \ch \tag{23.15}\end{equation}</div>
+<p>et les masses des fermions sont simplement </p><div class="equation"><a id="x130-254021r16"></a>\begin{equation} m_e = |f^{(e)}|{v\over \sqrt 2} \qquad m_u = |f^{(u)}|{v\over \sqrt 2} \qquad m_d = |f^{(d)}|{v\over \sqrt 2} \tag{23.16}\end{equation}</div>
+<p>ou encore, en fonction de la masse du <span class="m">\(W\)</span>, </p><div class="equation"><a id="x130-254022r17"></a>\begin{equation} m_e = \frac 1g\sqrt 2 |f^{(e)}| m_W \qquad m_u = \frac 1g\sqrt 2 |f^{(u)}| m_W \qquad m_d = \frac 1g\sqrt 2 |f^{(d)}| m_W \tag{23.17}\end{equation}</div>
+<p>Ainsi, tous les fermions – sauf les neutrinos, qui n’ont pas, dans ce modèle, de composante droite – acquièrent une
+masse par brisure spontanée de la symétrie de jauge.
+</p><p>Notons ici l’importance philosophique de cette façon de comprendre les masses des particules matérielles. Un
+terme de masse est par nature <em>super-renormalisable</em>, ce qui signifie qu’il est très difficile de comprendre, à partir
+d’une théorie définie à une échelle fondamentale comme la longueur de Planck, pourquoi les masses de toutes les
+particules ne seraient pas de l’ordre de la masse de Planck (<span class="m">\(\sim {1\times 10^{19}\,\mathrm{GeV}}\)</span>). Pour cette raison, il est philosophiquement
+désirable de ne pas avoir de termes de masse dans la théorie des champs de départ. C’est le cas du
+modèle standard. Les fermions gauches y sont indépendants des fermions droits et se transforment
+de manière différente sous <span class="m">\(SU(2)\)</span>, ce qui entraine qu’on ne peut pas écrire un terme de masse qui soit
+invariant de jauge. Cependant, les couplages de Yukawa sont permis et, comme ils sont renormalisables,
+on peut comprendre pourquoi la valeur des constantes <span class="m">\(f\)</span> pourrait être de l’ordre de l’unité, car ces
+couplages ne subissent que des renormalisations logarithmiques en fonction de l’échelle d’énergie. Par le
+mécanisme de Higgs, ces constantes <span class="m">\(f\)</span>, multipliées par la valeur <span class="m">\(v/\sqrt 2\)</span>, deviennent des masses dans une
+théorie effective aux basses énergies (la constante <span class="m">\(v\)</span> a les unités d’une masse, car c’est la valeur d’un
+champ de boson <span class="m">\(\Phi \)</span>, qui a les unités de la masse). Le fait que des masses puissent exister sans avoir
+une valeur de l’ordre de la masse de Planck trouve donc une explication naturelle. Cela est l’un des
+avantages conceptuels majeurs du modèle standard et du mécanisme de brisure spontanée de la
+symétrie.
+</p><p>Évidemment, il reste un paramètre du modèle standard qui a les unités d’une masse, soit <span class="m">\(\mu \)</span> dans le potentiel de
+Higgs (<a href="electrofaible-B.html#eq-eq-Higgspotential">22.10</a>). Ce paramètre, avec <span class="m">\(\lambda \)</span>, détermine la valeur du minimum <span class="m">\(v/\sqrt 2\)</span>, qui lui aussi a les unités d’une masse. C’est
+donc sur cet unique paramètre que repose l’odieux d’être super-renormalisable et plusieurs théories ont été
+formulées afin de le faire disparaitre. L’une de ces idées, appelée « technicolor », suppose que le champ de Higgs
+n’est pas fondamental, mais est plutôt formé d’une paire de fermions plus fondamentaux, liés par une interaction
+de jauge supplémentaire. Jusqu’ici rien ne peut confirmer ou infirmer expérimentalement la validité d’une telle
+hypothèse.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse106.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="masses.html">← 23. Masses des fermions</a><a class="apres" href="masses-B.html">Réplication des familles et mélange des quarks →</a></nav>
+</main>
+</div>
+</body>
+</html>

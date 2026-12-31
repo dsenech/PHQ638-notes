@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>23.C Cas des leptons et des courants neutres – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a><ol><li><a href="masses-A.html"><b>A</b> Couplages de Yukawa</a></li><li><a href="masses-B.html"><b>B</b> Réplication des familles et mélange des quarks</a></li><li><a aria-current="page" href="masses-C.html"><b>C</b> Cas des leptons et des courants neutres</a></li><li><a href="masses-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="masses-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="masses.html">23. Masses des fermions</a></p>
+
+<h2 id="cas-des-leptons-et-des-courants-neutres"><span class="num">C</span>   <a id="x132-259000C"></a>Cas des leptons et des courants neutres</h2>
+<p>Les neutrinos n’ayant pas de masse (en raison de l’absence des neutrinos droits <span class="m">\(\nu _R\)</span>), la contribution des leptons au
+courant chargé s’écrit plutôt </p><div class="equation"><a id="x132-259001r34"></a>\begin{equation} J^\mu _{\rm lep.} = \bar \ell '_L\g ^\mu \s ^+ \ell '_L = \bar \nu '_L\g ^\mu e'_L = \bar \nu '_L\g ^\mu S^{(e)} e_L \tag{23.34}\end{equation}</div>
+<p>Mais les neutrinos n’ayant pas de masse, les trois espèces sont dégénérées. Donc on peut sans peine définir <span class="m">\(\nu = S^{(e)\dg }\nu '\)</span>
+sans affecter les masses (nulles) des neutrinos : <span class="m">\(\nu '\)</span> et <span class="m">\(\nu \)</span> représentent tous les deux des états propres de
+la masse. Le courant chargé leptonique reste donc diagonal en fonction des familles de leptons :
+</p><div class="equation"><a id="x132-259002r35"></a>\begin{equation} J^\mu _{\rm lep.} = \bar \nu _L\g ^\mu e_L \tag{23.35}\end{equation}</div>
+<p>Voir cependant la question <a href="electrofaible-D.html#x128-249004x2">22.2</a>.
+
+</p>
+<p><span class="paragraphHead" id="courants-neutres"> <a id="x132-260000"></a><strong>Courants neutres</strong></span>
+Les courants neutres ne sont pas non plus affectés par le changement de base dans l’espace des familles,
+c’est-à-dire que leur forme demeure la même qu’avant la transformation, simplement parce qu’ils sont diagonaux.
+En effet, </p><div class="equation"><a id="x132-260001r36"></a>\begin{align} J^{3\mu } &amp;= \hff \ellb _L'\g ^\mu \s ^3\ell _L' + \hff \bar q_L'\g ^\mu \s ^3 q_L' \notag \\ &amp;= \hff \nubar _L'\g ^\mu \nu _L' - \hff \bar e_L'\g ^\mu e_L' + \hff \bar p_L'\g ^\mu p_L' - \hff \bar n_L'\g ^\mu n_L' \notag \\ &amp;= \hff \nubar _L S^{(e)\dg } \g ^\mu S^{(e)}\nu _L - \hff \bar e_L S^{(e)\dg }\g ^\mu S^{(e)}e_L + \hff \bar p_L'S^{(p)\dg }\g ^\mu S^{(p)}p_L - \hff \bar n_L S^{(n)\dg }\g ^\mu S^{(n)}n_L \notag \\ &amp;= \hff \nubar _L\g ^\mu \nu _L - \hff \bar e_L\g ^\mu e_L + \hff \bar p_L\g ^\mu p_L - \hff \bar n_L\g ^\mu n_L \tag{23.36}\end{align}</div>
+<p>car les matrices <span class="m">\(S(e,p,n)\)</span> sont diagonales. Le résultat est donc encore diagonal dans l’espace des familles et les courants
+neutres (c’est-à-dire le <span class="m">\(Z\)</span>) ne peuvent pas induire de changement de famille. Tout phénomène découlant d’un
+courant neutre modifiant la famille (angl. <em>flavor-changing neutral current</em>) serait au-delà du modèle standard et n’a
+jamais été observé. Il en va bien sûr de même du courant électromagnétique.
+</p>
+<div class="boite encadre"><div class="boite-titre">
+<p>Résumé : Lagrangien du modèle standard avec trois familles de fermions
+</p>
+</div>
+<p>On néglige ici les fluctuations du champ de Higgs : seule la valeur moyenne est prise en compte et se retrouve
+cachée dans les masses. </p><div class="equation">\begin{align*} \Lcal &amp;= -\frac 14\left (\d _\mu A_\nu - \d _\nu A_\mu \right )\left (\d ^\mu A^\nu - \d ^\nu A^\mu \right ) -\frac 14\left (\d _\mu Z_\nu - \d _\nu Z_\mu \right )\left (\d ^\mu Z^\nu - \d ^\nu Z^\mu \right ) \tag *{\color {blue}termes de Maxwell} \\ &amp;-\frac 12\left (\d _\mu W_\nu - \d _\nu W_\mu \right )^*\left (\d ^\mu W^\nu - \d ^\nu W^\mu \right ) \\ &amp;+m_W^2 W^\mu {}^*W_\mu + \hf m_Z^2 Z^\mu Z_\mu \tag *{\color {blue}masses des champs de jauge} \\ &amp;+ \frac {g^2}4(W^*_\mu W_\nu -W^*_\nu W_\mu )(W^{*\mu } W^\nu -W^{*\nu } W^\mu ) \tag *{\color {blue}interactions entre champs de jauge} \\ &amp;-\frac {g^2}2\sin ^2\t _W\Big [ 2A_\mu A^\mu W_\nu ^* W^\nu - A^\mu A^\nu (W^*_\mu W_\nu +W^*_\nu W_\mu ) \Big ] \\ &amp;-\frac {g^2}2\cos ^2\t _W\Big [ 2Z_\mu Z^\mu W_\nu ^* W^\nu - Z^\mu Z^\nu (W^*_\mu W_\nu +W^*_\nu W_\mu ) \Big ] \\ &amp;-\frac {g^2}2\sin \t _W \cos \t _W\Big [ 4 A_\mu Z^\mu W^*_\nu W^\nu - (A^\mu Z^\nu +A^\nu Z^\mu )(W^*_\mu W_\nu +W^*_\nu W_\mu ) \Big ] \\ &amp;+g\sin \t _W \IM \Big [ (\d _\mu W_\nu - \d _\nu W_\mu )^*(A^\mu W^\nu -A^\nu W^\mu ) + (\d _\mu A_\nu - \d _\nu A_\mu )(W^{*\mu } W^\nu -W^{*\nu } W^\mu )\Big ] \\ &amp;+g\cos \t _W \IM \Big [ (\d _\mu W_\nu - \d _\nu W_\mu )^*(Z^\mu W^\nu -Z^\nu W^\mu ) + (\d _\mu Z_\nu - \d _\nu Z_\mu )(W^{*\mu } W^\nu -W^{*\nu } W^\mu )\Big ] \\ &amp; + i\bar \nu _L^a \g ^\mu \d _\mu \nu _L^a + i\bar e^a \g ^\mu \d _\mu e^a + i\bar p^a \g ^\mu \d _\mu p^a + i\bar n^a \g ^\mu \d _\mu n^a \tag *{\color {blue}termes cinétiques} \\[4pt] &amp; -m^{(e,a)}\bar e^a e^a -m^{(p,a)} \bar p^a p^a -m^{(n,a)} \bar n^a n^a \tag *{\color {blue}masses des fermions} \\ &amp;- eA\cdot J_{\rm em} - \frac {g}{\cos \t _W} Z\cdot J_0 - {g\over \sqrt 2} \left ( J\cdot W + J^*\cdot W^* \right ) \tag *{\color {blue}interactions boson-fermion} \end{align*}</div>
+                                                                                         
+                                                                                         
+<p>où les courants sont donnés par </p><div class="equation">\begin{align*} J_{\rm em}^\mu &amp;~=~ -\bar e^a\g ^\mu e^a + \ffrac 23 \bar p^a\g ^\mu p^a - \ffrac 13 \bar n^a\g ^\mu n^a \tag *{\color {blue}courant électromagnétique} \\ J^\mu &amp;~=~ \nubar ^a_L \g ^\mu e^a_L + U_{ab}\bar p^a_L \g ^\mu n^b_L \Quad \text {$U$ : matrice CKM} \tag *{\color {blue}courant chargé} \\ J^{3\mu } &amp;~=~ \hff \left ( \nubar ^a_L \g ^\mu \nu ^a_L - \bar e^a_L \g ^\mu e^a_L + \bar p^a_L \g ^\mu p^a_L - \bar n^a_L \g ^\mu n^a_L \right )\\ J_0^\mu &amp;~=~ J^{3\mu } - \sin ^2\t _W J_{\rm em}^\mu \tag *{\color {blue}courant neutre} \end{align*}</div>
+<p>On somme sur les indices répétés. Les champs de fermions représentent les particules suivantes, avec les mêmes
+symboles : </p><div class="equation">\begin{align*} \nu ^1 &amp;= \nu _e \qquad &amp;\nu ^2 &amp;= \nu _\mu \qquad &amp;\nu ^3 &amp;= \nu _\tau \tag *{\color {blue}neutrinos}\\ e^1 &amp;= e &amp;e^2 &amp;= \mu &amp;e^3 &amp;= \tau \tag *{\color {blue}leptons chargés $Q=-1$}\\ p^1 &amp;= u &amp;p^2 &amp;= c &amp;p^3 &amp;= t \tag *{\color {blue}quarks $Q=\frac 23$}\\ n^1 &amp;= d &amp;n^2 &amp;= s &amp;n^3 &amp;= b \tag *{\color {blue}quarks $Q=-\frac 13$} \end{align*}</div>
+<p>Constantes de couplage et angle de Weinberg : </p><div class="equation">\[ \sin ^2\t _W = 0,23120(15) ~~,~~ \frac {g^2}{4\pi } \approx (31,683)^{-1} ~~,~~ e = g\sin \t _W ~~,~~ m_W = {80{,}398\,\mathrm{GeV}} ~~,~~ m_Z = {91{,}19\,\mathrm{GeV}} \]</div>
+</div>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Les fermions acquièrent eux aussi leur masse du champ de Higgs, par un couplage de <em>Yukawa </em><span class="m">\(\lambda \psib _1\psi _2\phi \)</span> –
+     invariant de Lorentz et de constante adimensionnée, donc renormalisable. Le principe directeur est
+     ici que tout terme non interdit par une symétrie doit être présent.
+     </li><li>L’invariance de jauge restreint sévèrement les couplages possibles : <span class="m">\(SU(2)\)</span> impose d’associer un doublet
+     conjugué à un singulet droit, et <span class="m">\(U(1)\)</span> que la somme des hypercharges soit nulle, un champ conjugué
+     comptant  pour  l’hypercharge  opposée.  Il  ne  reste  que  trois  possibilités  :  <span class="m">\(\ellb _L e_R\Phi \)</span>,  <span class="m">\(\bar q_L d_R\Phi \)</span>,  et  <span class="m">\(\bar q_L u_R\Phi ^c\)</span>  où  <span class="m">\(\Phi ^c=i\s ^2\Phi ^*\)</span>  –  lequel  se
+     transforme comme <span class="m">\(\Phi \)</span> sous <span class="m">\(SU(2)\)</span>, en vertu de <span class="m">\(\s ^2U^*\s ^2=U\)</span>, mais avec l’hypercharge opposée.
+     </li><li>Substituer au champ de Higgs sa valeur moyenne transforme chacun de ces couplages en un terme
+     de masse liant les composantes gauche et droite : <span class="m">\(m_f=|f|v/\sqrt 2\)</span>. Tous les fermions acquièrent ainsi une masse –
+     sauf les neutrinos, faute de composante droite.
+     </li><li>L’intérêt conceptuel est considérable. Un terme de masse est <em>super-renormalisable </em>: dans une théorie
+     définie  à  l’échelle  de  Planck,  on  comprendrait  mal  que  les  masses  ne  soient  pas  de  l’ordre  de  \(1\times 10^{19}\) \(\mathrm {GeV}\).
+     Le modèle standard n’en contient aucun au départ, les fermions gauches et droits se transformant
+     différemment  sous  <span class="m">\(SU(2)\)</span>.  Les  couplages  de  Yukawa,  eux,  ne  subissent  que  des  renormalisations
+     logarithmiques et peuvent naturellement être d’ordre un : multipliés par <span class="m">\(v/\sqrt 2\)</span>, ils donnent des masses
+     raisonnables. Reste un unique paramètre dimensionné, le <span class="m">\(\mu \)</span> du potentiel de Higgs (<a href="electrofaible-B.html#eq-eq-Higgspotential">22.10</a>), sur lequel
+     pèse tout l’odieux – ce que des théories comme le « technicolor », où le Higgs serait composite,
+     cherchent à éliminer.
+     </li><li>Avec trois familles, les couplages de Yukawa peuvent mélanger les familles, et les termes de masse
+     deviennent des <em>matrices </em>qu’il faut diagonaliser pour identifier les particules physiques – exactement
+     comme on cherche les modes normaux avant de traiter les non-linéarités d’un système d’oscillateurs.
+     </li><li>Une matrice quelconque se diagonalise par une transformation <em>biunitaire </em><span class="m">\(M=SM_dT^\dg \)</span>, ce qui se démontre en
+     diagonalisant <span class="m">\(MM^\dg \)</span>, hermitienne et définie positive. On distingue dès lors les <em>états propres de jauge</em>, dans
+     lesquels les courants sont diagonaux, et les <em>états propres de la masse</em>. Le terme cinétique de Dirac,
+     lui, est insensible à ce changement de base.
+     </li><li>Les courants chargés, en revanche, cessent d’être diagonaux : la matrice unitaire <span class="m">\(U=S^{(p)\dg }S^{(n)}\)</span> – la matrice <em>CKM</em>,
+                                                                                         
+                                                                                         
+     spécifiée par quatre paramètres indépendants – couple le quark <span class="m">\(u\)</span> à la combinaison <span class="m">\(U_{11}d+U_{12}s+U_{13}b\)</span>. C’est ce qui
+     permet à un quark <span class="m">\(s\)</span> de se désintégrer en quark <span class="m">\(u\)</span>.
+     </li><li>À deux familles, la matrice se réduit à une rotation d’<em>angle de Cabibbo </em><span class="m">\(\t _c=0{,}222\)</span>, et l’amplitude de <span class="m">\(s\to ue\nu \)</span> vaut <span class="m">\(\tan \t _c\)</span> fois
+     celle du quark <span class="m">\(d\)</span>. Le mélange entre les deux premières familles reste de loin le plus important.
+     </li><li>Les  neutrinos  étant  sans  masse,  leurs  trois  espèces  sont  dégénérées  et  l’on  peut  redéfinir  <span class="m">\(\nu =S^{(e)\dg }\nu '\)</span>  sans
+     rien changer : le courant chargé leptonique demeure donc diagonal en familles. Quant aux courants
+     neutre  et  électromagnétique,  construits  sur  des  générateurs  diagonaux,  ils  sont  insensibles  au
+     changement de base : le <span class="m">\(Z\)</span> ne peut induire aucun changement de famille. Un <em>courant neutre changeant
+     la saveur </em>serait au-delà du modèle standard, et n’a jamais été observé.</li></ol>
+</div>
+
+
+<a id="tailtse108.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="masses-B.html">← Réplication des familles et mélange des quarks</a><a class="apres" href="masses-D.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

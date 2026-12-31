@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>18.E Problèmes – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a><ol><li><a href="CPT-A.html"><b>A</b> Symétries en mécanique quantique</a></li><li><a href="CPT-B.html"><b>B</b> La parité, ou inversion de l’espace (P)</a></li><li><a href="CPT-C.html"><b>C</b> La conjugaison de charge (C)</a></li><li><a href="CPT-D.html"><b>D</b> L’inversion du temps (T)</a></li><li><a aria-current="page" href="CPT-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="CPT-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="CPT.html">18. Les symétries P, C et T</a></p>
+
+<h2 id="problemes12"><span class="num">E</span>   <a id="x107-201000E"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x107-201001r1"></a>
+<a id="x107-201002x1"></a>
+<p><span class="boite-num">Problème 18.1</span> Parité
+</p>
+</div>
+<p>On définit l’opération de parité – ou inversion de l’espace – par la transformation <span class="m">\(\rv \to -\rv \)</span>. L’effet de cette transformation
+sur le champ de Dirac est le suivant : </p><div class="equation"><a id="x107-201003r67"></a>\begin{equation} \psi (\rv ,t) \to \psi '(\rv ,t) = \eta \g ^0 \psi (-\rv ,t) \tag{18.67}\end{equation}</div>
+
+<p>où <span class="m">\(\eta =\pm 1\)</span> est la <em>parité intrinsèque </em>du champ de Dirac.
+</p><p>Partez de l’action associée au champ de Dirac : </p><div class="equation"><a id="x107-201004r68"></a>\begin{equation} S = \int \dr ^4x\, (i\bar \psi \g ^\mu \d _\mu \psi - m\bar \psi \psi ) \tag{18.68}\end{equation}</div>
+
+<p>et démontrez que cette action est invariante lorsqu’on procède à une transformation de parité.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Il s’agit ici de remplacer la fonction <span class="m">\(\psi (\rv ,t)\)</span> par la nouvelle fonction <span class="m">\(\psi '(\rv ,t) = \eta \g ^0 \psi (-\rv ,t)\)</span> dans l’action. Notons que </p><div class="equation">\[ \bar \psi '(\rv ,t) = (\psi '(\rv ,t))^\dg \g ^0 = \eta [\g ^0 \psi (-\rv ,t)]^\dg \g ^0 = \eta \psi (-\rv ,t)^\dg \g ^0\g ^0 = \eta \bar \psi (-\rv ,t) \g ^0 \]</div>
+<p>On trouve alors </p><div class="equation">\[\begin{aligned} S' &amp;= \int \dr ^4x\, \left \{ i\bar \psi '\g ^\mu \d _\mu \psi ' - m\bar \psi '\psi '\right \} \\ &amp;= \int \dr ^4x\, \left \{i\bar \psi (-\rv ,t)\g ^0\g ^0\g ^0\d _0\psi (-\rv ,t) + i\bar \psi (-\rv ,t)\g ^0\gammav \cdot \g ^0\D \psi (-\rv ,t) - m\bar \psi (-\rv ,t)\g ^0\g ^0\psi (-\rv ,t)\right \} \\ &amp;= \int \dr ^4x\,\left \{i\bar \psi (\rv ,t)\g ^0\d _0\psi (\rv ,t) - i\bar \psi (\rv ,t)\g ^0\gammav \cdot \g ^0\D \psi (\rv ,t) - m\bar \psi (\rv ,t)\psi (\rv ,t)\right \} \\ &amp;= \int \dr ^4x\, \left \{i\bar \psi (\rv ,t)\g ^0\d _0\psi (\rv ,t) + i\bar \psi (\rv ,t)\gammav \cdot \D \psi (\rv ,t) - m\bar \psi (\rv ,t)\psi (\rv ,t)\right \} \\ &amp;= S \end{aligned}\]</div>
+<p>Nous avons procédé à un changement de variable d’intégration <span class="m">\(\rv \to -\rv \)</span>, qui ne change pas la mesure d’intégration (le
+jacobien est <span class="m">\(-1\)</span>, mais les bornes d’intégration sont également échangées). Notons aussi que, en vertu des relations
+d’anticommutation des matrices de Dirac, <span class="m">\(\g ^0\gammav \g ^0 = -\gammav \)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x107-201005r2"></a>
+<a id="x107-201006x2"></a>
+<p><span class="boite-num">Problème 18.2</span> Matrice <span class="m">\(\gamma ^5\)</span>
+</p>
+                                                                                         
+                                                                                         
+</div>
+<p>Démontrez les propriétés suivantes de la matrice <span class="m">\(\g ^5\)</span>, dans une représentation quelconque des matrices de Dirac :
+</p><div class="equation"><a id="x107-201007r69"></a>\begin{equation} \{\g ^5,\g ^\mu \} = 0 \qquad (\g ^5)^2 = 1 \qquad \g ^5 = (\g ^5)^\dg \tag{18.69}\end{equation}</div>
+
+<details class="solution"><summary>Solution</summary>
+<p>Partons de la définition <span class="m">\(\g ^5 = i\g ^0\g ^1\g ^2\g ^3\)</span> et n’utilisons que les propriétés des matrices de Dirac qui sont communes à toutes les
+représentations : </p><div class="equation"><a id="x107-201008r218"></a>\begin{equation} \{\g ^\mu ,\g ^\nu \} = 2g^{\mu \nu } \Quad \g ^0\g ^\mu \g ^0 = (\g ^\mu )^\dg \tag{S.225}\end{equation}</div>
+
+<p>La première relation signifie que deux matrices de Dirac différentes anticommutent, et que <span class="m">\((\g ^0)^2=1\)</span> alors
+que <span class="m">\((\g ^i)^2=-1\)</span> (<span class="m">\(i=1,2,3\)</span>). La seconde, combinée à <span class="m">\((\g ^0)^2=1\)</span>, signifie que <span class="m">\(\g ^0\)</span> est hermitienne et que les <span class="m">\(\g ^i\)</span> sont antihermitiennes :
+<span class="m">\((\g ^i)^\dg = \g ^0\g ^i\g ^0 = -\g ^i(\g ^0)^2 = -\g ^i\)</span>.
+
+</p>
+<p><span class="paragraphHead" id="anticommutation"> <a id="x107-202000"></a><strong>Anticommutation</strong></span>
+Considérons le produit <span class="m">\(\g ^\mu \g ^5 = i\g ^\mu \g ^0\g ^1\g ^2\g ^3\)</span> et déplaçons <span class="m">\(\g ^\mu \)</span> vers la droite, jusqu’à l’extrémité du produit. Parmi les quatre matrices <span class="m">\(\g ^0,\g ^1,\g ^2,\g ^3\)</span>,
+l’une est <span class="m">\(\g ^\mu \)</span> elle-même, qui commute avec <span class="m">\(\g ^\mu \)</span>, alors que les trois autres anticommutent avec <span class="m">\(\g ^\mu \)</span>. Chaque déplacement
+au-delà d’une de ces trois matrices produit un signe <span class="m">\(-1\)</span>, donc </p><div class="equation"><a id="x107-202001r219"></a>\begin{equation} \g ^\mu \g ^5 = (-1)^3\, i\g ^0\g ^1\g ^2\g ^3\g ^\mu = -\g ^5\g ^\mu \mtext {c.-à-d.} \{\g ^5,\g ^\mu \} = 0 \tag{S.226}\end{equation}</div>
+
+
+<p><span class="paragraphHead" id="carre"> <a id="x107-203000"></a><strong>Carré</strong></span>
+Dans le produit <span class="m">\((\g ^5)^2 = i^2\,\g ^0\g ^1\g ^2\g ^3\g ^0\g ^1\g ^2\g ^3\)</span>, déplaçons le deuxième <span class="m">\(\g ^0\)</span> vers la gauche, au-delà de <span class="m">\(\g ^3\)</span>, <span class="m">\(\g ^2\)</span> et <span class="m">\(\g ^1\)</span> (trois signes <span class="m">\(-1\)</span>), puis utilisons <span class="m">\((\g ^0)^2=1\)</span> :
+</p><div class="equation"><a id="x107-203001r220"></a>\begin{equation} (\g ^5)^2 = -(-1)^3 (\g ^0)^2\g ^1\g ^2\g ^3\g ^1\g ^2\g ^3 = \g ^1\g ^2\g ^3\g ^1\g ^2\g ^3 \tag{S.227}\end{equation}</div>
+
+<p>On procède de même avec le deuxième <span class="m">\(\g ^1\)</span> (deux signes <span class="m">\(-1\)</span>), puis avec le deuxième <span class="m">\(\g ^2\)</span> (un signe <span class="m">\(-1\)</span>) : </p><div class="equation"><a id="x107-203002r221"></a>\begin{equation} (\g ^5)^2 = (\g ^1)^2\g ^2\g ^3\g ^2\g ^3 = -(\g ^1)^2(\g ^2)^2(\g ^3)^2 = -(-1)^3 = 1 \tag{S.228}\end{equation}</div>
+
+
+<p><span class="paragraphHead" id="hermiticite"> <a id="x107-204000"></a><strong>Hermiticité</strong></span>
+Le conjugué hermitien d’un produit est le produit des conjugués en ordre inverse : </p><div class="equation"><a id="x107-204001r222"></a>\begin{equation} (\g ^5)^\dg = -i(\g ^3)^\dg (\g ^2)^\dg (\g ^1)^\dg (\g ^0)^\dg = -i(-\g ^3)(-\g ^2)(-\g ^1)\g ^0 = i\g ^3\g ^2\g ^1\g ^0 \tag{S.229}\end{equation}</div>
+
+<p>Il reste à remettre les quatre matrices dans l’ordre <span class="m">\(\g ^0\g ^1\g ^2\g ^3\)</span>. Comme elles anticommutent deux à deux, il faut compter le
+nombre de transpositions de matrices voisines nécessaires pour inverser l’ordre de quatre objets : <span class="m">\(3+2+1=6\)</span>. Le signe total
+est donc <span class="m">\((-1)^6=1\)</span> et </p><div class="equation"><a id="x107-204002r223"></a>\begin{equation} (\g ^5)^\dg = i\g ^0\g ^1\g ^2\g ^3 = \g ^5 \tag{S.230}\end{equation}</div>
+
+<p>Aucune de ces démonstrations n’a fait appel à une forme explicite des matrices de Dirac; les propriétés sont donc
+                                                                                         
+                                                                                         
+valables dans toute représentation.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x107-204003r3"></a>
+<a id="x107-204004x3"></a>
+<p><span class="boite-num">Problème 18.3</span> Spineurs chiraux
+</p>
+</div>
+<p>Vérifiez l’équation (<a href="CPT-B.html#eq-eq-DiracLR">18.14</a>) en substituant les expressions des projections droite et gauche et en utilisant les
+propriétés de la matrice <span class="m">\(\g ^5\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Introduisons les projecteurs <span class="m">\(P_\pm = \hff (1\pm \g ^5)\)</span>. Comme <span class="m">\((\g ^5)^2=1\)</span>, ce sont bien des projecteurs complémentaires : </p><div class="equation">\begin{equation*} P_\pm ^2 = P_\pm \Quad P_+P_- = P_-P_+ = 0 \Quad P_++P_- = 1 \end{equation*}</div>
+<p>Les définitions (<a href="CPT-B.html#eq-psiLR">18.10</a>) s’écrivent <span class="m">\(\psi _R = P_+\psi \)</span>, <span class="m">\(\psi _L = P_-\psi \)</span>, et les spineurs conjugués correspondants sont <span class="m">\(\psib _R = \psib P_-\)</span> et <span class="m">\(\psib _L = \psib P_+\)</span>. De plus, comme <span class="m">\(\g ^5\)</span>
+anticommute avec chacune des matrices <span class="m">\(\g ^\mu \)</span>, on a <span class="m">\(P_\pm \g ^\mu = \g ^\mu P_\mp \)</span>.
+
+</p>
+<p><span class="paragraphHead" id="terme-cinetique"> <a id="x107-205000"></a><strong>Terme cinétique.</strong></span>
+Substituons <span class="m">\(\psi = \psi _L+\psi _R\)</span> et <span class="m">\(\psib = \psib _L+\psib _R\)</span> dans le terme cinétique. Les termes croisés s’annulent : </p><div class="equation">\begin{equation*} \psib _L\g ^\mu \d _\mu \psi _R = \psib P_+\g ^\mu P_+\d _\mu \psi = \psib \g ^\mu P_-P_+\d _\mu \psi = 0 \end{equation*}</div>
+<p>et de même <span class="m">\(\psib _R\g ^\mu \d _\mu \psi _L = \psib \g ^\mu P_+P_-\d _\mu \psi = 0\)</span>. Par contre, </p><div class="equation">\begin{equation*} \psib _L\g ^\mu \d _\mu \psi _L = \psib P_+\g ^\mu P_-\d _\mu \psi = \psib \g ^\mu P_-^2\d _\mu \psi = \psib \g ^\mu P_-\d _\mu \psi \end{equation*}</div>
+<p>et <span class="m">\(\psib _R\g ^\mu \d _\mu \psi _R = \psib \g ^\mu P_+\d _\mu \psi \)</span>. La somme de ces deux termes redonne <span class="m">\(\psib \g ^\mu (P_-+P_+)\d _\mu \psi = \psib \g ^\mu \d _\mu \psi \)</span>. Donc </p><div class="equation">\begin{equation*} i\psib \g ^\mu \d _\mu \psi = i\psib _L\g ^\mu \d _\mu \psi _L + i\psib _R\g ^\mu \d _\mu \psi _R \end{equation*}</div>
+<p>Le terme cinétique ne couple que des composantes de même chiralité.
+
+</p>
+<p><span class="paragraphHead" id="terme-de-masse"> <a id="x107-206000"></a><strong>Terme de masse.</strong></span>
+Cette fois, ce sont les termes diagonaux qui s’annulent : </p><div class="equation">\begin{equation*} \psib _L\psi _L = \psib P_+P_-\psi = 0 \Quad \psib _R\psi _R = \psib P_-P_+\psi = 0 \end{equation*}</div>
+<p>alors que <span class="m">\(\psib _L\psi _R = \psib P_+^2\psi = \psib P_+\psi \)</span> et <span class="m">\(\psib _R\psi _L = \psib P_-\psi \)</span>, dont la somme est <span class="m">\(\psib \psi \)</span>. Donc </p><div class="equation">\begin{equation*} m\psib \psi = m\left (\psib _L\psi _R+\psib _R\psi _L\right ) \end{equation*}</div>
+<p>Le terme de masse couple les deux chiralités. En combinant les deux résultats, on obtient bien l’expression (<a href="CPT-B.html#eq-eq-DiracLR">18.14</a>).
+</p><p>La différence de comportement provient du nombre de matrices de Dirac : un nombre impair de matrices <span class="m">\(\g ^\mu \)</span> (ici
+une seule) entre <span class="m">\(\psib \)</span> et <span class="m">\(\psi \)</span> préserve la chiralité, un nombre pair (ici zéro) la renverse. C’est pourquoi un
+fermion de masse nulle peut être décrit par une seule composante chirale, et pourquoi une théorie
+où <span class="m">\(\psi _L\)</span> et <span class="m">\(\psi _R\)</span> se transforment différemment (comme la théorie électrofaible) interdit un terme de masse
+                                                                                         
+                                                                                         
+explicite.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x107-206001r4"></a>
+<a id="x107-206002x4"></a>
+<p><span class="boite-num">Problème 18.4</span> Pseudo-vecteurs et pseudo-scalaires
+</p>
+</div>
+<p><span class="partie">A</span> Démontrez, à partir de la transformation de parité (<a href="CPT-B.html#eq-eq-parite">18.6</a>), que l’expression <span class="m">\(\psib _1\g ^5\psi _2\)</span> est un pseudo-scalaire. <span class="m">\(\psi _1\)</span> et <span class="m">\(\psi _2\)</span> sont deux
+spineurs de Dirac quelconques ayant la même parité intrinsèque.
+</p><p><span class="partie">B</span> De même, démontrez que <span class="m">\(\psib _1\g ^5\g ^\mu \psi _2\)</span> est un pseudovecteur, c’est-à-dire que sa partie spatiale est un vecteur axial et que sa
+composante temporelle change de signe suite à l’opération de parité.
+</p><p><span class="partie">C</span> Démontrer que si <span class="m">\(\psi _2=\psi _1=\psi \)</span>, alors <span class="m">\(i\psib \g ^5\psi \)</span> et <span class="m">\(\psib \g ^5\g ^\mu \psi \)</span> sont réels.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Lors d’une opération de parité, </p><div class="equation">\begin{align*} \psib _1\g ^5\psi _2 &amp;\to |\eta |^2(\g ^0\psi _1)^\dg \g ^0 \g ^5 \g ^0\psi _2 \\ &amp;= \psi _1^\dg \g ^0{}^\dg \g ^0\g ^5\g ^0\psi _2 \\ &amp;= \psib _1\g ^0\g ^5\g ^0\psi _2 \\ &amp;= -\psib _1(\g ^0)^2\g ^5\psi _2 \\ &amp;= -\psib _1\g ^5\psi _2 \end{align*}</div>
+<p><span class="partie">B</span> Lors d’une opération de parité, </p><div class="equation">\begin{align*} \psib _1\g ^5\g ^\mu \psi _2 &amp;\to |\eta |^2(\g ^0\psi _1)^\dg \g ^0 \g ^5\g ^\mu \g ^0\psi _2 \\ &amp;= \psi _1^\dg \g ^0{}^\dg \g ^0\g ^5\g ^\mu \g ^0\psi _2 \\ &amp;= \psib _1\g ^0\g ^5\g ^\mu \g ^0\psi _2 \\ &amp;= \psib _1\g ^0\g ^5\g ^0\tilde \g ^\mu \psi _2 \\ &amp;= -\psib _1(\g ^0)^2\g ^5\tilde \g ^\mu \psi _2 \\ &amp;= -\psib _1\g ^5\tilde \g ^\mu \psi _2 \end{align*}</div>
+<p>où <span class="m">\(\tilde \g ^\mu = (\g ^0, -\g ^1, -\g ^2, -\g ^3)\)</span>. Donc les composantes spatiales sont inchangées (vecteur axial) alors que la composante temporelle change de
+signe.
+</p><p><span class="partie">C</span> Vérifions que <span class="m">\(i\psib \g ^5\psi \)</span> est réel : </p><div class="equation">\begin{align*} (i\psib \g ^5\psi )^\dg &amp;= -i\psi ^\dg \g ^5{}^\dg \g ^0{}^\dg \psi \\ &amp;= -i\psi ^\dg \g ^5 \g ^0\psi \\ &amp;= i\psi ^\dg \g ^0\g ^5\psi = i\psib \g ^5\psi \\ \end{align*}</div>
+<p>Vérifions ensuite que <span class="m">\(\psib \g ^5\g ^\mu \psi \)</span> est réel : </p><div class="equation">\begin{align*} (\psib \g ^5\g ^\mu \psi )^\dg &amp;= \psi ^\dg \g ^\mu {}^\dg \g ^5{}^\dg \g ^0{}^\dg \psi \\ &amp;= \psi ^\dg \g ^0\g ^\mu \g ^0\g ^5 \g ^0\psi \\ &amp;= -\psib \g ^\mu (\g ^0)^2\g ^5\psi \\ &amp;= -\psib \g ^\mu \g ^5\psi \\ &amp;= \psib \g ^5\g ^\mu \psi \\ \end{align*}</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x107-206003r5"></a>
+<a id="x107-206004x5"></a>
+<p><span class="boite-num">Problème 18.5</span> Spineur de Majorana
+</p>
+</div>
+<p><span class="partie">A</span> Étant donné un spineur de Weyl <span class="m">\(\psi _L\)</span> (ou <span class="m">\(\psi _R\)</span>), on définit un spineur conjugué de la manière suivante :
+</p><div class="equation">\[ \psi _L^c = i\s _2 \psi _L^* \Quad \psi _R^c = i\s _2 \psi _R^* \]</div>
+<p>Démontrez que, lors des rotations et transformations de Lorentz, <span class="m">\(\psi _L^c\)</span> se transforme comme <span class="m">\(\psi _R\)</span> et vice-versa : le conjugué
+d’un spineur gauche se comporte comme un spineur droit et le conjugué d’un spineur droit comme un spineur
+gauche.
+</p><p><span class="partie">B</span> On définit un <em>spineur de Majorana </em>comme formé d’un spineur de Weyl et de son conjugué : </p><div class="equation">\[ \psi _M = \matrixp {\psi _L \\ \psi _L^c} \mtext {(représentation chirale)} \]</div>
+                                                                                         
+                                                                                         
+<p>Montrez qu’une particule décrite par un spineur de Majorana est nécessairement sa propre antiparticule et que
+son développement en mode est donné par </p><div class="equation">\[ \psi _M(\rv ) = {1\over \sqrt \vol }\sum _\pv \left ( c_{\pv ,1} u_{\pv ,1}\er ^{i\pv \cdot \rv } + c_{\pv ,2} u_{\pv ,2}\er ^{i\pv \cdot \rv } - c^\dg _{\pv ,1} v_{\pv ,1}\er ^{-i\pv \cdot \rv } + c^\dg _{\pv ,2} v_{\pv ,2}\er ^{-i\pv \cdot \rv } \right ) \]</div>
+<p>Indice : montrez que <span class="m">\(\psi _M^c \propto \psi _M\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Par définition, </p><div class="equation">\[ (\psi _L^c)' = i\s _2(\psi '_L)^* = i\s _2 M^*\psi _L^* = i\s _2 M^*\s _2\s _2\psi _L^* = \s _2 M^*\s _2 \psi _L^c \]</div>
+<p>Autrement dit, <span class="m">\(\psi _L^c\)</span> se transforme avec la matrice <span class="m">\(\s _2 M^*\s _2\)</span>. De même, on montre immédiatement que <span class="m">\(\psi _R^c\)</span> se transforme avec la
+matrice <span class="m">\(\s _2 N^*\s _2\)</span>. Rappelons que <span class="m">\(M = P^{-1}R\)</span> et <span class="m">\(N = PR\)</span>, où </p><div class="equation">\[ R(\nv ,\t ) = \cos \t /2 + i\nv \cdot \sigmav \sin \t /2 \Quad P(\vh ,\eta ) = \cosh \eta /2 - \vh \cdot \sigmav \sinh \eta /2 \]</div>
+<p>Or, on voit facilement que </p><div class="equation">\[ \s _2 \sigmav ^* \s _2 = -\sigmav \]</div>
+<p>parce que <span class="m">\(\s _2\)</span> anticommute avec <span class="m">\(\s _1\)</span> et <span class="m">\(\s _3\)</span>, et que <span class="m">\(\s _2\)</span> est purement imaginaire. Donc </p><div class="equation">\[ \s _2 R(\nv ,\t )^* \s _2 = R(\nv ,\t ) \mtext {et} \s _2 P(\vh ,\eta )^* \s _2 = P(-\vh ,\eta ) = P(\vh ,\eta )^{-1} \]</div>
+<p>et </p><div class="equation">\[\begin{aligned} \s _2 M^* \s _2 &amp;= \s _2 P^{-1*} \s _2 \s _2 R^* \s _2 = PR = N \\ \s _2 N^* \s _2 &amp;= \s _2 P^{*} \s _2 \s _2 R^* \s _2 = P^{-1}R = M \end{aligned}\]</div>
+<p>Ceci prouve notre assertion que <span class="m">\(\psi _L^c\)</span> se transforme à l’aide de <span class="m">\(N\)</span>, donc comme <span class="m">\(\psi _R\)</span>, et que <span class="m">\(\psi _R^c\)</span> se transforme avec <span class="m">\(M\)</span>, donc comme
+<span class="m">\(\psi _L\)</span>.
+</p><p><span class="partie">B</span> L’opération de conjugaison de charge sur un spineur de Dirac est définie comme <span class="m">\(\psi ^c = i\g ^2\psi ^*\)</span>. Appliquons cette opération
+sur un spineur de Majorana dans la représentation chirale : </p><div class="equation">\[ \psi _M^c = \matrixp {0 &amp; i\s _2 \\ -i\s _2 &amp; 0} \matrixp {\psi _L^* \\ \psi _L^{c*}} = \matrixp {-\psi _L \\ -\psi _L^c} = -\psi _M \]</div>
+<p>Donc, à un signe multiplicatif près (qui n’a pas vraiment d’importance), <span class="m">\(\psi _M\)</span> est son propre conjugué. La contrainte <span class="m">\(\psi _M^c = \psi _M\)</span>
+entraine que les 4 coefficients du développement en mode de <span class="m">\(\psi \)</span> (qui deviennent les opérateurs de création et
+d’annihilation après quantification) ne sont pas indépendants. Il est démontré dans les notes (éq. (<a href="CPT-C.html#eq-eq-C_spineursA">18.31</a>)) que
+</p><div class="equation">\[ u^c_{\pv ,1} = v_{\pv ,1} \qquad u^c_{\pv ,2} = -v_{\pv ,2} \qquad v^c_{\pv ,1} = u_{\pv ,1} \qquad v^c_{\pv ,2} = -u_{\pv ,2} \]</div>
+<p>Le développement en modes (avant quantification) est justement </p><div class="equation">\[ \psi _M(\rv ) = {1\over \sqrt \vol }\sum _\pv \left ( c_{\pv ,1} u_{\pv ,1}\er ^{i\pv \cdot \rv } + c_{\pv ,2} u_{\pv ,2}\er ^{i\pv \cdot \rv } +d^*_{\pv ,1} v_{\pv ,1}\er ^{-i\pv \cdot \rv } + d^*_{\pv ,2} v_{\pv ,2}\er ^{-i\pv \cdot \rv } \right ) \]</div>
+<p>et donc </p><div class="equation">\[ \psi _M^c(\rv ) = {1\over \sqrt \vol }\sum _\pv \left ( c_{\pv ,1}^* v_{\pv ,1}\er ^{-i\pv \cdot \rv } - c_{\pv ,2}^* v_{\pv ,2}\er ^{-i\pv \cdot \rv } + d_{\pv ,1} u_{\pv ,1}\er ^{i\pv \cdot \rv } - d_{\pv ,2} u_{\pv ,2}\er ^{i\pv \cdot \rv } \right ) \]</div>
+<p>Mais comme <span class="m">\(\psi _M^c=-\psi _M\)</span>, et ce pour toute valeur de <span class="m">\(\rv \)</span>, on est forcé d’admettre que </p><div class="equation">\[ d_{\pv ,1} = -c_{\pv ,1} \mtext {et} d_{\pv ,2} = c_{\pv ,2} \]</div>
+<p>Donc </p><div class="equation">\[ \psi _M(\rv ) = {1\over \sqrt \vol }\sum _\pv \left ( c_{\pv ,1} u_{\pv ,1}\er ^{i\pv \cdot \rv } + c_{\pv ,2} u_{\pv ,2}\er ^{i\pv \cdot \rv } -c^*_{\pv ,1} v_{\pv ,1}\er ^{-i\pv \cdot \rv } + c^*_{\pv ,2} v_{\pv ,2}\er ^{-i\pv \cdot \rv } \right ) \]</div>
+<p>ce qui devient le développement annoncé après quantification, c’est-à-dire après avoir remplacé <span class="m">\(c^*_{\pv ,s}\)</span> par
+<span class="m">\(c^\dg _{\pv ,s}\)</span>.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse88.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="CPT-D.html">← L’inversion du temps (T)</a><a class="apres" href="isospin.html">19. Isospin →</a></nav>
+</main>
+</div>
+</body>
+</html>

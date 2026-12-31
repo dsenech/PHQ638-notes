@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>18.C La conjugaison de charge (C) – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a><ol><li><a href="CPT-A.html"><b>A</b> Symétries en mécanique quantique</a></li><li><a href="CPT-B.html"><b>B</b> La parité, ou inversion de l’espace (P)</a></li><li><a aria-current="page" href="CPT-C.html"><b>C</b> La conjugaison de charge (C)</a></li><li><a href="CPT-D.html"><b>D</b> L’inversion du temps (T)</a></li><li><a href="CPT-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="CPT-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="CPT.html">18. Les symétries P, C et T</a></p>
+
+<h2 id="la-conjugaison-de-charge-c"><span class="num">C</span>   <a id="x105-185000C"></a>La conjugaison de charge (C)</h2>
+
+<p><span class="paragraphHead" id="definition1"> <a id="x105-186000"></a><strong>Définition</strong></span>
+L’opération de conjugaison de charge est définie intuitivement comme l’échange des particules et des
+antiparticules. Dans l’espace de Hilbert, cette opération est représentée par un opérateur unitaire <span class="m">\(C\)</span>, dont l’action
+sur les opérateurs de création et d’annihilation doit être la suivante : </p><div class="equation" id="eq-eq-conj_charge"><a id="x105-186001r24"></a>\begin{equation} C c_{\pv ,s} C^{-1} = \xi _c d_{\pv ,s} \Quad C d_{\pv ,s} C^{-1} = \xi _c c_{\pv ,s}~~, \tag{18.24}\end{equation}</div>
+<p>où <span class="m">\(\xi _c\)</span> est une phase qui peut sans peine être choisie égale à l’unité. Cette phase <span class="m">\(\xi _c\)</span> doit être la même pour les deux
+polarisations de spin (<span class="m">\(s=1,2\)</span>) car la conjugaison de charge, en tant qu’opération, doit commuter avec les rotations dans
+l’espace des spins (ces symétries sont indépendantes). Notons donc que la deuxième des équations ci-dessus est
+une conséquence de la première et que les mêmes équations s’appliquent aux opérateurs de création :
+<span class="m">\(C c^\dg _{\pv ,s} C^{-1} = d^\dg _{\pv ,s}\)</span>.
+</p><p>Nous allons montrer que la conjugaison de charge a l’effet suivant sur le champ de Dirac et sur le champ
+électromagnétique : </p><div class="equation" id="eq-eq-C"><a id="x105-186002r25"></a>\begin{equation} \psi \to \psi ^c = C\psi C^{-1} = i\xi _c\g ^2\psi ^* = \xi _c\mathcal {C}\psib ^T \Quad A_\mu \to A^c_\mu = -A_\mu \tag{18.25}\end{equation}</div>
+<p>où la matrice <span class="m">\(\mathcal {C}\)</span> est <span class="m">\(i\g ^2\g ^0\)</span>. Comme cette transformation n’affecte aucunement l’espace et le temps, nous
+n’écrivons pas explicitement les arguments <span class="m">\((\rv ,t)\)</span> des champs impliqués. Notons que la transformation <span class="m">\(\psi \to \psi ^c = i\g ^2\psi ^*\)</span>
+n’est pas vraiment représentable par une matrice, car c’est une transformation <em>antilinéaire</em>, en
+raison de la conjugaison complexe. Cette opération antilinéaire agit dans l’espace des spineurs de
+Dirac, alors que l’opération <span class="m">\(C\)</span> dans l’espace de Hilbert est représentée par un opérateur linéaire et
+unitaire.<span class="footnote-mark"><a href="#fn2x18" id="fn2x18-bk"><sup class="textsuperscript">2</sup></a></span><a id="x105-186003f2"></a>
+Nous allons maintenant vérifier que la transformation (<a href="#eq-eq-C">18.25</a>) laisse l’équation de Dirac inchangée.
+
+</p>
+<p><span class="paragraphHead" id="effet-sur-lequation-de-dirac"> <a id="x105-187000"></a><strong>Effet sur l’équation de Dirac</strong></span>
+Appliquons une conjugaison complexe à l’équation de Dirac en présence d’un champ électromagnétique :
+</p><div class="equation"><a id="x105-187001r26"></a>\begin{equation} (-i\d _\mu -eA_\mu )\g ^{\mu *}\psi ^* - m\psi ^* = 0 \tag{18.26}\end{equation}</div>
+<p>Multiplions ensuite par <span class="m">\(\g ^2\)</span>, en insérant <span class="m">\(-(\g ^2)^2=1\)</span> devant <span class="m">\(\psi ^*\)</span> dans le premier terme : </p><div class="equation"><a id="x105-187002r27"></a>\begin{equation} (i\d _\mu +eA_\mu )\g ^2\g ^{\mu *}\g ^2\g ^2\psi ^* - m\g ^2\psi ^* = 0 \tag{18.27}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Il reste à calculer <span class="m">\(\g ^2\g ^{\mu *}\g ^2\)</span>. Signalons avant tout que <span class="m">\(\g ^{2*}=-\g ^2\)</span>. Donc <span class="m">\(\g ^2\g ^{\mu *}\g ^2 = (\g ^2\g ^\mu \g ^2)^*\)</span>. Si <span class="m">\(\mu \ne 2\)</span>, l’anticommutation donne <span class="m">\(\g ^2\g ^\mu \g ^2 = -\g ^\mu \g ^2\g ^2 = \g ^\mu \)</span>, et ensuite <span class="m">\(\g ^{\mu *}=\g ^\mu \)</span>. Si, au contraire, <span class="m">\(\mu =2\)</span>,
+alors <span class="m">\((\g ^2\g ^\mu \g ^2)^* = -\g ^{2*}=\g ^2 = \g ^\mu \)</span>, car <span class="m">\(\g ^2\)</span> est purement imaginaire, alors que les autres matrices de Dirac sont réelles. On trouve donc <span class="m">\(\g ^2\g ^{\mu *}\g ^2 = \g ^\mu \)</span> et
+</p><div class="equation"><a id="x105-187003r28"></a>\begin{equation} (i\d _\mu +eA_\mu )\g ^\mu (\g ^2\psi ^*) - m\g ^2\psi ^* = 0 \tag{18.28}\end{equation}</div>
+<p>En multipliant par <span class="m">\(i\)</span> on peut exprimer cette équation en fonction de <span class="m">\(\psi ^c\)</span>, ce qui donne </p><div class="equation"><a id="x105-187004r29"></a>\begin{equation} (i\d _\mu + eA_\mu )\g ^\mu \psi ^c - m\psi ^c = 0 \tag{18.29}\end{equation}</div>
+<p>On retrouve donc l’équation de Dirac pour <span class="m">\(\psi ^c\)</span>, mais avec une charge opposée (<span class="m">\(e\to -e\)</span>). Pour retrouver l’équation de Dirac
+originale, il faut aussi appliquer la conjugaison de charge au champ électromagnétique, c’est-à-dire remplacer <span class="m">\(A_\mu \)</span> par
+<span class="m">\(-A^c_\mu \)</span> : </p><div class="equation"><a id="x105-187005r30"></a>\begin{equation} (i\d _\mu - eA^c_\mu )\g ^\mu \psi ^c - m\psi ^c = 0 \tag{18.30}\end{equation}</div>
+<p>La transformation définie en (<a href="#eq-eq-C">18.25</a>) est donc une symétrie de l’électrodynamique quantique.
+
+</p>
+<p><span class="paragraphHead" id="effet-sur-les-spineurs-de-base"> <a id="x105-188000"></a><strong>Effet sur les spineurs de base</strong></span>
+Le fait que la conjugaison de charge appliquée sur le champ de Dirac nécessite l’inversion de la charge électrique
+(<span class="m">\(e\to -e\)</span>) si on ne transforme pas convenablement le champ <span class="m">\(A_\mu \)</span> confirme faiblement l’interprétation de cette transformation
+comme un échange des particules et des antiparticules. Pour confirmer cette interprétation plus solidement, on
+doit appliquer la transformation aux spineurs de base <span class="m">\(u_{\pv ,s}\)</span> et <span class="m">\(v_{\pv ,s}\)</span>. On vérifie sans peine, à l’aide des expressions (<a href="Dirac-C.html#eq-eq-Dirac-libre1">11.33</a>),
+(<a href="Dirac-C.html#eq-eq-Dirac-libre2">11.35</a>) et (<a href="quantif_Dirac-D.html#eq-DiracLibre2">12.37</a>), que </p><div class="equation" id="eq-eq-C_spineursA"><a id="x105-188001r31"></a>\begin{equation} u^c_{\pv ,1} = v_{\pv ,1} \qquad u^c_{\pv ,2} = -v_{\pv ,2} \qquad v^c_{\pv ,1} = u_{\pv ,1} \qquad v^c_{\pv ,2} = -u_{\pv ,2} \tag{18.31}\end{equation}</div>
+<p>On constate que les spineurs décrivant les électrons ont été échangés avec ceux décrivant les positrons, modulo
+un signe. Or ce signe est embêtant : on préfère qu’il soit le même pour les deux polarisations, étant donné que la
+phase <span class="m">\(\xi _c\)</span> doit être la même pour les deux polarisations. Il suffit pour cela de changer le signe de <span class="m">\(v_{\pv ,2}\)</span>, ce qui est
+parfaitement légitime, suite à quoi les relations ci-dessus deviennent </p><div class="equation" id="eq-eq-C_spineurs"><a id="x105-188002r32"></a>\begin{equation} u^c_{\pv ,1} = v_{\pv ,1} \qquad u^c_{\pv ,2} = v_{\pv ,2} \qquad v^c_{\pv ,1} = u_{\pv ,1} \qquad v^c_{\pv ,2} = u_{\pv ,2} ~~. \tag{18.32}\end{equation}</div>
+<p>Insistons sur le fait que ce changement est requis afin que l’opération de conjugaison de charge commute avec les
+opérations de rotation dans l’espace des spins; il ne serait pas nécessaire si la transformation <span class="m">\(\eqref {eq:C}\)</span> n’était pas
+antilinéaire dans l’espace des spineurs de Dirac.
+</p><p>En substituant le développement en modes du champ de Dirac, la correspondance entre <span class="m">\(C\psi C^{-1}\)</span> et <span class="m">\(\psi ^c\)</span> s’exprime comme
+suit : </p><div class="equation"><a id="x105-188003r33"></a>\begin{align} C\psi C^{-1} &amp;= {1\over \sqrt \vol }\sum _\pv \sum _{s=1,2} \left ( Cc_{\pv ,s}C^{-1}\; u_{\pv ,s}\er ^{i\pv \cdot \rv } + Cd^\dg _{\pv ,s}C^{-1}\; v_{\pv ,s}\er ^{-i\pv \cdot \rv } \right ) \notag \\ &amp;= {1\over \sqrt \vol }\sum _\pv \sum _{s=1,2} \left ( d_{\pv ,s}\; u_{\pv ,s}\er ^{i\pv \cdot \rv } + c^\dg _{\pv ,s}\; v_{\pv ,s}\er ^{-i\pv \cdot \rv } \right ) \tag{18.33}\end{align}</div>
+<p>En revanche, en appliquant la conjugaison de charge sur le champ <span class="m">\(\psi \)</span> directement, en interprétant la
+conjugaison complexe comme un conjugué hermitien lorsqu’elle s’applique sur des opérateurs, on trouve
+</p><div class="equation"><a id="x105-188004r34"></a>\begin{align} \psi ^c &amp;= {1\over \sqrt \vol }\sum _\pv \sum _{s=1,2} \left ( c^\dg _{\pv ,s}\; i\g ^2 u^*_{\pv ,s}\er ^{-i\pv \cdot \rv } + d_{\pv ,s}\; i\g ^2 v^*_{\pv ,s}\er ^{i\pv \cdot \rv } \right ) \notag \\ &amp;= {1\over \sqrt \vol }\sum _\pv \sum _{s=1,2} \left ( c^\dg _{\pv ,s} v_{\pv ,s}\er ^{-i\pv \cdot \rv } + d_{\pv ,s} u_{\pv ,s}\er ^{i\pv \cdot \rv } \right ) \tag{18.34}\end{align}</div>
+<p>On constate que les deux expressions <span class="m">\(C\psi C^{-1}\)</span> et <span class="m">\(\psi ^c\)</span> coïncident, ce qui confirme la définition (<a href="#eq-eq-C">18.25</a>) de la conjugaison de
+charge sur un spineur de Dirac.
+</p><p>Remarques :
+     </p><ol><li>dans une représentation des matrices différente de celle de Dirac, la matrice de conjugaison de charge <span class="m">\(\Ccal \) </span>n’aura plus la
+     forme (<a href="#eq-eq-C">18.25</a>), soit <span class="m">\(\Ccal = i\g ^2\g ^0\)</span>. Par contre, elle respectera toujours la propriété <div class="equation"><a id="x105-188006r35"></a>\begin{equation} \Ccal \tilde \g ^\mu \Ccal ^{-1} = -\g ^\mu \tag{18.35}\end{equation}</div>
+
+     </li><li>Une autre façon de voir comment la parité des antiparticules est l’opposée de celle des particules est de noter que les
+     opérations d’inversion de l’espace et de conjugaison de charge sur un spineur de Dirac anticommutent,
+     en raison de l’anticommutation des matrices <span class="m">\(\g ^0\) </span>et <span class="m">\(\g ^2\)</span>. Ainsi, la parité agit sur le champ conjugué ainsi :
+     <div class="equation"><a id="x105-188008r36"></a>\begin{equation} \mathcal {P}\mathcal {C}\psi (\rv ,t) = i\xi _c\eta \g ^0\g ^2\psi ^*(-\rv ,t) \tag{18.36}\end{equation}</div>
+
+     <p>Si on conjugue le résultat de nouveau, on trouve </p><div class="equation"><a id="x105-188009r37"></a>\begin{equation} \mathcal {C}\mathcal {P}\mathcal {C}\psi (\rv ,t) = i\xi _c\g ^2\left (i\xi _c\eta \g ^0\g ^2\psi ^*(-\rv ,t)\right )^* = -\eta \g ^0\psi (-\rv ,t) = -\mathcal {P}\psi (\rv ,t) \tag{18.37}\end{equation}</div>
+
+     <p>où on a tenu compte du fait que <span class="m">\(i\g ^2\) </span>est réel et que <span class="m">\(\g ^2\g ^0\g ^2 = \g ^0\)</span>. Cela signifie que si on applique la parité dans un univers «conjugué
+     de charge» et qu’on revient ensuite à notre univers, le signe de la parité intrinsèque a changé : les antiparticules ont
+     une parité opposée aux particules.</p></li></ol>
+
+<p><span class="paragraphHead" id="conjugaison-de-charge-du-photon"> <a id="x105-189000"></a><strong>Conjugaison de charge du photon</strong></span>
+Une particule qui est sa propre antiparticule est en principe un état propre de l’opérateur <span class="m">\(C\)</span> de conjugaison de
+charge. Comme le champ électromagnétique <span class="m">\(A_\mu \)</span> ne fait que changer de signe lors de la conjugaison de charge, les
+états à un photon sont donc des états propres de l’opérateur <span class="m">\(C\)</span>, avec valeur propre <span class="m">\(-1\)</span>.
+
+</p>
+<p><span class="paragraphHead" id="champ-scalaire-complexe"> <a id="x105-190000"></a><strong>Champ scalaire complexe</strong></span>
+L’opération de conjugaison de charge sur un champ scalaire complexe <span class="m">\(\phi \)</span> est simplement définie comme une
+conjugaison complexe, multipliée par une phase intrinsèque : </p><div class="equation"><a id="x105-190001r38"></a>\begin{equation} \phi ^c = \eta _C \phi ^* \tag{18.38}\end{equation}</div>
+<p>Il est plutôt évident que l’équation de Klein-Gordon pour le champ complexe ne sera pas affectée par cette
+transformation, et que le couplage minimal au champ électromagnétique restera inchangé si le champ
+électromagnétique subit aussi la transformation <span class="m">\(A_\mu \mapsto A^c_\mu = -A_\mu \)</span>.
+
+</p>
+<p><span class="paragraphHead" id="application-desintegration-du-pion-neutre-et-du-positronium"> <a id="x105-191000"></a><strong>Application : désintégration du pion neutre et du positronium</strong></span>
+<a id="x105-191000doc"></a>
+Le pion neutre <span class="m">\(\pi ^0\)</span> est un état lié d’un quark <span class="m">\(q\)</span> et de son antiquark <span class="m">\(\bar q\)</span> (en fait, principalement la superposition de deux
+états liés, <span class="m">\(u\bar u\)</span> et <span class="m">\(d\bar d\)</span>, mais ce détail n’est pas important ici). On est en droit d’affirmer que la fonction d’onde du quark <span class="m">\(q\)</span> et
+de l’antiquark <span class="m">\(\bar q\)</span> est spatialement symétrique, comme c’est le cas généralement pour l’état fondamental d’un
+système de deux particules. Par contre, le pion possède un spin nul, et est donc dans un état de singulet de spin,
+qui est antisymétrique lors de l’échange du quark et de l’antiquark. Symboliquement, l’état de spin du pion est
+donc </p><div class="equation"><a id="x105-191001r39"></a>\begin{equation} |\pi ^0\R = \frac 1{\sqrt 2}\left ( |q_\ups \bar q_\dn \R - |q_\dn \bar q_\ups \R \right ) \tag{18.39}\end{equation}</div>
+<p>L’opération de conjugaison de charge va échanger le quark <span class="m">\(q\)</span> de spin <span class="m">\(s\)</span> avec l’antiquark <span class="m">\(\bar q\)</span> de même spin, comme à
+l’éq. (<a href="#eq-eq-conj_charge">18.24</a>), de sorte que l’effet net sur l’état du pion est : </p><div class="equation"><a id="x105-191002r40"></a>\begin{equation} C|\pi ^0\R = \frac 1{\sqrt 2}\left (|\bar q_\ups q_\dn \R -|\bar q_\dn q_\ups \R \right ) \tag{18.40}\end{equation}</div>
+<p>Comme les états à plusieurs fermions sont antisymétriques lors de l’échange de deux particules, on retrouve l’état
+original si on met le quark et l’antiquark dans le même ordre qu’au départ : </p><div class="equation"><a id="x105-191003r41"></a>\begin{equation} C|\pi ^0\R = \frac 1{\sqrt 2}\left ( |q_\ups \bar q_\dn \R - |q_\dn \bar q_\ups \R \right ) = |\pi ^0\R \tag{18.41}\end{equation}</div>
+<p>On conclut que le pion a une valeur propre de <span class="m">\(C\)</span> égale à <span class="m">\(+1\)</span>. Si l’état quark-antiquark était de spin <span class="m">\(s\)</span> et de moment
+cinétique orbital <span class="m">\(l\)</span> au lieu de <span class="m">\(s=0\)</span> et <span class="m">\(l=0\)</span> comme le <span class="m">\(\pi ^0\)</span>, la valeur propre de <span class="m">\(C\)</span> serait plutôt <span class="m">\((-1)^{s+l}\)</span>. Ce raisonnement s’applique à tout
+état formé d’un fermion et de son antifermion. En particulier, le positronium dans son état singulet de spin (ou
+<em>parapositronium</em>) aurait aussi une valeur <span class="m">\(C=1\)</span>, alors que dans son état triplet (ou <em>orthopositronium</em>), il aurait la valeur
+<span class="m">\(C=-1\)</span>.
+</p><p>Le pion neutre ayant donc <span class="m">\(C=1\)</span>, les produits de sa désintégration doivent aussi, au total, avoir <span class="m">\(C=1\)</span>. Le photon ayant <span class="m">\(C=-1\)</span>, le
+pion ne peut donc pas se désintégrer en un seul photon. Bien sûr, le pion ne pourrait pas se désintégrer en un seul
+photon pour de simples raisons cinématiques, mais l’interdiction du processus par la conservation de <span class="m">\(C\)</span> vaut pour
+des photons virtuels également, de sorte que la désintégration <span class="m">\(\pi ^0\to e\bar e\)</span>, via un photon virtuel, est également interdite. Le
+mode dominant de désintégration du <span class="m">\(\pi ^0\)</span> est en deux photons : <span class="m">\(\pi ^0\to 2\g \)</span> (<span class="m">\(98{,}8\,\mathrm {\%}\)</span>), alors que le rapport d’embranchement pour <span class="m">\(\pi ^0\to e\bar e\)</span> est de
+<span class="m">\(6\ala {-8}\)</span>, signe d’une très faible violation de la symétrie <span class="m">\(C\)</span> dans ce processus (vraisemblablement par l’intermédiaire des
+interactions faibles).
+</p><p>De même, le parapositronium se désintègre en deux photons, avec une vie moyenne de <span class="m">\({0{,}1244\,\mathrm{ns}}\)</span>. L’orthopositronium, lui,
+doit se désintégrer en un nombre impair de photons. Comme il ne peut se désintégrer en un seul photon car ce
+processus ne pourrait conserver à la fois l’énergie et la quantité de mouvement, il se désintègre en trois photons,
+avec une probabilité plus faible (c’est un processus du troisième ordre et non du deuxième ordre) et donc une vie
+moyenne plus longue, de <span class="m">\({138{,}6\,\mathrm{ns}}\)</span>.
+</p><p><span class="marge">Parité du pion</span>À noter que la parité du <span class="m">\(\pi ^0\)</span> doit être <span class="m">\(-1\)</span>, par l’argument suivant : l’inversion de l’espace se trouve à
+inverser la coordonnée relative du quark et de son antiquark, ce qui donne un signe <span class="m">\(+1\)</span> car la fonction d’onde est
+symétrique dans l’état fondamental. Par contre, la parité intrinsèque de l’antiquark étant l’opposée de celle du
+quark, l’effet net de la transformation de parité sur le <span class="m">\(\pi ^0\)</span> est <span class="m">\(-1\)</span>.<a id="x105-191003rdoc"></a> Le pion (chargé ou neutre) est donc une particule
+<em>pseudo-scalaire</em>, c’est-à-dire que le champ décrivant cette particule devrait être un pseudo-scalaire et non un
+champ scalaire. Si le moment orbital de la paire quark-antiquark était <span class="m">\(l\)</span>, alors la parité serait <span class="m">\((-1)^{l+1}\)</span>. La même
+combinaison de quark-antiquark avec <span class="m">\(l=1\)</span> représente en fait un méson de spin <span class="m">\(J=1\)</span> formant un <em>vecteur polaire</em>, le
+<span class="m">\(\rho \)</span>.
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x105-186004x"></a><span class="note-num"><a href="#fn2x18-bk" id="fn2x18">2.</a></span>Voir à cet effet <a class="url" href="https://hal.archives-ouvertes.fr/file/index/docid/316047/filename/QFTfermions.pdf">https://hal.archives-ouvertes.fr/file/index/docid/316047/filename/QFTfermions.pdf</a></p></aside> 
+     </div> 
+<a id="tailtse86.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="CPT-B.html">← La parité, ou inversion de l’espace (P)</a><a class="apres" href="CPT-D.html">L’inversion du temps (T) →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>15.F Théorie de Yukawa-Stückelberg de l’interaction forte – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a><ol><li><a href="QED-A.html"><b>A</b> Hamiltonien d’interaction électron-photon</a></li><li><a href="QED-B.html"><b>B</b> Règles de Feynman</a></li><li><a href="QED-C.html"><b>C</b> Exemples de processus</a></li><li><a href="QED-D.html"><b>D</b> Interaction de Yukawa</a></li><li><a href="QED-E.html"><b>E</b> Champ scalaire chargé</a></li><li><a aria-current="page" href="QED-F.html"><b>F</b> Théorie de Yukawa-Stückelberg de l’interaction forte</a></li><li><a href="QED-G.html"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="QED-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="QED.html">15. L’électrodynamique quantique</a></p>
+
+<h2 id="theorie-de-yukawastuckelberg-de-linteraction-forte"><span class="num">F</span>   <a id="x88-139000F"></a>Théorie de Yukawa-Stückelberg de l’interaction forte</h2>
+<p>Le physicien japonais Hideki <span class="nom">Yukawa </span>et le physicien suisse Ernst
+<span class="nom">Stückelberg</span><span class="footnote-mark"><a href="#fn1x15" id="fn1x15-bk"><sup class="textsuperscript">1</sup></a></span><a id="x88-139001f1"></a>
+proposèrent indépendamment, en 1935, que la force nucléaire devait sa très courte portée au fait qu’elle était
+transmise par des particules massives, décrites par un champ scalaire, comme ci-haut. On appela ces particules
+hypothétiques <em>mésons</em>. En supposant que la portée de l’interaction forte est de \(1\) \(\mathrm {fm}\) à \(2\) \(\mathrm {fm}\), on conclut que la masse des
+mésons doit être située entre \(100\) \(\mathrm {MeV}\) et \(200\) \(\mathrm {MeV}\).
+</p><p>Notons qu’il doit y avoir trois types de mésons, de charges électriques <span class="m">\(\pm e\)</span> et zéro, qu’on note respectivement <span class="m">\(\pi ^\pm \)</span> et <span class="m">\(\pi ^0\)</span>. Le
+méson neutre <span class="m">\(\pi ^0\)</span> est représenté par un champ scalaire réel et est échangé lors de collisions entre protons ou entre
+neutrons, comme représenté sur le premier diagramme de l’éq. (<a href="#eq-eq-yukawa_diagrams">15.42</a>). Le méson chargé <span class="m">\(\pi ^\pm \)</span> est représenté par un
+champ scalaire complexe et est échangé entre protons et neutrons, comme représenté dans le deuxième
+diagramme de l’éq. (<a href="#eq-eq-yukawa_diagrams">15.42</a>) : </p><div class="equation" id="eq-eq-yukawa_diagrams"><a id="x88-139003r42"></a>\begin{equation} \style{background:url('figs/mesons_yukawa.svg') center/contain no-repeat}{\Space{21.9em}{3.80em}{3.30em}} \tag{15.42}\end{equation}</div>
+<p><span class="paragraphHead" id="decouverte-des-mesons"> <a id="x88-140000"></a><strong>Découverte des mésons</strong></span>
+La découverte, en 1936, parmi les rayons cosmiques, de particules de masse <span class="m">\(\sim {105\,\mathrm{MeV}}\)</span>, fit penser que la particule
+hypothétique de Yukawa était enfin révélée. On se rendit compte très rapidement que cette particule n’avait pas
+les propriétés voulues. C’était en fait le <em>muon</em>, qu’on appelait initialement le méson-<span class="m">\(\mu \)</span>. Le véritable
+méson, le méson-<span class="m">\(\pi \)</span> ou <em>pion</em>, fut découvert en 1947. Le méson neutre (<span class="m">\(\pi ^0\)</span>) a une masse de \(135\mathord {,}0\) \(\mathrm {MeV}\) et le méson
+chargé une masse de \(139\mathord {,}6\) \(\mathrm {MeV}\). En fait, une pléthore de particules analogues au méson fut découverte dans
+les années qui suivirent. La théorie de Yukawa n’est manifestement pas une théorie fondamentale
+de l’interaction forte, quoiqu’elle représente bien certaines de ses propriétés. Fondamentalement,
+les mésons sont formés de quarks, comme les nucléons. Plus précisément, les mésons sont formés
+d’un quark lié à un antiquark, et l’échange de mésons entre deux nucléons peut être vu comme la
+manifestation de l’échange de quarks entre deux nucléons. Nous reviendrons sur ce sujet dans le
+chapitre portant sur la classification des hadrons, les particules qui interagissent par l’interaction
+forte.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+                                                                                         
+                                                                                         
+<ol><li>Le hamiltonien d’interaction électron-photon <span class="m">\(e\int \dr ^3r\,A_\mu \psib \g ^\mu \psi \)</span>, développé sur les modes du champ de Dirac et du
+     champ électromagnétique, produit huit termes : chacun correspond à un processus élémentaire et
+     à un vertex distinct de la théorie des perturbations ordinaire (fig. <a href="QED-A.html#fig-15.1">15.1</a>). Dans les diagrammes de
+     Feynman, ces huit vertex se fondent en un seul – le vertex fondamental de la QED. Les flèches,
+     dirigées en sens contraires pour les électrons et les positrons, restent continues aux vertex : une
+     antiparticule se lit comme une particule remontant le temps.
+     </li><li>Les  règles  de  Feynman  de  la  QED  (§<a href="QED-B.html#regles-de-feynman1">15.B</a>,  tableau <a href="QED-B.html#facteurs-associes-aux-differents-elements-dun-diagramme-de-feynman">15.1</a>)  sont  celles  du  champ  scalaire,  avec  des
+     facteurs propres : un spineur <span class="m">\(u\)</span> ou <span class="m">\(\bar v\)</span> par ligne externe entrante, un vecteur de polarisation <span class="m">\(\eps _\mu \)</span> par photon
+     externe, un facteur <span class="m">\(-ie\g ^\mu \)</span> par vertex, un propagateur <span class="m">\(-ig_{\mu \nu }/q^2\)</span> pour un photon virtuel et <span class="m">\(i(\pslash +m)/(p^2-m^2)\)</span> pour un fermion virtuel.
+     Deux règles sont propres aux fermions : les diagrammes différant par la permutation de deux lignes
+     externes identiques se combinent avec un signe relatif, et chaque boucle fermionique porte un facteur
+     <span class="m">\(-1\)</span>.
+     </li><li>Dans la normalisation relativiste, les facteurs <span class="m">\((2E_\pv )^{-1/2}\)</span> disparaissent des spineurs (<a href="QED-B.html#eq-eq-Dirac-libre3">15.7</a>) et (<a href="QED-B.html#eq-eq-Dirac-libre4">15.8</a>), dont les
+     relations de complétude (<a href="QED-B.html#eq-spincompletude">15.10</a>) s’écrivent au moyen de la notation <span class="m">\(\pslash =p_\mu \g ^\mu \)</span>.
+     </li><li>Quand les polarisations ne sont ni préparées ni mesurées, on somme sur celles de l’état final et
+     on moyenne sur celles de l’état initial. La <em>formule de Casimir</em> (<a href="QED-B.html#eq-Casimir">15.12</a>) – conséquence immédiate des
+     relations de complétude – convertit alors cette somme en une trace de matrices de Dirac, avec <span class="m">\(\pslash -m\)</span> au
+     lieu de <span class="m">\(\pslash +m\)</span> pour les antifermions (<a href="QED-B.html#eq-Casimir2">15.16</a>). Les traces se calculent par les formules (<a href="QED-B.html#eq-traceGamma">15.18</a>), celle d’un
+     nombre impair de matrices étant nulle.
+     </li><li>La diffusion électron-muon (<a href="QED-C.html#eq-e-mu0">15.19</a>), où les deux fermions sont distincts, ne fait intervenir qu’un
+     diagramme,  d’amplitude (<a href="QED-C.html#eq-e-mu1">15.20</a>);  la  moyenne  de  son  carré (<a href="QED-C.html#eq-e-mu2">15.21</a>)  donne  la  formule  de  Mott
+     dans la limite d’un muon infiniment massif. La diffusion Møller (<a href="QED-C.html#eq-Moller-fig">15.23</a>) exige deux diagrammes,
+     les  particules  finales  étant  identiques;  la  diffusion  Bhabha (<a href="QED-C.html#eq-Bhabha-fig">15.24</a>)  en  exige  deux  aussi,  l’un
+     d’annihilation, l’autre d’échange.
+     </li><li>Le   diagramme   d’annihilation   seul   décrit   la   production   d’une   paire   muon-antimuon   ou
+     quark-antiquark, dont la section efficace ultrarelativiste <span class="m">\(\s =N_cQ_f^2(4\pi /3)(\alpha ^2/s)\)</span> porte le facteur de couleur <span class="m">\(N_c\)</span> – égal à 3 pour
+     les quarks. La diffusion Compton (<a href="QED-C.html#eq-Compton-fig">15.29</a>), avec ses deux diagrammes différant par la permutation
+     des photons, mène à la section de Klein-Nishina, qui se réduit à la section de Thomson dans la limite
+     non relativiste, le carré du rayon classique de l’électron y jouant le rôle de surface effective.
+     </li><li>Le couplage le plus simple entre un champ scalaire et un champ de Dirac est le <em>couplage de Yukawa
+     </em><span class="m">\(\Lcal _I=-g\psib \psi \phi \)</span>, qui ajoute aux règles précédentes un vertex propre reliant deux lignes fermioniques à une ligne de
+     boson scalaire.
+     </li><li>Un champ scalaire ne peut être couplé au champ électromagnétique que s’il est <em>complexe</em> (<a href="QED-E.html#eq-eq-scalaire_complexe">15.37</a>),
+     seule  façon  d’admettre  une  transformation  de  jauge.  Le  couplage  minimal  engendre  alors  deux
+     vertex : l’un cubique, en <span class="m">\(e\)</span>, où les dérivées donnent un facteur <span class="m">\(p_\mu +p'_\mu \)</span>, l’autre quartique, en <span class="m">\(e^2\)</span>, qui compte donc
+     pour deux ordres. La ligne du boson chargé porte une flèche, pour le distinguer de son antiparticule.
+     C’est l’<em>électrodynamique scalaire</em>.
+     </li><li><span class="nom">Yukawa </span>et <span class="nom">Stückelberg </span>proposèrent en 1935 d’attribuer la courte portée de la force nucléaire à
+     l’échange de particules massives, les <em>mésons </em>: une portée de \(1\) \(\mathrm {fm}\) à \(2\) \(\mathrm {fm}\) impose une masse de \(100\) \(\mathrm {MeV}\) à \(200\) \(\mathrm {MeV}\). Il en faut
+     trois, <span class="m">\(\pi ^\pm \)</span> et <span class="m">\(\pi ^0\)</span>, respectivement échangés entre nucléons de charges différentes ou identiques (<a href="#eq-eq-yukawa_diagrams">15.42</a>). La
+     particule de \(105\) \(\mathrm {MeV}\) trouvée en 1936 s’est révélée être le muon; le vrai pion ne fut identifié qu’en 1947.
+     La prolifération de mésons qui suivit montre que la théorie de Yukawa n’est pas fondamentale : les
+     mésons sont eux-mêmes des paires quark-antiquark, et leur échange traduit celui de quarks entre
+     nucléons.</li></ol>
+</div>
+
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x88-139002xF"></a><span class="note-num"><a href="#fn1x15-bk" id="fn1x15">1.</a></span>Stückelberg est la victime la plus flagrante d’un manque de reconnaissance en physique théorique au 20e siècle. Il est
+l’auteur de trois découvertes majeures qui ont valu à d’autres des prix Nobel : (1) l’hypothèse du boson intermédiaire
+pour la force nucléaire ; (2) un traitement cohérent des divergences en électrodynamique quantique – la théorie de la
+renormalisation ; (3) la notion de groupe de renormalisation (1954). Dans le premier cas, il a formulé l’hypothèse la même
+année que Yukawa. Dans le deuxième cas, son travail a été refusé par la <em>Physical Review </em>et une version a été publiée
+dans une revue suisse (en français), des années avant les travaux de Tomonaga, Schwinger et Feynman (1947). Enfin, la
+notion de groupe de renormalisation et son application à la physique statistique ont valu à K. Wilson le prix Nobel en
+1982.</p></aside> 
+                                                                                      </div> 
+<a id="tailtse72.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="QED-E.html">← Champ scalaire chargé</a><a class="apres" href="QED-G.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

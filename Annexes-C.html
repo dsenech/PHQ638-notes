@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>27.C Vecteurs et tenseurs – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a><ol><li><a href="Annexes-A.html"><b>A</b> Constantes physiques et facteurs de conversion</a></li><li><a href="Annexes-B.html"><b>B</b> Unités électromagnétiques</a></li><li><a aria-current="page" href="Annexes-C.html"><b>C</b> Vecteurs et tenseurs</a></li><li><a href="Annexes-D.html"><b>D</b> Groupes définis par des matrices</a></li><li><a href="Annexes-E.html"><b>E</b> Tableau des principales particules subatomiques</a></li></ol><p class="vue"><a href="Annexes-complet.html">Tout le chapitre sur une page</a></p></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="Annexes.html">27. Annexes</a></p>
+
+<h2 id="vecteurs-et-tenseurs"><span class="num">C</span>   <a id="x147-284000C"></a>Vecteurs et tenseurs</h2>
+<p>L’objectif de cette annexe est d’introduire les notions de composantes covariantes et contravariantes de
+vecteurs et de tenseurs. Pour rendre la discussion plus intuitive, nous travaillerons dans l’espace
+cartésien à trois dimensions, mais les concepts seront immédiatement généralisables à l’espace-temps
+quadridimensionnel.
+
+</p>
+<p><span class="likeparagraphHead" id="composantes-covariantes-et-contravariantes"> <a id="x147-285000"></a>Composantes covariantes et contravariantes</span>
+Considérons une base <span class="m">\(\{ \ev _1,\ev _2,\ev _3\}\)</span> dans l’espace tridimensionnel. Cette base n’est pas nécessairement orthonormée. Tout
+vecteur <span class="m">\(\Av \)</span> peut être décomposé selon cette base. Nous allons cependant utiliser une notation légèrement différente
+de celle de l’annexe précédente, en plaçant certains indices en haut : </p><div class="equation"><a id="x147-285001r7"></a>\begin{equation} \Av = A^1\ev _1 + A^2\ev _2 + A^3\ev _3 = A^i\ev _i \tag{27.7}\end{equation}</div>
+<p>La convention de sommation sur les indices répétés sera appliquée, et ceux-ci apparaitront toujours l’un en haut,
+l’autre en bas. Les 3 quantités <span class="m">\(A^i\)</span> sont appelées <em>composantes contravariantes </em>du vecteur <span class="m">\(\Av \)</span>. La raison de cette
+appellation est donnée dans ce qui suit, et est au cœur de la présente annexe. Supposons qu’on procède à un
+changement de base, c’est-à-dire qu’on définit une nouvelle base <span class="m">\(\{\ev '_j\}\)</span>, qui nous permet d’exprimer les vecteurs de
+l’ancienne base : </p><div class="equation"><a id="x147-285002r8"></a>\begin{equation} \ev _i = S^j{}_i \ev '_j \tag{27.8}\end{equation}</div>
+<p>où les coefficients <span class="m">\(S^j{}_i\)</span> forment une matrice <span class="m">\(\Sc \)</span> non singulière (indice de rangée à gauche, indice de colonne à droite). Il
+s’agit bien sûr d’une notation abrégée (indicielle, avec convention de sommation sur les indices répétés) dont la
+version longue est la suivante : </p><div class="equation"><a id="x147-285003r9"></a>\begin{equation} \begin{aligned} \ev _1 &amp;= S^1{}_1\ev '_1 + S^2{}_1\ev '_2 + S^3{}_1\ev '_3 \\ \ev _2 &amp;= S^1{}_2\ev '_1 + S^2{}_2\ev '_2 + S^3{}_2\ev '_3 \\ \ev _3 &amp;= S^1{}_3\ev '_1 + S^2{}_3\ev '_2 + S^3{}_3\ev '_3~~. \end{aligned} \tag{27.9}\end{equation}</div>
+<p>Le vecteur <span class="m">\(\Av \)</span> s’exprime également dans l’une ou l’autre base : </p><div class="equation" id="eq-eq-vecteur1"><a id="x147-285004r10"></a>\begin{equation} \Av = A^j\ev _j = A'{}^i\ev '_i = A^j S^i{}_j \ev '_i \implies A'{}^i = S^i{}_j A^j \tag{27.10}\end{equation}</div>
+<p>Les composantes <span class="m">\(A^j\)</span> doivent s’exprimer en fonction des composantes <span class="m">\(A'{}^i\)</span> par l’intermédiaire de la matrice inverse <span class="m">\(\Sc ^{-1}\)</span> :
+</p><div class="equation"><a id="x147-285005r11"></a>\begin{equation} A{}^i = (S^{-1})^i{}_j A^{\prime j} \tag{27.11}\end{equation}</div>
+<p>Autrement dit, les composantes contravariantes se transforment à l’aide de la matrice inverse transposée de celle
+utilisée pour transformer les vecteurs de base (d’où l’expression <em>contravariante</em>).
+</p>
+<figure class="cote" id="fig-27.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/bases.svg" alt="Figure 27.1 – Bases directe et duale." loading="lazy" style="width:14.6em;aspect-ratio:152.622/157.147"><a id="x147-285006r1"></a>
+
+<figcaption><span class="fig-num"> Figure 27.1 – </span><span class="content">Bases directe et duale.                                                                </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>À la base <span class="m">\(\{\ev _i\}\)</span> on associe une <em>base duale </em><span class="m">\(\{\ev ^i\}\)</span> (l’indice est maintenant en haut) définie par la relation </p><div class="equation"><a id="x147-285007r12"></a>\begin{equation} \ev ^i\cdot \ev _j = \delta ^i_j \tag{27.12}\end{equation}</div>
+<p>Comme la relation entre une base et sa duale est la même pour toutes les bases (<span class="m">\(\ev ^i\cdot \ev _j = \ev '{}^i\cdot \ev '_j = \delta ^i_j\)</span>) et qu’elle a la même structure
+que la relation (<a href="#eq-eq-vecteur1">27.10</a>), on en déduit immédiatement que les vecteurs de la base duale se transforment aussi comme
+les composantes contravariantes lors d’un changement de base : </p><div class="equation"><a id="x147-285008r13"></a>\begin{equation} \ev '{}^i = S^i{}_j \ev ^j \tag{27.13}\end{equation}</div>
+<p>Autrement dit, la base duale est contravariante. Les bases directe et duale sont illustrées sur la figure
+<a href="#fig-27.1">27.1</a>.
+</p><p>Tout vecteur peut également être représenté de manière unique sur la base duale, mais cette fois par des
+composantes dites <em>covariantes </em>: </p><div class="equation"><a id="x147-285009r14"></a>\begin{equation} \Av = A_i\ev ^i = A'_i\ev '{}^i \tag{27.14}\end{equation}</div>
+<p>Il est maintenant évident que les composantes covariantes méritent ce nom parce qu’elles se transforment de la
+même manière que les vecteurs de base : </p><div class="equation"><a id="x147-285010r15"></a>\begin{equation} A_i = S^j{}_i A'_j \tag{27.15}\end{equation}</div>
+<p>Les composantes covariantes s’obtiennent par projection du vecteur sur la base originale : </p><div class="equation"><a id="x147-285011r16"></a>\begin{equation} A_i = \Av \cdot \ev _i \tag{27.16}\end{equation}</div>
+<p>Si la base duale coïncide avec la base directe, alors il n’y a pas lieu de distinguer entre composantes covariantes et
+contravariantes. C’est le cas avec une base orthonormée dans l’espace euclidien à trois dimensions, et c’est pour
+cela que nous avons toujours placé les indices en bas dans ce cas. Par contre, pour une base générale, la
+distinction entre les deux types de composantes est essentielle. Elle est aussi importante dans la
+description des quadrivecteurs en relativité, car l’espace-temps de Minkowski n’est pas euclidien, mais
+pseudo-euclidien.
+
+</p>
+<p><span class="likeparagraphHead" id="tenseurs"> <a id="x147-286000"></a>Tenseurs</span>
+Si <span class="m">\(\{\ev _i\}\)</span> est une base de l’espace vectoriel <span class="m">\(V\)</span>, alors les produits <span class="m">\(\{\ev _i\otimes \ev _j\}\)</span> forment une base de l’espace produit tensoriel <span class="m">\(V\otimes V\)</span>. On peut
+aussi utiliser la base duale, ou deux bases mixtes : <span class="m">\(\{\ev ^i\otimes \ev ^j\}\)</span>, <span class="m">\(\{\ev _i\otimes \ev ^j\}\)</span> et <span class="m">\(\{\ev ^i\otimes \ev _j\}\)</span>. Dans cet espace produit, on définit des tenseurs de rang 2,
+caractérisés par des composantes à deux indices : </p><div class="equation"><a id="x147-286001r17"></a>\begin{equation} \Tv = T^{ij}\,\ev _i\otimes \ev _j = T_{ij}\,\ev ^i\otimes \ev ^j = T^i{}_j\,\ev _i\otimes \ev ^j = T_i{}^j\,\ev ^i\otimes \ev _j \tag{27.17}\end{equation}</div>
+<p>On constate immédiatement que, lors d’un changement de base, ces composantes se transforment de la manière
+suivante : </p><div class="equation">\begin{align*} T'^{ij} &amp;= S^i{}_k S^j{}_l T^{kl} \notag \\ T'_{ij} &amp;= (S^{-1})^k{}_i (S^{-1})^l{}_j T_{kl} \notag \\ T'{}^i{}_j &amp;= S^i{}_k (S^{-1})^l{}_j T^k{}_l \notag \\ T'_i{}^j &amp;= (S^{-1})^k{}_i S^j{}_l T_k{}^l \end{align*}</div>
+<p>Par abus de langage, on donne le nom de tenseur aux composantes elles-mêmes, et on appelle <span class="m">\(T_{ij}\)</span> un
+tenseur covariant, <span class="m">\(T^{ij}\)</span> un tenseur contravariant, alors que les ensembles <span class="m">\(T_i{}^j\)</span> et <span class="m">\(T^i{}_j\)</span> sont qualifiés de <em>tenseurs
+mixtes</em>.
+</p><p>On définit généralement des tenseurs de rang <span class="m">\(N\)</span>, sur l’espace produit tensoriel <span class="m">\(V\otimes V\otimes \cdots \otimes V\)</span> (<span class="m">\(N\)</span> facteurs), qui comportent <span class="m">\(N\)</span> indices.
+Un tenseur de rang un est un vecteur. Un tenseur de rang zéro est un scalaire (une quantité invariante, c’est-à-dire
+qui est indépendante de la base utilisée).
+
+                                                                                         
+                                                                                         
+</p>
+<p><span class="likeparagraphHead" id="tenseur-metrique"> <a id="x147-287000"></a>Tenseur métrique</span>
+La base <span class="m">\(\{\ev _i\}\)</span> peut bien sûr être exprimée dans la base duale : </p><div class="equation"><a id="x147-287001r18"></a>\begin{equation} \ev _i = g_{ij}\ev ^j \tag{27.18}\end{equation}</div>
+<p>Les coefficients <span class="m">\(g_{ij}\)</span> sont également les produits scalaires des vecteurs de base : </p><div class="equation"><a id="x147-287002r19"></a>\begin{equation} \ev _i\cdot \ev _j = g_{ik}\ev ^k\cdot \ev _j = g_{ik}\delta ^k_j = g_{ij} \tag{27.19}\end{equation}</div>
+<p>La relation inverse s’exprime ainsi : </p><div class="equation"><a id="x147-287003r20"></a>\begin{equation} \ev ^i = g^{ij}\ev _j \mtext {où} g^{ik}g_{kj} = \delta ^i_j \mtext {et} \ev ^i\cdot \ev ^j = g^{ij} \tag{27.20}\end{equation}</div>
+<p>Comme les vecteurs de base <span class="m">\(\ev _i\)</span> et <span class="m">\(\ev ^i\)</span> sont respectivement covariants et contravariants, les quantités <span class="m">\(g_{ij}\)</span> et <span class="m">\(g^{ij}\)</span> se
+transforment bien comme les composantes covariantes et contravariantes d’un tenseur de rang 2. On l’appelle le
+<em>tenseur métrique</em>.
+</p><p>Le produit scalaire <span class="m">\(\Av \cdot \Bv \)</span> s’exprime comme suit en fonction du tenseur métrique : </p><div class="equation"><a id="x147-287004r21"></a>\begin{equation} \boxEq {\Av \cdot \Bv = A^i B^j \ev _i\cdot \ev _j = A^i B^jg_{ij}} \tag{27.21}\end{equation}</div>
+<p>Le tenseur métrique peut être utilisé pour passer d’une composante covariante à contravariante et vice-versa.
+Ceci est vrai (par définition) pour les vecteurs de base, mais aussi pour les composantes. Explicitement :
+</p><div class="equation">\begin{align*} \Av &amp;= A^i\ev _i = A^i g_{ij}\ev ^j \implies A_j = g_{ij}A^i \notag \\ \Av &amp;= A_i\ev ^i = A_i g^{ij}\ev _j \implies A^j = g^{ij}A_i \end{align*}</div>
+<p>Plus généralement, le tenseur métrique peut être appliqué de cette manière à tout indice, covariant ou
+contravariant : </p><div class="equation"><a id="x147-287005r22"></a>\begin{equation} T_{ij} = g_{ik}g_{jl}T^{kl} \mtext {,} T_i{}^j = g^{jk}T_{ik} \mtext {, etc.} \tag{27.22}\end{equation}</div>
+<p><span class="likeparagraphHead" id="contraction"> <a id="x147-288000"></a>Contraction</span>
+On appelle contraction d’un indice covariant et d’un indice contravariant la somme sur les valeurs
+égales de ces indices, comme dans un produit scalaire. Ainsi, dans l’expression <span class="m">\(A^i\ev _i\)</span>, on dit que les deux
+indices sont contractés. Autre exemple : le produit scalaire de deux vecteurs <span class="m">\(\Av \)</span> et <span class="m">\(\Bv \)</span> s’exprime ainsi :
+</p><div class="equation"><a id="x147-288001r23"></a>\begin{equation} \Av \cdot \Bv = (A^i \ev _i)\cdot (B_j \ev ^j) = A^i B_j \delta ^j_i = A^i B_i \tag{27.23}\end{equation}</div>
+<p>Les indices d’un tenseur de rang deux peuvent aussi être contractés : <span class="m">\(T^i{}_i\)</span>.
+</p><p>En général, la contraction de deux indices mène soit à une quantité invariante, soit à une quantité de rang
+inférieur de deux à la quantité originale. Par exemple, d’un tenseur de rang 4 <span class="m">\(R_{iklm}\)</span> (comme le tenseur de
+courbure en géométrie riemannienne), on peut former un tenseur de rang deux par contraction :
+<span class="m">\(R_{ik} = R^l{}_{ilk} = g^{ml}R_{milk}\)</span>.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse119.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="Annexes-B.html">← Unités électromagnétiques</a><a class="apres" href="Annexes-D.html">Groupes définis par des matrices →</a></nav>
+</main>
+</div>
+</body>
+</html>

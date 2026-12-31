@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10.D Spineurs droits et gauches : équations de Weyl – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a><ol><li><a href="spin-A.html"><b>A</b> Rappel sur les rotations</a></li><li><a href="spin-B.html"><b>B</b> Spineurs</a></li><li><a href="spin-C.html"><b>C</b> Spin et invariance de Lorentz</a></li><li><a aria-current="page" href="spin-D.html"><b>D</b> Spineurs droits et gauches : équations de Weyl</a></li><li><a href="spin-E.html"><b>E</b> Hélicité</a></li><li><a href="spin-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="spin-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="spin.html">10. Spin et transformations de Lorentz</a></p>
+
+<h2 id="spineurs-droits-et-gauches-equations-de-weyl"><span class="num">D</span>   <a id="x59-91000D"></a>Spineurs droits et gauches : équations de Weyl</h2>
+<p>La comparaison avec la transformation des spineurs non relativistes (éq. (<a href="spin-B.html#eq-rotspin">10.19</a>)) nous porte à poser simplement
+qu’un spineur se transforme comme <span class="m">\(\psi ' = N\psi \)</span> ou <span class="m">\(\psi '=M\psi \)</span> lors d’une transformation de Lorentz. Pour distinguer ces deux
+possibilités, on définira un <em>spineur droit </em><span class="m">\(\psi _R\)</span> et un <em>spineur gauche </em><span class="m">\(\psi _L\)</span> tels que </p><div class="equation" id="eq-psiLRtransfo"><a id="x59-91001r54"></a>\begin{equation} \psi '_R = N\psi _R \mtext {et} \psi '_L = M\psi _L  \tag{10.54}\end{equation}</div>
+<p>où </p><div class="equation"><a id="x59-91002r55"></a>\begin{equation} \boxEq {\begin{array}{l}N = PR\\ M = P^{-1}R\end{array} \Quad \begin{array}{l} R(\nv ,\t ) = \cos \t /2 + i \nv \cdot \sigmav \sin \t /2 \\ P(\vh ,\eta ) = \cosh \eta /2 - \vh \cdot \sigmav \sinh \eta /2 \end{array}} \tag{10.55}\end{equation}</div>
+<p>Les qualificatifs droit et gauche seront justifiés plus bas. La distinction entre spineurs gauche et droit n’a pas
+d’importance si on se limite à des rotations, sans changement de référentiel.
+</p><p>Maintenant que nous savons comment les spineurs se transforment lors d’une transformation générale de
+Lorentz, nous pouvons construire un lagrangien invariant <span class="m">\(\Lcal \)</span> impliquant ces spineurs, afin de construire une théorie
+relativiste des particules de spin <span class="m">\(\hf \)</span>. Pour cela, nous devons identifier des invariants construits à partir de ces
+spineurs. Comme démontré plus haut, <span class="m">\(N^\dg \s ^\mu N = \La ^\mu {}_\nu \s ^\nu \)</span> et <span class="m">\(M^\dg \tilde \s ^\mu M = \La ^\mu {}_\nu \tilde \s ^\nu \)</span>. Donc les combinaisons </p><div class="equation"><a id="x59-91003r56"></a>\begin{equation} \psi ^\dg _R \s ^\mu \psi _R \mtext {et} \psi ^\dg _L \tilde \s ^\mu \psi _L \tag{10.56}\end{equation}</div>
+<p>se transforment comme des quadrivecteurs. Par exemple, </p><div class="equation"><a id="x59-91004r57"></a>\begin{equation} \psi '^\dg _R \s ^\mu \psi '_R = \psi ^\dg _R N^\dg \s ^\mu N\psi _R = \La ^\mu {}_\nu \psi ^\dg _R \s ^\nu \psi _R \tag{10.57}\end{equation}</div>
+<p>D’autre part, comme <span class="m">\(M=(N^\dg )^{-1}\)</span>, la combinaison <span class="m">\(\psi ^\dg _R\psi _L\)</span> et son conjugué complexe <span class="m">\(\psi _L^\dg \psi _R\)</span> sont des invariants de Lorentz :
+</p><div class="equation"><a id="x59-91005r58"></a>\begin{equation} \psi '^\dg _R\psi '_L = \psi ^\dg _R N^\dg M \psi _L = \psi ^\dg _R\psi _L \tag{10.58}\end{equation}</div>
+<p><span class="paragraphHead" id="construction-des-equations-de-weyl"> <a id="x59-92000"></a><strong>Construction des équations de Weyl</strong></span>
+Les expressions suivantes sont donc des termes possibles d’une densité lagrangienne construite à l’aide de
+spineurs :<span class="footnote-mark"><a href="#fn2x10" id="fn2x10-bk"><sup class="textsuperscript">2</sup></a></span><a id="x59-92001f2"></a>
+</p><div class="equation" id="eq-LagDirac1"><a id="x59-92003r59"></a>\begin{equation} i\psi _L^\dg \tilde \s ^\mu \d _\mu \psi _L \qquad i\psi _R^\dg \s ^\mu \d _\mu \psi _R \qquad (\psi ^\dg _L\psi _R + \psi ^\dg _R\psi _L) \qquad i(\psi ^\dg _L\psi _R - \psi ^\dg _R\psi _L)  \tag{10.59}\end{equation}</div>
+<p>Notons que toutes ces quantités sont réelles, ce qui nécessite la prémultiplication par <span class="m">\(i\)</span> dans les deux premiers cas.
+En effet, l’action <span class="m">\(S\)</span> correspondant au premier terme est </p><div class="equation"><a id="x59-92004r60"></a>\begin{equation} S = i\int \dr ^4x\, \psi _L^\dg \tilde \s ^\mu \d _\mu \psi _L \tag{10.60}\end{equation}</div>
+<p>Son conjugué complexe est alors </p><div class="equation"><a id="x59-92005r61"></a>\begin{equation} S^* = -i\int \dr ^4x\, \d _\mu \psi _L^\dg \tilde \s ^\mu \psi _L = -i\int \dr ^4x\, \left \{\d _\mu \left (\psi _L^\dg \tilde \s ^\mu \psi _L\right ) -\psi _L^\dg \tilde \s ^\mu \d _\mu \psi _L \right \} \tag{10.61}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Le premier terme entre accolades est une dérivée totale et disparait de l’action, car il se transforme en intégrale
+sur une hypersurface d’espace-temps à l’infini par utilisation du théorème de Gauss. Alternativement, si on
+applique le principe de moindre action sur une région finie de l’espace-temps, alors on peut dire que la variation
+de l’action serait toujours réelle, car la variation est toujours supposée nulle sur la frontière du domaine
+d’intégration. On trouve donc </p><div class="equation"><a id="x59-92006r62"></a>\begin{equation} S^* = -i\int \dr ^4x\, \left \{ -\psi _L^\dg \tilde \s ^\mu \d _\mu \psi _L \right \} = S \tag{10.62}\end{equation}</div>
+<p>L’action est donc réelle, grâce au préfacteur <span class="m">\(i\)</span>.
+</p><p>Considérons donc une théorie construite à l’aide d’un seul type de spineur, droit ou gauche. Le lagrangien le plus
+simple, quadratique en <span class="m">\(\psi \)</span>, serait </p><div class="equation"><a id="x59-92007r63"></a>\begin{equation} \Lcal _L = i\psi _L^\dg \tilde \s ^\mu \d _\mu \psi _L \mtext {ou} \Lcal _R = i\psi _R^\dg \s ^\mu \d _\mu \psi _R \tag{10.63}\end{equation}</div>
+<p>Une variation <span class="m">\(\delta \psi _R\)</span> du champ <span class="m">\(\psi _R\)</span> mène à la variation suivante de l’action <span class="m">\(S_R\)</span> : </p><div class="equation"><a id="x59-92008r64"></a>\begin{align} \delta S_R &amp;= i\int \dr ^4x~\left \{ \delta \psi _R^\dg \s ^\mu \d _\mu \psi _R + \psi _R^\dg \s ^\mu \d _\mu (\delta \psi _R) \right \} \notag \\ &amp;= i\int \dr ^4x~\left \{ \delta \psi _R^\dg (\s ^\mu \d _\mu \psi _R) -(\d _\mu \psi _R^\dg \s ^\mu )\delta \psi _R \right \} \notag \\ &amp;= i\int \dr ^4x~\left \{ \delta \psi _R^\dg (\s ^\mu \d _\mu \psi _R) -\left [ \delta \psi _R^\dg (\s ^\mu \d _\mu \psi _R)\right ]^* \right \} \notag \\ &amp;= \RE \int \dr ^4x~ i\delta \psi _R^\dg (\s ^\mu \d _\mu \psi _R) \tag{10.64}\end{align}</div>
+<p>(nous avons intégré par parties le deuxième terme). Demander que toute variation réelle (par opposition à
+complexe) de l’action soit nulle mène à l’équation d’onde suivante : </p><div class="equation"><a id="x59-92009r65"></a>\begin{equation} \s ^\mu \d _\mu \psi _R=0 \tag{10.65}\end{equation}</div>
+<p>On obtient le même résultat en supposant que les variations <span class="m">\(\delta \psi _R\)</span> et <span class="m">\(\delta \psi _R^\dg \)</span> sont indépendantes (car ce sont des nombres
+complexes), ce qui mène directement, à partir de la deuxième des équations ci-haut, aux équations équivalentes
+</p><div class="equation"><a id="x59-92010r66"></a>\begin{equation} \boxEq {\s ^\mu \d _\mu \psi _R=0 \mtext {et} \d _\mu \psi _R^\dg \s ^\mu = 0} \tag{10.66}\end{equation}</div>
+<p>(la deuxième équation est la conjuguée de la première).
+</p><p>On montre pareillement qu’une variation de <span class="m">\(\psi _L\)</span> dans <span class="m">\(S_L\)</span> mène à </p><div class="equation"><a id="x59-92011r67"></a>\begin{equation} \boxEq {\tilde \s ^\mu \d _\mu \psi _L = 0 \mtext {et} \d _\mu \psi _L^\dg \tilde \s ^\mu = 0} \tag{10.67}\end{equation}</div>
+<p>Ce sont les <em>équations de Weyl</em>, et les spineurs complexes à deux composantes sont souvent appelés <em>spineurs de
+Weyl</em>.
+
+</p>
+<p><span class="paragraphHead" id="ondes-planes"> <a id="x59-93000"></a><strong>Ondes planes</strong></span>
+Pour voir quel type d’objet est décrit par ces équations, posons une solution de type onde plane :
+</p><div class="equation"><a id="x59-93001r68"></a>\begin{equation} \psi _L = u_L \er ^{-ip^\mu x_\mu } \Quad \psi _R = u_R \er ^{-ip^\mu x_\mu } \tag{10.68}\end{equation}</div>
+<p>En substituant dans les équations d’ondes ci-haut, on trouve </p><div class="equation"><a id="x59-93002r69"></a>\begin{equation} \tilde \s ^\mu p_\mu u_L = 0 \Quad \s ^\mu p_\mu u_R=0 \tag{10.69}\end{equation}</div>
+<p>Supposons de plus que ces ondes se déplacent dans la direction <span class="m">\(+z\)</span>, de sorte que <span class="m">\(p_\mu = (E,0,0,-p)\)</span> (composantes covariantes), où <span class="m">\(p=|\pv |&gt;0\)</span>. Ces
+équations deviennent explicitement </p><div class="equation"><a id="x59-93003r70"></a>\begin{equation} \matrixp {E+p &amp; 0 \\ 0 &amp; E-p} u_L = 0 \Quad \matrixp {E-p &amp; 0 \\ 0 &amp; E+p} u_R = 0 \tag{10.70}\end{equation}</div>
+<p>En supposant que l’énergie est nécessairement positive, on est forcé d’admettre uniquement les solutions
+suivantes : </p><div class="equation"><a id="x59-93004r71"></a>\begin{equation} u_L = \matrixp {0\\ 1} \quad (E=|\pv |) \mtext {et} u_R = \matrixp {1\\ 0} \quad (E=|\pv |) \tag{10.71}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>On constate que les objets décrits par ces solutions ont une masse nulle, car <span class="m">\(E = |\pv |\)</span>. D’autre part, la projection de spin
+associée à <span class="m">\(\psi _L\)</span> est négative, et celle associée à <span class="m">\(\psi _R\)</span> est positive. Il existe aussi des solutions à énergie négative : <span class="m">\(E = -|\pv |\)</span>. Dans ces
+solutions, les projections de spin sont inversées. Nous remettons à plus tard, dans le contexte de
+l’équation de Dirac, l’étude et l’interprétation de ces solutions. Nous verrons qu’elles décrivent en fait des
+antiparticules.
+</p><p>Pour conclure, un champ de spineur <span class="m">\(\psi _R\)</span> ou <span class="m">\(\psi _L\)</span> ne peut décrire, en soi, que des particules de spin <span class="m">\(\hf \)</span> sans masse comme les
+neutrinos (ou les antineutrinos). Une description des particules massives de spin <span class="m">\(\hf \)</span>, comme l’électron, doit combiner
+des spineurs droits et gauche, comme nous le verrons plus bas.
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x59-92002x"></a><span class="note-num"><a href="#fn2x10-bk" id="fn2x10">2.</a></span>Nous excluons des termes du type <span class="m">\(\d _\mu \psi ^\dg _L\d ^\mu \psi _R\)</span>, parce qu’ils mènent à des dérivées secondes dans l’équation d’onde. L’équation résultante serait tout
+de même compatible avec la relativité. La raison fondamentale pour laquelle un tel terme est omis est reliée à la notion de
+renormalisabilité, expliquée à la fin du chapitre suivant. En quelques mots : les théories des champs sont valables dans la limite continue
+d’une théorie encore inconnue, et les termes comportant des dérivées en trop grand nombre ou d’ordre trop élevé sont négligeables dans
+ce contexte.</p></aside> 
+                                                                                 </div> 
+<a id="tailtse48.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="spin-C.html">← Spin et invariance de Lorentz</a><a class="apres" href="spin-E.html">Hélicité →</a></nav>
+</main>
+</div>
+</body>
+</html>

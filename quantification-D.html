@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8.D Fonctions de base générales – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a><ol><li><a href="quantification-A.html"><b>A</b> Hamiltonien</a></li><li><a href="quantification-B.html"><b>B</b> Opérateurs de création et d’annihilation</a></li><li><a href="quantification-C.html"><b>C</b> Particules en tant que quanta du champ</a></li><li><a aria-current="page" href="quantification-D.html"><b>D</b> Fonctions de base générales</a></li><li><a href="quantification-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="quantification-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quantification.html">8. Quantification du champ scalaire</a></p>
+
+<h2 id="fonctions-de-base-generales"><span class="num">D</span>   <a id="x46-69000D"></a>Fonctions de base générales</h2>
+<p>Il peut paraitre embêtant que les opérateurs de création et d’annihilation (<a href="quantification-B.html#eq-aadag">8.22</a>) mélangent des opérateurs à <span class="m">\(\pv \)</span> et <span class="m">\(-\pv \)</span>, en
+raison du caractère non hermitien de la transformée de Fourier <span class="m">\(\phi _\pv \)</span>. Cela complique inutilement la procédure de
+quantification. En fait, cette complication n’est pas nécessaire, et provient de l’utilisation des transformées de
+Fourier exponentielles. Nous aurions pu utiliser les transformées de Fourier en sinus et cosinus et ce
+problème aurait été évité, car alors les transformées de Fourier de <span class="m">\(\phi (\rv )\)</span> et de <span class="m">\(\pi (\rv )\)</span> auraient été réelles (ou
+hermitiennes).
+</p><p>D’ailleurs, on pourrait facilement généraliser la procédure de quantification à un lagrangien du champ scalaire
+ayant la forme suivante : </p><div class="equation"><a id="x46-69001r31"></a>\begin{equation} L = \frac 12 \int \dr ^3r\; \left [ \phid ^2 - \phi \Kcal \phi \right ] \tag{8.41}\end{equation}</div>
+<p>où <span class="m">\(\Kcal \)</span> est un opérateur différentiel linéaire hermitien. Dans le cas étudié ci-dessus, cet opérateur est
+</p><div class="equation" id="eq-eq-Kcal0"><a id="x46-69002r32"></a>\begin{equation} \Kcal = -\lap + m^2 \tag{8.42}\end{equation}</div>
+<p>En effet, suite à une intégration par parties, </p><div class="equation"><a id="x46-69003r33"></a>\begin{equation} \int \dr ^3r\; \phi \Kcal \phi = \int \dr ^3r\; \phi (-\lap + m^2)\phi = \int \dr ^3r\;\left [(\grad \phi )^2 + m^2\phi ^2\right ] \tag{8.43}\end{equation}</div>
+<p>Le hamiltonien est ensuite </p><div class="equation"><a id="x46-69004r34"></a>\begin{equation} H = \frac 12 \int \dr ^3r\; \left [ \phid ^2 + \phi \Kcal \phi \right ] \tag{8.44}\end{equation}</div>
+<p>Par contre, l’opérateur <span class="m">\(\Kcal \)</span> pourrait être plus général, en particulier il pourrait dépendre explicitement
+de la position, ce qui peut être utile si on veut étudier la théorie du champ scalaire dans un espace
+inhomogène (par exemple en relativité générale) ou en présence d’un potentiel externe représentant de
+manière effective l’effet d’un autre champ. Par exemple, cet opérateur pourrait prendre la forme
+</p><div class="equation"><a id="x46-69005r35"></a>\begin{equation} \Kcal = -\lap + m^2 + V(\rv ) \tag{8.45}\end{equation}</div>
+<p>où <span class="m">\(V(\rv )\)</span> est un potentiel quelconque.
+</p><p>Nous allons maintenant supposer que l’opérateur <span class="m">\(\Kcal \)</span> possède des fonctions propres réelles normalisées, que nous
+allons noter <span class="m">\(\p _n(\rv )\)</span>, avec valeurs propres réelles <span class="m">\(\eps _n\)</span> : </p><div class="equation"><a id="x46-69006r36"></a>\begin{equation} \Kcal \p _n(\rv ) = \eps _n\p _n(\rv ) \qquad \int \dr ^3r\; \p _n(\rv )\p _m(\rv ) = \delta _{mn}\qquad (\p _n^* = \p _n)~~. \tag{8.46}\end{equation}</div>
+<p>Le fait que les valeurs propres soient réelles est une conséquence de l’hermiticité de l’opérateur <span class="m">\(\Kcal \)</span>. Nous allons aussi
+supposer que cet ensemble de fonctions propres forme une base complète, de sorte qu’on peut exprimer le champ <span class="m">\(\phi (\rv )\)</span>
+ainsi : </p><div class="equation" id="eq-eq-phicn"><a id="x46-69007r37"></a>\begin{equation} \phi (\rv ) = \sum _n \phi _n \p _n(\rv ) \qquad \phi _n = \int \dr ^3r\; \p _n(\rv )\phi (\rv ) \tag{8.47}\end{equation}</div>
+<p>D’autre part, nous avons la relation de fermeture suivante : </p><div class="equation"><a id="x46-69008r38"></a>\begin{equation} \sum _n \p _n(\rv ')\p _n(\rv ) = \delta (\rv -\rv ')~~. \tag{8.48}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Les coefficients <span class="m">\(c_n\)</span> jouent maintenant le rôle de variables dynamiques. Autrement dit, l’expression (<a href="#eq-eq-phicn">8.47</a>) constitue un
+changement de variables de <span class="m">\(\phi (\rv )\)</span> vers <span class="m">\(\phi _n\)</span>.
+</p><p>Dans le cas (<a href="#eq-eq-Kcal0">8.42</a>), ces fonctions propres sont </p><div class="equation"><a id="x46-69009r39"></a>\begin{align} \p _\kv (\rv ) &amp;= \sqrt {\frac 2{\vol }}\cos \kv \cdot \rv \qquad &amp;&amp;(\kv \in Q^*) \notag \\ \p '_\kv (\rv ) &amp;= \sqrt {\frac 2{\vol }}\sin \kv \cdot \rv &amp;&amp;(\kv \in Q^*) \notag \\ \p _0(\rv ) &amp;= \frac 1{\sqrt {\vol }} &amp;&amp;(\kv =(0,0,0)) \tag{8.49}\end{align}</div>
+<p>où <span class="m">\(Q^*\) </span>représente l’ensemble des vecteurs d’onde <span class="m">\(\kv \) </span>modulo l’inversion <span class="m">\(\kv \to -\kv \)</span>, c’est-à-dire qui ne contient pas à la fois <span class="m">\(\kv \) </span>et <span class="m">\(-\kv \)</span>, et qui exclut aussi le
+vecteur d’onde nul. <span class="footnote-mark"><a href="#fn1x8" id="fn1x8-bk"><sup class="textsuperscript">1</sup></a></span><a id="x46-69010f1"></a>
+Ces fonctions sont réelles et les valeurs propres correspondantes sont <span class="m">\(\eps _\kv = \kv ^2+m^2=\om ^2_\kv \)</span>. Le fait que deux fonctions propres (<span class="m">\(\p _\kv \) </span>et <span class="m">\(\p '_\kv \)</span>)
+soient dégénérées (c’est-à-dire  aient la même valeur propre) permet de les combiner en exponentielles :
+</p><div class="equation"><a id="x46-69012r40"></a>\begin{equation} \frac 1{\sqrt \vol } \er ^{i\kv \cdot \rv } = \frac 1{\sqrt 2}\left ( \p _\kv (\rv )+i \p '_\kv (\rv )\right ) \qquad \frac 1{\sqrt \vol } \er ^{-i\kv \cdot \rv } = \frac 1{\sqrt 2}\left ( \p _\kv (\rv )-i \p '_\kv (\rv )\right ) \tag{8.50}\end{equation}</div>
+<p>ce qui permet de laisser <span class="m">\(\kv \) </span>courir sur tous les vecteurs possibles et de considérer uniquement la forme <span class="m">\(\er ^{i\kv \cdot \rv }\)</span>.
+</p><p>Le lagrangien peut alors s’écrire ainsi : </p><div class="equation"><a id="x46-69013r41"></a>\begin{align} L &amp;= \frac 12 \int \dr ^3r\; \left [ \phid ^2 - \phi \Kcal \phi \right ] \notag \\ &amp;= \frac 12 \int \dr ^3r\; \sum _{n,m} \left [ \phid _n\phid _m \p _n(\rv )\p _m(\rv ) - \phi _n\phi _m\p _n(\rv )\Kcal \p _m(\rv ) \right ] \notag \\ &amp;= \frac 12 \int \dr ^3r\; \sum _{n,m} \left [ \phid _n\phid _m - \eps _m\phi _n\phi _m \right ]\p _n(\rv )\p _m(\rv ) \notag \\ &amp;= \frac 12 \sum _{n,m} \left [ \phid _n\phid _m - \eps _m\phi _n\phi _m \right ]\delta _{nm} \notag \\ &amp;= \frac 12 \sum _n \left [ \phid _n^2 - \eps _n\phi _n^2 \right ]~~. \tag{8.51}\end{align}</div>
+<p>Le hamiltonien correspondant est alors </p><div class="equation"><a id="x46-69014r42"></a>\begin{equation} H = \frac 12 \sum _n \left [ \pi _n^2 + \eps _n\phi _n^2 \right ]~~. \tag{8.52}\end{equation}</div>
+<p>où <span class="m">\(\pi _n=\phid _n\)</span> est le moment conjugué à <span class="m">\(\phi _n\)</span>, avec les crochets de Poisson <span class="m">\([\phi _n,\pi _m]_P = \delta _{mn}\)</span>, qui devient le commutateur <span class="m">\([\phi _n,\pi _m] = i\delta _{mn}\)</span> après quantification. On
+a manifestement une collection d’oscillateurs harmoniques de fréquences <span class="m">\(\om _n=\sqrt {\eps _n}\)</span>, cette fois exprimés en
+fonction de variables réelles seulement. On doit cependant supposer que les valeurs propres <span class="m">\(\eps _n\)</span> sont
+positives, afin que les fréquences soient réelles. Si ce n’est pas le cas, le système est manifestement
+pathologique, puisque l’énergie potentielle n’est alors pas bornée inférieurement (pas de minimum
+absolu).
+</p><p>On définit ensuite les opérateurs d’échelle de la manière habituelle : </p><div class="equation"><a id="x46-69015r43"></a>\begin{equation} a_n = \sqrt {\frac {\om _n}2}\left ( \phi _n + i\frac {\pi _n}{\om _n}\right ) \qquad a^\dg _n = \sqrt {\frac {\om _n}2}\left ( \phi _n - i\frac {\pi _n}{\om _n}\right ) \tag{8.53}\end{equation}</div>
+<p>avec les relations de commutation <span class="m">\([a_n,a^\dg _m] = \delta _{mn}\)</span>. Comme <span class="m">\(\phi _n = (a_n + a^\dg _n)/\sqrt {2\om _n}\)</span>, on a le développement en modes suivant : </p><div class="equation"><a id="x46-69016r44"></a>\begin{equation} \phi (\rv ) = \sum _n \frac 1{\sqrt {2\om _n}} \left (a_n + a^\dg _n\right )\p _n(\rv ) \tag{8.54}\end{equation}</div>
+<p>Les états propres du champ scalaire ont la même forme que ci-haut, c’est-à-dire </p><div class="equation" id="eq-eq-phimodesgen"><a id="x46-69017r45"></a>\begin{equation} |\{n\}\rangle = \prod _m \left \{ \frac {\left (a^\dg _m\right )^{n_m}}{\sqrt {n_m!}}\right \} |0\rangle \tag{8.55}\end{equation}</div>
+<p>Revenons au cas des valeurs propres dégénérées ci-haut. Si <span class="m">\(\p _\kv \)</span> et <span class="m">\(\p '_\kv \)</span> sont associées à la même valeur propre <span class="m">\(\kv ^2+m^2\)</span>, alors on
+peut définir les opérateurs combinés </p><div class="equation"><a id="x46-69018r46"></a>\begin{equation} b_\kv = \frac {a_\kv - i a'_\kv }{\sqrt 2} \Quad b_{-\kv } = \frac {a_\kv + i a'_\kv }{\sqrt 2} \qquad (\kv \in Q^*) \tag{8.56}\end{equation}</div>
+<p>avec les relations de commutation suivantes : </p><div class="equation"><a id="x46-69019r47"></a>\begin{align} [b_\kv , b^\dg _\kv ] &amp;= \hff [a_\kv , a^\dg _\kv ] + \hff [a'_\kv , a'^\dg _\kv ] = 1 \notag \\ &amp;= \hff [a_\kv , a^\dg _\kv ] + \hff [a'_\kv , a'^\dg _\kv ] = 1 \notag \\ &amp;= \hff [a_\kv , a^\dg _\kv ] - \hff [a'_\kv , a'^\dg _\kv ] = 0 \tag{8.57}\end{align}</div>
+<p>À l’inverse, on a la relation </p><div class="equation"><a id="x46-69020r48"></a>\begin{equation} a_\kv = \frac {b_\kv + b_{-\kv }}{\sqrt 2} \qquad a'_\kv = i\frac {b_\kv - b_{-\kv }}{\sqrt 2} \tag{8.58}\end{equation}</div>
+<p>et le développement en mode du champ est alors </p><div class="equation"><a id="x46-69021r49"></a>\begin{align} \phi (\rv ) &amp;= \sum _{\kv \in Q^*}\frac 1{\sqrt {2\om _\kv }}\frac 1{\sqrt 2} \left \{ \left [ (b_\kv + b_{-\kv }) + (b^\dg _\kv + b^\dg _{-\kv })\right ]\phi _\kv + \left [ (b_\kv - b_{-\kv }) -(b^\dg _\kv - b^\dg _{-\kv })\right ]i\phi '_\kv \right \} \notag \\ &amp;= \sum _{\kv \in Q^*}\frac 1{\sqrt {2\om _\kv }} \frac 1{\sqrt 2}\Bigg \{ b_\kv \left [\phi _\kv (\rv ) + i\phi '_\kv (\rv )\right ] + b^\dg _\kv \left [\phi _\kv (\rv ) - i\phi '_\kv (\rv )\right ] \notag \\ &amp;~~ + b_{-\kv } \left [\phi _\kv (\rv ) - i\phi '_\kv (\rv )\right ] + b^\dg _{-\kv } \left [\phi _\kv (\rv ) + i\phi '_\kv (\rv )\right ] \Bigg \} \notag \\ &amp;= \sum _{\kv \in Q^*}\frac 1{\sqrt {2\vol \om _\kv }} \left [ b_\kv \er ^{i\kv \cdot \rv } + b^\dg _\kv \er ^{-i\kv \cdot \rv } + b_{-\kv } \er ^{-i\kv \cdot \rv } + b^\dg _{-\kv } \er ^{i\kv \cdot \rv }\right ] \notag \\ &amp;= \sum _\kv \frac 1{\sqrt {2\vol \om _\kv }} \left [ b_\kv \er ^{i\kv \cdot \rv } + b^\dg _\kv \er ^{-i\kv \cdot \rv }\right ] \qquad \mbox {(somme sur tous les $\kv $ non nuls)} \tag{8.59}\end{align}</div>
+<p>Notons que le vecteur <span class="m">\(\kv =0\)</span> est omis de ce développement, mais peut être trivialement ajouté après coup. Il est ensuite
+coutume de revenir à la notation <span class="m">\(b_\kv \to a_\kv \)</span> et de toujours utiliser les fonctions de base exponentielles, de sorte qu’on
+retrouve bien l’éq. (<a href="quantification-B.html#eq-eq-champ-scalaire">8.37</a>).
+                                                                                         
+                                                                                         
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Quantifier, c’est promouvoir les variables dynamiques au rang d’opérateurs hermitiens et remplacer
+     les  crochets  de  Poisson  par  des  commutateurs  divisés  par  <span class="m">\(i\)</span>.  Appliqué  au  lagrangien  du  champ
+     scalaire (<a href="quantification-A.html#eq-eq-lagrangien_scalaire">8.3</a>), cela donne <span class="m">\([\phi (\rv ),\pi (\rv ')]=i\delta (\rv -\rv ')\)</span>, avec <span class="m">\(\pi =\phid \)</span>.
+     </li><li>Exprimé en transformées de Fourier, le hamiltonien devient (<a href="quantification-A.html#eq-eq-scal_hamil0">8.9</a>), soit une collection d’oscillateurs
+     harmoniques découplés, un par vecteur d’onde, de fréquence <span class="m">\(\om _\pv =\sqrt {\pv ^2+m^2}\)</span> et de masse <span class="m">\(\vol \)</span>. Il faut cependant rester
+     prudent : les transformées de Fourier ne sont pas hermitiennes, mais reliées par <span class="m">\(\phi _\pv ^\dg =\phi _{-\pv }\)</span>, ce qui contraint
+     les relations de commutation – et rend d’ailleurs peu sûr le passage direct du lagrangien (<a href="quantification-A.html#eq-eq-lagrangien_scalaire_TdF">8.16</a>) au
+     hamiltonien.
+     </li><li>Les opérateurs d’échelle (<a href="quantification-B.html#eq-aadag">8.22</a>), qui obéissent à <span class="m">\([a_\pv ,a^\dg _\qv ]=\delta _{\pv \qv }\)</span> mais pour lesquels <span class="m">\(a^\dg _\pv \ne a_{-\pv }\)</span>, diagonalisent le hamiltonien
+     sous la forme (<a href="quantification-B.html#eq-eq-scalaire_hamiltonien">8.34</a>). Le champ admet alors le développement en modes (<a href="quantification-B.html#eq-eq-champ-scalaire">8.37</a>).
+     </li><li>Le système n’étant qu’une collection d’oscillateurs, ses états propres sont connus. L’excitation la
+     plus simple, <span class="m">\(a^\dg _\qv |0\R \)</span>, se propage avec l’impulsion <span class="m">\(\qv \)</span> et l’énergie <span class="m">\(\om _\qv \)</span> : c’est une <em>particule</em>, et <span class="m">\(N_\qv =a^\dg _\qv a_\qv \)</span> en compte le nombre.
+     Les opérateurs d’échelle deviennent ainsi des opérateurs de <em>création </em>et d’<em>annihilation</em>.
+     </li><li>Ces  particules  sont  des  <em>bosons  </em>:  rien  n’empêche  d’occuper  <span class="m">\(n\)</span>  fois  le  même  mode,  et  comme  les
+     opérateurs de création commutent, l’état obtenu ne dépend pas de l’ordre dans lequel on les applique.
+     </li><li>Le mélange de <span class="m">\(\pv \)</span> et <span class="m">\(-\pv \)</span> dans (<a href="quantification-B.html#eq-aadag">8.22</a>) n’est pas une nécessité, mais un artefact du choix des exponentielles
+     comme fonctions de base : des sinus et cosinus, réels, l’auraient évité. On peut donc quantifier plus
+     généralement  un  lagrangien  construit  sur  un  opérateur  différentiel  hermitien  <span class="m">\(\Kcal \)</span>  quelconque  –  ici
+     <span class="m">\(-\lap +m^2\)</span> (<a href="#eq-eq-Kcal0">8.42</a>), mais aussi bien <span class="m">\(-\lap +m^2+V(\rv )\)</span> pour un espace inhomogène ou un potentiel externe.
+     </li><li>Développé  sur  les  fonctions  propres  réelles  de  <span class="m">\(\Kcal \)</span> (<a href="#eq-eq-phicn">8.47</a>),  le  lagrangien  devient  <span class="m">\(\hf \sum _n(\phid _n^2-\eps _n\phi _n^2)\)</span>  :  une  collection
+     d’oscillateurs de fréquences <span class="m">\(\om _n=\sqrt {\eps _n}\)</span>, exprimés cette fois en variables réelles seulement. Les valeurs propres
+     <span class="m">\(\eps _n\)</span>  doivent  être  positives,  faute  de  quoi  l’énergie  potentielle  n’est  pas  bornée  inférieurement  et  le
+     système est pathologique.
+     </li><li>Les états propres prennent alors la forme générale (<a href="#eq-eq-phimodesgen">8.55</a>). Dans le cas de <span class="m">\(-\lap +m^2\)</span>, les fonctions propres
+     en sinus et cosinus sont dégénérées deux à deux; les recombiner en <span class="m">\(b_\kv =(a_\kv -ia'_\kv )/\sqrt 2\)</span> et <span class="m">\(b_{-\kv }=(a_\kv +ia'_\kv )/\sqrt 2\)</span> redonne exactement le
+     développement exponentiel (<a href="quantification-B.html#eq-eq-champ-scalaire">8.37</a>), qu’on utilisera désormais.</li></ol>
+</div>
+
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x46-69011xD"></a><span class="note-num"><a href="#fn1x8-bk" id="fn1x8">1.</a></span><span class="m">\(Q^*\) </span>exclut en général tout vecteur qui est équivalent à son opposé. Dans une zone de Brillouin associée à un réseau cubique de pas de réseau
+<span class="m">\(a\)</span>, le vecteur <span class="m">\((\pi ,\pi ,\pi )/a\) </span>serait aussi exclu, car il est équivalent à <span class="m">\((-\pi ,-\pi ,-\pi )/a\)</span>.</p></aside> 
+                                                    </div> 
+<a id="tailtse37.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="quantification-C.html">← Particules en tant que quanta du champ</a><a class="apres" href="quantification-E.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13. Le champ électromagnétique – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a><ol><li><a href="#particule-chargee-dans-un-champ-electromagnetique"><b>A</b> Particule chargée dans un champ électromagnétique</a></li><li><a href="#action-du-champ-electromagnetique-et-equations-de-maxwell"><b>B</b> Action du champ électromagnétique et équations de Maxwell</a></li><li><a href="#invariance-de-jauge-en-mecanique-quantique"><b>C</b> Invariance de jauge en mécanique quantique</a></li><li><a href="#couplage-minimal"><b>D</b> Couplage minimal</a></li><li><a href="#problemes8"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="EM.html">Une page par section</a></p></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<h1><a id="le-champ-electromagnetique"></a><a id="x72-11100013"></a><span class="num">13</span> Le champ électromagnétique</h1>
+
+
+
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+<div class="footnotes"></div> 
+<a id="tailtch13.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="particule-chargee-dans-un-champ-electromagnetique"><span class="num">A</span>   <a id="x73-112000A"></a>Particule chargée dans un champ électromagnétique</h2></summary>
+
+
+<p>Rappelons les grandes lignes de la description classique de l’interaction entre une particule de charge <span class="m">\(e\)</span> et le champ
+électromagnétique. On sait qu’à l’action <span class="m">\(S_0\)</span> d’une particule libre on doit ajouter une action <span class="m">\(S_1\)</span> décrivant l’interaction
+de cette particule avec le champ électromagnétique, et que cette action prend la forme suivante :
+</p><div class="equation" id="eq-eq-particule_chargee"><a id="x73-112001r1"></a>\begin{equation} S_1 = -e\int A_\mu \dr x^\mu \tag{13.1}\end{equation}</div>
+<p>où <span class="m">\(A_\mu \)</span> est le quadrivecteur du potentiel électromagnétique et l’intégrale est effectuée sur la trajectoire de la particule.
+Comme l’intégrant est la contraction de deux quadrivecteurs, il est forcément invariant de Lorentz. L’action (<a href="#eq-eq-particule_chargee">13.1</a>)
+a aussi la propriété d’<em>invariance de jauge</em>. Si on modifie le potentiel électromagnétique en lui ajoutant le gradient
+d’une fonction quelconque <span class="m">\(\xi \)</span> de l’espace-temps : </p><div class="equation" id="eq-eq-transfo_jauge1"><a id="x73-112002r2"></a>\begin{equation} \boxEq {A_\mu \to A_\mu ' = A_\mu + \d _\mu \xi } \tag{13.2}\end{equation}</div>
+<p>alors la variation de l’action ne change pas. En effet, le changement dans l’action qui résulte d’une transformation
+de jauge est </p><div class="equation"><a id="x73-112003r3"></a>\begin{equation} S_1' = S_1 - e\int \d _\mu \xi \dr x^\mu = S_1 - e\xi (x_f) + e\xi (x_i) \tag{13.3}\end{equation}</div>
+<p>où <span class="m">\(x_i\)</span> et <span class="m">\(x_f\)</span> représentent les extrémités du mouvement. Or, lorsque le principe de moindre action est appliqué, les
+extrémités du mouvement sont supposées fixes. Donc les variations <span class="m">\(\delta S_1\)</span> et <span class="m">\(\delta S'_1\)</span> sont identiques, ainsi que les équations du
+mouvement qui en découlent.
+</p><p>En fonction des composantes temporelles et spatiales <span class="m">\((\Phi ,\Av )\)</span> du potentiel électromagnétique, le lagrangien d’une
+particule devient </p><div class="equation"><a id="x73-112004r4"></a>\begin{equation} L = -m\sqrt {1-v^2} + e\Av \cdot \vv - e\Phi \tag{13.4}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Le moment conjugué à la position <span class="m">\(\rv \)</span> est alors </p><div class="equation"><a id="x73-112005r5"></a>\begin{equation} \pv = \pdel L\vv = \frac {m\vv }{\sqrt {1-\vv ^2}} + e\Av \tag{13.5}\end{equation}</div>
+<p>et le hamiltonien </p><div class="equation"><a id="x73-112006r6"></a>\begin{equation} H = \vv \cdot \pv - L = {m\over \sqrt {1-v^2}} + e\Phi \tag{13.6}\end{equation}</div>
+<p>où il est compris que la vitesse <span class="m">\(\vv \)</span> doit être remplacée par <span class="m">\((\pv -e\Av )/m\g \)</span>, ce qui donne </p><div class="equation" id="eq-eq-hamiltonien_particule_chargee"><a id="x73-112007r7"></a>\begin{equation} H = \sqrt {(\pv -e\Av )^2+m^2} + e\Phi \tag{13.7}\end{equation}</div>
+<p>On montre facilement que l’action (<a href="#eq-eq-particule_chargee">13.1</a>) mène directement à l’équation du mouvement </p><div class="equation"><a id="x73-112008r8"></a>\begin{equation} \del \pv t = e\Ev + e\vv \pvec \Bv \tag{13.8}\end{equation}</div>
+<p>où les champs électrique et magnétique sont reliés de la manière suivante aux potentiels électromagnétiques :
+</p><div class="equation"><a id="x73-112009r9"></a>\begin{equation} \Ev = -\D \Phi - \pdel {\Av }t \Quad \Bv = \rot \Av \tag{13.9}\end{equation}</div>
+<p>Une expression covariante de la même équation du mouvement est </p><div class="equation"><a id="x73-112010r10"></a>\begin{equation} m\ddot x_\mu = e F_{\mu \nu } \dot x^\nu \tag{13.10}\end{equation}</div>
+<p>où on a introduit le <em>tenseur de Faraday </em></p><div class="equation"><a id="x73-112011r11"></a>\begin{equation} F_{\mu \nu } = \d _\mu A_\nu - \d _\nu A_\mu \tag{13.11}\end{equation}</div>
+<p>dont les composantes explicites sont : </p><div class="equation"><a id="x73-112012r12"></a>\begin{equation} F_{\mu \nu } :~ \matrixp {0&amp;E_x&amp;E_y&amp;E_z\\ -E_x&amp;0&amp;-B_z&amp;B_y\\ -E_y&amp;B_z&amp;0&amp;-B_x\\ -E_z&amp;-B_y&amp;B_x&amp;0} \tag{13.12}\end{equation}</div>
+<p>Notons que le tenseur de Faraday est invariant de jauge, comme on le voit facilement en appliquant la
+transformation (<a href="#eq-eq-transfo_jauge1">13.2</a>). C’est d’ailleurs l’expression locale et invariante de jauge la plus simple impliquant le
+potentiel électromagnétique.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse59.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="action-du-champ-electromagnetique-et-equations-de-maxwell"><span class="num">B</span>   <a id="x74-113000B"></a>Action du champ électromagnétique et équations de Maxwell</h2></summary>
+
+
+<p>Les équations de Maxwell, qui gouvernent le champ électromagnétique, peuvent aussi être dérivées du principe
+de la moindre action. L’action du champ électromagnétique doit s’exprimer en fonction du potentiel <span class="m">\(A_\mu \)</span> et de ses
+dérivées : </p><div class="equation"><a id="x74-113001r13"></a>\begin{equation} S = \int \dr ^4x~\Lcal (A_\mu ,\d _\nu A_\mu ) \tag{13.13}\end{equation}</div>
+<p>Cette action doit contenir deux termes : l’un décrivant la dynamique propre du champ et l’autre décrivant
+l’interaction du champ avec la matière chargée.
+
+</p>
+<p><span class="paragraphHead" id="densite-de-courant"> <a id="x74-114000"></a><strong>Densité de courant</strong></span>
+Ce deuxième terme nous est déjà connu : il s’agit de l’action (<a href="#eq-eq-particule_chargee">13.1</a>) ci-haut. Considérons, pour plus de généralité,
+un gaz de particules chargées, soit <span class="m">\(N\)</span> particules de coordonnées d’espace-temps <span class="m">\(x_\alpha \)</span> et de charges <span class="m">\(e_\alpha \)</span> (<span class="m">\(\alpha =1,2,\dots ,N\)</span>). Chaque
+particule suit une ligne d’univers <span class="m">\(x_\alpha ^\mu (t)\)</span> qui peut s’exprimer en fonction du temps <span class="m">\(t\)</span> d’un référentiel donné.
+L’interaction de ces particules avec le champ électromagnétique est décrite par l’action suivante :
+</p><div class="equation" id="eq-eq-Sem1"><a id="x74-114001r14"></a>\begin{equation} S_1 = -\sum _\alpha e_\alpha \int A_\mu (x_\alpha )\dr x_\alpha ^\mu \tag{13.14}\end{equation}</div>
+<p>Nous allons récrire cette expression comme </p><div class="equation" id="eq-eq-Sem2"><a id="x74-114002r15"></a>\begin{equation} S_1 = -\int \dr ^4x\; J^\mu (x)A_\mu (x) \tag{13.15}\end{equation}</div>
+<p>où </p><div class="equation"><a id="x74-114003r16"></a>\begin{equation} J^\mu (x) = \sum _\alpha e_\alpha \int \dr x_\alpha ^\mu \;\delta ^4(x-x_\alpha ) = \sum _\alpha e_\alpha \int \dr t' \del {x_\alpha ^\mu }{t'} \delta ^4(x-x_\alpha (t')) \tag{13.16}\end{equation}</div>
+<p>où <span class="m">\(x_\alpha (t')\)</span> est considéré comme une fonction du temps <span class="m">\(t' = x_\alpha ^0\)</span>, qu’on note ainsi pour le distinguer temporairement du temps <span class="m">\(t\)</span>
+qui figure dans la coordonnée d’espace-temps <span class="m">\(x\)</span>. La substitution de cette expression dans l’action (<a href="#eq-eq-Sem2">13.15</a>) nous
+redonne trivialement (<a href="#eq-eq-Sem1">13.14</a>). Par contre, si on intègre sur le temps <span class="m">\(t'\)</span>, ce qui se fait immédiatement en raison de la
+partie temporelle de la fonction delta <span class="m">\(\delta ^4(x-x_\alpha (t'))\)</span>, on trouve </p><div class="equation"><a id="x74-114004r17"></a>\begin{equation} J^\mu (x) = \sum _\alpha e_\alpha \del {x_\alpha ^\mu }{t} \delta ^3(\rv -\rv _\alpha (t)) \tag{13.17}\end{equation}</div>
+<p>La composante <span class="m">\(\mu =0\)</span> de cette équation se réduit à </p><div class="equation"><a id="x74-114005r18"></a>\begin{equation} J^0(x) = \sum _\alpha e_\alpha \delta ^3(\rv -\rv _\alpha (t)) = \rho (x) \tag{13.18}\end{equation}</div>
+<p>ce qui constitue bel et bien la densité de charge électrique <span class="m">\(\rho (x)\)</span> associée à ce gaz de particules, et la partie spatiale
+prend la forme </p><div class="equation"><a id="x74-114006r19"></a>\begin{equation} \Jv (x) = \sum _\alpha e_\alpha \vv _\alpha (t) \delta ^3(\rv -\rv _\alpha (t))~, \tag{13.19}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>ce qui est bien la forme attendue de la densité de courant électrique.
+
+</p>
+<p><span class="paragraphHead" id="action-du-champ-electromagnetique-libre"> <a id="x74-115000"></a><strong>Action du champ électromagnétique libre</strong></span>
+Il reste à trouver <span class="m">\(S_0\)</span>, l’action propre du champ, ou la densité lagrangienne correspondante <span class="m">\(\Lcal _0\)</span>. Sachant que les
+équations de Maxwell sont linéaires, il faut que <span class="m">\(\Lcal _0\)</span> soit au plus quadratique en fonction des champs. Il faut
+également que <span class="m">\(\Lcal _0\)</span> soit (i) invariant de Lorentz et (ii) invariant de jauge. La seule possibilité est la suivante :
+</p><div class="equation"><a id="x74-115001r20"></a>\begin{equation} \Lcal _0 = -\frac 1{4} F^{\mu \nu }F_{\mu \nu } = -\frac 1{2}F^{\mu \nu }\d _\mu A_\nu \tag{13.20}\end{equation}</div>
+<p>où <span class="m">\(F_{\mu \nu }\)</span> est le tenseur de Faraday. Le facteur de <span class="m">\(-1/4\)</span> a été ajouté dans le but de retrouver les équations de Maxwell
+dans leur normalisation habituelle par rapport au courant. La densité lagrangienne totale est donc
+</p><div class="equation"><a id="x74-115002r21"></a>\begin{equation} \Lcal = -J^\mu A_\mu -\frac 1{2}F^{\mu \nu }\d _\mu A_\nu \tag{13.21}\end{equation}</div>
+<p>Notons que l’action d’interaction (<a href="#eq-eq-Sem2">13.15</a>) est invariante de jauge, à un terme de surface près. En effet, lors d’une
+transformation de jauge (<a href="#eq-eq-transfo_jauge1">13.2</a>), elle se transforme ainsi : </p><div class="equation"><a id="x74-115003r22"></a>\begin{equation} S'_1 = -\int \dr ^4x\; J^\mu (x)(A_\mu (x) + \d _\mu \xi ) \tag{13.22}\end{equation}</div>
+<p>Le deuxième terme, suite à une intégration par parties, se ramène à </p><div class="equation"><a id="x74-115004r23"></a>\begin{equation} \int \dr ^4x\; \d _\mu J^\mu (x) \xi ~~. \tag{13.23}\end{equation}</div>
+<p>Mais la conservation de la charge électrique impose l’équation de continuité <span class="m">\(\d _\mu J^\mu (x)=0\)</span>, ce qui entraine que
+<span class="m">\(S'_1 = S_1\)</span>.
+</p><p>Notons en plus qu’un terme comme <span class="m">\(A_\mu A^\mu \)</span>, quoiqu’invariant de Lorentz, n’est pas invariant de jauge et est donc
+interdit dans l’action du champ électromagnétique. En effet, suite à une transformation de jauge,
+</p><div class="equation"><a id="x74-115005r24"></a>\begin{equation} A'_\mu A^{\prime \mu } = A_\mu A^\mu + 2A_\mu \d ^\mu \xi + \d _\mu \xi \d ^\mu \xi \tag{13.24}\end{equation}</div>
+<p>et les termes supplémentaires (les deux derniers termes à droite) ne forment pas une dérivée totale.
+<a id="x74-115005rdoc"></a>
+</p><p>Utilisons maintenant le principe de la moindre action pour obtenir les équations du mouvement. Il faut pour cela
+ajouter une variation <span class="m">\(\delta A_\mu \)</span> au quadrivecteur du potentiel et s’assurer que la variation correspondante de l’action est
+nulle au premier ordre. Notons que </p><div class="equation"><a id="x74-115006r25"></a>\begin{equation} \delta (F^{\mu \nu }F_{\mu \nu }) = 2F^{\mu \nu }\delta F_{\mu \nu } = 4F^{\mu \nu }\d _\mu \delta A_\nu \tag{13.25}\end{equation}</div>
+<p>Donc la variation de l’action est </p><div class="equation"><a id="x74-115007r26"></a>\begin{equation} \delta S = \int \dr ^4x~\left \{ -J^\nu \delta A_\nu -F^{\mu \nu }\d _\mu \delta A_\nu \right \} \tag{13.26}\end{equation}</div>
+<p>Le deuxième terme peut être intégré par parties, de la manière suivante : considérant que </p><div class="equation"><a id="x74-115008r27"></a>\begin{equation} F^{\mu \nu }\d _\mu \delta A_\nu = \d _\mu (F^{\mu \nu }\delta A_\nu ) - \d _\mu F^{\mu \nu } \delta A_\nu ~, \tag{13.27}\end{equation}</div>
+<p>le premier terme est une dérivée totale (dans ce cas-ci, une quadridivergence), qui ne contribue pas à la variation
+de l’action. Il reste donc </p><div class="equation"><a id="x74-115009r28"></a>\begin{equation} \delta S = \int \dr ^4x~\left \{ -J^\nu +\d _\mu F^{\mu \nu }\right \} \delta A_\nu \tag{13.28}\end{equation}</div>
+<p>Si cette variation s’annule pour n’importe quelle variation <span class="m">\(\delta A_\nu \)</span>, il faut que le tenseur électromagnétique satisfasse à
+l’équation suivante : </p><div class="equation"><a id="x74-115010r29"></a>\begin{equation} \boxEq {\d _\mu F^{\mu \nu } = J^\nu } \tag{13.29}\end{equation}</div>
+<p>Cette équation constitue une partie des équations de Maxwell : la loi de Gauss et la loi d’Ampère. En
+fonction des composantes électriques et magnétiques du tenseur de Faraday, elle s’exprime ainsi :
+</p><div class="equation"><a id="x74-115011r30"></a>\begin{equation} \diver \Ev = \rho \Quad \rot \Bv - \pdel \Ev t = \Jv \tag{13.30}\end{equation}</div>
+<p>L’autre partie provient de la définition même de <span class="m">\(F_{\mu \nu }\)</span> en fonction de <span class="m">\(A_\mu \)</span> : </p><div class="equation"><a id="x74-115012r31"></a>\begin{equation} \boxEq {\eps _{\mu \nu \la \rho }\d ^\nu F^{\la \rho } = 0} \tag{13.31}\end{equation}</div>
+<p>ce qui s’exprime également comme suit : </p><div class="equation"><a id="x74-115013r32"></a>\begin{equation} \diver \Bv = 0 \Quad \rot \Ev + \pdel \Bv t = 0 \tag{13.32}\end{equation}</div>
+<p>On reconnait la loi qui représente l’absence de charge magnétique ainsi que la loi de Faraday.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse60.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="invariance-de-jauge-en-mecanique-quantique"><span class="num">C</span>   <a id="x75-116000C"></a>Invariance de jauge en mécanique quantique</h2></summary>
+
+
+<p>Le hamiltonien (<a href="#eq-eq-hamiltonien_particule_chargee">13.7</a>) d’une particule de charge <span class="m">\(e\)</span> en présence d’un champ électromagnétique s’obtient de celui
+d’une particule libre en suivant la prescription suivante : </p><div class="equation"><a id="x75-116001r33"></a>\begin{equation} \pv \to \pv -e\Av \mtext {et} H \to H-e\Phi \tag{13.33}\end{equation}</div>
+<p>ou encore, en langage covariant, </p><div class="equation"><a id="x75-116002r34"></a>\begin{equation} p_\mu \to p_\mu - eA_\mu \tag{13.34}\end{equation}</div>
+<p>De par la correspondance <span class="m">\(p_\mu \to i\d _\mu \)</span>, cela revient à faire les substitutions suivantes dans l’équation de Schrödinger ou
+l’équation de Dirac : </p><div class="equation"><a id="x75-116003r35"></a>\begin{equation} \boxEq {\d _\mu \to \Dcal _\mu \define \d _\mu + ie A_\mu } \mtext {ou} \boxEq {\begin{aligned} \D &amp;\to \Dcalv \define \D -ie\Av \\ \pdel {}{t}&amp;\to \Dcal _t \define \pdel {}{t} + ie\Phi \end{aligned}} \tag{13.35}\end{equation}</div>
+<p>L’opérateur <span class="m">\(\Dcal _\mu = (\Dcal _t,\Dcalv )\)</span> est appelé <em>dérivée covariante</em>. En fonction de ces opérateurs différentiels, l’équation de Schrödinger
+prend la forme suivante : </p><div class="equation"><a id="x75-116004r36"></a>\begin{equation} i\Dcal _t\psi = -\frac 1{2m}\Dcalv ^2\psi \tag{13.36}\end{equation}</div>
+<p>et l’équation de Dirac la forme suivante : </p><div class="equation"><a id="x75-116005r37"></a>\begin{equation} i\g ^\mu \Dcal _\mu \psi - m\psi = 0 \tag{13.37}\end{equation}</div>
+<p>La prescription qui consiste à remplacer les dérivées ordinaires par des dérivées covariantes porte le nom de
+<em>couplage minimal</em>. Elle garantit l’invariance des équations d’onde par rapport aux transformations de
+jauge.
+</p><p>Afin qu’une équation différentielle pour une quantité <span class="m">\(\psi \)</span> (telle la fonction d’onde) soit invariante de jauge, il suffit
+que le couplage minimal soit utilisé et que la fonction <span class="m">\(\psi \)</span> se transforme ainsi lors d’une transformation de jauge :
+</p><div class="equation"><a id="x75-116006r38"></a>\begin{equation} \boxEq {\psi \to \er ^{-ie\xi } \psi } \tag{13.38}\end{equation}</div>
+<p>Comme <span class="m">\(\xi \)</span> dépend de la position et du temps en général, il s’agit d’un changement de phase <em>local</em>, par opposition à
+<em>global</em>. La propriété principale des dérivées covariantes est la <em>covariance </em>sous transformation de jauge, c’est-à-dire
+que, lors d’une transformation de jauge, les dérivées covariantes sont modifiées par un simple facteur de phase
+local : </p><div class="equation" id="eq-eq-covariance"><a id="x75-116007r39"></a>\begin{equation} \Dcal _\mu \psi \to \er ^{-ie\xi }\Dcal _\mu \psi \tag{13.39}\end{equation}</div>
+<p>Il est alors manifeste que les équations de Schrödinger et de Dirac sont invariantes de jauge.
+</p><p>La relation (<a href="#eq-eq-covariance">13.39</a>) se démontre facilement : </p><div class="equation"><a id="x75-116008r40"></a>\begin{equation}\begin{aligned} (\Dcal _\mu \psi )' &amp;= (\d _\mu + ie A'_\mu )\left ( \er ^{-ie\xi } \psi \right ) \\ &amp;= \er ^{-ie\xi }\d _\mu \psi -ie\d _\mu \xi \er ^{-ie\xi } \psi + ie A'_\mu \er ^{-ie\xi }\psi \\ &amp;= \er ^{-ie\xi }\d _\mu \psi + ie A_\mu \er ^{-ie\xi } \psi \\ &amp;= \er ^{-ie\xi }\left (\d _\mu + ie A_\mu \right ) \psi = \er ^{-ie\xi }\Dcal _\mu \psi \end{aligned}\tag{13.40}\end{equation}</div>
+<p>où nous avons utilisé la relation <span class="m">\(A'_\mu = A_\mu + \d _\mu \xi \)</span> à la troisième ligne.
+                                                                                         
+                                                                                         
+</p><p>On sait qu’en mécanique quantique la fonction d’onde peut être multipliée par une phase <em>globale </em>sans en
+modifier le sens physique. On apprend ici que la fonction d’onde d’une particule chargée peut être
+multipliée par une phase <em>locale </em>sans non plus modifier son sens physique, pourvu que cette multiplication
+s’accompagne d’un changement des potentiels électromagnétiques, tel qu’en l’éq. (<a href="#eq-eq-transfo_jauge1">13.2</a>). Le fait de
+pouvoir transformer une invariance globale en invariance locale grâce à la présence de potentiels
+scalaire et vecteur est à la base des <em>théories de jauge </em>qui décrivent les interactions forte (QCD), faible et
+électromagnétique.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse61.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="couplage-minimal"><span class="num">D</span>   <a id="x76-117000D"></a>Couplage minimal</h2></summary>
+
+
+<p>Appliquons le couplage minimal à l’équation de Dirac <span class="m">\((i\g ^\mu \d _\mu - m)\psi =0\)</span>, c’est-à-dire remplaçons la dérivée ordinaire <span class="m">\(\d _\mu \)</span> par une
+dérivée covariante <span class="m">\(\Dcal _\mu \)</span>. Rappelons que cette prescription garantit l’invariance de jauge de la théorie considérée. On
+trouve alors </p><div class="equation" id="eq-eq-DiracEM"><a id="x76-117001r41"></a>\begin{equation} (i\g ^\mu \Dcal _\mu -m)\psi = (i\g ^\mu \d _\mu -eA_\mu \g ^\mu -m)\psi = 0 \tag{13.41}\end{equation}</div>
+<p>Le lagrangien associé à cette équation est alors </p><div class="equation"><a id="x76-117002r42"></a>\begin{equation} \Lcal _D = \psib (i\g ^\mu \Dcal _\mu - m)\psi = \psib (i\g ^\mu \d _\mu -eA_\mu \g ^\mu -m)\psi \tag{13.42}\end{equation}</div>
+<p>Le couplage du champ de Dirac avec le champ électromagnétique prend la forme </p><div class="equation"><a id="x76-117003r43"></a>\begin{equation} \Lcal _1 = -A_\mu J^\mu \Quad J^\mu = e \psib \g ^\mu \psi \tag{13.43}\end{equation}</div>
+<p>où <span class="m">\(J^\mu \)</span> est le quadrivecteur courant associé aux particules décrites par <span class="m">\(\psi \)</span>.
+
+</p>
+<p><span class="paragraphHead" id="solution-de-lequation-de-dirac-pour-latome-dhydrogene"> <a id="x76-118000"></a><strong>Solution de l’équation de Dirac pour l’atome d’hydrogène</strong></span>
+Il est possible de résoudre l’équation de Dirac en présence d’un champ électromagnétique (<a href="#eq-eq-DiracEM">13.41</a>)
+dans quelques cas, notamment en présence d’un champ coulombien, comme dans l’atome
+d’hydrogène<span class="footnote-mark"><a href="#fn1x13" id="fn1x13-bk"><sup class="textsuperscript">1</sup></a></span><a id="x76-118001f1"></a>.
+On trouve dans ce cas les niveaux d’énergie suivants : </p><div class="equation" id="eq-eq-hydrogene_Dirac"><a id="x76-118003r44"></a>\begin{equation} E_{n,j} = m\left ( 1 + \frac {\alpha ^2}{\left (n-j-\frac 12 +\sqrt {(j+1/2)^2-\alpha ^2}\right )^2}\right )^{-1/2} \tag{13.44}\end{equation}</div>
+<p>où <span class="m">\(n=\)</span> est le nombre quantique principal (un entier positif), alors que les valeurs possibles de <span class="m">\(j\)</span> sont <span class="m">\(\ffrac 12, \ffrac 32, \dots \)</span>. En fait, <span class="m">\(j=l\pm \hff \)</span> où <span class="m">\(l\in \{0,1,\dots ,n-1\}\)</span> est le
+nombre quantique orbital (la possibilité <span class="m">\(j=l-\hff \)</span> n’existe que pour <span class="m">\(l&gt;0\)</span>). Ce résultat est en excellent accord avec la
+structure fine du spectre de l’atome d’hydrogène. En développant cette expression à l’ordre <span class="m">\(\alpha ^4\)</span>, on trouve
+</p><div class="equation"><a id="x76-118004r45"></a>\begin{equation} E_{n,j} = m - \frac {m\alpha ^2}{2n^2} - \frac {m\alpha ^4}{2n^3}\left ( \frac 1{j+1/2} - \frac 3{4n} \right ) \tag{13.45}\end{equation}</div>
+<p>Le premier terme est l’énergie de masse de l’électron. Le deuxième décrit les niveaux d’énergie de l’atome de
+Bohr, et le troisième la structure fine.
+</p><p>La première déviation (petite) expérimentalement observable entre la formule (<a href="#eq-eq-hydrogene_Dirac">13.44</a>) et l’expérience
+sera le déplacement de Lamb, observé en 1946, et attribuable aux corrections radiatives (voir plus
+bas).
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+                                                                                         
+                                                                                         
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>L’interaction   d’une   particule   chargée   avec   le   champ   électromagnétique   est   décrite   par
+     l’action (<a href="#eq-eq-particule_chargee">13.1</a>), manifestement invariante de Lorentz. Elle est aussi <em>invariante de jauge</em> (<a href="#eq-eq-transfo_jauge1">13.2</a>) : la
+     transformation n’ajoute que des termes évalués aux extrémités du mouvement, lesquelles sont fixes
+     dans  le  principe  variationnel.  On  en  tire  le  hamiltonien (<a href="#eq-eq-hamiltonien_particule_chargee">13.7</a>),  la  force  de  Lorentz,  et  sa  forme
+     covariante <span class="m">\(m\ddot x_\mu =eF_{\mu \nu }\dot x^\nu \)</span>, où apparait le <em>tenseur de Faraday </em>– l’expression locale invariante de jauge la plus simple
+     qu’on puisse former avec <span class="m">\(A_\mu \)</span>.
+     </li><li>Pour un gaz de particules chargées, l’action d’interaction (<a href="#eq-eq-Sem1">13.14</a>) se récrit (<a href="#eq-eq-Sem2">13.15</a>) en introduisant
+     un quadricourant <span class="m">\(J^\mu \)</span> dont la composante temporelle est bien la densité de charge et la partie spatiale
+     la densité de courant.
+     </li><li>L’action propre du champ doit être au plus quadratique – les équations de Maxwell sont linéaires
+     –, invariante de Lorentz et invariante de jauge : il ne reste que <span class="m">\(\Lcal _0=-\frac 14F^{\mu \nu }F_{\mu \nu }\)</span>, le facteur fixant la normalisation
+     usuelle par rapport au courant. L’action d’interaction est elle aussi invariante de jauge, mais cette
+     fois en vertu de la conservation de la charge <span class="m">\(\d _\mu J^\mu =0\)</span>. En revanche, un terme <span class="m">\(A_\mu A^\mu \)</span>, pourtant invariant de Lorentz,
+     est interdit : sa variation de jauge n’est pas une dérivée totale – c’est ce qui interdit une masse au
+     photon.
+     </li><li>Le principe de moindre action donne alors <span class="m">\(\d _\mu F^{\mu \nu }=J^\nu \)</span>, soit les lois de Gauss et d’Ampère, tandis que la définition
+     même de <span class="m">\(F_{\mu \nu }\)</span> en fonction de <span class="m">\(A_\mu \)</span> fournit l’autre paire, <span class="m">\(\eps _{\mu \nu \la \rho }\d ^\nu F^{\la \rho }=0\)</span>, c’est-à-dire l’absence de charge magnétique et la loi
+     de Faraday.
+     </li><li>En mécanique quantique, la prescription <span class="m">\(p_\mu \to p_\mu -eA_\mu \)</span> revient à remplacer <span class="m">\(\d _\mu \)</span> par la <em>dérivée covariante </em><span class="m">\(\Dcal _\mu =\d _\mu +ieA_\mu \)</span> : c’est le
+     <em>couplage minimal</em>, qui garantit l’invariance de jauge des équations de Schrödinger et de Dirac.
+     </li><li>Il suffit pour cela que la fonction d’onde subisse le changement de phase <em>local </em><span class="m">\(\psi \to \er ^{-ie\xi }\psi \)</span> : la dérivée covariante
+     se transforme alors par ce même facteur (<a href="#eq-eq-covariance">13.39</a>), d’où son nom, et l’invariance est manifeste. Ainsi,
+     la phase de la fonction d’onde d’une particule chargée peut être choisie indépendamment en chaque
+     point, pourvu que les potentiels s’ajustent. C’est ce passage d’une invariance globale à une invariance
+     locale, rendu possible par les potentiels, qui fonde les <em>théories de jauge </em>des interactions forte, faible
+     et électromagnétique.
+     </li><li>Appliqué à l’équation de Dirac (<a href="#eq-eq-DiracEM">13.41</a>), le couplage minimal produit le terme d’interaction <span class="m">\(\Lcal _1=-A_\mu J^\mu \)</span> avec <span class="m">\(J^\mu =e\psib \g ^\mu \psi \)</span>.
+     </li><li>Résolue dans un champ coulombien, l’équation de Dirac donne les niveaux (<a href="#eq-eq-hydrogene_Dirac">13.44</a>), en excellent
+     accord avec la structure fine de l’atome d’hydrogène : développée à l’ordre <span class="m">\(\alpha ^4\)</span>, elle redonne l’énergie
+     de masse, les niveaux de Bohr, puis la structure fine. Le premier écart observable avec l’expérience
+     sera le déplacement de Lamb (1946), qui relève des corrections radiatives.</li></ol>
+</div>
+
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x76-118002x"></a><span class="note-num"><a href="#fn1x13-bk" id="fn1x13">1.</a></span><a href="http://rspa.royalsocietypublishing.org/content/118/780/654.full.pdf">C.G. Darwin, <em>Proc. Roy. Soc. </em><strong>A118</strong>, 654 (1928)</a> et W. Gordon, <em>Z. f. Phys. </em><strong>48</strong>, 11 (1928).</p></aside> 
+                              </div> 
+<a id="tailtse62.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes8"><span class="num">E</span>   <a id="x77-119000E"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x77-119001r1"></a>
+<a id="x77-119002x1"></a>
+<p><span class="boite-num">Problème 13.1</span> Analyse dimensionnelle
+</p>
+</div>
+<p>Quelles sont les dimensions (au sens des unités) du champ de Dirac, du champ électromagnétique <span class="m">\(A_\mu \)</span> et du champ
+scalaire <span class="m">\(\phi \)</span>? Si un champ scalaire est couplé à un champ de Dirac par le lagrangien d’interaction suivant
+</p><div class="equation"><a id="x77-119003r46"></a>\begin{equation} \Lcal _I = g\phi \psi \bar \psi \tag{13.46}\end{equation}</div>
+
+<p>quelle est la dimension de la constante de couplage <span class="m">\(g\)</span>? Partez du fait que l’action est sans unité dans le système
+naturel.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Dans le système naturel (<span class="m">\(\hbar =c=1\)</span>), toutes les grandeurs s’expriment en puissances d’une seule unité, par exemple la masse
+(ou l’énergie) : une longueur et un temps ont la dimension d’une masse inverse. Notons <span class="m">\([X]\)</span> la dimension de <span class="m">\(X\)</span> en
+puissance de masse. Alors <span class="m">\([\dr ^4x] = -4\)</span> et <span class="m">\([\d _\mu ] = 1\)</span>. Comme l’action <span class="m">\(S=\int \dr ^4x\,\Lcal \)</span> est sans unité, la densité lagrangienne a la dimension <span class="m">\([\Lcal ] = 4\)</span>. Il suffit
+donc d’examiner le terme cinétique de chaque champ : </p>
+     <ul class="itemize1">
+     <li class="itemize">Champ scalaire : <span class="m">\(\Lcal = \hf \d _\mu \phi \,\d ^\mu \phi - \hf m^2\phi ^2\)</span>. Donc <span class="m">\(2[\phi ]+2 = 4\)</span>, d’où <span class="m">\([\phi ]=1\)</span>.
+     </li>
+     <li class="itemize">Champ de Dirac : <span class="m">\(\Lcal = i\psib \g ^\mu \d _\mu \psi - m\psib \psi \)</span>. Donc <span class="m">\(2[\psi ]+1 = 4\)</span>, d’où <span class="m">\([\psi ]=\frac 32\)</span>.
+     </li>
+     <li class="itemize">Champ électromagnétique : <span class="m">\(\Lcal = -\frac 14F_{\mu \nu }F^{\mu \nu }\)</span>, avec <span class="m">\(F_{\mu \nu } = \d _\mu A_\nu - \d _\nu A_\mu \)</span>. Donc <span class="m">\(2([A]+1) = 4\)</span>, d’où <span class="m">\([A_\mu ]=1\)</span>. On aboutit à la même conclusion en exigeant que
+                                                                                         
+                                                                                         
+     la dérivée covariante <span class="m">\(\d _\mu + ieA_\mu \)</span> soit homogène, la charge <span class="m">\(e\)</span> étant sans unité (<span class="m">\(\alpha = e^2/4\pi \approx 1/137\)</span>).</li></ul>
+<p>Les termes de masse sont cohérents avec ces résultats : <span class="m">\([m^2\phi ^2] = 2+2 = 4\)</span> et <span class="m">\([m\psib \psi ] = 1+3 = 4\)</span>. En unités de longueur, <span class="m">\(\phi \)</span> et <span class="m">\(A_\mu \)</span> se comportent comme
+l’inverse d’une longueur, et <span class="m">\(\psi \)</span> comme une longueur à la puissance <span class="m">\(-3/2\)</span>, ce qui est cohérent avec l’interprétation de <span class="m">\(\psi ^\dg \psi \)</span>
+comme une densité (par unité de volume).
+</p><p>Pour le couplage de Yukawa <span class="m">\(\Lcal _I = g\phi \psi \psib \)</span>, </p><div class="equation">\begin{equation*} [g] + [\phi ] + 2[\psi ] = [g] + 1 + 3 = 4 \quad \implies \quad [g] = 0 \end{equation*}</div>
+<p>La constante de couplage <span class="m">\(g\)</span> est sans unité, comme la charge électrique. C’est une propriété importante : les théories
+dont les constantes de couplage sont sans dimension (ou de dimension positive) sont renormalisables, alors qu’une
+constante de couplage de dimension négative, comme la constante de Fermi (<span class="m">\([G_F]=-2\)</span>), signale une théorie non
+renormalisable.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x77-119004r2"></a>
+<a id="x77-119005x2"></a>
+<p><span class="boite-num">Problème 13.2</span> Équation de Pauli
+</p>
+</div>
+<p>Le but de cet exercice est de démontrer que la limite non relativiste de l’équation de Dirac en présence d’un
+champ électromagnétique est l’équation de Pauli : </p><div class="equation"><a id="x77-119006r47"></a>\begin{equation} i\dot \Psi = {1\over 2m}(\Pv -e\Av )^2\Psi -{e\over 2m}\Bv \cdot \sigmav \Psi +e\Phi \Psi \tag{13.47}\end{equation}</div>
+
+<p>où <span class="m">\(\Psi \)</span> est un spineur à deux composantes, <span class="m">\(\Phi \)</span> est le potentiel électrique et <span class="m">\(\Av \)</span> le potentiel vecteur.
+</p><p>Dans la représentation de Dirac, les deux premières composantes du spineur de Dirac <span class="m">\(\psi \)</span> sont plus importantes que
+les deux dernières, pour les solutions à énergie positive. Supposons en outre que l’énergie de la solution est très
+proche de <span class="m">\(m\)</span> (limite non relativiste). Il est alors sage de définir les spineurs à deux composantes « lents » <span class="m">\(\Psi \)</span> et <span class="m">\(X\)</span> ainsi :
+</p><div class="equation"><a id="x77-119007r48"></a>\begin{equation} \psi = \er ^{-imt}\matrixp {\Psi \cr X\cr } \tag{13.48}\end{equation}</div>
+
+<p>et de supposer que <span class="m">\(X\ll \Psi \)</span>.
+</p><p><span class="partie">A</span> Montrez que l’équation de Dirac en présence d’un champ électromagnétique quelconque <span class="m">\(A_\mu = (\Phi ,-\Av )\)</span> s’exprime ainsi en
+fonction de <span class="m">\(\Psi \)</span> et <span class="m">\(X\)</span> : </p><div class="equation"><a id="x77-119008r49"></a>\begin{equation}\begin{array}{rl} i\dot \Psi &amp;= \piv \cdot \sigmav X + e \Phi \Psi \\ i\dot X &amp;= \piv \cdot \sigmav \Psi + e\Phi X -2mX \end{array}\tag{13.49}\end{equation}</div>
+
+<p>où on a défini la quantité de mouvement <span class="m">\(\piv =\pv -e\Av \)</span>.
+</p><p><span class="partie">B</span> Dans la limite non relativiste, supposez que <span class="m">\(mX\)</span> est le terme le plus important qui implique <span class="m">\(X\)</span> dans la deuxième
+équation et, par élimination, démontrez l’équation de Pauli pour <span class="m">\(\Psi \)</span>. Accessoirement, vous devez démontrer que
+</p><div class="equation"><a id="x77-119009r50"></a>\begin{equation} (\piv \cdot \sigmav )^2 = \piv ^2 -e\Bv \cdot \sigmav \tag{13.50}\end{equation}</div>
+
+<p>en vous rappelant que <span class="m">\(\Pv \)</span> est un opérateur différentiel qui agit aussi sur les composantes de <span class="m">\(\Av \)</span>, lorsque <span class="m">\(\piv \)</span> est élevé
+au carré. Vous devrez utiliser la formule du produit des matrices de Pauli : <span class="m">\(\s _a\s _b = \delta _{ab} + i\eps _{abc}\s _c\)</span> et la relation entre <span class="m">\(\Av \)</span> et
+<span class="m">\(\Bv \)</span>.
+</p>
+                                                                                         
+                                                                                         
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> En présence d’un champ électromagnétique, l’équation de Dirac est </p><div class="equation"><a id="x77-119010r129"></a>\begin{equation} \big [(i\d _\mu -eA_\mu )\g ^\mu - m\big ]\psi = 0 \tag{S.129}\end{equation}</div>
+
+<p>ou encore </p><div class="equation"><a id="x77-119011r130"></a>\begin{equation} \left [i\g ^0\d _t - e\Phi \g ^0 -\piv \cdot \gammav - m\right ]\psi = 0 \tag{S.130}\end{equation}</div>
+
+<p>En fonction des champs lents : </p><div class="equation"><a id="x77-119012r131"></a>\begin{equation} \left [i\g ^0\d _t - e\Phi \g ^0 -\piv \cdot \gammav -m\right ]\er ^{-imt}\matrixp {\Psi \cr X\cr } = 0 \mtext {ou} \er ^{-imt}\matrixp { i\d _t - e\Phi &amp; -\piv \cdot \sigmav \cr \piv \cdot \sigmav &amp; -i\d _t + e\Phi -2m\cr }\matrixp {\Psi \cr X\cr } = 0 \tag{S.131}\end{equation}</div>
+
+<p>ou enfin, sous la forme de deux équations séparées : </p><div class="equation">\[\begin{aligned} i\dot \Psi &amp;= \piv \cdot \sigmav X + e \Phi \Psi \\ i\dot X &amp;= \piv \cdot \sigmav \Psi + e\Phi X -2mX \end{aligned}\]</div>
+<p><span class="partie">B</span> Jusqu’ici, nous n’avons fait aucune approximation. Supposons maintenant que <span class="m">\(m\)</span> est plus grand que toutes les
+autres échelles d’énergie, de sorte que <span class="m">\(2mX \gg e\Phi X\)</span> et <span class="m">\(2mX \gg i\dot X\)</span> (le champ <span class="m">\(X\)</span> évolue lentement, car la masse a été soustraite de l’énergie).
+Il reste </p><div class="equation"><a id="x77-119013r132"></a>\begin{equation} X \approx {\piv \cdot \sigmav \over 2m}\Psi \tag{S.132}\end{equation}</div>
+
+<p>et ensuite, par substitution dans la première équation, </p><div class="equation"><a id="x77-119014r133"></a>\begin{equation} i\dot \Psi = {1\over 2m}(\piv \cdot \sigmav )^2 \Psi + e \Phi \Psi \tag{S.133}\end{equation}</div>
+
+<p>On calcule ensuite que </p><div class="equation">\[\begin{aligned} (\piv \cdot \sigmav )^2 &amp;= \s _i\s _j\pi _i\pi _j \\ &amp;= (\delta _{ij}+i\eps _{ijk}\s _k)\pi _i\pi _j\\ &amp;= \piv ^2 -e\eps _{ijk}\s _k(\hat \d _iA^j+A^i\hat \d _j)\\ &amp;= \piv ^2 -e\eps _{ijk}\s _k(\hat \d _iA^j-A^j\hat \d _i)\\ &amp;= \piv ^2 -e\eps _{ijk}\s _k(\d _iA^j)\\ &amp;= \piv ^2 -eB_k\s _k \end{aligned}\]</div>
+<p>Notez que, dans la troisième et la quatrième de ces équations, la dérivée <span class="m">\(\hat \d _i\)</span> est un opérateur (d’où le
+signe <span class="m">\(\hat {~}\)</span>) alors que dans la cinquième elle n’agit que sur <span class="m">\(A^j\)</span>. Comme <span class="m">\(\piv ^2 = (\Pv -e\Av )^2\)</span>, on retrouve l’<em>équation de Pauli </em>:
+</p><div class="equation"><a id="x77-119015r134"></a>\begin{equation} i\dot \Psi = {1\over 2m}(\Pv -e\Av )^2\Psi -{e\over 2m}\Bv \cdot \sigmav \Psi +e\Phi \Psi \tag{S.134}\end{equation}</div>
+
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse63.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="quantif_Dirac-complet.html">← 12. Quantification du champ de Dirac</a><a class="apres" href="photons-complet.html">14. Photons →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>20.B SU(3) – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a><ol><li><a href="hadrons-A.html"><b>A</b> Étrangeté</a></li><li><a aria-current="page" href="hadrons-B.html"><b>B</b> SU(3)</a></li><li><a href="hadrons-C.html"><b>C</b> Produits tensoriels de SU(3)</a></li><li><a href="hadrons-D.html"><b>D</b> Symétrie de saveur des quarks</a></li><li><a href="hadrons-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="hadrons-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="hadrons.html">20. SU(3) et organisation des hadrons</a></p>
+
+<h2 id="su3"><span class="num">B</span>   <a id="x114-215000B"></a>SU(3)</h2>
+<p>Voyons comment cette classification découle de l’existence des quarks. Supposons pour commencer l’existence de
+trois espèces de particules élémentaires, décrites par l’équation de Dirac, qu’on désignera par les symboles <span class="m">\(u\)</span>, <span class="m">\(d\)</span>
+et <span class="m">\(s\)</span>. On pourrait également noter les champs correspondants <span class="m">\(\psi _{1,2,3}\)</span>, comme lors de notre discussion de
+l’isospin, mais cette fois avec trois champs au lieu de deux. Le lagrangien décrivant cette théorie est
+</p><div class="equation" id="eq-eq-lagsu3"><a id="x114-215001r1"></a>\begin{equation}  \Lcal = \sum _{j=1}^3\left \{ i\psib _j\dslash \psi _j - m\psib _j\psi _j\right \} \tag{20.1}\end{equation}</div>
+<p>et jouit d’une symétrie <span class="m">\(U(3)\)</span>, car l’action est invariante par toute rotation unitaire des trois champs <span class="m">\(\psi _{1,2,3}\)</span>. Ce groupe est
+cependant le produit de deux groupes simples : <span class="m">\(U(3) = SU(3)\times U(1)\)</span>. Comme dans le cas de l’isospin, la symétrie pertinente ici
+correspond au groupe <span class="m">\(SU(3)\)</span> seulement. Comme ce groupe est de dimension <span class="m">\(3^2-1 = 8\)</span>, il compte huit générateurs <span class="m">\(T_a\)</span> (voir annexe
+<a href="Annexes-D.html#groupes-definis-par-des-matrices">27.D</a>).
+</p><p>Se pose maintenant le même problème que dans la théorie de l’isospin (ou du moment cinétique), à savoir de
+déterminer quelles sont toutes les représentations possibles de SU(3). Autrement dit, quels sont les modules <span class="m">\(V\)</span> dans
+lesquels les huit opérateurs <span class="m">\(T_a\)</span> ont une forme matricielle bien définie respectant les relations de commutation
+ci-haut. Comme pour l’isospin, il s’agit d’un problème fondamental de la théorie des groupes de Lie. Nous ne
+pourrons dans le contexte de ce cours démontrer la solution générale à ce problème; nous nous
+contenterons d’en donner la solution générale sans démonstration et de l’illustrer avec des exemples
+simples.
+</p><p>Remarquons d’abord que deux des générateurs de SU(3) commutent entre eux : <span class="m">\(T_3\)</span> et <span class="m">\(T_8\)</span>. On peut donc désigner les
+états propres d’une représentation par les valeurs propres respectives de ces deux opérateurs, notées <span class="m">\(m\)</span> et <span class="m">\(y\)</span> :
+</p><div class="equation"><a id="x114-215002r2"></a>\begin{equation} T_3|m,y\R = m|m,y\R \Quad T_8|m,y\R = y|m,y\R \tag{20.2}\end{equation}</div>
+<p>Notons que le générateur <span class="m">\(T_3\)</span> de SU(3) est souvent noté <span class="m">\(I_3\)</span>, et on introduit aussi l’opérateur d’hypercharge
+<span class="m">\(Y=(2/\sqrt 3)T_8\)</span>.
+</p>
+<figure class="cote" id="fig-20.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/su3reps.svg" alt="Figure 20.1 – Quelques représentations de SU(3), représentées sur le plan \((m,y)\) des valeurs propres de \(T_3\) et \(T_8\). Un point encerclé désigne deux états dégénérés." loading="lazy" style="width:27.3em;aspect-ratio:286.322/171.444"><a id="x114-215003r1"></a>
+
+<figcaption><span class="fig-num"> Figure 20.1 – </span><span class="content">Quelques représentations de SU(3), représentées sur le plan <span class="m">\((m,y)\) </span>des valeurs propres de <span class="m">\(T_3\) </span>et <span class="m">\(T_8\)</span>. Un point encerclé désigne deux
+ états dégénérés.                                                                              </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<p><span class="paragraphHead" id="representation-triviale"> <a id="x114-216000"></a><strong>Représentation triviale</strong></span>
+La représentation la plus simple de SU(3) est la représentation triviale, ou le <em>singulet</em>, ne comportant qu’un seul
+état <span class="m">\(|0\R \)</span>, qui n’est nullement affecté par aucun des opérateurs : <span class="m">\(T_a|0\R = |0\R \)</span>.
+
+</p>
+<p><span class="paragraphHead" id="representation-fondamentale"> <a id="x114-217000"></a><strong>Représentation fondamentale</strong></span>
+La représentation dite <em>fondamentale </em>de SU(3) est de dimension trois et est définie par les matrices de Gell-Mann
+elles-mêmes (divisées par 2). On peut lire les valeurs propres directement de la forme explicite de <span class="m">\(\lambda _3\)</span> et <span class="m">\(\lambda _8\)</span> :
+</p><div class="equation"><a id="x114-217001r3"></a>\begin{equation} (m,y) = (\hff , \ffrac 1{2\sqrt 3})~~,~~(-\hff ,\ffrac 1{2\sqrt 3})~~,~~(0,-\ffrac 1{\sqrt 3}) \tag{20.3}\end{equation}</div>
+<p>En portant ces valeurs sur un plan cartésien, on forme un triangle équilatéral inversé; voir la figure <a href="#fig-20.1">20.1</a>. Cette
+représentation fondamentale est aussi désignée par la lettre <span class="m">\(\rep 3\)</span> (un chiffre en caractères gras indiquant la dimension
+de la représentation).
+
+</p>
+<p><span class="paragraphHead" id="representation-fondamentale-conjuguee"> <a id="x114-218000"></a><strong>Représentation fondamentale conjuguée</strong></span>
+Supposons que nous ayons une certaine représentation des générateurs <span class="m">\(T_a\)</span>, de dimension quelconque, et obéissant
+donc aux relations de commutation <span class="m">\([T_a,T_b] = if_{abc}T_c\)</span>. La représentation conjuguée à celle-ci est définie en appliquant la
+conjugaison complexe et un changement de signe aux générateurs : <span class="m">\(T_a^{(c)} = -T_a^*\)</span>. Ces opérateurs conjugués forment aussi une
+représentation, car ils obéissent aux mêmes relations de commutation; cela se vérifie en appliquant la conjugaison
+complexe : </p><div class="equation"><a id="x114-218001r4"></a>\begin{equation} ([T_a,T_b])^* = -if_{abc}T_c^* \implies [-T_a^*,-T_b^*] = if_{abc}(-T_c^*) \tag{20.4}\end{equation}</div>
+<p>Dans le cas de SU(2), la représentation conjuguée est équivalente à la représentation d’origine, et le concept n’est
+pas utile. Ce n’est plus le cas dans SU(3) : la représentation conjuguée est généralement distincte, autrement dit,
+elle n’est pas reliée à la représentation d’origine par un simple changement de base. En particulier, le changement
+de signe fait que les valeurs propres de <span class="m">\((T_3,T_8)\)</span> associées à la représentation conjuguée sont opposées à celle de la
+représentation d’origine. Par exemple, la représentation conjuguée à la représentation fondamentale <span class="m">\(\rep 3\)</span> de SU(3) est
+notée <span class="m">\(\rep 3^c\)</span>, et les valeurs propres associées sont </p><div class="equation"><a id="x114-218002r5"></a>\begin{equation} (m,y) = (-\hff , -\ffrac 1{2\sqrt 3})~~,~~(\hff ,-\ffrac 1{2\sqrt 3})~~,~~(0,\ffrac 1{\sqrt 3}) \tag{20.5}\end{equation}</div>
+<p>qui forment un triangle équilatéral droit dans le plan cartésien (figure <a href="#fig-20.1">20.1</a>).
+
+</p>
+<p><span class="paragraphHead" id="operateurs-dechelle"> <a id="x114-219000"></a><strong>Opérateurs d’échelle</strong></span>
+                                                                                         
+                                                                                         
+De même qu’on introduit les opérateurs d’échelle <span class="m">\(I_\pm \)</span> dans l’étude des représentations de SU(2), on peut introduire
+les opérateurs suivants en fonction des générateurs de SU(3) : </p><div class="equation"><a id="x114-219001r6"></a>\begin{equation} I_\pm = T_1\pm iT_2 \qquad V_\pm = T_4\pm iT_5 \qquad U_\pm = T_6\pm iT_7 \tag{20.6}\end{equation}</div>
+<p>On calcule les relations de commutation suivantes avec <span class="m">\(T_3\)</span> et <span class="m">\(T_8\)</span> : </p><div class="equation" id="eq-adjsu3"><a id="x114-219002r7"></a>\begin{equation} \begin{array}{ll} [T_3,I_\pm ] = \pm I_\pm \Quad &amp; [T_8,I_\pm ] = 0 \\ {}[T_3,V_\pm ] = \pm \hff V_\pm &amp; [T_8,V_\pm ] = \pm {\sqrt 3\over 2} V_\pm \\ {}[T_3,U_\pm ] = \mp \hff U_\pm &amp; [T_8,U_\pm ] = \pm {\sqrt 3\over 2} U_\pm \end{array} \tag{20.7}\end{equation}</div>
+<p>Ces relations confirment le caractère « échelle » de ces opérateurs. Autrement dit, l’opérateur <span class="m">\(I_+\)</span> augmente la
+valeur propre de <span class="m">\(T_3\)</span> de un, sans affecter la valeur propre de <span class="m">\(T_8\)</span>. Il produit donc un déplacement dans la
+direction <span class="m">\((1,0)\)</span> dans le plan <span class="m">\((m,y)\)</span>, alors que son conjugué <span class="m">\(I_-\)</span> produit un déplacement dans la direction opposée.
+De même, <span class="m">\(V_\pm \)</span> produit un déplacement dans la direction <span class="m">\(\pm (1/2, \sqrt 3/2)\)</span> et <span class="m">\(U_\pm \)</span> un déplacement dans la direction <span class="m">\(\pm (-1/2, \sqrt 3/2)\)</span>. Ces
+opérateurs d’échelle nous permettent donc de naviguer entre les différents états propres de chaque
+représentation.
+
+</p>
+<p><span class="paragraphHead" id="representation-adjointe"> <a id="x114-220000"></a><strong>Représentation adjointe</strong></span>
+La représentation dite <em>adjointe </em>de SU(3), de dimension 8, est l’analogue pour ce groupe de la représentation
+d’isospin <span class="m">\(I=1\)</span> pour le groupe SU(2). Elle est en fait formée des différents déplacements possibles générés par les
+opérateurs d’échelle. Plus fondamentalement, le commutateur de deux générateurs <span class="m">\(T_a\)</span> est une combinaison linéaire
+des générateurs. C’est le sens de l’expression <span class="m">\([T_a,T_b] = if_{abc}T_c\)</span>. Cette linéarité signifie qu’on pourrait représenter l’action d’un
+générateur <span class="m">\(T_a\)</span> sur un autre générateur <span class="m">\(T_b\)</span> par son commutateur avec lui, et former une matrice <span class="m">\((T_a)_{cb} = if_{abc}\)</span>. Ces matrices forment
+une représentation du groupe qu’on appelle <em>représentation adjointe</em>. Les états propres de cette représentation
+sont précisément les opérateurs d’échelle définis ci-haut, ainsi que les opérateurs de base <span class="m">\(T_3\)</span> et <span class="m">\(T_8\)</span> qui
+commutent entre eux, associés tous les deux à la valeur propre <span class="m">\((0,0)\)</span>, doublement dégénérée. Voir la figure
+<a href="#fig-20.1">20.1</a>.
+</p>
+<figure class="cote" id="fig-20.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/su3-42.svg" alt="Figure 20.2 – Représentation de dimension 42. Les valeurs propres représentées par les cercles simples sont non dégénérées. Celles représentées par les cercles doubles sont dégénérées deux fois, et celles représentées par les cercles triples sont dégénérées trois fois. Cette représentation est aussi notée \((2,3)\)." loading="lazy" style="width:21.8em;aspect-ratio:231.369/229.805"><a id="x114-220001r2"></a>
+
+<figcaption><span class="fig-num"> Figure 20.2 – </span><span class="content">Représentation de dimension 42. Les valeurs propres représentées par les cercles simples sont non dégénérées. Celles
+ représentées par les cercles doubles sont dégénérées deux fois, et celles représentées par les cercles triples sont dégénérées trois fois.
+ Cette représentation est aussi notée <span class="m">\((2,3)\)</span>.                                                                 </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<p><span class="paragraphHead" id="representation-generale"> <a id="x114-221000"></a><strong>Représentation générale</strong></span>
+Une représentation générale de SU(3) a la forme d’un triangle tronqué dans le plan <span class="m">\((m,y)\)</span>, par exemple la représentation
+de dimension 42 illustrée à la figure <a href="#fig-20.2">20.2</a>. Si <span class="m">\(p+1\)</span> est le nombre de points sur le côté supérieur du diagramme et <span class="m">\(q+1\)</span> le
+nombre de points sur le côté inférieur, alors on peut désigner la représentation par le couple <span class="m">\((p,q)\)</span>. La
+figure <a href="#fig-20.2">20.2</a>, par exemple, illustre la représentation <span class="m">\((2,3)\)</span>. La représentation fondamentale est <span class="m">\((1,0)\)</span>, l’adjointe est <span class="m">\((1,1)\)</span>. Les
+représentations dites <em>triangulaires </em>sont de la forme <span class="m">\((n,0)\)</span> où <span class="m">\(n=1,2,3,\dots \)</span>, et ont la forme d’un triangle équilatéral non
+tronqué. Leur dimension est <span class="m">\(\hff n(n+1)\)</span>, c’est-à-dire 3, 6, 10, 15, 21, etc., et aucune des valeurs propres n’est
+dégénérée.
+</p><p>La représentation conjuguée à <span class="m">\((p,q)\)</span> est <span class="m">\((q,p)\)</span>. La dégénérescence des valeurs propres est déterminée par les règles
+suivantes :
+     </p><ol><li>Les valeurs propres situées sur la périphérie du diagramme sont non dégénérées.
+     </li><li>La  dégénérescence  augmente  de  1  à  mesure  qu’on  pénètre  dans  le  diagramme  à  partir  de  la
+     périphérie, mais arrête d’augmenter dès qu’on rencontre une forme triangulaire à l’intérieur.</li></ol>
+<p>Les diagrammes des valeurs propres ont tous une symétrie par rotation de <span class="m">\(120\mathrm {{}^\circ }\)</span>, qui vient d’une symétrie
+fondamentale entre les trois opérateurs d’échelle <span class="m">\(I_+\)</span>, <span class="m">\(V_+\)</span> et <span class="m">\(U_+\)</span>.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse93.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="hadrons-A.html">← Étrangeté</a><a class="apres" href="hadrons-C.html">Produits tensoriels de SU(3) →</a></nav>
+</main>
+</div>
+</body>
+</html>

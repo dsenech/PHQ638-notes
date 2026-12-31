@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>26. L’unification des forces – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a aria-current="page" href="unification.html"><b>26</b> L’unification des forces</a><ol></ol><p class="vue"><a href="unification-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<h1><a id="lunification-des-forces"></a><a id="x143-27600026"></a><span class="num">26</span> L’unification des forces</h1><p>Le modèle standard, en dépit du remarquable schéma d’intégration des interactions fondamentales
+qu’il représente, ne les unifie pas vraiment en une seule théorie, car les trois interactions – forte,
+faible et électromagnétique – sont décrites par des constantes de couplages indépendantes. Certaines
+caractéristiques du modèle standard demandent d’ailleurs des explications qui ne sont pas intégrées au modèle
+lui-même :
+     </p><ol><li>Pourquoi y a-t-il trois familles de particules élémentaires?
+     </li><li>Pourquoi la charge électrique est-elle quantifiée?
+     </li><li>Quelle est l’origine des paramètres du modèle standard? Ces paramètres sont au nombre de 17 : les
+     masses des particules (six pour les quarks, trois pour les leptons), les trois constantes de couplage,
+     les quatre paramètres indépendants de la matrice CKM et enfin la valeur de <span class="m">\(v\)</span> dans le mécanisme de
+     Higgs.</li></ol>
+<p>Depuis les années 1970, plusieurs théories ont été proposées dans le but de répondre à certaines de ces questions
+et d’unifier les interactions électrofaible et forte dans une même théorie de jauge. Aucune de ces
+théories n’a été retenue définitivement, car leurs prédictions sont très difficiles à vérifier. De telles
+théories portent le nom de <em>théories de grande unification</em>, ou TGU (en anglais <em>grand unified theories</em>, ou
+GUTs). L’idée de base est de supposer qu’un groupe de jauge supérieur <span class="m">\(G\)</span> gouverne toutes les forces
+également. Les groupes de jauge de la QCD et de la théorie électrofaible sont des sous-groupes de <span class="m">\(G\)</span> :
+</p><div class="equation"><a id="x143-276004r1"></a>\begin{equation} SU(3)\times SU(2)\times U(1) \subset G \tag{26.1}\end{equation}</div>
+<p>La théorie de jauge basée sur <span class="m">\(G\)</span> subit un mécanisme de brisure spontanée de la symétrie, semblable au
+mécanisme de Higgs, mais à une échelle d’énergie beaucoup plus élevée, appelée <em>échelle de grande
+unification</em>.
+
+</p>
+<div class="paragraphTOCS">
+</div>
+<p><span class="paragraphHead" id="quantification-de-la-charge-electrique"> <a id="x143-277000"></a><strong>Quantification de la charge électrique</strong></span>
+Une telle théorie expliquerait, par exemple, la quantification de la charge électrique. Pour comprendre cette
+explication, procédons encore une fois par analogie avec le moment cinétique. Considérons un atome plongé dans
+un champ magnétique, et en particulier un multiplet d’états de moment cinétique <span class="m">\(j&gt;0\)</span>. Dans le champ
+magnétique, les <span class="m">\(2j+1\)</span> états du multiplet se séparent en niveaux d’énergie différents, avec des valeurs propres de <span class="m">\(J_z\)</span>
+également espacées entre <span class="m">\(-j\)</span> et <span class="m">\(+j\)</span>. Dans cette situation, le système ne jouit plus d’une invariance par rotation
+complète – par le groupe <span class="m">\(SO(3)\sim SU(2)\)</span> – mais d’une invariance réduite par le groupe <span class="m">\(SO(2) = U(1)\)</span>, en raison de la présence du
+champ magnétique. Les représentations du groupe <span class="m">\(U(1)\)</span> sont toutes unidimensionnelles, car <span class="m">\(U(1)\)</span> est abélien,
+                                                                                         
+                                                                                         
+et sont donc spécifiées par une phase : <span class="m">\(\er ^{i m \p }\)</span>, où <span class="m">\(\p \)</span> est l’angle de rotation par rapport à l’axe du champ.
+D’un point de vue strictement mathématique, <span class="m">\(m\)</span> peut prendre des valeurs quelconques si la symétrie <span class="m">\(U(1)\)</span>
+est le fin mot de l’histoire. Cependant, comme la symétrie <span class="m">\(U(1)\)</span> dans ce cas provient de la brisure d’une
+symétrie plus grande – en l’occurrence <span class="m">\(SU(2)\)</span> – les valeurs de <span class="m">\(m\)</span> sont dictées par les représentations de ce
+groupe plus grand : elles vont de <span class="m">\(-j\)</span> à <span class="m">\(j\)</span> et sont espacées de 1. En particulier, leur somme est nulle. Ce
+dernier point est une propriété générale de toute inclusion du groupe <span class="m">\(U(1)\)</span> dans un groupe de Lie plus
+grand.
+</p><p>Maintenant, portons notre attention sur les valeurs de l’hypercharge faible (<span class="m">\(Y\)</span>) dans le modèle standard. On constate
+que la somme des valeurs de <span class="m">\(Y\)</span> est nulle à l’intérieur d’une même famille (il faut compter la valeur de <span class="m">\(Y\)</span> associée à
+chaque quark trois fois, en raison de la couleur). Ceci est considéré comme un signe sûr que la symétrie de jauge <span class="m">\(U(1)_Y\)</span>
+est en fait dérivée d’une symétrie plus grande, une symétrie de jauge nécessairement : les symétries de jauge
+imbriquées sont le reflet d’interactions imbriquées.
+
+</p>
+<p><span class="paragraphHead" id="unification-des-constantes-de-couplage"> <a id="x143-278000"></a><strong>Unification des constantes de couplage</strong></span>
+L’unification des interactions sous un groupe de jauge unique a des implications sur la dépendance des constantes
+de couplage en fonction de l’énergie. La constante de couplage unique <span class="m">\(g_u\)</span> de la théorie unifiée se sépare en trois
+constantes <span class="m">\(g_s\)</span>, <span class="m">\(g\)</span> et <span class="m">\(g'\)</span> pour les parties forte et électrofaible de la théorie résultant de la brisure spontanée, et ces trois
+constantes de couplage évoluent différemment en fonction de l’échelle d’énergie et en accord avec l’éq. (<a href="QCD-F.html#eq-eq-running">17.46</a>) :
+</p><div class="equation">\[ \frac 1{\alpha (s)} = \frac 1{\alpha (s_0)} + b\ln \frac {s}{s_0} \]</div>
+<p>où la constante <span class="m">\(b\)</span> dépend de la théorie (<span class="m">\(N_g\)</span> est le nombre de familles de particules élémentaires) : </p><div class="equation"><a id="x143-278001r2"></a>\begin{equation}\begin{aligned} 12\pi b &amp;= 33-4N_g &amp;\qquad &amp;\mtext {SU(3) -- QCD}\\ 12\pi b &amp;= 22-4N_g +\hff &amp;\qquad &amp;\mtext {SU(2) -- faible}\\ 12\pi b &amp;= -4N_g &amp;\qquad &amp;\mtext {U(1)} \end{aligned}\tag{26.2}\end{equation}</div>
+<p>Les termes positifs de ces expressions proviennent de boucles de bosons (33 pour les bosons de jauge de <span class="m">\(SU(3)\)</span>, 22 pour
+ceux de <span class="m">\(SU(2)\)</span>, <span class="m">\(\hff \)</span> pour le boson de Higgs). Les termes négatifs proviennent des boucles de fermions. Les trois constantes
+de couplages sont connues à des précisions diverses. En particulier, on a mesuré la constante <span class="m">\(\alpha _3\)</span> de la QCD avec la
+meilleure précision à l’échelle de la masse du méson <span class="m">\(\Upsilon \)</span>, et on trouve <span class="m">\(\alpha _3(M^2_\Upsilon )\sim 0,16\pm 0,02\)</span>. Pour que ces trois constantes coïncident à
+une échelle d’énergie <span class="m">\(s = M_{\rm GU}^2\)</span> donnée, il faut que les conditions suivantes soient remplies (voir fig. <a href="#fig-26.1">26.1</a>) :
+</p><div class="equation"><a id="x143-278002r3"></a>\begin{equation} \sin ^2\t _W = 0,21 \pm 0,01 \qquad M_{\rm GU} = {2\times 10^{14}\,\mathrm{GeV}} \text { à } {8\times 10^{14}\,\mathrm{GeV}} \qquad \alpha _{\rm GU} = 0,024 \tag{26.3}\end{equation}</div>
+<p>où <span class="m">\(\alpha _{\rm GU}\)</span> est la constante de couplage de la TGU à l’échelle d’énergie <span class="m">\(M_{\rm GU}\)</span>. Il est remarquable que l’angle de Weinberg prédit
+par l’hypothèse de la TGU concorde avec les valeurs mesurées autrement. Cependant l’échelle d’énergie <span class="m">\(M_{\rm GU}\)</span> à
+laquelle se produit cette unification est cent milliards de fois plus grande que celle que peut produire le plus
+puissant des accélérateurs présentement en fonction. C’est donc dire que la physique des interactions unifiées est
+loin de nos capacités expérimentales.
+</p>
+<figure class="cote" id="fig-26.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/running.svg" alt="Figure 26.1 – Évolution schématique, en fonction de l’échelle d’énergie, des constantes de couplages de la QCD (\(\alpha _3\)) et de la théorie électrofaible (\(\alpha _2\) pour \(SU(2)\) et \(\alpha _1\) pour \(U(1)_Y\)). Les trois constantes convergent à peu près à une échelle d’énergie appelée échelle de grande unification, et qui vaut environ \(1\times 10^{14}\) \(\mathrm {GeV}\), après quoi une seule constante de couplage \(\alpha _{\rm GU}\) émerge." loading="lazy" style="width:24.6em;aspect-ratio:300.779/200"><a id="x143-278003r1"></a>
+
+<figcaption><span class="fig-num"> Figure 26.1 – </span><span class="content">Évolution schématique, en fonction de l’échelle d’énergie, des constantes de couplages de la QCD (<span class="m">\(\alpha _3\)</span>) et de la théorie
+ électrofaible (<span class="m">\(\alpha _2\) </span>pour <span class="m">\(SU(2)\) </span>et <span class="m">\(\alpha _1\) </span>pour <span class="m">\(U(1)_Y\)</span>). Les trois constantes convergent à peu près à une échelle d’énergie appelée échelle de grande unification,
+ et qui vaut environ \(1\times 10^{14}\) \(\mathrm {GeV}\), après quoi une seule constante de couplage <span class="m">\(\alpha _{\rm GU}\) </span>émerge.                                        </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<p><span class="paragraphHead" id="theorie-unifiee-basee-sur-le-groupe-su5"> <a id="x143-279000"></a><strong>Théorie unifiée basée sur le groupe SU(5)</strong></span>
+Nous allons décrire brièvement la plus connue d’entre elles, basée sur le groupe de jauge SU(5), proposée par S. <span class="nom">Glashow</span>
+et H. <span class="nom">Georgi</span>.<span class="footnote-mark"><a href="#fn1x26" id="fn1x26-bk"><sup class="textsuperscript">1</sup></a></span><a id="x143-279001f1"></a>
+Dans cette théorie, les quarks des trois couleurs et les leptons sont intégrés, famille par famille, dans des
+représentations du groupe SU(5). La plus simple de ces représentations est la représentation fondamentale, de
+dimension 5, et on y agence les quarks <span class="m">\(d\)</span> et les leptons comme suit : </p><div class="equation"><a id="x143-279003r4"></a>\begin{equation} \rep 5 :~ (d_1, d_2, d_3, e^c, -\nu ^c)_R \Quad \rep 5^c :~ (d^c_1, d^c_2, d^c_3, e, -\nu )_L \tag{26.4}\end{equation}</div>
+<p>où l’indice 1,2,3 des quarks désigne la couleur, et le symbole <span class="m">\(c\)</span> désigne l’antiparticule (c.-à-d. <span class="m">\(e^c = e^+\)</span>). SU(5) possède aussi
+une représentation de dimension 10, sous la forme d’une matrice antisymétrique. Les fermions restants y sont
+agencés comme suit : </p><div class="equation"><a id="x143-279004r5"></a>\begin{equation} \rep {10} :~ \matrixp {0&amp; u_3^c &amp; -u_2^c &amp; u_1 &amp; d_1 \\ &amp;0&amp; u_1^c &amp; u_2 &amp; d_2 \\ &amp;&amp;0&amp; u_3 &amp; d_3 \\ &amp;&amp;&amp;0&amp; e^c \\ &amp;&amp;&amp;&amp;0}_L \tag{26.5}\end{equation}</div>
+<p>Notons que <span class="m">\((u_i^c)_L\)</span> contient en fait <span class="m">\(u_{iR}\)</span>, et donc le contenu de <strong>10 </strong>et <strong>5 </strong>est exhaustif.
+</p><p>Les champs de jauge de la théorie SU(5) sont au nombre de <span class="m">\(5^2-1=24\)</span>. De ce nombre, huit sont les précurseurs des gluons et
+quatre les précurseurs des bosons <span class="m">\(W^\pm \)</span>, <span class="m">\(Z\)</span> et du photon. Il reste douze bosons de jauge qui acquièrent une masse de
+l’ordre de \(1\times 10^{14}\) \(\mathrm {GeV}\) lors de la brisure spontanée de SU(5). Ces douze bosons de jauge sont notés <span class="m">\(X_\alpha ^\pm \)</span> et <span class="m">\(Y_\alpha ^\pm \)</span> et forment des doublets
+d’isospin faible <span class="m">\((X,Y)\)</span> et des triplets de couleur <span class="m">\((X_1,X_2,X_3)\)</span> et <span class="m">\((Y_1,Y_2,Y_3)\)</span>. Les bosons <span class="m">\(X\)</span> portent en outre une charge électrique <span class="m">\(\pm \ffrac 43\)</span> et les bosons <span class="m">\(Y\)</span>
+une charge <span class="m">\(\pm \ffrac 13\)</span>.
+</p>
+<figure class="dessous" id="fig-26.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/GUT2.svg" alt="Figure 26.2 – Diagrammes de Feynman impliquant les bosons \(X\) et \(Y\) de la théorie de grande unification SU(5). Notez qu’une antiparticule entrante, comme \(u^c\), équivaut à une particule sortante, de sorte que les processus illustrés ici ne conservent pas le nombre baryonique (ou le nombre de quarks)." loading="lazy" style="width:35.7em;aspect-ratio:372/74"><a id="x143-279005r2"></a>
+
+<figcaption><span class="fig-num"> Figure 26.2 – </span><span class="content">Diagrammes de Feynman impliquant les bosons <span class="m">\(X\) </span>et <span class="m">\(Y\) </span>de la théorie de grande unification SU(5). Notez qu’une antiparticule
+ entrante, comme <span class="m">\(u^c\)</span>, équivaut à une particule sortante, de sorte que les processus illustrés ici ne conservent pas le nombre baryonique (ou
+ le nombre de quarks).                                                                           </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>La théorie SU(5) explique naturellement que la charge des quarks doit être en multiples de <span class="m">\(\ffrac 13\)</span> et celle des leptons en
+multiples de 1. Une autre caractéristique est que cette théorie fournit un mécanisme pour la non-conservation du
+nombre baryonique. Autrement dit, il existe des processus qui permettent la transformation d’un quark en lepton,
+par émission ou absorption d’un boson de jauge <span class="m">\(X\)</span>. Les diagrammes de Feynman typiques impliquant les bosons <span class="m">\(X\)</span> et <span class="m">\(Y\)</span>
+sont illustrés à la fig. <a href="#fig-26.2">26.2</a>.
+</p><p>En particulier, un processus possible est la désintégration du proton, qui pourrait s’effectuer par l’intermédiaire
+d’un boson <span class="m">\(X\)</span>, comme illustré ci-dessous. Un <span class="m">\(d\)</span> spectateur est sous-entendu, et le proton se désintègre en un <span class="m">\(\pi ^0\)</span> et un
+positron : </p><div class="equation"><a id="x143-279006r6"></a>\begin{equation} \style{background:url('figs/protondecay.svg') center/contain no-repeat}{\Space{9.3em}{4.90em}{4.40em}} \tag{26.6}\end{equation}</div>
+<p>La vie moyenne estimée du proton par ce processus est située entre \(1\times 10^{28}\) \(\mathrm {an}\) et \(1\times 10^{32}\) \(\mathrm {an}\). L’estimation expérimentale de la vie
+moyenne du proton dans le processus <span class="m">\(p\to e^+\pi ^0\)</span> est supérieure à une valeur allant de \(1\times 10^{31}\) \(\mathrm {an}\) à \(1\times 10^{33}\) \(\mathrm {an}\). La prédiction de la théorie SU(5)
+est donc marginalement rejetée par l’expérience. Mais les incertitudes sont énormes tant que la masse des
+hypothétiques bosons <span class="m">\(X\)</span> et <span class="m">\(Y\)</span> n’est pas estimée avec plus de précision.
+
+</p>
+<p><span class="paragraphHead" id="autres-theories-unifiees"> <a id="x143-280000"></a><strong>Autres théories unifiées</strong></span>
+Une autre théorie d’unification intéressante est basée sur le groupe <span class="m">\(SO(10)\)</span>. Elle a l’avantage esthétique que
+tous les fermions d’une même famille sont groupés en une seule représentation de dimension 16
+(dite spinorielle) de <span class="m">\(SO(10)\)</span>. Le fermion supplémentaire représente alors le neutrino droit. Un mécanisme
+élégant de brisure de symétrie, dit « en dents de scie », permet naturellement d’expliquer que les
+neutrinos ont une masse beaucoup plus petite que les autres fermions. Le groupe <span class="m">\(SO(10)\)</span> est de dimension 45,
+ce qui suppose l’existence d’un plus grand nombre encore de champs de jauges massifs à l’échelle
+<span class="m">\(M_{\rm GU}\)</span>.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Le modèle standard intègre les trois interactions sans les <em>unifier </em>: leurs constantes de couplage restent
+     indépendantes. Il laisse d’ailleurs sans réponse le nombre de familles, la quantification de la charge
+     électrique et l’origine de ses dix-sept paramètres. Les <em>théories de grande unification </em>(TGU) postulent
+     un groupe de jauge <span class="m">\(G\)</span> contenant <span class="m">\(SU(3)\times SU(2)\times U(1)\)</span>, brisé spontanément à une échelle d’énergie très élevée.
+     </li><li>Une  telle  théorie  expliquerait  la  quantification  de  la  charge.  L’analogie  est  celle  d’un  multiplet
+     de   moment   cinétique   dans   un   champ   magnétique   :   la   symétrie   résiduelle   <span class="m">\(U(1)\)</span>   autoriserait
+     mathématiquement n’importe quelle valeur de <span class="m">\(m\)</span>, mais celles-ci sont en fait dictées par le groupe <span class="m">\(SU(2)\)</span>
+     dont elle provient – espacées de 1 et de somme nulle. Or la somme des hypercharges faibles s’annule
+     précisément à l’intérieur d’une famille, la couleur comptée : signe sûr que <span class="m">\(U(1)_Y\)</span> dérive d’une symétrie de
+                                                                                         
+                                                                                         
+     jauge plus grande.
+     </li><li>L’unification  contraint  aussi  l’évolution  des  couplages.  Les  trois  constantes  issues  de  la  brisure
+     évoluent différemment selon (<a href="QCD-F.html#eq-eq-running">17.46</a>), les termes positifs venant des boucles de bosons et les négatifs
+     des  boucles  de  fermions.  Exiger  qu’elles  coïncident  impose  <span class="m">\(\sin ^2\t _W=0{,}21\pm 0{,}01\)</span>  –  remarquablement  conforme  à  la
+     valeur mesurée par ailleurs – à une échelle <span class="m">\(M_{\rm GU}\sim {1\times 10^{14}\,\mathrm{GeV}}\)</span> (fig. <a href="#fig-26.1">26.1</a>), soit cent milliards de fois au-delà de nos
+     accélérateurs.
+     </li><li>La  TGU  la  plus  connue,  due  à  <span class="nom">Georgi  </span>et  <span class="nom">Glashow</span>,  repose  sur  <span class="m">\(SU(5)\)</span>  :  chaque  famille  y  loge  dans
+     les représentations <span class="m">\(\rep 5^c\)</span> et <span class="m">\(\rep {10}\)</span>, dont le contenu est exactement exhaustif. Des 24 champs de jauge, huit
+     préfigurent les gluons et quatre les bosons électrofaibles; les douze autres – les bosons <span class="m">\(X\)</span> et <span class="m">\(Y\)</span>, de charges
+     <span class="m">\(\pm \frac 43\)</span> et <span class="m">\(\pm \frac 13\)</span> – acquièrent une masse de <span class="m">\(\sim {1\times 10^{14}\,\mathrm{GeV}}\)</span> à la brisure.
+     </li><li>Cette théorie rend naturellement compte des charges en multiples de <span class="m">\(\frac 13\)</span> pour les quarks et de 1 pour les
+     leptons, et fournit un mécanisme de non-conservation du nombre baryonique : l’échange d’un boson
+     <span class="m">\(X\)</span> transforme un quark en lepton (fig. <a href="#fig-26.2">26.2</a>). Elle prédit donc la désintégration du proton, <span class="m">\(p\to e^+\pi ^0\)</span>, avec une
+     vie moyenne de \(1\times 10^{28}\) \(\mathrm {an}\) à \(1\times 10^{32}\) \(\mathrm {an}\) – contre une limite expérimentale de \(1\times 10^{31}\) \(\mathrm {an}\) à \(1\times 10^{33}\) \(\mathrm {an}\). La prédiction est ainsi marginalement
+     rejetée, mais les incertitudes restent énormes tant que la masse des <span class="m">\(X\)</span> et <span class="m">\(Y\)</span> n’est pas mieux cernée.
+     </li><li>Le groupe <span class="m">\(SO(10)\)</span> offre une alternative élégante : tous les fermions d’une famille y tiennent dans une seule
+     représentation spinorielle de dimension 16, dont le seizième état est le neutrino droit. Un mécanisme
+     de brisure « en dents de scie » y explique naturellement la petitesse des masses des neutrinos, au
+     prix d’un nombre encore plus grand de bosons de jauge massifs à l’échelle <span class="m">\(M_{\rm GU}\)</span>.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x143-279002x"></a><span class="note-num"><a href="#fn1x26-bk" id="fn1x26">1.</a></span>H. Georgi et S.L. Glashow, Phys. Rev. Lett. <strong>32</strong>, 438 (1974).</p></aside> 
+                                                </div> 
+<a id="tailtch26.html"></a><div class="plan"><ol></ol></div>
+<nav class="pages"><a class="avant" href="CP-B.html">← Brisure de CP</a><a class="apres" href="Annexes.html">27. Annexes →</a></nav>
+</main>
+</div>
+</body>
+</html>

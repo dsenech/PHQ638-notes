@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5.D Relation d’incertitude temps-énergie – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a><ol><li><a href="desintegration-A.html"><b>A</b> Règle d’or de Fermi</a></li><li><a href="desintegration-B.html"><b>B</b> Forme générale du taux de désintégration</a><ol><li><a href="desintegration-B.html#exemple-desintegration-a-deux-corps"><b>1</b> Exemple : Désintégration à deux corps</a></li></ol></li><li><a href="desintegration-C.html"><b>C</b> Loi exponentielle de désintégration</a></li><li><a aria-current="page" href="desintegration-D.html"><b>D</b> Relation d’incertitude temps-énergie</a></li><li><a href="desintegration-E.html"><b>E</b> Annexe : distribution de Poisson</a></li><li><a href="desintegration-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="desintegration-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="desintegration.html">5. Processus de désintégration</a></p>
+
+<h2 id="relation-dincertitude-tempsenergie"><span class="num">D</span>   <a id="x27-37000D"></a>Relation d’incertitude temps-énergie</h2>
+<p>Une particule instable, par définition, n’est pas dans un état propre de l’énergie. Une mesure de l’énergie de cette
+particule sera donc entachée d’une incertitude. Nous allons montrer dans cette section que cette incertitude <span class="m">\(\Delta E\)</span> est
+reliée au temps de vie <span class="m">\(\tau \)</span> par la relation </p><div class="equation"><a id="x27-37001r25"></a>\begin{equation} \tau \;\Delta E \sim 1 \tag{5.25}\end{equation}</div>
+<p>Commençons par remarquer que si un état quantique <span class="m">\(|\psi \R \)</span> est instable, c’est que sa projection sur sa valeur initiale
+décroit exponentiellement. Autrement dit, </p><div class="equation"><a id="x27-37002r26"></a>\begin{equation} \L \psi (0)|\psi (t)\R = \er ^{-iE_0t}\er ^{-\Gamma t/2} \tag{5.26}\end{equation}</div>
+<p>où <span class="m">\(E_0\)</span> est l’énergie approximative de l’état et <span class="m">\(\Gamma \)</span> le taux de désintégration. En effet, la probabilité de trouver le système
+au temps <span class="m">\(t\)</span> dans le même état où il était au temps <span class="m">\(t=0\)</span> est </p><div class="equation"><a id="x27-37003r27"></a>\begin{equation} |\L \psi (0)|\psi (t)\R |^2 = \er ^{-\Gamma t} \tag{5.27}\end{equation}</div>
+<p>ce qui correspond bien à la notion de vie moyenne <span class="m">\(\tau =\Gamma ^{-1}\)</span>.
+</p><p>Introduisons ici le concept de <em>fonction spectrale </em><span class="m">\(A(E)\)</span> associée à l’état <span class="m">\(|\psi \R \)</span>. Si on désigne par <span class="m">\(|n\R \)</span> les véritables états
+stationnaires du système physique étudié (donc les états propres du hamiltonien complet), la fonction spectrale <span class="m">\(A(E)\)</span>
+est la probabilité qu’une mesure de l’énergie dans l’état <span class="m">\(|\psi \R \)</span> donne <span class="m">\(E\)</span> : </p><div class="equation"><a id="x27-37004r28"></a>\begin{equation} A(E) = \L \psi |\delta (E-H)|\psi \R = \sum _n \delta (E-E_n)|\L \psi |n\R |^2 \tag{5.28}\end{equation}</div>
+<p>La fonction spectrale est reliée à la <em>résolvante </em><span class="m">\(G(z)\)</span>, définie comme suit : </p><div class="equation"><a id="x27-37005r29"></a>\begin{equation} G(z) = \L \psi |{1\over z-H}|\psi \R \tag{5.29}\end{equation}</div>
+<p>où <span class="m">\(z\)</span> est une variable complexe. En effet, on montre sans peine que </p><div class="equation"><a id="x27-37006r30"></a>\begin{equation} A(E) = -{1\over \pi }\lim _{\eta \to 0^+}\IM G(E+i\eta ) \tag{5.30}\end{equation}</div>
+<p>Il suffit pour cela d’exprimer la résolvante en fonction de la base des états <span class="m">\(|n\R \)</span> : </p><div class="equation"><a id="x27-37007r31"></a>\begin{equation} G(z) = \sum _n |\L \psi |n\R |^2 {1\over z-E_n} \tag{5.31}\end{equation}</div>
+<p>et de constater que </p><div class="equation"><a id="x27-37008r32"></a>\begin{equation} -{1\over \pi }\IM {1\over E-E_n+i\eta } = {1\over \pi }{\eta \over (E-E_n)^2+\eta ^2} \tag{5.32}\end{equation}</div>
+<p>Or, la fonction </p><div class="equation"><a id="x27-37009r33"></a>\begin{equation} {1\over \pi }{\eta \over x^2+\eta ^2} \tag{5.33}\end{equation}</div>
+<p>tend vers la fonction <span class="m">\(\delta (x)\)</span> quand <span class="m">\(\eta \to 0^+\)</span>. Donc, dans cette limite, on retrouve bien la fonction spectrale.
+</p><p>D’autre part, si on calcule la <em>fonction d’autocorrélation </em></p><div class="equation"><a id="x27-37010r34"></a>\begin{equation} S(E) = \int _0^\infty \dr t\;\er ^{iEt-\eta t} \L \psi (0)|\psi (t)\R \qquad (\eta \to 0^+) \tag{5.34}\end{equation}</div>
+<p>on trouve </p><div class="equation"><a id="x27-37011r35"></a>\begin{equation} S(E) = \sum _n {i\over E-E_n+i\eta }|\L \psi |n\R |^2 = i G(E+i\eta ) \tag{5.35}\end{equation}</div>
+<p>Donc on peut retrouver la fonction spectrale <span class="m">\(A(E)\)</span> en calculant <span class="m">\(S(E)\)</span>. Pour un état en décroissance exponentielle, on a
+justement </p><div class="equation"><a id="x27-37012r36"></a>\begin{equation} S(E) = \int _0^\infty \dr t\; \er ^{-iE_0t-\Gamma t/2}\er ^{iEt-\eta t} = {i\over E-E_0+i\Gamma /2} \tag{5.36}\end{equation}</div>
+<p>Notons que nous avons pu prendre la limite <span class="m">\(\eta \to 0\)</span> dès à présent, car <span class="m">\(\Gamma \)</span> joue le même rôle que <span class="m">\(\eta \)</span> dans l’intégration, et donc
+le facteur de convergence <span class="m">\(\er ^{-\eta t}\)</span> n’est plus nécessaire. Ceci correspond à une résolvante </p><div class="equation"><a id="x27-37013r37"></a>\begin{equation} G(z) = {1\over z-E_0+i\Gamma /2} \tag{5.37}\end{equation}</div>
+<p>et donc à une fonction spectrale </p><div class="equation"><a id="x27-37014r38"></a>\begin{equation} A(E) = {1\over 2\pi }{\Gamma \over (E-E_0)^2+(\Gamma /2)^2} \style{background:url('figs/lorentzienne.svg') center/contain no-repeat}{\Space{19.6em}{6.78em}{6.28em}} \tag{5.38}\end{equation}</div>
+<p>On constate que <span class="m">\(\Gamma \)</span> est la largeur à mi-hauteur de la lorentzienne : <span class="m">\(A(E_0+\Gamma /2)=\hf A(E_0)\)</span>.
+</p><p>Résumons : si on effectue une mesure de l’énergie du système, on ne trouvera pas toujours l’énergie
+approximative <span class="m">\(E_0\)</span>, mais plutôt une distribution de probabilité de l’énergie donnée par une courbe lorentzienne dont
+la largeur à mi-hauteur est le taux de désintégration <span class="m">\(\Gamma \)</span> de l’objet considéré. Il arrive souvent que la vie moyenne
+d’une particule instable soit mesurée de cette manière, en accumulant des statistiques sur des mesures de son
+énergie. En pratique, il y a aussi une erreur expérimentale (liée à la précision des instruments) sur
+l’énergie : on parle alors de <em>largeur extrinsèque</em>, s’appliquant généralement à une forme gaussienne. Par
+contre, si la résolution de l’instrument est suffisante, on peut avoir accès à la <em>largeur intrinsèque
+</em><span class="m">\(\Gamma \)</span>.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse21.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="desintegration-C.html">← Loi exponentielle de désintégration</a><a class="apres" href="desintegration-E.html">Annexe : distribution de Poisson →</a></nav>
+</main>
+</div>
+</body>
+</html>

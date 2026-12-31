@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8.C Particules en tant que quanta du champ – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a><ol><li><a href="quantification-A.html"><b>A</b> Hamiltonien</a></li><li><a href="quantification-B.html"><b>B</b> Opérateurs de création et d’annihilation</a></li><li><a aria-current="page" href="quantification-C.html"><b>C</b> Particules en tant que quanta du champ</a></li><li><a href="quantification-D.html"><b>D</b> Fonctions de base générales</a></li><li><a href="quantification-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="quantification-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quantification.html">8. Quantification du champ scalaire</a></p>
+
+<h2 id="particules-en-tant-que-quanta-du-champ"><span class="num">C</span>   <a id="x45-68000C"></a>Particules en tant que quanta du champ</h2>
+<p>Comme le système n’est qu’une collection d’oscillateurs harmoniques, on connait bien les états propres de
+l’énergie. Les états propres de chaque oscillateur sont notés <span class="m">\(|n_\qv \R \)</span> (<span class="m">\(n_\qv \)</span> un entier positif ou nul), avec les propriétés :
+</p><div class="equation"><a id="x45-68001r28"></a>\begin{equation} a_\qv |n_\qv \R = \sqrt {n_\qv }|n_\qv -1\R \Quad a^\dg _\qv |n_\qv \R = \sqrt {n_\qv +1}|n_\qv +1\R \Quad a_\qv ^\dg a_\qv |n_\qv \R = n_\qv |n_\qv \R \tag{8.38}\end{equation}</div>
+<p>L’état fondamental est <span class="m">\(|0\R \)</span> et l’énergie de l’état <span class="m">\(|n_\qv \R \)</span> est <span class="m">\(n_\qv \hbar \om _\qv \)</span>, par rapport à celle de l’état fondamental. L’opérateur <span class="m">\(N_\qv =a^\dg _\qv a_\qv \)</span> prend des
+valeurs propres entières et est appelé l’<em>opérateur du nombre</em>. Le hamiltonien s’exprime ensuite comme <span class="m">\(H=\sum _\qv \om _\qv N_\qv \)</span> (modulo
+une constante additive).
+</p><p>L’état fondamental du système complet, qu’on notera <span class="m">\(|0\R \)</span>, est le produit tensoriel des états fondamentaux de chaque
+oscillateur : </p><div class="equation"><a id="x45-68002r29"></a>\begin{equation} |0\R = \bigotimes _\qv |0\R _\qv \tag{8.39}\end{equation}</div>
+<p>où <span class="m">\(|0\R _\qv \)</span> désigne le fondamental de l’oscillateur associé au vecteur d’onde <span class="m">\(\qv \)</span>.
+</p><p>Les états excités sont obtenus en appliquant les opérateurs d’échelle <span class="m">\(a_\qv ^\dg \)</span> de toutes les manières possibles. En
+particulier, l’état excité le plus simple est obtenu en excitant l’un des oscillateurs seulement : <span class="m">\(a^\dg _\qv |0\R \)</span>. Cette excitation se
+propage avec une quantité de mouvement <span class="m">\(\qv \)</span> et une énergie <span class="m">\(\om _\qv \)</span> et est interprétée comme une particule. L’opérateur <span class="m">\(N_\qv =a_\qv ^\dg a_\qv \)</span> est
+alors le nombre de particules possédant une quantité de mouvement <span class="m">\(\qv \)</span>. Comme l’opérateur <span class="m">\(a^\dg _\qv \)</span> augmente de 1 la valeur
+propre de ce nombre, on dit qu’il crée une particule et on l’appelle opérateur de <em>création</em>. De même,
+l’opérateur <span class="m">\(a_\qv \)</span> diminue de 1 la valeur de <span class="m">\(n_\qv \)</span> et est appelé <em>opérateur d’annihilation </em>ou de <em>destruction </em>de
+particules.
+</p><p>Les particules ainsi créées sont des <em>bosons </em>: il est possible d’en mettre autant qu’on veut dans un mode de vecteur
+d’onde donné : l’état suivant </p><div class="equation"><a id="x45-68003r30"></a>\begin{equation} \frac 1{\sqrt {n!}} (a^\dg _\qv )^n |0\R \tag{8.40}\end{equation}</div>
+<p>représente un état où <span class="m">\(n\)</span> particules occupent le mode de vecteur d’onde <span class="m">\(\qv \)</span>. D’autre part, comme les opérateurs de
+création et d’annihilation associés à des modes différents commutent entre eux, l’état quantique obtenu par
+application d’opérateurs de création ne dépend pas de l’ordre dans lequel ces opérateurs sont appliqués (c.-à-d. le
+signe est le même dans tous les cas).
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse36.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="quantification-B.html">← Opérateurs de création et d’annihilation</a><a class="apres" href="quantification-D.html">Fonctions de base générales →</a></nav>
+</main>
+</div>
+</body>
+</html>

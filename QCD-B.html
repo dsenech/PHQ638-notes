@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17.B Théorie de Yang-Mills – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a><ol><li><a href="QCD-A.html"><b>A</b> Symétrie de couleur</a></li><li><a aria-current="page" href="QCD-B.html"><b>B</b> Théorie de Yang-Mills</a></li><li><a href="QCD-C.html"><b>C</b> Champ de jauge et générateurs</a></li><li><a href="QCD-D.html"><b>D</b> Le tenseur de Faraday</a></li><li><a href="QCD-E.html"><b>E</b> Le lagrangien de la QCD</a></li><li><a href="QCD-F.html"><b>F</b> Propriétés de la QCD</a></li><li><a href="QCD-G.html"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="QCD-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="QCD.html">17. La chromodynamique quantique</a></p>
+
+<h2 id="theorie-de-yangmills"><span class="num">B</span>   <a id="x96-158000B"></a>Théorie de Yang-Mills</h2>
+<p>En 1954, Yang et Mills ont généralisé l’idée d’une symétrie de phase locale à une symétrie plus vaste
+impliquant des rotations unitaires de plusieurs champs. La théorie obtenue est appelée <em>théorie de
+jauge non abélienne</em>, car elle implique des transformations qui ne commutent pas entre elles (des
+transformations unitaires, par exemple) et que ces transformations forment un groupe non commutatif, ou
+groupe <em>non abélien</em>. Ces théories forment maintenant la base du modèle standard des interactions
+fondamentales.
+</p><p>Nous adopterons comme modèle la théorie dynamique de la couleur, ou chromodynamique, qui est la théorie
+fondamentale des interactions fortes entre quarks. Considérons donc un spineur <span class="m">\(\psi \)</span> décrivant un quark dans ses trois
+couleurs, c’est-à-dire que le spineur <span class="m">\(\psi _{\alpha i}\)</span> comporte un indice de Dirac (<span class="m">\(\alpha =1,2,3,4\)</span>) et un indice de couleur (<span class="m">\(i=1,2,3\)</span>). L’indice de Dirac
+sera toujours implicite, alors que l’indice de couleur sera implicite la plupart du temps. Les transformations de
+jauge agissant sur ce spineur sont en fait des rotations unitaires dans l’espace des couleurs, autrement dit
+</p><div class="equation"><a id="x96-158001r17"></a>\begin{equation} \psi _i \to \psi '_i = U_{ij}\psi _j \mtext {ou} \psi \to \psi ' = U\psi \tag{17.17}\end{equation}</div>
+<p>où <span class="m">\(U\)</span> est une matrice unitaire.
+</p><p>Le lagrangien de Dirac </p><div class="equation"><a id="x96-158002r18"></a>\begin{equation} \Lcal = \psib (i\g ^\mu \d _\mu - m)\psi \tag{17.18}\end{equation}</div>
+<p>est certainement invariant lors d’une transformation de couleur globale. Autrement dit, si <span class="m">\(U\)</span> est une
+matrice unitaire agissant dans l’espace des couleurs et indépendante de la position et du temps, alors le
+lagrangien est invariant lorsqu’on procède à la transformation <span class="m">\(\psi \to \psi '=U\psi \)</span>, car alors <span class="m">\(\psib ' = \psib U^\dg \)</span> et les deux facteurs <span class="m">\(U^\dg \)</span> et <span class="m">\(U\)</span> se
+combinent pour former la matrice unité. Notons bien sûr que la matrice <span class="m">\(U\)</span> agissant dans l’espace des
+couleurs seulement, commute avec toutes les matrices de Dirac, qui agissent dans l’espace des spineurs
+seulement.
+
+</p>
+<p><span class="paragraphHead" id="transformation-de-jauge"> <a id="x96-159000"></a><strong>Transformation de jauge</strong></span>
+Cependant, le lagrangien n’est plus invariant si la matrice <span class="m">\(U\)</span> dépend de la position ou du temps, en raison de la
+dérivée agissant sur <span class="m">\(\psi \)</span>. Nous devons définir encore une fois une dérivée covariante <span class="m">\(\Dcal _\mu = \d _\mu +igA_\mu \)</span>, où <span class="m">\(g\)</span> est une constante de
+couplage (l’analogue dans les interactions fortes de la charge électrique). Il faut définir la transformation de jauge
+du champ <span class="m">\(A_\mu \)</span> de manière à ce que la dérivée covariante se transforme simplement, comme le champ <span class="m">\(\psi \)</span> lui-même :
+</p><div class="equation"><a id="x96-159001r19"></a>\begin{equation} \Dcal _\mu \psi \to \Dcal '_\mu \psi ' = U(\Dcal _\mu \psi ) \tag{17.19}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Dans le détail, ceci entraine que </p><div class="equation"><a id="x96-159002r20"></a>\begin{equation} (\d _\mu +igA'_\mu )U\psi = (\d _\mu U)\psi + U\d _\mu \psi + igA'_\mu U\psi \tag{17.20}\end{equation}</div>
+<p>doit être égal à </p><div class="equation"><a id="x96-159003r21"></a>\begin{equation} U(\d _\mu + igA_\mu )\psi \tag{17.21}\end{equation}</div>
+<p>et donc que </p><div class="equation" id="eq-eq-jaugeA"><a id="x96-159004r22"></a>\begin{equation} \d _\mu U + igA'_\mu U = ig UA_\mu \implies \boxEq {A'_\mu = UA_\mu U^\dg +{i\over g} \d _\mu U U^\dg } \tag{17.22}\end{equation}</div>
+<p>Le champ <span class="m">\(A_\mu \)</span> est appelé <em>champ de jauge </em>et est manifestement une matrice du même ordre que <span class="m">\(U\)</span>.
+</p><p>L’action de Dirac invariante de jauge est alors simplement obtenue par couplage minimal, c’est-à-dire en
+remplaçant les dérivées ordinaires par des dérivées covariantes : </p><div class="equation" id="eq-LagQuarks"><a id="x96-159005r23"></a>\begin{equation} \Lcal = \psib (i\g ^\mu \Dcal _\mu - m)\psi = \psib (i\g ^\mu \d _\mu -gA_\mu \g ^\mu - m)\psi  \tag{17.23}\end{equation}</div>
+
+<a id="tailtse78.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="QCD-A.html">← Symétrie de couleur</a><a class="apres" href="QCD-C.html">Champ de jauge et générateurs →</a></nav>
+</main>
+</div>
+</body>
+</html>

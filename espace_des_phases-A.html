@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4.A Normalisation discrète des états – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a><ol><li><a aria-current="page" href="espace_des_phases-A.html"><b>A</b> Normalisation discrète des états</a></li><li><a href="espace_des_phases-B.html"><b>B</b> Normalisation continue des états</a></li><li><a href="espace_des_phases-C.html"><b>C</b> Normalisation relativiste des états</a></li></ol><p class="vue"><a href="espace_des_phases-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="espace_des_phases.html">4. États et espace des phases</a></p>
+
+<h2 id="normalisation-discrete-des-etats"><span class="num">A</span>   <a id="x20-29000A"></a>Normalisation discrète des états</h2>
+<p>Dans la normalisation discrète, on suppose que l’espace physique est contenu dans une boite rectangulaire dont
+les côtés sont de longueurs <span class="m">\(L_x\)</span>, <span class="m">\(L_y\)</span> et <span class="m">\(L_z\)</span>, et on impose des conditions aux limites périodiques aux fonctions d’onde. Une
+onde plane a alors la forme (non normalisée) </p><div class="equation"><a id="x20-29001r1"></a>\begin{equation} \psi (\rv ) = \er ^{i\pv \cdot \rv } = \er ^{i p_x x}\er ^{i p_y y}\er ^{i p_z z} \tag{4.1}\end{equation}</div>
+<p>La condition de périodicité restreint les valeurs possibles de l’impulsion. Il faut en effet que la translation <span class="m">\(x\to x+L_x\)</span> (ou
+l’équivalent en <span class="m">\(y\)</span> et <span class="m">\(z\)</span>) n’affecte pas la fonction d’onde. Donc, </p><div class="equation"><a id="x20-29002r2"></a>\begin{equation} \er ^{i p_xL_x} = 1 \implies p_x = {2\pi n_x\over L_x} \tag{4.2}\end{equation}</div>
+<p>où <span class="m">\(n_x\)</span> est un entier. Les impulsions possibles sont donc </p><div class="equation"><a id="x20-29003r3"></a>\begin{equation} \pv = 2\pi \left (\frac {n_x}{L_x},\frac {n_y}{L_y},\frac {n_z}{L_z}\right ) \tag{4.3}\end{equation}</div>
+<p>où <span class="m">\(n_x\)</span>, <span class="m">\(n_y\)</span> et <span class="m">\(n_z\)</span> peuvent prendre toutes les valeurs entières possibles (<span class="m">\(\in \ZZ \)</span>). Une seule valeur de <span class="m">\(p_x\)</span> est admise dans un intervalle <span class="m">\(\Delta p_x=2\pi /L_x\)</span>,
+correspondant à <span class="m">\(\Delta n_x=1\)</span>. Il y a donc un seul état (une seule valeur possible des entiers) dans un élément de volume donné
+par </p><div class="equation"><a id="x20-29004r4"></a>\begin{equation} \Delta p_x \Delta p_y \Delta p_z = {(2\pi )^3\over \vol } \tag{4.4}\end{equation}</div>
+<p>où <span class="m">\(\vol =L_xL_yL_z\)</span> est le volume de l’espace physique. Le nombre d’états dans un élément de volume <span class="m">\(\dr ^3 p\)</span> est donc simplement le
+rapport </p><div class="equation"><a id="x20-29005r5"></a>\begin{equation} {\vol \over (2\pi )^3}\dr ^3 p \tag{4.5}\end{equation}</div>
+<p>Exprimé autrement, le nombre d’états d’onde plane par élément de volume <span class="m">\(\dr ^3 p\)</span> de l’espace des impulsions est
+</p><div class="equation" id="eq-dndk"><a id="x20-29006r6"></a>\begin{equation} {\dr ^3 n\over \dr ^3 p} = {\vol \over (2\pi )^3}  \tag{4.6}\end{equation}</div>
+<p>Notons qu’on peut aussi exprimer ce résultat comme un nombre d’états par unité de volume dans l’espace des
+phases, c’est-à-dire l’espace décrit par les positions (<span class="m">\(\rv \)</span>) et les impulsions (<span class="m">\(\pv \)</span>) : </p><div class="equation"><a id="x20-29007r7"></a>\begin{equation} {\dr ^3 n\over \dr ^3 p \dr ^3 r} = {1\over (2\pi )^3} \mtext {ou} = {1\over h^3} \tag{4.7}\end{equation}</div>
+<p>si on retourne aux unités usuelles. C’est sous cette forme que le résultat est le plus simple à mémoriser :
+une cellule d’espace des phases de volume <span class="m">\(h^3\)</span> (ou <span class="m">\((2\pi )^{-3}\)</span> en unités naturelles) contient exactement un état
+quantique.
+</p><p>Les états d’impulsion donnée, dans cette normalisation, forment un ensemble discret : les valeurs de <span class="m">\(\pv \)</span> sont
+nettement séparées. Les états sont donc normalisables et on peut imposer la condition </p><div class="equation" id="eq-ND"><a id="x20-29008r8"></a>\begin{equation} \L \pv '|\pv \R = \delta _{\pv ,\pv '} \mtext {et} \sum _\pv |\pv \R \L \pv | = 1 \Quad \mtext {(ND)} \tag{4.8}\end{equation}</div>
+<p>La fonction d’onde associée est </p><div class="equation"><a id="x20-29009r9"></a>\begin{equation} \L \rv |\pv \R = {1\over \sqrt \vol }\er ^{i\pv \cdot \rv } \tag{4.9}\end{equation}</div>
+
+<a id="tailtse15.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="espace_des_phases.html">← 4. États et espace des phases</a><a class="apres" href="espace_des_phases-B.html">Normalisation continue des états →</a></nav>
+</main>
+</div>
+</body>
+</html>

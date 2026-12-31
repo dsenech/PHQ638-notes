@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11.C Ondes planes – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a><ol><li><a href="Dirac-A.html"><b>A</b> L’équation de Dirac</a></li><li><a href="Dirac-B.html"><b>B</b> Propriétés des matrices de Dirac</a></li><li><a aria-current="page" href="Dirac-C.html"><b>C</b> Ondes planes</a></li><li><a href="Dirac-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="Dirac-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="Dirac.html">11. Le champ de Dirac</a></p>
+
+<h2 id="ondes-planes1"><span class="num">C</span>   <a id="x65-99000C"></a>Ondes planes</h2>
+<p>Trouvons maintenant les solutions à l’équation de Dirac sous la forme d’ondes planes : </p><div class="equation"><a id="x65-99001r17"></a>\begin{equation} \psi = \psi _\pv \er ^{i(\pv \cdot \rv - Et)} = \psi _\pv \er ^{-ip_\mu x^\mu } \tag{11.17}\end{equation}</div>
+<p>En substituant dans l’équation de Dirac, on trouve </p><div class="equation"><a id="x65-99002r18"></a>\begin{equation} (p_\mu \g ^\mu - m)\psi _\pv = 0 \tag{11.18}\end{equation}</div>
+<p>ou encore </p><div class="equation"><a id="x65-99003r19"></a>\begin{equation} \left (\g ^0 E-\sum _j\g ^j p_j - m\right )\psi _\pv = 0 \tag{11.19}\end{equation}</div>
+<p>Après prémultiplication par <span class="m">\(\g ^0\)</span>, on trouve </p><div class="equation" id="eq-eq-Dirac_sol1"><a id="x65-99004r20"></a>\begin{equation} \left (E -\sum _j\g ^0\g ^j p_j - m\g ^0\right )\psi _\pv = 0 \mtext {ou} \matrixp {m &amp; \pv \cdot \sigmav \\ \pv \cdot \sigmav &amp; -m} \psi _\pv = E\psi _\pv \tag{11.20}\end{equation}</div>
+<p>(avec la représentation de Dirac (<a href="Dirac-B.html#eq-DiracMat2">11.13</a>)). Il s’agit d’une équation aux valeurs propres : les valeurs possibles de <span class="m">\(E\)</span> sont
+les valeurs propres de la matrice qui multiplie <span class="m">\(\psi _\pv \)</span> et les spineurs <span class="m">\(\psi _\pv \)</span> sont les vecteurs propres associés. Plus
+généralement, en multipliant l’équation de Dirac par <span class="m">\(\g ^0\)</span>, on trouve une forme qui nous rapproche de l’équation de
+Schrödinger : </p><div class="equation" id="eq-eq-Dirac_hamil"><a id="x65-99005r21"></a>\begin{equation} i\pdel \psi t = \Hcalt \psi \mtext {où} \Hcalt \define -i\sum _j \g ^0\g ^j\pdel {}{x^j}+m\g ^0 = \matrixp {m &amp; -i\sigmav \cdot \D \\ -i\sigmav \cdot \D &amp; -m} \tag{11.21}\end{equation}</div>
+<p>L’équation (<a href="#eq-eq-Dirac_sol1">11.20</a>) peut donc s’exprimer sous la forme <span class="m">\(\Hcalt \psi _\pv = E\psi _\pv \)</span>, l’opérateur différentiel <span class="m">\(\Hcalt \)</span> étant le hamiltonien à une
+particule associé à l’équation de Dirac.
+</p><p>Les valeurs propres se trouvent en résolvant l’équation caractéristique : </p><div class="equation"><a id="x65-99006r22"></a>\begin{equation} \left |\begin{matrix} m-E &amp; \pv \cdot \sigmav \\ \pv \cdot \sigmav &amp; -m-E\end{matrix}\right | = (E^2 -m^2 -\pv ^2)^2 = 0 \tag{11.22}\end{equation}</div>
+<p>Si on définit <span class="m">\(E_\pv =\sqrt {\pv ^2+m^2}\)</span>, alors les valeurs propres sont <span class="m">\(E=\pm E_\pv \)</span>. Il y a donc des solutions à énergie positive et d’autres à énergie
+négative.
+
+</p>
+<p><span class="paragraphHead" id="acces-rapide-aux-vecteurs-propres"> <a id="x65-100000"></a><strong>Accès rapide aux vecteurs propres</strong></span>
+Comme le déterminant associé à l’équation caractéristique est relativement incommode à évaluer, décrivons
+une façon alternative de trouver les valeurs propres. Remarquons à cet effet la relation suivante :
+</p><div class="equation" id="eq-eq-DiracCarre"><a id="x65-100001r23"></a>\begin{equation} (p_\mu \g ^\mu +m)(p_\nu \g ^\nu -m) = p^2 - m^2~~. \tag{11.23}\end{equation}</div>
+<p>En effet, </p><div class="equation"><a id="x65-100002r24"></a>\begin{equation} (p_\mu \g ^\mu +m)(p_\nu \g ^\nu -m) = p_\mu p_\nu \g ^\mu \g ^\nu - m^2 \tag{11.24}\end{equation}</div>
+<p>et </p><div class="equation"><a id="x65-100003r25"></a>\begin{equation} p_\mu p_\nu \g ^\mu \g ^\nu = \hf p_\mu p_\nu (\g ^\mu \g ^\nu +\g ^\nu \g ^\mu ) = p_\mu p_\nu g^{\mu \nu } = p^2~~. \tag{11.25}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Cette relation est tout aussi vraie dans l’ordre inverse : </p><div class="equation" id="eq-eq-DiracCarre2"><a id="x65-100004r26"></a>\begin{equation} (p_\mu \g ^\mu -m)(p_\nu \g ^\nu +m) = p^2 - m^2~~. \tag{11.26}\end{equation}</div>
+<p>Donc, en appliquant par la gauche <span class="m">\((p_\nu \g ^\nu +m)\)</span> sur l’équation de Dirac <span class="m">\((p_\mu \g ^\mu -m)\psi _\pv =0\)</span>, on trouve </p><div class="equation"><a id="x65-100005r27"></a>\begin{equation} (p_\mu \g ^\mu +m)(p_\nu \g ^\nu -m)\psi _\pv = (p^2-m^2)\psi _\pv = 0 \tag{11.27}\end{equation}</div>
+<p>Ce qui entraine nécessairement que <span class="m">\(p^2=m^2\)</span>, ou encore <span class="m">\(E = \pm E_\pv \)</span>.
+</p><p>Déterminons maintenant la forme des vecteurs propres associés. Pour faciliter les choses, commençons par
+le cas de particules immobiles (<span class="m">\(\pv =0\)</span>). L’équation aux valeurs propres prend alors la forme très simple
+</p><div class="equation"><a id="x65-100006r28"></a>\begin{equation} \matrixp {m &amp; 0\\ 0 &amp; -m} \psi _0 = E\psi _0 \tag{11.28}\end{equation}</div>
+<p>et les vecteurs propres normalisés, notés <span class="m">\(u_i\)</span> (<span class="m">\(i=1,2,3,4\)</span>) sont simplement </p><div class="equation" id="eq-eq-Dirac_repos"><a id="x65-100007r29"></a>\begin{equation} E=m:\quad u_1 = \matrixp {1\\ 0\\ 0\\ 0}\quad u_2 = \matrixp {0\\ 1\\ 0\\ 0} \Quad E=-m:\quad u_3 = \matrixp {0\\ 0\\ 1\\ 0}\quad u_4 = \matrixp {0\\ 0\\ 0\\ 1} \tag{11.29}\end{equation}</div>
+<p>Utilisons ensuite un truc pour trouver les solutions associées à des valeurs non nulles de <span class="m">\(\pv \)</span>. Nous devons résoudre <span class="m">\((p_\mu \g ^\mu -m)\psi _\pv =0\)</span>.
+Or, tout spineur de la forme <span class="m">\((p_\mu \g ^\mu +m)\psi _0\)</span> est une solution à cette équation, en vertu de l’identité (<a href="#eq-eq-DiracCarre2">11.26</a>). Il suffit donc
+d’appliquer l’expression matricielle <span class="m">\((p_\nu \g ^\nu +m)\)</span> aux solutions trouvées ci-haut pour <span class="m">\(\pv =0\)</span> pour obtenir les solutions correspondant
+à une quantité de mouvement <span class="m">\(\pv \ne 0\)</span>.
+</p><p>Notons premièrement que </p><div class="equation"><a id="x65-100008r30"></a>\begin{equation} p_\nu \g ^\nu +m = \matrixp { E_\pv +m &amp; -\pv \cdot \sigmav \\ \pv \cdot \sigmav &amp; -E_\pv +m } =\matrixp { p^0+m &amp; 0 &amp; -p_z &amp; -p_x+ip_y \\ 0 &amp; p^0+m &amp; -p_x-ip_y &amp; p_z \\ p_z &amp; p_x-ip_y &amp; -p^0+m &amp; 0 \\ p_x+ip_y &amp; -p_z &amp; 0 &amp; -p^0 + m } \tag{11.30}\end{equation}</div>
+<p>Les solutions à énergie positive (<span class="m">\(p^0 = E_\pv \)</span>) sont donc : </p><div class="equation"><a id="x65-100009r31"></a>\begin{equation} (p_\nu \g ^\nu +m) u_1 = \matrixp {E_\pv +m \\ 0 \\ p_z \\ p_x+ip_y} \mtext {et} (p_\nu \g ^\nu +m) u_2 = \matrixp {0 \\ E_\pv +m \\ p_x-ip_y \\ -p_z} \tag{11.31}\end{equation}</div>
+<p><span class="paragraphHead" id="normalisation-des-solutions"> <a id="x65-101000"></a><strong>Normalisation des solutions</strong></span>
+Ces spineurs ne sont cependant pas normalisés. Il est préférable d’utiliser des spineurs normalisés pour effectuer
+un développement du champ de Dirac sur ses modes propres. La norme au carré des spineurs ci-haut est :
+</p><div class="equation"><a id="x65-101001r32"></a>\begin{equation} (E_\pv +m)^2 + \pv ^2 = (E_\pv +m)^2 + E_\pv ^2-m^2 = 2E_\pv (m+E_\pv ) \tag{11.32}\end{equation}</div>
+<p>En divisant par cette norme (la racine carrée de l’expression ci-dessus), on trouve des spineurs normalisés, que
+nous noterons <span class="m">\(u_{\pv ,\alpha }\)</span> : </p><div class="equation" id="eq-eq-Dirac-libre1"><a id="x65-101002r33"></a>\begin{equation} u_{\pv ,1} = \frac 1{\sqrt {2E_\pv (E_\pv +m)}}\matrixp {E_\pv +m \\ 0 \\ p_z \\ p_x+ip_y} \Quad u_{\pv ,2} = \frac 1{\sqrt {2E_\pv (E_\pv +m)}}\matrixp {0 \\ E_\pv +m \\ p_x-ip_y \\ -p_z} \tag{11.33}\end{equation}</div>
+<p><span class="paragraphHead" id="solutions-a-energie-negative"> <a id="x65-102000"></a><strong>Solutions à énergie négative</strong></span>
+Pour les solutions à énergie négative, la même procédure donne (<span class="m">\(p^0=-E_\pv \)</span>) : </p><div class="equation"><a id="x65-102001r34"></a>\begin{equation} (p_\nu \g ^\nu +m) u_3 = \matrixp {-p_z \\ -p_x-ip_y \\ E_\pv +m \\ 0} \mtext {et} (p_\nu \g ^\nu +m) u_4 = \matrixp {-p_x+ip_y \\ p_z \\ 0 \\ E_\pv + m} \tag{11.34}\end{equation}</div>
+<p>ce qui devient, après normalisation : </p><div class="equation" id="eq-eq-Dirac-libre2"><a id="x65-102002r35"></a>\begin{equation} u_{\pv ,3} = \frac 1{\sqrt {2E_\pv (E_\pv +m)}}\matrixp {-p_z \\ -p_x-ip_y \\ E_\pv +m \\ 0} \Quad u_{\pv ,4} = \frac 1{\sqrt {2E_\pv (E_\pv +m)}}\matrixp {-p_x+ip_y \\ p_z \\ 0 \\ E_\pv + m} \tag{11.35}\end{equation}</div>
+<p>Ces quatre « spineurs propres » sont orthonormés : </p><div class="equation" id="eq-eq-psi_ortho"><a id="x65-102003r36"></a>\begin{equation} u_{\pv ,s}^\dg u_{\pv ,s'} = \delta _{ss'} \qquad (s,s'=1,2,3,4) \tag{11.36}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Il est clair que les solutions trouvées correspondent à des particules de spin <span class="m">\(\hf \)</span>, mais l’existence de quatre solutions
+(au lieu de deux) et la présence de solutions à énergie négative soulèvent des questions! Nous y
+répondrons dans la section suivante, en procédant à la deuxième quantification de l’équation de
+Dirac.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Décrire une particule massive de spin <span class="m">\(\hf \)</span> exige de combiner un spineur droit et un spineur gauche. Si
+     l’on impose en outre l’invariance par parité – qui échange les deux polarisations, puisqu’elle renverse
+     la quantité de mouvement sans toucher au moment cinétique –, la densité lagrangienne doit être
+     symétrique en <span class="m">\(\psi _L\)</span> et <span class="m">\(\psi _R\)</span>, ce qui ne laisse que la forme (<a href="Dirac-A.html#eq-LagDirac2">11.1</a>), où le paramètre <span class="m">\(m\)</span> sera la masse.
+     </li><li>En  regroupant  les  deux  spineurs  de  Weyl  en  un  <em>spineur  de  Dirac  </em>à  quatre  composantes  et  en
+     introduisant les <em>matrices de Dirac</em> (<a href="Dirac-A.html#eq-DiracMat1">11.4</a>) ainsi que le <em>spineur conjugué </em><span class="m">\(\psib =\psi ^\dg \g ^0\)</span>, la densité lagrangienne prend
+     la forme compacte (<a href="Dirac-A.html#eq-eq-lagrangien-Dirac">11.7</a>). L’intérêt du spineur conjugué est que <span class="m">\(\psib \psi \)</span> est un invariant de Lorentz et <span class="m">\(\psib \g ^\mu \psi \)</span> un
+     quadrivecteur.
+     </li><li>En traitant <span class="m">\(\delta \psi \)</span> et <span class="m">\(\delta \psib \)</span> comme indépendants, le principe de moindre action donne les deux équations (<a href="Dirac-A.html#eq-eq-DiracEq">11.11</a>),
+     dont la première est l’<em>équation de Dirac </em>; elles sont en fait équivalentes, en vertu de <span class="m">\((\g ^\mu )^\dg =\g ^0\g ^\mu \g ^0\)</span>.
+     </li><li>Les matrices de Dirac ne sont définies qu’à une transformation unitaire près, <span class="m">\(\g ^\mu \to U\g ^\mu U^\dg \)</span>, qui laisse l’action
+     et  l’équation  inchangées.  À  la  représentation  <em>chirale</em> (<a href="Dirac-A.html#eq-DiracMat1">11.4</a>)  on  préfèrera  ici  la  <em>représentation  de
+     Dirac</em> (<a href="Dirac-B.html#eq-DiracMat2">11.13</a>). Dans toutes, l’algèbre reste la même : <span class="m">\(\g ^\mu \g ^\nu +\g ^\nu \g ^\mu =2g^{\mu \nu }\)</span>.
+     </li><li>Pour une onde plane, l’équation de Dirac devient l’équation aux valeurs propres (<a href="#eq-eq-Dirac_sol1">11.20</a>); multipliée
+     par <span class="m">\(\g ^0\)</span>, elle prend la forme d’une équation de Schrödinger (<a href="#eq-eq-Dirac_hamil">11.21</a>) dont l’opérateur <span class="m">\(\Hcalt \)</span> est le hamiltonien
+     à une particule.
+     </li><li>Plutôt que d’évaluer le déterminant caractéristique, on tire parti de l’identité (<a href="#eq-eq-DiracCarre">11.23</a>) : appliquer <span class="m">\((p_\nu \g ^\nu +m)\)</span> à
+     l’équation de Dirac impose immédiatement <span class="m">\(p^2=m^2\)</span>, soit <span class="m">\(E=\pm E_\pv \)</span>. Il existe donc des solutions d’énergie négative.
+     </li><li>La même identité, prise dans l’autre ordre (<a href="#eq-eq-DiracCarre2">11.26</a>), fournit les vecteurs propres sans effort : <span class="m">\((p_\nu \g ^\nu +m)\psi _0\)</span> est
+     solution  pour  toute  solution  au  repos (<a href="#eq-eq-Dirac_repos">11.29</a>).  On  obtient  ainsi,  après  normalisation,  les  deux
+     solutions d’énergie positive (<a href="#eq-eq-Dirac-libre1">11.33</a>) et les deux solutions d’énergie négative (<a href="#eq-eq-Dirac-libre2">11.35</a>), qui forment un
+     ensemble orthonormé (<a href="#eq-eq-psi_ortho">11.36</a>).
+     </li><li>Ces solutions décrivent bien des particules de spin <span class="m">\(\hf \)</span>, mais leur nombre – quatre au lieu de deux – et
+     la présence d’énergies négatives restent à interpréter : ce sera l’objet de la seconde quantification
+     du champ de Dirac.</li></ol>
+                                                                                         
+                                                                                         
+</div>
+
+
+<a id="tailtse53.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="Dirac-B.html">← Propriétés des matrices de Dirac</a><a class="apres" href="Dirac-D.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

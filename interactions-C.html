@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9.C Calcul de la section efficace – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a><ol><li><a href="interactions-A.html"><b>A</b> Hamiltonien d’interaction</a></li><li><a href="interactions-B.html"><b>B</b> Diffusion entre particules : exemple</a></li><li><a aria-current="page" href="interactions-C.html"><b>C</b> Calcul de la section efficace</a></li><li><a href="interactions-D.html"><b>D</b> Règles de Feynman</a></li><li><a href="interactions-E.html"><b>E</b> Potentiel de Yukawa</a></li><li><a href="interactions-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="interactions-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="interactions.html">9. Interactions et diagrammes de Feynman</a></p>
+
+<h2 id="calcul-de-la-section-efficace"><span class="num">C</span>   <a id="x51-74000C"></a>Calcul de la section efficace</h2>
+<p>Nous allons indiquer comment compléter le calcul de la section différentielle de diffusion en se basant sur
+l’amplitude calculée ci-dessus. L’amplitude complète comprend les parties <span class="m">\(\Mcal ^{(i)}\)</span> et <span class="m">\(\Mcal ^{(ii)}\)</span>, plus les termes obtenus en
+échangeant les rôles des deux particules finales (<span class="m">\(3\leftrightarrow 4\)</span>) dans <span class="m">\(\Mcal ^{(i)}\)</span>. On obtient alors </p><div class="equation" id="eq-eq-scal_amplitudes"><a id="x51-74001r21"></a>\begin{equation} \Mcal = g^2\left \{ \frac 1{(p_1-p_3)^2-m^2} + \frac 1{(p_1-p_4)^2-m^2} + \frac 1{(p_1+p_2)^2-m^2} \right \} \tag{9.21}\end{equation}</div>
+<p>Calculons la section différentielle de diffusion dans le référentiel du centre de masse. Posons donc
+</p><div class="equation"><a id="x51-74002r22"></a>\begin{equation} \pv _1 = p\xh \qquad \pv _2 = -p\xh \qquad \pv _3 = p\nv \qquad \pv _4 = -p\nv \tag{9.22}\end{equation}</div>
+<p>où <span class="m">\(\nv \)</span> est le vecteur unitaire dans la direction de la particule diffusée, faisant un angle <span class="m">\(\t \)</span> avec l’axe des <span class="m">\(x\)</span>. Les quatre
+énergies <span class="m">\(\om _i\)</span> sont égales à l’énergie <span class="m">\(E\)</span> du faisceau.
+</p><p>Dans le premier terme de l’amplitude, </p><div class="equation"><a id="x51-74003r23"></a>\begin{equation} \qv = \pv _1-\pv _3 = p(\xh -\nv ) \implies (p_1-p_3)^2= -\qv ^2 = -p^2(2-2\cos \t ) = -4p^2\sin ^2\t /2 \tag{9.23}\end{equation}</div>
+<p>Dans le second, </p><div class="equation"><a id="x51-74004r24"></a>\begin{equation} \qv = \pv _1-\pv _4 = p(\xh +\nv ) \implies (p_1-p_4)^2 = -\qv ^2 = -p^2(2+2\cos \t ) = -4p^2\cos ^2\t /2 \tag{9.24}\end{equation}</div>
+<p>Dans le troisième, </p><div class="equation"><a id="x51-74005r25"></a>\begin{equation} \qv = \pv _1+\pv _2 = 0 \implies (p_1+p_2)^2 = (\om _1+\om _2)^2 = 4E^2 \tag{9.25}\end{equation}</div>
+<p>L’amplitude totale est donc, dans ce référentiel, </p><div class="equation"><a id="x51-74006r26"></a>\begin{equation} \Mcal = -g^2\left \{ \frac 1{4p^2\sin ^2\t /2+m^2} + \frac 1{4p^2\cos ^2\t /2+m^2} - \frac 1{4E^2-m^2} \right \} \tag{9.26}\end{equation}</div>
+<p>On calcule (voir problème <a href="collisions-E.html#x35-50026x3">6.3</a>) que dans le référentiel du centre de masse, </p><div class="equation"><a id="x51-74007r27"></a>\begin{equation} \del \s \Om = \frac 12{|\Mcal |^2\over (8\pi )^2}{|\pv _3|\over |\pv _1|}\frac 1{(2E)^2} \tag{9.27}\end{equation}</div>
+<p>où <span class="m">\(2E\)</span> est l’énergie totale des particules incidentes (<span class="m">\(E\)</span> étant l’énergie de chacune). Le préfacteur <span class="m">\(\hf \)</span> devant cette
+expression tient compte de l’identité des particules : il faut éviter, dans le décompte des états finaux, de compter
+comme deux états distincts les configurations qui s’obtiennent l’une de l’autre par échange de particules
+identiques. Dans le cas qui nous occupe, <span class="m">\(|\pv _3| = |\pv _1| = p\)</span>. Exprimons ce résultat en fonction du facteur <span class="m">\(\g =E/m\)</span> du faisceau, sachant que <span class="m">\(p^2 = E^2-m^2 = m^2(\g ^2-1)\)</span> :
+</p><div class="equation" id="eq-eq-section_scalaire"><a id="x51-74008r28"></a>\begin{equation} \del \s \Om = \frac {g^4}{512\pi ^2m^6\g ^2 }\left ( \frac 1{4(\g ^2-1)\sin ^2\t /2+1} + \frac 1{4(\g ^2-1)\cos ^2\t /2+1} - \frac 1{4\g ^2-1} \right )^2 \tag{9.28}\end{equation}</div>
+<figure class="cote" id="fig-9.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/echange.svg" alt="Figure 9.3 –" loading="lazy" style="width:34.4em;aspect-ratio:421.902/144.558"><a id="x51-74009r3"></a>
+
+<figcaption><span class="fig-num"> Figure 9.3 – </span><span class="content">                                                                                </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Remarques :
+     </p><ol><li>Notons que si les deux particules de l’état final sont échangées, cela revient à remplacer <span class="m">\(\t \)</span> par <span class="m">\(\t -\pi \)</span> (voir
+     Fig. <a href="#fig-9.3">9.3</a>), donc à remplacer <span class="m">\(\sin \t /2\)</span> par <span class="m">\(-\cos \t /2\)</span>, c’est-à-dire  à échanger les deux premiers termes de la parenthèse
+     dans l’Éq. (<a href="#eq-eq-section_scalaire">9.28</a>). Cela ne change donc pas la section différentielle, conformément à l’indiscernabilité
+     des particules.
+     </li><li>Dans la limite non relativiste, <span class="m">\(\g \to 1\)</span> et donc <div class="equation"><a id="x51-74012r29"></a>\begin{equation} \del \s \Om \to \frac {g^4}{512\pi ^2m^6\g ^2 }\pfrac 53^2 \tag{9.29}\end{equation}</div>
+
+     </li><li>Dans la limite ultrarelativiste, <span class="m">\(\g \gg 1\)</span> et donc <div class="equation"><a id="x51-74014r30"></a>\begin{align} \del \s \Om &amp;\approx \frac {g^4}{512\cdot 16\pi ^2m^6\g ^6 }\left ( \frac 1{\sin ^2\t /2} + \frac 1{\cos ^2\t /2} - 1 \right )^2 \notag \\ &amp;= \frac {g^4}{512\cdot 16\pi ^2m^6\g ^6 }\left ( \frac 4{\sin ^2\t } - 1 \right )^2 = \frac {g^4}{512\pi ^2m^6\g ^6 }\left ( \frac 1{\sin ^2\t } - \frac 14 \right )^2 \tag{9.30}\end{align}</div>
+
+     <p>Dans cette limite, la section différentielle est fortement piquée dans la direction avant (<span class="m">\(\t \to 0\)</span>) – et arrière (<span class="m">\(\t \to \pi \)</span>), ce
+     qui revient au même pour des particules identiques – mais autrement est très atténuée en
+     raison du facteur <span class="m">\(\g ^6\)</span> au dénominateur. Ces deux caractéristiques sont typiques de cette limite
+     ultrarelativiste.</p></li></ol>
+                                                                                         
+                                                                                         
+
+<a id="tailtse41.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="interactions-B.html">← Diffusion entre particules : exemple</a><a class="apres" href="interactions-D.html">Règles de Feynman →</a></nav>
+</main>
+</div>
+</body>
+</html>

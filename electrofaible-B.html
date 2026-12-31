@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>22.B Mécanisme de Higgs – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a><ol><li><a href="electrofaible-A.html"><b>A</b> Théorie de jauge SU(2)×U(1)</a></li><li><a aria-current="page" href="electrofaible-B.html"><b>B</b> Mécanisme de Higgs</a><ol><li><a href="electrofaible-B.html#champ-de-higgs"><b>1</b> Champ de Higgs</a></li><li><a href="electrofaible-B.html#brisure-spontanee-de-la-symetrie"><b>2</b> Brisure spontanée de la symétrie</a></li></ol></li><li><a href="electrofaible-C.html"><b>C</b> Courants chargé, neutre et électromagnétique</a><ol><li><a href="electrofaible-C.html#relation-avec-la-theorie-va"><b>1</b> Relation avec la théorie V–A</a></li></ol></li><li><a href="electrofaible-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="electrofaible-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="electrofaible.html">22. Théorie électrofaible et mécanisme de Higgs</a></p>
+
+<h2 id="mecanisme-de-higgs"><span class="num">B</span>   <a id="x126-239000B"></a>Mécanisme de Higgs</h2>
+
+<details class="sous-section" open><summary><h4 id="champ-de-higgs"><span class="num">1</span>   <a id="x126-2400001"></a>Champ de Higgs</h4></summary>
+<p>Le mécanisme de Higgs modifie le contenu physique de la théorie électrofaible décrite ci-haut en conférant une
+masse à trois des quatre bosons de jauge et en donnant une masse non nulle aux fermions. Il se base
+sur la présence dans la théorie d’un champ scalaire <span class="m">\(\Phi \)</span>, en plus des fermions décrits plus haut et des
+champs de jauge. Ce champ scalaire représente un boson de spin zéro, qui forme cependant un doublet
+complexe d’isospin faible et qui possède une hypercharge <span class="m">\(Y=1\)</span>. On peut exprimer ce doublet comme
+</p><div class="equation"><a id="x126-240001r8"></a>\begin{equation} \Phi = \matrixp {\phi ^+\\ \phi ^0} \tag{22.8}\end{equation}</div>
+<p>où l’assignation des charges électriques des membres du doublet correspond bien à <span class="m">\(Q = \hff Y+T_3\)</span>.
+</p><p>On pourrait, raffinement supplémentaire, ajouter un terme en <span class="m">\(|\phi |^4\)</span> à ce lagrangien : </p><div class="equation"><a id="x126-240002r9"></a>\begin{equation} \Lcal = (\Dcal _\mu \phi )^* \Dcal ^\mu \phi - m^2|\phi |^2 - \lambda |\phi |^4 \tag{22.9}\end{equation}</div>
+<p>Dans ce cas, la théorie n’est plus soluble exactement. Le terme en <span class="m">\(|\phi |^4\)</span> correspond à une interaction du
+champ avec lui-même, un peu comme dans la théorie de Fermi de l’interaction faible, sauf que les
+particules impliquées sont des bosons. Notons que la constante de couplage <span class="m">\(\lambda \)</span> n’a pas d’unité, ce qui
+entraine que la théorie est renormalisable et qu’elle constitue donc une théorie physique acceptable en
+principe.
+</p><p>Pour qu’un champ scalaire puisse aussi interagir avec les champs de jauge <span class="m">\(A_\mu ^a\)</span> de SU(2), il ne doit pas former un
+singulet de SU(2), mais appartenir à une représentation non triviale de SU(2). La possibilité la plus simple est le
+doublet décrit plus haut.
+</p><p>Le lagrangien de ce doublet, dit doublet de Higgs, est </p><div class="equation" id="eq-eq-Higgspotential"><a id="x126-240003r10"></a>\begin{equation} \Lcal _H = (\Dcal _\mu \Phi )^\dg (\Dcal ^\mu \Phi ) - V(\Phi ) \qquad V(\Phi ) = -\mu ^2 \Phi ^\dg \Phi + \lambda (\Phi ^\dg \Phi )^2 \tag{22.10}\end{equation}</div>
+<p>Le premier terme du lagrangien est simplement le lagrangien d’un champ scalaire ordinaire, où les dérivées
+ordinaires ont été remplacées par des dérivées covariantes pour assurer l’invariance de jauge. Comme <span class="m">\(\Phi \)</span> est un
+doublet d’hypercharge 1, on a </p><div class="equation"><a id="x126-240004r11"></a>\begin{equation} \Dcal _\mu \Phi = \d _\mu \Phi + \hff i g A_\mu ^a\s ^a \Phi + \hff i g' B_\mu \Phi \tag{22.11}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Le deuxième terme du lagrangien est un potentiel <span class="m">\(V(\Phi )\)</span> qui ne dépend que de la grandeur <span class="m">\(\Phi ^\dg \Phi = |\phi ^+|^2+|\phi ^0|^2\)</span>. Comme <span class="m">\(V\)</span> ne dépend que de <span class="m">\(\Phi ^\dg \Phi \)</span>,
+il est, comme le reste du lagrangien, invariant par transformation de jauge </p><div class="equation"><a id="x126-240005r12"></a>\begin{equation} \Phi \to \Phi ' = U\er ^{i\t }\Phi \tag{22.12}\end{equation}</div>
+<p>où <span class="m">\(U\)</span> est une matrice appartenant à SU(2) et <span class="m">\(\t \)</span> est un facteur de phase associé à la symétrie de jauge U(1) de
+l’hypercharge. Il faut voir le potentiel <span class="m">\(V\)</span> dans un espace à quatre dimensions (<span class="m">\(\Phi \)</span> possède l’équivalent de
+quatre composantes réelles) dont seule une coupe dans une direction particulière est illustrée à la
+fig. <a href="#fig-22.1">22.1</a>.
+</p>
+<figure class="dessous" id="fig-22.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<div class="center">
+<img src="figs/higgs_pot.svg" alt="Figure 22.1 – Le potentiel de Higgs \(V(|\Phi |)\). À gauche, coupe en fonction de \(|\Phi |\). À droite, coupe en fonction de \(|\Phi |\) et d’une des variables de phase, affectant la forme d’un « chapeau mexicain »." loading="lazy" style="width:13.6em;aspect-ratio:153.571/90.103">                              <img src="figs/hat.svg" alt="Figure 22.1 – Le potentiel de Higgs \(V(|\Phi |)\). À gauche, coupe en fonction de \(|\Phi |\). À droite, coupe en fonction de \(|\Phi |\) et d’une des variables de phase, affectant la forme d’un « chapeau mexicain »." loading="lazy" style="width:13.6em;aspect-ratio:438.939/325.955"> <a id="x126-240006r1"></a>
+
+<figcaption><span class="fig-num"> Figure 22.1 – </span><span class="content">Le potentiel de Higgs <span class="m">\(V(|\Phi |)\)</span>. À gauche, coupe en fonction de <span class="m">\(|\Phi |\)</span>. À droite, coupe en fonction de <span class="m">\(|\Phi |\) </span>et d’une des variables de phase,
+ affectant la forme d’un « chapeau mexicain ».                                                            </span></figcaption>
+</div>
+</figure>
+<div class="boite exergue"><div class="boite-titre">
+<p>Densité lagrangienne du modèle standard, première famille de fermions élémentaires
+</p>
+</div>
+<div class="equation" id="eq-eq-lag1"><a id="x126-240007r13"></a>\begin{align} \Lcal &amp;= -{1\over 4}(\d _\mu A^a_\nu - \d _\nu A_\mu ^a - g \eps _{abc} A_\mu ^b A_\nu ^c) (\d ^\mu A^{a\nu } - \d ^\nu A^{a\mu } - g \eps _{abc} A^{b\mu } A^{c\nu }) \notag \\ &amp; - {1\over 4}(\d _\mu B_\nu - \d _\nu B_\mu )(\d ^\mu B^\nu - \d ^\nu B^\mu ) \notag \\ &amp;+ i\ellb _L\g ^\mu \left (\d _\mu + ig\hff A_\mu ^a \s ^a -i\hff g'B_\mu \right )\ell _L + i\bar q_L\g ^\mu \left (\d _\mu + ig\hff A_\mu ^a \s ^a +i\ffrac 16 g'B_\mu \right )q_L \notag \\ &amp;+ i\bar e_R\g ^\mu \left (\d _\mu - i g'B_\mu \right )e_R + i\bar u_R\g ^\mu \left (\d _\mu + i\ffrac 23 g'B_\mu \right )u_R + i\bar d_R\g ^\mu \left (\d _\mu - i\ffrac 13 g'B_\mu \right )d_R \notag \\ &amp;+ (\d _\mu \Phi ^\dg - \hff i g A_\mu ^a\s ^a \Phi ^\dg - \hff i g' B_\mu \Phi ^\dg ) (\d ^\mu \Phi + \hff i g A^{a\mu }\s ^a \Phi + \hff i g' B^\mu \Phi ) +\mu ^2 \Phi ^\dg \Phi - \lambda (\Phi ^\dg \Phi )^2 \tag{22.13}\end{align}</div>
+
+</div>
+
+</details><details class="sous-section" open><summary><h4 id="brisure-spontanee-de-la-symetrie"><span class="num">2</span>   <a id="x126-2410002"></a>Brisure spontanée de la symétrie</h4></summary>
+<p>Le potentiel <span class="m">\(V(|\Phi |)\)</span> a ceci de particulier que, en raison du signe négatif du terme quadratique, son
+minimum n’est pas situé à <span class="m">\(|\Phi |=0\)</span>, mais à une valeur non nulle de <span class="m">\(|\Phi |\)</span> qu’on note <span class="m">\(v/\sqrt 2\)</span> (voir fig. <a href="#fig-22.1">22.1</a>).
+Ceci signifie que la valeur du champ <span class="m">\(\Phi \)</span> n’est pas nulle dans l’état fondamental, mais telle que
+<span class="m">\(|\Phi |=v/\sqrt 2\)</span>.<span class="footnote-mark"><a href="#fn2x22" id="fn2x22-bk"><sup class="textsuperscript">2</sup></a></span><a id="x126-241001f2"></a> Dans
+l’état fondamental, le système choisit une direction dans cet espace quadridimensionnel défini par les quatre
+composantes réelles de <span class="m">\(\Phi \)</span>. Ce choix se fait de manière accidentelle, par les conditions initiales de l’Univers. C’est un
+caractère contingent de la théorie sur lequel il est difficile de spéculer.
+</p><p>Le phénomène par lequel une symétrie est violée par l’état fondamental du système et non pas le lagrangien (ou
+le hamiltonien) porte le nom de <em>brisure spontanée de la symétrie</em>. Ce mécanisme intervient couramment dans les
+théories d’unification des particules et, surtout, en physique de la matière condensée. Une bonne partie de la
+physique des changements de phase repose sur la notion de brisure spontanée de symétrie. Il est
+important de comprendre, cependant, qu’une brisure spontanée de la symétrie ne peut se produire que
+dans des systèmes comportant un très grand nombre de degrés de liberté (c’est-à-dire dans la limite
+thermodynamique).
+</p><p>Considérons à cet effet un potentiel en forme de « chapeau mexicain » (voir fig. <a href="#fig-22.1">22.1</a>). Si on place une particule
+(un boson) dans ce puits de potentiel, l’état fondamental sera tout à fait symétrique et la densité de probabilité
+associée aura la forme d’un anneau, avec un maximum près du minimum du potentiel <span class="m">\(V\)</span>. En fait, si on dépose une
+particule à un endroit précis du potentiel, cet état préparé ne serait pas un état propre du hamiltonien,
+et évoluerait de manière complexe, comme un paquet d’ondes, en s’élargissant et se compactant à
+tour de rôle dans la direction azimutale. Une faible interaction avec l’environnement ferait que l’état
+fondamental finirait par dominer et la fonction d’onde deviendrait de plus en plus symétrique : la symétrie
+                                                                                         
+                                                                                         
+serait restaurée dans un temps fini. Supposons maintenant qu’on dépose un grand nombre de bosons
+indiscernables dans ce puits de potentiel et qu’en plus une légère interaction attractive les pousse à
+s’agglomérer. Les bosons formeraient alors un « amas » à un endroit donné, par condensation de
+Bose-Einstein et la position de cet amas violerait la symétrie du potentiel. On peut montrer alors que
+le temps requis pour que cet amas s’étale sur le pourtour du potentiel et se transforme en un état
+complètement symétrique tend vers l’infini : la symétrie est effectivement brisée. C’est là l’essence du
+phénomène de brisure spontanée de la symétrie. On pourrait aussi le décrire à l’aide d’un système
+de spins en interaction, dans le cadre d’un changement de phase magnétique. Le phénomène est
+universel.
+</p><p>Le potentiel de Higgs introduit de manière <em>ad hoc </em>la brisure spontanée de la symétrie de jauge <span class="m">\(SU(2)\times U(1)\)</span> dans le modèle
+standard. Comme une théorie des champs comporte un nombre infini de degrés de liberté, la chose est permise.
+Nous allons supposer, en première approximation, que le champ de Higgs <span class="m">\(\Phi \)</span> prend une valeur moyenne non nulle et
+montrer comment les champs de jauge associés à la symétrie brisée deviennent massifs. Ils sont en quelque sorte
+« alourdis » par leur interaction avec un champ qui possède une valeur constante, comme nous allons maintenant
+le voir en détail.
+</p><p>Supposons donc que le champ de Higgs est exactement égal à sa valeur dans l’état fondamental, c’est-à-dire
+</p><div class="equation"><a id="x126-241003r14"></a>\begin{equation} \Phi = \matrixp {0\\ v/\sqrt 2} \tag{22.14}\end{equation}</div>
+<p>et négligeons les fluctuations du champ <span class="m">\(\Phi \)</span> autour de cette valeur constante. Nous avons manifestement choisi une
+direction dans l’espace interne du doublet, en supposant que la valeur de <span class="m">\(\phi ^+\)</span> dans le vide est nulle – ce qui signifie a
+posteriori que le vide n’est pas chargé électriquement et donc que l’invariance de jauge électromagnétique est
+préservée – et que la valeur de <span class="m">\(\phi ^0\)</span> est réelle.
+
+</p>
+<p><span class="paragraphHead" id="generation-des-masses-des-bosons-intermediaires"> <a id="x126-242000"></a><strong>Génération des masses des bosons intermédiaires</strong></span>
+Voyons maintenant ce que produit le lagrangien du doublet de Higgs quand on substitue cette valeur de <span class="m">\(\Phi \)</span>. Toutes
+les dérivées sont nulles, bien sûr, mais il reste les couplages aux champs de jauge, qui deviennent
+</p><div class="equation"><a id="x126-242001r15"></a>\begin{equation} \Dcal _\mu \Phi \to {v\over \sqrt 2}(\hff i gA_\mu ^a\s ^a + \hff i g' B_\mu )\matrixp {0\\ 1} = {iv\over 2\sqrt 2}\matrixp {gA_\mu ^1 - igA^2_\mu \\ g'B_\mu - gA^3_\mu } \tag{22.15}\end{equation}</div>
+<p>Le lagrangien du doublet devient alors </p><div class="equation"><a id="x126-242002r16"></a>\begin{equation}\begin{aligned} \Lcal _H &amp;\to {v^2\over 8} \matrixp {gA_\mu ^1 - igA^2_\mu \\ g'B_\mu - gA^3_\mu }^\dg \matrixp {gA^{1\mu } - igA^{2\mu }\\ g'B^\mu - gA^{3\mu }} \\ &amp;= {v^2\over 8}\left \{ g^2(A^1_\mu A^{1\mu } + A^2_\mu A^{2\mu }) + (g'B_\mu -gA^3_\mu )(g'B^\mu -gA^{3\mu })\right \} \end{aligned}\tag{22.16}\end{equation}</div>
+<p>On voit que des termes quadratiques dans les champs de jauge sont générés, ce qui correspond à conférer à ces
+champs une masse. En effet, un terme quadratique (de signe négatif) dans le lagrangien du champ scalaire est
+associé à une masse de ce champ. Ceci vaut aussi pour chacune des composantes d’un champ vectoriel, comme
+pour un champ scalaire. Mais ce ne sont pas tous les champs de jauge qui acquièrent une masse dans ce
+mécanisme. En fait, dans toute théorie des champs, l’ensemble des termes quadratiques dans les champs
+forment une forme quadratique qu’il est utile de considérer dans la base de ses états propres; dit
+autrement : il vaut mieux utiliser les combinaisons des champs qui rendent cette forme quadratique
+diagonale.
+</p><p>Les termes du lagrangien (<a href="#eq-eq-lag1">22.13</a>) qui sont effectivement quadratiques en <span class="m">\(A\)</span> et <span class="m">\(B\)</span> sont alors les suivants :
+</p><div class="equation"><a id="x126-242003r17"></a>\begin{equation}\begin{aligned} \Lcal _{\rm quad.} = &amp;-\frac 14\left (\d _\mu A^a_\nu - \d _\nu A^a_\mu \right )\left (\d ^\mu A^{a\nu } - \d ^\nu A^{a\mu }\right ) -\frac 14\left (\d _\mu B_\nu - \d _\nu B_\mu \right )\left (\d ^\mu B^\nu - \d ^\nu B^\mu \right )\\ &amp;+ {v^2\over 8}\left \{ g^2(A^1_\mu A^{1\mu } + A^2_\mu A^{2\mu }) + (g'B_\mu -gA^3_\mu )(g'B^\mu -gA^{3\mu })\right \} \end{aligned}\tag{22.17}\end{equation}</div>
+<p>Dans le but de préserver la normalisation des tenseurs de Faraday qui figurent dans cette expression, on utilise
+une combinaison des champs de jauge qui constitue en fait une rotation dans l’espace des champs de jauge :
+</p><div class="equation"><a id="x126-242004r18"></a>\begin{equation}\boxEq {\begin{aligned} Z_\mu &amp;= \cos \t _W A^3_\mu -\sin \t _W B_\mu \\ A_\mu &amp;= \sin \t _W A^3_\mu +\cos \t _W B_\mu \end{aligned}}\tag{22.18}\end{equation}</div>
+<p>où l’<em>angle de Weinberg </em><span class="m">\(\t _W\)</span> est défini par </p><div class="equation"><a id="x126-242005r19"></a>\begin{equation} \sin \t _W = {g'\over \sqrt {g^2+g'^2}} \qquad \cos \t _W = {g\over \sqrt {g^2+g'^2}} \qquad \tan \t _W = {g'\over g} \tag{22.19}\end{equation}</div>
+<p>On utilise en outre des combinaisons complexes des champs <span class="m">\(A^1\)</span> et <span class="m">\(A^2\)</span> : </p><div class="equation"><a id="x126-242006r20"></a>\begin{equation} \boxEq {W_\mu = {1\over \sqrt 2} \left ( A_\mu ^1 - i A^2_\mu \right )} \tag{22.20}\end{equation}</div>
+<p>En fonction de ces combinaisons, les termes quadratiques du lagrangien deviennent </p><div class="equation" id="eq-massWZ1"><a id="x126-242007r21"></a>\begin{equation}\begin{aligned} \Lcal _{\rm quad.} = &amp;-\frac 14\left (\d _\mu A_\nu - \d _\nu A_\mu \right )\left (\d ^\mu A^\nu - \d ^\nu A^\mu \right ) -\frac 14\left (\d _\mu Z_\nu - \d _\nu Z_\mu \right )\left (\d ^\mu Z^\nu - \d ^\nu Z^\mu \right )\\ &amp;-\frac 12\left (\d _\mu W_\nu - \d _\nu W_\mu \right )^*\left (\d ^\mu W^\nu - \d ^\nu W^\mu \right )\\ &amp;+m_W^2 W^\mu {}^*W_\mu + \hf m_Z^2 Z^\mu Z_\mu \end{aligned}\tag{22.21}\end{equation}</div>
+<p>où on a défini les masses </p><div class="equation"><a id="x126-242008r22"></a>\begin{equation} m_W = \frac {vg}{2} \Quad m_Z = \frac {v}{2}\sqrt {g^2+g'^2} \Quad {m_W\over m_Z} = \frac {g}{\sqrt {g^2+g'^2}} = \cos \t _W \tag{22.22}\end{equation}</div>
+<p>Ce lagrangien décrit des particules vectorielles (c’est-à-dire de spin 1) :
+     </p><ol><li>Le photon (symbole <span class="m">\(\gamma \)</span>), décrit par le champ électromagnétique <span class="m">\(A_\mu \)</span>, sans masse.
+     </li><li>Le <span class="m">\(W^\pm \)</span>, particule chargée, de masse <span class="m">\(m_W\)</span>, décrite par le champ complexe <span class="m">\(W_\mu \)</span>.
+     </li><li>Le <span class="m">\(Z\)</span>, particule neutre, de masse <span class="m">\(m_Z\)</span>, décrite par le champ réel <span class="m">\(Z_\mu \)</span>.</li></ol>
+<p>Les valeurs observées des masses sont : </p><div class="equation"><a id="x126-242012r23"></a>\begin{equation} m_W = {80{,}398\,\mathrm{GeV}} \qquad m_Z = {91{,}19\,\mathrm{GeV}} \qquad \sin ^2\t _W = 0,23122(4) \tag{22.23}\end{equation}</div>
+<p>La combinaison <span class="m">\(A_\mu \)</span>, qui est en fait le champ électromagnétique, demeure sans masse.
+</p><p>Pourquoi peut-on interpréter <span class="m">\(m_W\)</span> et <span class="m">\(m_Z\)</span> comme étant les masses des quanta des champs <span class="m">\(W_\mu \)</span> et <span class="m">\(Z_\mu \)</span>? La réponse se trouve dans
+la solution du problème <a href="champ_scalaire-E.html#x41-63002x1">7.1</a>.<span class="marge">Prob. <a href="champ_scalaire-E.html#x41-63002x1">7.1</a></span> Remarquons que le terme de masse ci-dessus a la même forme que celui qui
+apparait dans le lagrangien d’un champ scalaire (ou d’un champ scalaire complexe, sans le facteur <span class="m">\(\hf \)</span>), sauf que ce
+terme a ici le signe opposé, ce qui est adéquat pour un champ vectoriel : trois des quatre termes de la contraction <span class="m">\(Z_\mu Z^\mu \)</span>
+ont un signe négatif.
+</p><p>L’hypothèse que la masse d’un boson de jauge puisse apparaitre suite à la brisure spontanée de la
+symétrie de jauge a été formulée indépendamment par plusieurs auteurs : Robert <span class="nom">Brout </span>et François
+<span class="nom">Englert</span><span class="footnote-mark"><a href="#fn3x22" id="fn3x22-bk"><sup class="textsuperscript">3</sup></a></span><a id="x126-242013f3"></a>, Peter
+<span class="nom">Higgs</span><span class="footnote-mark"><a href="#fn4x22" id="fn4x22-bk"><sup class="textsuperscript">4</sup></a></span><a id="x126-242015f4"></a>, Gerald <span class="nom">Guralnik</span>, Carl
+Richard <span class="nom">Hagen </span>et Thomas <span class="nom">Kibble</span><span class="footnote-mark"><a href="#fn5x22" id="fn5x22-bk"><sup class="textsuperscript">5</sup></a></span><a id="x126-242017f5"></a>.
+Pour des raisons difficiles à cerner, c’est le nom de Peter Higgs qui reste associé à ce mécanisme et au boson associé. Signalons
+aussi que la même idée générale a été proposée par P.W. Anderson un peu auparavant, dans le contexte de la matière
+condensée.<span class="footnote-mark"><a href="#fn6x22" id="fn6x22-bk"><sup class="textsuperscript">6</sup></a></span><a id="x126-242019f6"></a>
+
+</p>
+<p><span class="paragraphHead" id="modes-de-goldstone-et-polarisations-des-bosons-massifs"> <a id="x126-243000"></a><strong>Modes de Goldstone et polarisations des bosons massifs</strong></span>
+En général, un système physique qui subit la brisure spontanée d’une symétrie continue présente ce qu’on appelle
+des <em>modes de Goldstone </em>: ce sont des excitations dont l’énergie s’annule avec le vecteur d’onde (par exemple <span class="m">\(E\propto |\kv |\)</span>) et
+                                                                                         
+                                                                                         
+qui correspondent à une variation lente du champ qui brise la symétrie. Dans le cas qui nous occupe, une
+configuration du champ <span class="m">\(\Phi \)</span> qui varie lentement aurait une énergie d’autant plus basse que la variation est
+lente.
+</p><p>Cependant, si la symétrie brisée est une symétrie de jauge, ces modes de Goldstone se manifestent d’une manière
+particulière : ils sont en quelque sorte incorporés au champ de jauge devenu massif et fournissent les degrés de
+liberté nécessaires à l’apparition d’une troisième polarisation de spin des bosons de jauge. En effet, un
+boson de jauge sans masse, comme le photon, ne possède que deux polarisations (deux hélicités),
+bien qu’il représente une particule de spin 1. Si cette particule, suite à une brisure spontanée de
+la symétrie de jauge, devient massive, alors l’hélicité n’est plus un bon nombre quantique, et les
+trois projections de spin associées à <span class="m">\(j=1\)</span> doivent apparaitre, car il existe toujours un référentiel dans
+lequel la particule massive est au repos. L’apparition d’une troisième projection de spin nécessite une
+augmentation du nombre de degrés de liberté du système, qui provient justement de ces fameux modes de
+Goldstone.
+</p><p>La seule fluctuation possible du champ <span class="m">\(\Phi \)</span> autour de sa valeur moyenne est donc dans la direction radiale de <span class="m">\(\Phi \)</span>, et
+représente ce qu’on appelle la particule de Higgs (voir le problème <a href="masses-D.html#x133-265017x4">23.4</a>).
+</p>
+<figure class="cote" id="fig-22.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/WZA.svg" alt="Figure 22.2 – Vertex décrivant les interactions entre champs de jauge dans le modèle standard. Les lignes brisées non orientées représentent le \(Z\); les lignes brisées orientées le \(W\); les lignes ondulées le photon. Les vertex à quatre pattes comptent pour deux ordres de la théorie des perturbations (\(g^2\)) et les vertex à trois pattes pour un ordre (\(g\))." loading="lazy" style="width:20.0em;aspect-ratio:232/140"><a id="x126-243001r2"></a>
+
+<figcaption><span class="fig-num"> Figure 22.2  –  </span><span class="content">Vertex  décrivant  les  interactions  entre  champs  de  jauge  dans  le  modèle  standard.  Les  lignes  brisées  non  orientées
+ représentent le <span class="m">\(Z\)</span>; les lignes brisées orientées le <span class="m">\(W\)</span>; les lignes ondulées le photon. Les vertex à quatre pattes comptent pour deux ordres
+ de la théorie des perturbations (<span class="m">\(g^2\)</span>) et les vertex à trois pattes pour un ordre (<span class="m">\(g\)</span>).                                       </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<p><span class="paragraphHead" id="interactions-entre-les-bosons-de-jauge"> <a id="x126-244000"></a><strong>Interactions entre les bosons de jauge</strong></span>
+En fonction des nouveaux champs <span class="m">\(W\)</span>, <span class="m">\(Z\)</span> et <span class="m">\(A\)</span>, les termes non linéaires impliquant les champs de jauge <span class="m">\(A^a\)</span> deviennent
+</p><div class="equation"><a id="x126-244001r24"></a>\begin{align} &amp;\Lcal _{\rm N.L.} = \frac {g^2}4(W^*_\mu W_\nu -W^*_\nu W_\mu )(W^{*\mu } W^\nu -W^{*\nu } W^\mu ) \notag \\ &amp;-\frac {g^2}2\sin ^2\t _W\Big [ 2A_\mu A^\mu W_\nu ^* W^\nu - A^\mu A^\nu (W^*_\mu W_\nu +W^*_\nu W_\mu ) \Big ] \notag \\ &amp;-\frac {g^2}2\cos ^2\t _W\Big [ 2Z_\mu Z^\mu W_\nu ^* W^\nu - Z^\mu Z^\nu (W^*_\mu W_\nu +W^*_\nu W_\mu ) \Big ] \notag \\ &amp;-\frac {g^2}2\sin \t _W \cos \t _W\Big [ 4 A_\mu Z^\mu W^*_\nu W^\nu - (A^\mu Z^\nu +A^\nu Z^\mu )(W^*_\mu W_\nu +W^*_\nu W_\mu ) \Big ] \notag \\ &amp;+g\sin \t _W \IM \Big [ (\d _\mu W_\nu - \d _\nu W_\mu )^*(A^\mu W^\nu -A^\nu W^\mu ) + (\d _\mu A_\nu - \d _\nu A_\mu )(W^{*\mu } W^\nu -W^{*\nu } W^\mu )\Big ] \notag \\ &amp;+g\cos \t _W \IM \Big [ (\d _\mu W_\nu - \d _\nu W_\mu )^*(Z^\mu W^\nu -Z^\nu W^\mu ) + (\d _\mu Z_\nu - \d _\nu Z_\mu )(W^{*\mu } W^\nu -W^{*\nu } W^\mu )\Big ] \tag{22.24}\end{align}</div>
+<p>Les termes en <span class="m">\(g^2\)</span> sont quartiques et les termes en <span class="m">\(g\)</span> sont cubiques. Les différents bosons de jauge, incluant le photon,
+interagissent donc entre eux. En particulier, il existe un terme cubique représenté dans les règles de Feynman par
+un vertex où une particule <span class="m">\(W\)</span> émet ou absorbe un photon, ou un <span class="m">\(Z\)</span>. Il y a en outre des termes quartiques représentés
+par des vertex où une particule <span class="m">\(W\)</span> émet deux photons, deux <span class="m">\(Z\)</span>, ou un photon et un <span class="m">\(Z\)</span>. Il y a enfin des termes quartiques
+n’impliquant que des <span class="m">\(W\)</span>. Cependant, le <span class="m">\(Z\)</span> n’émet ou n’absorbe pas de photon et vice-versa : ceci signifie que le
+<span class="m">\(Z\)</span> est neutre électriquement, contrairement au <span class="m">\(W\)</span> qui se comporte comme une particule chargée, de
+charge <span class="m">\(+1\)</span>, avec son antiparticule de charge <span class="m">\(-1\)</span>, représentée par le champ conjugué <span class="m">\(W^*\)</span> (nous verrons plus bas
+comment la charge du <span class="m">\(W\)</span> est déterminée). Voir la figure <a href="#fig-22.2">22.2</a> pour la représentation diagrammatique de ces
+termes.
+                                                                                         
+                                                                                         
+</p>
+</details><div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x126-241002x2"></a><span class="note-num"><a href="#fn2x22-bk" id="fn2x22">2.</a></span>Du moins, dans l’approximation classique. Des corrections quantiques modifieraient légèrement cette valeur.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x126-242014x"></a><span class="note-num"><a href="#fn3x22-bk" id="fn3x22">3.</a></span>F. Englert et R. Brout, Phys. Rev. Lett., <strong>13</strong>, 321–323 (1964).</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x126-242016x"></a><span class="note-num"><a href="#fn4x22-bk" id="fn4x22">4.</a></span>P. W. Higgs. Phys. Rev. Lett., <strong>13</strong>, 508 (1964).</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x126-242018x"></a><span class="note-num"><a href="#fn5x22-bk" id="fn5x22">5.</a></span>G. S. Guralnik, C. R. Hagen, et T. W. B. Kibble. Phys. Rev. Lett. <strong>13</strong>, 585 (1964).</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x126-242020x"></a><span class="note-num"><a href="#fn6x22-bk" id="fn6x22">6.</a></span>P. W. Anderson, Phys. Rev. <strong>130</strong>, 439 (1963).</p></aside> 
+                                                          </div> 
+<a id="tailtse103.html"></a>   
+ 
+
+<nav class="pages"><a class="avant" href="electrofaible-A.html">← Théorie de jauge SU(2)×U(1)</a><a class="apres" href="electrofaible-C.html">Courants chargé, neutre et électromagnétique →</a></nav>
+</main>
+</div>
+</body>
+</html>

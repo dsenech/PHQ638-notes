@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3. Rappels de relativité restreinte – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a><ol><li><a href="#transformation-de-lorentz"><b>A</b> Transformation de Lorentz</a></li><li><a href="#exemples-dinvariants-et-de-quadrivecteurs"><b>B</b> Exemples d’invariants et de quadrivecteurs</a></li><li><a href="#dynamique-relativiste"><b>C</b> Dynamique relativiste</a></li><li><a href="#problemes"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="relativite.html">Une page par section</a></p></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<h1><a id="rappels-de-relativite-restreinte"></a><a id="x14-150003"></a><span class="num">3</span> Rappels de relativité restreinte</h1>
+
+
+
+<p>La physique des hautes énergies repose en partie sur la théorie de la relativité restreinte. Le but de cette section
+est de procéder à des rappels de base sur cette théorie. La notion de quadrivecteur et la notation associée sont
+particulièrement importantes.
+</p>
+<div class="boite exergue"><div class="boite-titre">
+<p>Avertissement : unités naturelles
+</p>
+</div>
+<p>À partir de ce point, nous utiliserons le système d’unités naturelles, dans lequel <span class="m">\(c=1\)</span> et <span class="m">\(\hbar =1\)</span>. Dans ce système d’unités, une
+seule dimension fondamentale indépendante demeure : une longueur est équivalente à un temps, et à une
+énergie inverse ou une masse inverse. Il est toujours possible, dans une expression analytique, de
+restaurer <span class="m">\(c\)</span> et <span class="m">\(\hbar \)</span> par analyse dimensionnelle. En particulier, on peut utiliser le facteur de conversion <span class="m">\(\hbar c = {197\,\mathrm{MeV\,fm}}\)</span> pour
+retrouver des valeurs numériques. Dans ce système d’unités, la constante de structure fine a l’expression
+<span class="m">\(\alpha = e^2/4\pi \approx 1/137\)</span>.
+</p>
+</div>
+
+
+
+
+
+                                                                                         
+                                                                                         
+<div class="footnotes"></div> 
+<a id="tailtch3.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="transformation-de-lorentz"><span class="num">A</span>   <a id="x15-16000A"></a>Transformation de Lorentz</h2></summary>
+
+
+<p>L’espace euclidien tridimensionnel, auquel on ajoute la dimension temporelle, forme ce qu’on appelle
+l’<em>espace-temps</em>. Les points dans l’espace-temps sont appelés <em>évènements</em>. On peut introduire dans
+l’espace-temps une base notée <span class="m">\(\Em _\mu \)</span> (<span class="m">\(\mu =0,1,2,3\)</span>) où le vecteur <span class="m">\(\Em _0\)</span> est un vecteur unitaire dans la direction temporelle. Un
+changement de référentiel est en fait une transformation qui nous amène vers une nouvelle base <span class="m">\(\Em '_\mu \)</span>. Il
+                                                                                         
+                                                                                         
+existe un produit scalaire bien défini sur l’espace-temps, défini alors par le tenseur métrique suivant :
+</p><div class="equation" id="eq-metric"><a id="x15-16001r1"></a>\begin{equation} g_{\mu \nu } = \matrixp {1&amp;0&amp;0&amp;0\cr 0&amp;-1&amp;0&amp;0\cr 0&amp;0&amp;-1&amp;0\cr 0&amp;0&amp;0&amp;-1\cr } \tag{3.1}\end{equation}</div>
+<p>(voir l’annexe <a href="Annexes-C.html#vecteurs-et-tenseurs">27.C</a> pour une revue des vecteurs et tenseurs, ainsi que des indices covariants et contravariants). En
+fonction des coordonnées <span class="m">\((t,x,y,z) = (x^0,x^1,x^2,x^3)\)</span>, qui sont les composantes contravariantes du quadrivecteur position de l’évènement <span class="m">\(\xm =x^\mu \Em _\mu \)</span>,
+la norme de <span class="m">\(\xm \)</span> s’exprime comme </p><div class="equation"><a id="x15-16002r2"></a>\begin{equation} \xm ^2 = (x^0)^2 - (x^1)^2 - (x^2)^2 - (x^3)^2 \tag{3.2}\end{equation}</div>
+<p>et porte le nom d’<em>intervalle </em>(sous-entendu : intervalle entre l’évènement <span class="m">\(\xm \)</span> et l’origine).
+</p>
+<figure class="cote" id="fig-3.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/lorentz.svg" alt="Figure 3.1 – Disposition des axes cartésiens pertinents à la transformation de Lorentz (3.3)" loading="lazy" style="width:19.1em;aspect-ratio:222.909/107.549"><a id="x15-16003r1"></a>
+
+<figcaption><span class="fig-num"> Figure 3.1 – </span><span class="content">Disposition des axes cartésiens pertinents à la transformation de Lorentz (<a href="#eq-Lorentz1">3.3</a>)                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Considérons deux référentiels <span class="m">\(S\)</span> et <span class="m">\(S'\)</span>, dont les axes cartésiens sont parallèles, se déplaçant l’un par
+rapport à l’autre à une vitesse <span class="m">\(v\)</span> le long de l’axe des <span class="m">\(x\)</span> et dont les origines coïncident au temps <span class="m">\(t=0\)</span> (Fig. 
+<a href="#fig-3.1">3.1</a>). Les coordonnées et le temps des deux référentiels sont reliés par la <em>transformation de Lorentz </em>:
+</p><div class="equation" id="eq-Lorentz1"><a id="x15-16004r3"></a>\begin{equation} \begin{aligned} x' &amp;= \g (x -v t) &amp; \Quad y' &amp;= y \\ t' &amp;= \g (t - v x) &amp; z' &amp;= z \end{aligned} \tag{3.3}\end{equation}</div>
+<p>où <span class="m">\(\g = 1/\sqrt {1-v^2}\)</span>. On introduit aussi la <em>rapidité </em><span class="m">\(\eta \)</span> définie par la relation </p><div class="equation"><a id="x15-16005r4"></a>\begin{equation} \tanh \eta = \b \tag{3.4}\end{equation}</div>
+<p>La transformation de Lorentz prend alors la forme </p><div class="equation" id="eq-eq-LorentzRapidity"><a id="x15-16006r5"></a>\begin{equation}\begin{aligned} x' &amp;= x\cosh \eta -t\sinh \eta &amp; \Quad y' &amp;= y \\ t' &amp;= t\cosh \eta - x \sinh \eta &amp; z' &amp;= z \end{aligned}\tag{3.5}\end{equation}</div>
+<p>L’avantage de la rapidité est que (i) la transformation de Lorentz est formellement similaire à une rotation dans
+l’espace, où les fonctions circulaires ont été remplacées par des fonctions hyperboliques et (ii) la composition de
+deux transformations de Lorentz successives dans la même direction se fait par simple addition des
+rapidités.
+</p><p>La transformation de Lorentz (<a href="#eq-Lorentz1">3.3</a>) permet de relier entre elles les composantes décrivant le même évènement
+dans deux référentiels différents. Lors d’une transformation de Lorentz générale, la coordonnée spatio-temporelle <span class="m">\(x^\mu \)</span>
+se transforme comme suit : </p><div class="equation"><a id="x15-16007r6"></a>\begin{equation} x'^\mu = {\Lambda ^\mu }_\nu x^\nu \tag{3.6}\end{equation}</div>
+<p>où <span class="m">\({\Lambda ^\mu }_\nu \)</span> est une matrice de transformation. L’indice de gauche numérote les rangées, l’indice de droite les colonnes et
+les indices répétés sont sommés. Par exemple, pour la transformation (<a href="#eq-Lorentz1">3.3</a>) la matrice de transformation est
+</p><div class="equation" id="eq-LorentzC"><a id="x15-16008r7"></a>\begin{equation} \Lambdac = \matrixp {\g &amp; -v \g &amp; 0 &amp; 0\cr -v \g &amp; \g &amp; 0 &amp; 0\cr 0 &amp; 0 &amp; 1 &amp; 0 \cr 0 &amp; 0 &amp; 0 &amp; 1\cr } =\matrixp {\cosh \eta &amp; -\sinh \eta &amp; 0 &amp; 0\cr -\sinh \eta &amp; \cosh \eta &amp; 0 &amp; 0\cr 0 &amp; 0 &amp; 1 &amp; 0 \cr 0 &amp; 0 &amp; 0 &amp; 1\cr } \tag{3.7}\end{equation}</div>
+<p>mais elle serait différente pour un changement de référentiel accompagné d’une rotation des axes, ou suivant un
+axe quelconque. La matrice <span class="m">\(\Lambdac \)</span> est l’équivalent de la matrice <span class="m">\(\St \)</span> décrite à l’annexe <a href="Annexes-C.html#vecteurs-et-tenseurs">27.C</a>.
+</p><p>La relation (<a href="#eq-Lorentz1">3.3</a>) laisse invariante l’expression de l’<em>intervalle </em>associé à la quadriposition <span class="m">\(\xm \)</span> : </p><div class="equation"><a id="x15-16009r8"></a>\begin{equation} (x^0)^2 - (x^1)^2 - (x^2)^2 - (x^3)^2 = (x'^0)^2 - (x'^1)^2 - (x'^2)^2 - (x'^3)^2 \tag{3.8}\end{equation}</div>
+<p>Une matrice <span class="m">\(\Lambdac \)</span> appartiendra, par définition, au <em>groupe de Lorentz </em>si elle préserve cette forme de l’intervalle. Cela
+revient à dire que les composantes du tenseur métrique (<a href="#eq-metric">3.1</a>) (ou de son inverse <span class="m">\(g^{\mu \nu }\)</span>) doivent être les mêmes dans tous
+les référentiels. Autrement dit, </p><div class="equation"><a id="x15-16010r9"></a>\begin{equation} g^{\mu \nu } = \Lambda ^\mu {}_\alpha \Lambda ^\nu {}_\b g^{\alpha \b } \tag{3.9}\end{equation}</div>
+<p>Cette condition doit être respectée par une matrice <span class="m">\(\Lambdac \)</span> pour qu’elle appartienne au groupe de Lorentz. L’équation
+ci-haut représente 10 conditions indépendantes, car elle est symétrique en <span class="m">\((\mu ,\nu )\)</span>. Comme la matrice <span class="m">\(\Lambdac \)</span> comporte a priori
+16 composantes indépendantes, cela laisse six paramètres libres qui peuvent spécifier un élément du groupe de
+Lorentz. Ces six paramètres correspondent aux trois composantes de la vitesse relative entre deux référentiels,
+ainsi qu’à trois paramètres de rotation entre les axes cartésiens des deux référentiels (trois angles d’Euler, par
+exemple).
+</p><p>Notons que les composantes covariantes se transforment à l’aide de la transposée de la matrice inverse de <span class="m">\(\Lambdac \)</span>, soit
+</p><div class="equation"><a id="x15-16011r10"></a>\begin{equation} A'_\mu = (\Lambda ^{-1})^\nu {}_\mu A_\nu \tag{3.10}\end{equation}</div>
+<p>La matrice inverse de (<a href="#eq-LorentzC">3.7</a>) s’obtient simplement en changeant le signe de <span class="m">\(v\)</span>.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse11.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="exemples-dinvariants-et-de-quadrivecteurs"><span class="num">B</span>   <a id="x16-17000B"></a>Exemples d’invariants et de quadrivecteurs</h2></summary>
+
+
+
+<p><span class="paragraphHead" id="quadrigradient"> <a id="x16-18000"></a><strong>Quadrigradient</strong></span>
+Examinons maintenant comment se transforme l’opérateur gradient augmenté de la dérivée par rapport au temps,
+noté </p><div class="equation"><a id="x16-18001r11"></a>\begin{equation} \d _\mu ~=~ {\d \over \d x^\mu } ~=~\left ( {\d \over \d t}, \D \right ) \tag{3.11}\end{equation}</div>
+<p>Sachant que <span class="m">\(x^\nu = (\Lambda ^{-1})^\nu {}_\mu x'^\mu \)</span> (transformation inverse), on voit que </p><div class="equation"><a id="x16-18002r12"></a>\begin{equation} \d '_\mu = {\d x^\nu \over \d x'^\mu }{\d \over \d x^\nu } = (\Lambda ^{-1})^\nu {}_\mu \d _\nu \tag{3.12}\end{equation}</div>
+<p>et donc que le quadrigradient se transforme comme les composantes covariantes d’un quadrivecteur, ce qui justifie
+la notation utilisée.
+
+</p>
+<p><span class="paragraphHead" id="temps-propre"> <a id="x16-19000"></a><strong>Temps propre</strong></span>
+Le <em>temps propre </em><span class="m">\(\tau \)</span> d’un objet en mouvement est simplement le temps tel qu’il s’écoule dans le référentiel de l’objet.
+Dans le référentiel inertiel <span class="m">\(S'\)</span> qui se déplace avec l’objet à un instant donné, la différentielle de temps propre
+coïncide avec <span class="m">\(dt'\)</span>. Cependant, l’objet peut en général être accéléré de sorte que le référentiel <span class="m">\(S'\)</span> n’est pas le même à
+tous les instants. Quel que soit le référentiel dans lequel on observe l’objet, la différentielle de temps propre peut
+toujours être exprimée comme suit : </p><div class="equation"><a id="x16-19001r13"></a>\begin{equation} \dr \tau = \sqrt {\dr x^\mu \dr x_\mu } = \dr t\sqrt {1-v^2} = {\dr t\over \g } \tag{3.13}\end{equation}</div>
+<p>où <span class="m">\(v\)</span> est la vitesse de l’objet, qui peut dépendre du temps. En effet, dans le référentiel <span class="m">\(S'\)</span>, <span class="m">\(\dr x^\mu \dr x_\mu = \dr \tau ^2\)</span> et de plus l’expression
+ci-haut est invariante, puisque <span class="m">\(\dr x^\mu \dr x_\mu \)</span> est un invariant. Pour obtenir le temps propre total écoulé sur la trajectoire de
+l’objet, on intègre <span class="m">\(\dr \tau \)</span> : </p><div class="equation"><a id="x16-19002r14"></a>\begin{equation} \tau =\int \dr \tau =\int {\dr t\over \g }= \int \dr t~\sqrt {1-v^2} \tag{3.14}\end{equation}</div>
+<p><span class="paragraphHead" id="quadrivitesse"> <a id="x16-20000"></a><strong>Quadrivitesse</strong></span>
+Considérons un objet se déplaçant à une vitesse instantanée <span class="m">\(\vv \)</span>. On définit sa <em>quadrivitesse </em><span class="m">\(u^\mu \)</span> comme
+                                                                                         
+                                                                                         
+</p><div class="equation"><a id="x16-20001r15"></a>\begin{equation} u^\mu = \del {x^\mu }\tau \tag{3.15}\end{equation}</div>
+<p>La différentielle <span class="m">\(\dr \tau \)</span> est invariante, alors que <span class="m">\(\dr x^\mu \)</span> se transforme comme les coordonnées; donc <span class="m">\(u^\mu \)</span> est un quadrivecteur. En
+fonction de la vitesse <span class="m">\(\vv \)</span>, les composantes explicites sont </p><div class="equation" id="eq-quadriVit"><a id="x16-20002r16"></a>\begin{equation} u^\mu :~(\g ,\g \vv )  \tag{3.16}\end{equation}</div>
+<p>Par contraction on obtient l’invariant <span class="m">\(u^\mu u_\mu = 1\)</span>. Le temps propre écoulé le long d’une trajectoire peut alors s’écrire comme
+</p><div class="equation"><a id="x16-20003r17"></a>\begin{equation} \tau =\int \dr \tau = \int u_\mu \dr x^\mu \tag{3.17}\end{equation}</div>
+<p><span class="paragraphHead" id="quadriacceleration"> <a id="x16-21000"></a><strong>Quadriaccélération</strong></span>
+On définit aussi la quadriaccélération </p><div class="equation"><a id="x16-21001r18"></a>\begin{equation} a^\mu = \del {u^\mu }\tau = \g \del {u^\mu }t \tag{3.18}\end{equation}</div>
+<p>L’expression explicite (<a href="#eq-quadriVit">3.16</a>) de la quadrivitesse donne </p><div class="equation"><a id="x16-21002r19"></a>\begin{equation} a^\mu = \left ({(\vv \cdot \av )\over (1-\vv ^2)^2}, {\av \over 1-\vv ^2} + {(\vv \cdot \av )\vv \over (1-\vv ^2)^2}\right ) \tag{3.19}\end{equation}</div>
+<p>À partir de ce quadrivecteur, on peut construire certains invariants. Par exemple, </p><div class="equation"><a id="x16-21003r20"></a>\begin{equation} u_\mu a^\mu = u_\mu \del {u^\mu }\tau = \hf \del {}\tau (u_\mu u^\mu ) = 0 \tag{3.20}\end{equation}</div>
+<p>En utilisant les expressions explicites pour <span class="m">\(u^\mu \)</span> et <span class="m">\(a^\mu \)</span> en fonction des composantes temporelles et spatiales, la condition <span class="m">\(u_\mu a^\mu =0\)</span>
+ressort de manière triviale. Un autre invariant à considérer est <span class="m">\(a^\mu a_\mu \)</span>. On calcule que </p><div class="equation" id="eq-quadriA"><a id="x16-21004r21"></a>\begin{equation} a^\mu a_\mu = -\g ^4\left (\av ^2 + \g ^2(\vv \cdot \av )^2\right )  \tag{3.21}\end{equation}</div>
+<p>Cette quantité est la même dans tous les référentiels, même si les valeurs de <span class="m">\(\vv \)</span> et de <span class="m">\(\av \)</span> dépendent du
+référentiel.
+
+</p>
+<p><span class="paragraphHead" id="quadricourant"> <a id="x16-22000"></a><strong>Quadricourant</strong></span>
+Un autre quadrivecteur est formé par la densité de courant et la densité de charge : </p><div class="equation"><a id="x16-22001r22"></a>\begin{equation} J^\mu :~(\rho ,\Jv ) \tag{3.22}\end{equation}</div>
+<p>Pour s’en convaincre, il suffit d’écrire l’équation de continuité comme </p><div class="equation"><a id="x16-22002r23"></a>\begin{equation} \diver \Jv + \pdel {\rho }{t} = \d _\mu J^\mu = 0 \tag{3.23}\end{equation}</div>
+<p>Comme la conservation de la charge doit être valide dans tous les référentiels et que <span class="m">\(\d _\mu \)</span> est un quadrivecteur, le
+quadricourant <span class="m">\(J^\mu \)</span> en est forcément un lui aussi. Une autre façon de se convaincre que <span class="m">\(J^\mu \)</span> est un quadrivecteur est de
+considérer l’expression de la densité de courant associée à un ensemble de charges ponctuelles en mouvement :
+</p><div class="equation"><a id="x16-22003r24"></a>\begin{equation} \Jv (\rv ) = \sum _i q^{(i)} \vv ^{(i)}\delta (\rv -\rv ^{(i)}) \tag{3.24}\end{equation}</div>
+<p>Ici <span class="m">\(q^{(i)}\)</span>, <span class="m">\(\rv ^{(i)}\)</span> et <span class="m">\(\vv ^{(i)}\)</span> sont respectivement la charge, la position et la vitesse de la <span class="m">\(i^e\)</span> particule. La fonction delta dans la formule
+ci-haut n’est pas un invariant de Lorentz, puisqu’elle est définie par la relation </p><div class="equation"><a id="x16-22004r25"></a>\begin{equation} \int \dr ^3 r^{(i)}~\delta (\rv -\rv ^{(i)}) = 1 \tag{3.25}\end{equation}</div>
+<p>valide dans tous les référentiels et que <span class="m">\(\dr ^3 r\)</span> n’est pas invariant. Cependant, <span class="m">\(\g ^{(i)} \dr ^3 r^{(i)}\)</span> est un invariant, où <span class="m">\(\g ^{(i)}= 1/\sqrt {1-(v^{(i)})^2}\)</span>. La
+                                                                                         
+                                                                                         
+fonction <span class="m">\((1/\g ^{(i)})\delta (\rv -\rv ^{(i)})\)</span> est donc aussi un invariant. Écrivons donc la densité de courant et la densité de charge comme
+</p><div class="equation"><a id="x16-22005r26"></a>\begin{align} \Jv (\rv ) &amp;= \sum _i q^{(i)} \g ^{(i)}\vv ^{(i)} \big [\delta (\rv -\rv ^{(i)})/\g ^{(i)}\big ] \tag{3.26}\\ \rho (\rv ) &amp;= \sum _i q^{(i)} \g ^{(i)} \big [\delta (\rv -\rv ^{(i)})/\g ^{(i)}\big ] \tag{3.27}\end{align}</div>
+<p>En fonction de la quadrivitesse de chaque particule, on a </p><div class="equation" id="eq-eq-4courant"><a id="x16-22006r27"></a>\begin{equation} J^\mu = \sum _i ~q^{(i)} u^{(i)\mu }\big [\delta (\rv -\rv ^{(i)})/\g ^{(i)}\big ] \tag{3.28}\end{equation}</div>
+<p>Comme <span class="m">\(q^{(i)}\)</span> et la fonction delta modifiée sont des invariants, on conclut que <span class="m">\(J^\mu \)</span> est bel et bien un quadrivecteur.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse12.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="dynamique-relativiste"><span class="num">C</span>   <a id="x17-23000C"></a>Dynamique relativiste</h2></summary>
+
+
+
+<p><span class="paragraphHead" id="action-dune-particule-libre"> <a id="x17-24000"></a><strong>Action d’une particule libre</strong></span>
+En relativité, les équations du mouvement doivent être les mêmes dans tous les référentiels inertiels. Pour cela il
+faut que l’action soit invariante par rapport aux transformations de Lorentz, c’est-à-dire qu’elle ait la même forme
+dans tous les référentiels. Ainsi, si elle est stationnaire dans un référentiel, elle le sera dans tous les référentiels.
+Guidés par ce principe, essayons d’obtenir l’action d’une particule libre. Soit <span class="m">\(x^\mu (\tau )\)</span> la trajectoire de la particule
+dans l’espace-temps, en fonction du temps propre <span class="m">\(\tau \)</span>. La quantité invariante la plus simple qu’on peut
+construire avec une telle trajectoire est sa longueur propre, c’est-à-dire le temps écoulé dans le référentiel
+(non inertiel, en général) de la particule. Cette quantité doit être multipliée par une constante qui
+donne à l’action ses unités naturelles, soit celles d’une énergie fois un temps. La seule constante
+relative à la particule ayant les unités d’une énergie est sa masse <span class="m">\(m\)</span>. On suppose donc que l’action est
+</p><div class="equation"><a id="x17-24001r28"></a>\begin{equation} S_0 = -m\int \dr \tau = -m\int u_\mu \dr x^\mu \tag{3.29}\end{equation}</div>
+<p>où <span class="m">\(u_\mu \)</span> est la quadrivitesse de la particule (la constante multiplicative <span class="m">\(-1\)</span> a été ajoutée afin de retrouver le résultat non
+relativiste). Puisque <span class="m">\(\dr \tau =\dr t/\g \)</span>, on peut écrire </p><div class="equation"><a id="x17-24002r29"></a>\begin{equation} S_0 = -m\int \dr t\sqrt {1-v^2} \tag{3.30}\end{equation}</div>
+<p>Le lagrangien d’une particule libre est donc </p><div class="equation"><a id="x17-24003r30"></a>\begin{equation} L_0 = -m \sqrt {1-v^2} \tag{3.31}\end{equation}</div>
+<p>Dans l’approximation non relativiste (<span class="m">\(v\ll 1\)</span>) on a <span class="m">\(\sqrt {1-v^2}\approx 1 -v^2/2\)</span> et donc </p><div class="equation"><a id="x17-24004r31"></a>\begin{equation} L_0 \approx -m + \hf mv^2 \tag{3.32}\end{equation}</div>
+<p>On retrouve donc le lagrangien habituel, plus une constante (<span class="m">\(-m\)</span>) qui n’affecte pas les équations du
+mouvement.
+</p><p>L’impulsion généralisée <span class="m">\(\pv \)</span> est définie comme </p><div class="equation"><a id="x17-24005r32"></a>\begin{equation} \pv = \pdel {L_0}{\vv } = {m\vv \over \sqrt {1-v^2}} \tag{3.33}\end{equation}</div>
+<p>La fonction de Hamilton (hamiltonien) qui correspond à ce lagrangien est </p><div class="equation"><a id="x17-24006r33"></a>\begin{equation}\begin{aligned} H_0 &amp;= \pv \cdot \vv - L_0 \\ &amp;= {m\vv ^2\over \sqrt {1-v^2}} + m \sqrt {1-v^2} \\ &amp;= {m\over \sqrt {1-v^2}} \end{aligned}\tag{3.34}\end{equation}</div>
+<p>Le hamiltonien doit en principe être exprimé en fonction de l’impulsion conjuguée <span class="m">\(\pv \)</span>, ce qui donne dans ce cas
+</p><div class="equation"><a id="x17-24007r34"></a>\begin{equation} H = \sqrt {\pv ^2+m^2} \tag{3.35}\end{equation}</div>
+<p>Le hamiltonien est dans ce cas égal à l’énergie cinétique de la particule, modulo une constante additive. Dans
+l’approximation non relativiste, <span class="m">\(H\)</span> devient </p><div class="equation"><a id="x17-24008r35"></a>\begin{equation} H_0 \approx m + \frac {\pv ^2}{2m} \tag{3.36}\end{equation}</div>
+<p>On reconnait l’énergie cinétique usuelle, plus une constante : l’énergie au repos <span class="m">\(m\)</span>.
+
+</p>
+<p><span class="paragraphHead" id="quadriimpulsion"> <a id="x17-25000"></a><strong>quadri-impulsion</strong></span>
+On définit le quadrivecteur impulsion d’une particule massive comme la masse multipliée par la quadrivitesse :
+</p><div class="equation"><a id="x17-25001r36"></a>\begin{equation} p^\mu = mu^\mu = (m\g , m\g \vv ) \tag{3.37}\end{equation}</div>
+<p>On constate, d’après l’expression de l’énergie <span class="m">\(E\)</span> et de la quantité de mouvement <span class="m">\(\pv \)</span> de la particule, que les
+composantes de la quadri-impulsion s’expriment également ainsi : </p><div class="equation"><a id="x17-25002r37"></a>\begin{equation} p^\mu = (E,\pv ) \tag{3.38}\end{equation}</div>
+<p>et que le carré de ce quadrivecteur n’est autre que la masse au carré : <span class="m">\(p_\mu p^\mu = m^2\)</span>, ou encore </p><div class="equation" id="eq-eq-dispersion"><a id="x17-25003r38"></a>\begin{equation} \boxEq {E^2 - \pv ^2 = m^2} \tag{3.39}\end{equation}</div>
+<p>Lors d’une collision entre particules, la somme des quadrivecteurs énergie-impulsion de toutes les particules
+impliquées est conservée, c’est-à-dire qu’elle est la même après et avant la collision. Par exemple, si deux
+particules (numérotées 1 et 2) entrent en collision pour produire deux autres particules (numérotées 3 et 4) et que
+les quadri-impulsions associées sont notées <span class="m">\(p^\mu _{1,2,3,4}\)</span>, la conservation de l’énergie et de la quantité de mouvement s’écrit
+</p><div class="equation"><a id="x17-25004r39"></a>\begin{equation} p_1^\mu + p_2^\mu - p_3^\mu - p_4^\mu = 0 \tag{3.40}\end{equation}</div>
+<p>Comme l’expression ci-dessus est un quadrivecteur dont toutes les composantes sont nulles, lesdites composantes
+sont nulles dans tous les référentiels et la conservation de l’énergie-impulsion est alors valide indépendamment
+du référentiel utilisé.
+</p><p>La propagation d’une onde fait intervenir le quadrivecteur d’onde <span class="m">\(k^\mu =(\om ,\kv )\)</span>, qui ne diffère de la quadri-impulsion que par
+un facteur <span class="m">\(\hbar \)</span> (<span class="m">\(p^\mu = \hbar k^\mu \)</span>). La distinction entre quadri-impulsion et quadrivecteur d’onde n’apparait donc pas dans le système
+des unités naturelles. Une onde plane <span class="m">\(\psi \)</span> se propageant avec un quadrivecteur d’onde <span class="m">\(p^\mu \)</span> aura donc la forme suivante
+(notez le signe de la phase) : </p><div class="equation"><a id="x17-25005r40"></a>\begin{equation} \psi (\rv ,t) = \psi _0 \er ^{-ip_\mu x^\mu } = \psi _0 \er ^{i(\kv \cdot \rv -\om t)} \tag{3.41}\end{equation}</div>
+<p>la relation (<a href="#eq-eq-dispersion">3.39</a>), qui lie la fréquence au vecteur d’onde, est alors naturellement désignée sous le nom de <em>relation
+de dispersion</em>. La phase est alors un invariant de Lorentz, ce qui est naturel étant donné que les phénomènes
+d’interférence sont observés indépendamment du référentiel.
+</p><p>Notons enfin que les facteurs <span class="m">\(v\)</span> et <span class="m">\(\g \)</span> figurant dans la transformation de Lorentz peuvent être exprimés en fonction de
+l’énergie et de l’impulsion d’une particule se déplaçant à la vitesse <span class="m">\(v\)</span> : </p><div class="equation"><a id="x17-25006r41"></a>\begin{equation} \boxEq {v = \frac {|\pv |}E \Quad \g = \frac Em} \tag{3.42}\end{equation}</div>
+<p><span class="paragraphHead" id="particules-de-masse-nulle"> <a id="x17-26000"></a><strong>Particules de masse nulle</strong></span>
+La relation (<a href="#eq-eq-dispersion">3.39</a>) reste valable dans la limite d’une masse nulle. On trouve alors <span class="m">\(E=|\pv |\)</span>. Physiquement, il est impossible
+                                                                                         
+                                                                                         
+de distinguer une particule de masse exactement nulle d’une particule dont la masse est infinitésimale. En
+pratique, toute particule dont l’énergie est très grande par rapport à sa masse se comporte approximativement
+comme si sa masse était nulle : on dit alors que la particule est <em>ultrarelativiste</em>. Le prototype de particule de masse
+nulle est le photon.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Tout le manuel utilise les <em>unités naturelles </em><span class="m">\(c=\hbar =1\)</span> : il ne reste qu’une seule dimension indépendante, une
+     longueur valant un temps et une masse ou une énergie inverse. L’analyse dimensionnelle, avec le
+     facteur de conversion <span class="m">\(\hbar c={197\,\mathrm{MeV\,fm}}\)</span>, permet de restaurer les unités usuelles; la constante de structure fine s’y écrit
+     <span class="m">\(\alpha =e^2/4\pi \)</span>.
+     </li><li>L’espace-temps  est  l’ensemble  des  <em>évènements</em>,  muni  du  produit  scalaire  défini  par  le  tenseur
+     métrique (<a href="#eq-metric">3.1</a>), de signature <span class="m">\((+,-,-,-)\)</span>. La norme du quadrivecteur position est l’<em>intervalle</em>, qui est un invariant.
+     </li><li>Pour  deux  référentiels  en  mouvement  relatif  selon  <span class="m">\(x\)</span>,  la  transformation  de  Lorentz  est (<a href="#eq-Lorentz1">3.3</a>),  de
+     matrice (<a href="#eq-LorentzC">3.7</a>).  La  <em>rapidité  </em><span class="m">\(\eta \)</span>,  définie  par  <span class="m">\(\tanh \eta =\b \)</span>,  lui  donne  la  forme  d’une  rotation  hyperbolique (<a href="#eq-eq-LorentzRapidity">3.5</a>)  et
+     s’additionne simplement lors de la composition de deux transformations colinéaires.
+     </li><li>Le <em>groupe de Lorentz </em>est l’ensemble des matrices <span class="m">\(\Lambdac \)</span> qui préservent l’intervalle, c’est-à-dire qui laissent
+     le tenseur métrique invariant. Cette condition, symétrique en <span class="m">\((\mu ,\nu )\)</span>, impose 10 contraintes sur les 16
+     composantes de <span class="m">\(\Lambdac \)</span> : il reste six paramètres, soit les trois composantes de la vitesse relative et trois
+     angles de rotation. Les composantes covariantes se transforment avec la transposée de la matrice
+     inverse.
+     </li><li>Le quadrigradient <span class="m">\(\d _\mu =(\d _t,\D )\)</span> se transforme comme les composantes <em>covariantes  </em>d’un quadrivecteur, ce qui
+     justifie la position de son indice. Le <em>temps propre </em><span class="m">\(\tau \)</span>, défini par <span class="m">\(\dr \tau =\dr t/\g \)</span>, est invariant même pour une trajectoire
+     accélérée; il sert de paramètre naturel le long d’une ligne d’univers.
+     </li><li>La  quadrivitesse  <span class="m">\(u^\mu \)</span> (<a href="#eq-quadriVit">3.16</a>)  est  de  norme  unité,  et  la  quadriaccélération  <span class="m">\(a^\mu \)</span>  lui  est  orthogonale,  <span class="m">\(u_\mu a^\mu =0\)</span>;  son
+     invariant est (<a href="#eq-quadriA">3.21</a>). La densité de charge et la densité de courant forment le quadricourant <span class="m">\(J^\mu =(\rho ,\Jv )\)</span> (<a href="#eq-eq-4courant">3.28</a>),
+     comme le montrent soit l’invariance de l’équation de continuité <span class="m">\(\d _\mu J^\mu =0\)</span>, soit l’invariance de la combinaison
+     <span class="m">\(\g \,\dr ^3r\)</span>.
+     </li><li>L’action d’une particule libre est proportionnelle à son temps propre, <span class="m">\(S_0=-m\int \dr \tau \)</span> : c’est le plus simple des
+     invariants qu’on puisse construire à partir de la trajectoire. On en tire le lagrangien <span class="m">\(L_0=-m\sqrt {1-v^2}\)</span>, l’impulsion <span class="m">\(\pv =m\g \vv \)</span> et
+     le hamiltonien <span class="m">\(H=\sqrt {\pv ^2+m^2}\)</span>, qui redonnent les expressions non relativistes à l’énergie de repos <span class="m">\(m\)</span> près.
+     </li><li>La quadri-impulsion <span class="m">\(p^\mu =mu^\mu =(E,\pv )\)</span> a pour invariant <span class="m">\(p_\mu p^\mu =m^2\)</span>, c’est-à-dire la relation (<a href="#eq-eq-dispersion">3.39</a>) entre l’énergie et l’impulsion.
+     Écrite  comme  la  nullité  d’un  quadrivecteur,  la  conservation  de  l’énergie-impulsion  lors  d’une
+     collision vaut alors dans tous les référentiels. La transformation de Lorentz elle-même s’exprime par
+                                                                                         
+                                                                                         
+     <span class="m">\(v=|\pv |/E\)</span> et <span class="m">\(\g =E/m\)</span>.
+     </li><li>Le  quadrivecteur  d’onde  <span class="m">\(k^\mu =(\om ,\kv )\)</span>  ne  diffère  de  <span class="m">\(p^\mu \)</span>  que  par  un  facteur  <span class="m">\(\hbar \)</span>  et  lui  est  donc  identique  en  unités
+     naturelles : la phase d’une onde plane est un invariant de Lorentz, comme il se doit puisque les
+     interférences sont observées dans tous les référentiels, et (<a href="#eq-eq-dispersion">3.39</a>) est la relation de dispersion.
+     </li><li>La  relation (<a href="#eq-eq-dispersion">3.39</a>)  reste  valable  pour  une  masse  nulle  et  donne  <span class="m">\(E=|\pv |\)</span>.  Une  masse  exactement  nulle
+     étant expérimentalement indiscernable d’une masse infinitésimale, toute particule d’énergie très
+     supérieure à sa masse est dite <em>ultrarelativiste </em>; le prototype de particule de masse nulle est le photon.</li></ol>
+</div>
+
+
+<a id="tailtse13.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes"><span class="num">D</span>   <a id="x18-27000D"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x18-27001r1"></a>
+<a id="x18-27002x1"></a>
+<p><span class="boite-num">Problème 3.1</span> Unités naturelles et analyse dimensionnelle
+</p>
+</div>
+<p><span class="partie">A</span> L’annihilation d’un électron (<span class="m">\(e^-\)</span>) et d’un positron (<span class="m">\(e^+\)</span>) peut donner naissance à une paire quark-antiquark (<span class="m">\(q\)</span> et <span class="m">\(\bar q\)</span>). La
+section efficace de ce processus est donnée, dans le système d’unités naturelles et dans la limite
+ultrarelativiste, par la formule <span class="m">\(\s = 4\pi \alpha ^2Q^2/M^2\)</span>, où (i) <span class="m">\(Q\)</span> est la charge du quark (<span class="m">\(\frac 13\)</span> ou <span class="m">\(\frac 23\)</span>) (ii) <span class="m">\(\alpha \)</span> est la constante de structure
+fine et (iii) <span class="m">\(M\)</span> est la masse invariante de la paire <span class="m">\(e^+e^-\)</span>. Restaurez dans cette formule les facteurs de <span class="m">\(c\)</span> et de
+<span class="m">\(\hbar \)</span>.
+</p><p><span class="partie">B</span> Démontrez, par analyse dimensionnelle, que l’expression <span class="m">\(e^2/\hbar 4\pi c\)</span> est sans dimensions. Partez du fait que l’énergie
+potentielle électrostatique entre deux particules de charge <span class="m">\(e\)</span> est <span class="m">\(e^2/4\pi r\)</span>.
+</p><p><span class="partie">C</span> Le positronium est un atome instable formé d’un électron et d’un positron. Il se désintègre rapidement en deux
+photons. Dans son état singulet (c’est-à-dire quand le spin total des deux particules est nul), sa vie moyenne
+inverse, calculée en électrodynamique quantique, est donnée par la formule <span class="m">\(\tau ^{-1} = \hf m\alpha ^5\)</span>, où <span class="m">\(m\)</span> est la masse de l’électron et <span class="m">\(\alpha \)</span> est
+la constante de structure fine. (i) Exprimez <span class="m">\(\tau \)</span> en restaurant les constantes <span class="m">\(\hbar \)</span> et <span class="m">\(c\)</span> et (ii) évaluez sa valeur numérique en
+secondes.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> L’expression <span class="m">\(\s = 4\pi \alpha ^2Q^2/M^2\)</span> devrait représenter une surface. Il s’agit donc de convertir une masse inverse au carré en
+surface en multipliant par les puissances appropriées de <span class="m">\(\hbar \)</span> et de <span class="m">\(c\)</span>. Il faut former une expression ayant les
+unités <span class="m">\(M^2 L^2\)</span> avec ces deux constantes. On peut le faire systématiquement en considérant le produit <span class="m">\(\hbar ^a c^b\)</span>, où
+</p><div class="equation"><a id="x18-27003r1"></a>\begin{equation} [\hbar ^a c^b] = E^a T^{a-b} L^b = M^a T^{a-b-2a} L^{b+2a}\mtext {et obtenir} M^2L^2 \tag{S.1}\end{equation}</div>
+
+<p>Donc <span class="m">\(a=2\)</span> et <span class="m">\(b=-2\)</span> et il faut multiplier l’expression ci-haut pour <span class="m">\(\s \)</span> par <span class="m">\(\hbar ^2/c^2\)</span>.
+</p><p><span class="partie">B</span> Dans le système de Heaviside-Lorentz, l’expression <span class="m">\(e^2/4\pi r\)</span> représente une énergie, donc <span class="m">\([e^2] = EL\)</span> (<span class="m">\(E\)</span> pour énergie, <span class="m">\(L\)</span> pour
+longueur). D’autre part, <span class="m">\(\hbar \)</span> est le quantum d’action et a dimension <span class="m">\([\hbar ]=ET\)</span> (<span class="m">\(T\)</span> pour temps), alors que <span class="m">\([c] = L/T\)</span>. Donc
+</p><div class="equation"><a id="x18-27004r2"></a>\begin{equation} [\alpha ] = [{e^2\over \hbar c}] = {EL\over ET (L/T)} = 1 \tag{S.2}\end{equation}</div>
+                                                                                         
+                                                                                         
+
+<p><span class="partie">C</span> Dans le système d’unités naturelles, la vie moyenne inverse est une énergie. On peut la convertir en temps
+inverse en multipliant la masse par <span class="m">\(c^2\)</span> et en divisant par <span class="m">\(\hbar \)</span>. Donc </p><div class="equation"><a id="x18-27005r3"></a>\begin{equation} \tau ^{-1} = \hf {mc^2\over \hbar }\alpha ^5 \implies \tau = {2\hbar \over mc^2}{1\over \alpha ^5} \tag{S.3}\end{equation}</div>
+
+<p>On utilise les valeurs suivantes : </p><div class="equation"><a id="x18-27006r4"></a>\begin{equation} \hbar = {6{,}582\times 10^{-22}\,\mathrm{MeV\,s}} \Quad \alpha ^{-1} = 137,036 \Quad m = {0{,}511\,\mathrm{MeV}} \tag{S.4}\end{equation}</div>
+
+<p>et on trouve </p><div class="equation"><a id="x18-27007r5"></a>\begin{equation} \tau = {1{,}245\times 10^{-10}\,\mathrm{s}} \tag{S.5}\end{equation}</div>
+
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x18-27008r2"></a>
+<a id="x18-27009x2"></a>
+<p><span class="boite-num">Problème 3.2</span> Désintégration du pion
+</p>
+</div>
+<p>Le méson <span class="m">\(\pi ^-\)</span> (masse \(139\mathord {,}569\) \(\mathrm {MeV}\)) se désintègre par interaction faible en un muon <span class="m">\(\mu ^-\)</span> (masse \(105\mathord {,}659\) \(\mathrm {MeV}\)) et un antineutrino <span class="m">\(\bar \nu _\mu \)</span> (masse
+nulle). En supposant que le pion est initialement au repos, calculez la vitesse du muon produit par sa
+désintégration. Indice : la solution à ce problème est particulièrement simple dans le langage des
+quadrivecteurs.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>La vitesse du muon est <span class="m">\(v_\mu = |\pv _\mu |/E_\mu \)</span> (le rapport de la quantité de mouvement à l’énergie). Soit <span class="m">\(p_\pi \)</span>, <span class="m">\(p_\mu \)</span> et <span class="m">\(p_\nu \)</span> les 4-vecteur impulsions du
+pion, du muon et du neutrino, respectivement. La conservation de l’énergie et de la quantité de mouvement
+impose </p><div class="equation"><a id="x18-27010r6"></a>\begin{equation} p_\pi = p_\mu + p_\nu \tag{S.6}\end{equation}</div>
+
+<p>Donc, en isolant <span class="m">\( p_\nu \)</span> et en mettant au carré (au sens des quadrivecteurs) on trouve </p><div class="equation"><a id="x18-27011r7"></a>\begin{equation} p_\nu ^2 = m_\nu ^2 = 0 = ( p_\pi - p_\mu )^2 = p_\pi ^2 + p_\mu ^2 - 2 p_\pi \cdot p_\mu = m_\pi ^2 + m_\mu ^2 - 2m_\pi E_\mu \tag{S.7}\end{equation}</div>
+
+<p>et donc </p><div class="equation"><a id="x18-27012r8"></a>\begin{equation} E_\mu = {m_\pi ^2 + m_\mu ^2\over 2m_\pi } \tag{S.8}\end{equation}</div>
+
+<p>D’un autre côté, dans le repère du centre d’impulsion (où nous sommes, car le pion est au repos), <span class="m">\(\pv _\nu = -\pv _\mu \)</span> et donc
+</p><div class="equation"><a id="x18-27013r9"></a>\begin{equation} |\pv _\mu | = |\pv _\nu | = E_\nu = m_\pi - E_\mu = m_\pi - {m_\pi ^2 + m_\mu ^2\over 2m_\pi } = {m_\pi ^2 - m_\mu ^2\over 2m_\pi } \tag{S.9}\end{equation}</div>
+
+<p>où la troisième égalité provient de la conservation de l’énergie. Donc </p><div class="equation"><a id="x18-27014r10"></a>\begin{equation} v_\mu = {|\pv _\mu |\over E_\mu } = {m_\pi ^2 - m_\mu ^2\over m_\pi ^2 + m_\mu ^2} = 0,271 c \tag{S.10}\end{equation}</div>
+
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x18-27015r3"></a>
+                                                                                         
+                                                                                         
+<a id="x18-27016x3"></a>
+<p><span class="boite-num">Problème 3.3</span> Énergie de seuil d’une réaction
+</p>
+</div>
+<p>Une particule A, de masse <span class="m">\(m_A\)</span> et d’énergie <span class="m">\(E\)</span>, est incidente sur une particule B au repos, de masse <span class="m">\(m_B\)</span>. La collision est
+inélastique et produit <span class="m">\(N\)</span> particules dans l’état final. On définit l’énergie de <em>seuil </em>comme la valeur minimale de <span class="m">\(E\)</span> en
+deçà de laquelle la réaction est impossible. Exprimez l’énergie de seuil en fonction seulement de <span class="m">\(m_A\)</span>, de <span class="m">\(m_B\)</span> et de la
+masse totale <span class="m">\(M\)</span> des produits de la réaction. Notez que ce calcul est particulièrement simple dans le langage des
+quadrivecteurs, en utilisant la notion de masse invariante, surtout si on se place dans le référentiel du centre
+d’impulsion dans l’analyse des produits.
+</p><p>Appliquez ensuite la formule obtenue pour évaluer numériquement l’énergie de seuil (en MeV) de la réaction
+</p><div class="equation"><a id="x18-27017r42"></a>\begin{equation} p + p \rightarrow p + p + \pi ^0 \tag{3.43}\end{equation}</div>
+
+<p>où <span class="m">\(p\)</span> désigne le proton (masse \(938\mathord {,}272\) \(\mathrm {MeV}\)) et <span class="m">\(\pi ^0\)</span> le pion neutre (masse \(134\mathord {,}977\) \(\mathrm {MeV}\)).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>La conservation de l’énergie et de l’impulsion impose </p><div class="equation"><a id="x18-27018r11"></a>\begin{equation} p_A + p_B = p_1 + p_2 + \cdots + p_N \tag{S.11}\end{equation}</div>
+
+<p>Dans le repère du laboratoire, le membre de gauche est <span class="m">\((E+m_B,\pv )\)</span>, où <span class="m">\(\pv \)</span> est la quantité de mouvement du projectile.
+L’invariant correspondant est </p><div class="equation"><a id="x18-27019r12"></a>\begin{equation} (p_A+ p_B)^2 = p_A^2 + p_B^2 + 2 p_A\cdot p_B = m_A^2 + m_B^2 + 2Em_B \tag{S.12}\end{equation}</div>
+
+<p>Au seuil de la réaction, dans le repère du centre d’impulsion, tous les produits sont au repos et alors le membre de
+droite de l’équation ci-haut est <span class="m">\(\sum _i p_i = (M,0)\)</span>. L’invariant correspondant est simplement <span class="m">\(M^2\)</span>. Comme les deux invariants sont
+égaux, quel que soit le référentiel, on trouve </p><div class="equation"><a id="x18-27020r13"></a>\begin{equation} M^2 = m_A^2 + m_B^2 + 2Em_B \implies E = {M^2-m_A^2-m_B^2\over 2m_B} \tag{S.13}\end{equation}</div>
+
+<p>Dans le cas de la réaction </p><div class="equation"><a id="x18-27021r14"></a>\begin{equation} {\rm p} + {\rm p} \rightarrow {\rm p} + {\rm p} + \pi ^0 \tag{S.14}\end{equation}</div>
+
+<p>on trouve <span class="m">\(E = {1217{,}9\,\mathrm{MeV}}\)</span>, soit une énergie cinétique de seuil de \(279\mathord {,}7\) \(\mathrm {MeV}\).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x18-27022r4"></a>
+<a id="x18-27023x4"></a>
+<p><span class="boite-num">Problème 3.4</span> Cinématique des collisions
+</p>
+</div>
+<p>Considérons un processus de collision élastique <span class="m">\(1+2\to 3+4\)</span> où <span class="m">\(m_1=m_3\)</span> et <span class="m">\(m_2=m_4\)</span>. Nous nous plaçons dans le référentiel du laboratoire, où la
+                                                                                         
+                                                                                         
+particule 2 est initialement au repos. La particule 1 est déviée d’un angle <span class="m">\(\t \)</span> (l’angle de diffusion) par rapport à sa
+direction initiale.
+</p><p><span class="partie">A</span> Déterminez l’énergie <span class="m">\(E_3\)</span> du projectile après la collision en fonction de l’énergie incidente <span class="m">\(E_1\)</span> et de l’angle <span class="m">\(\t \)</span>. Indice :
+Appliquez la conservation de l’énergie et de la quantité de mouvement et calculez l’invariant <span class="m">\(p_4^2 = (p_1+ p_2- p_3)^2\)</span>. Vous pouvez
+utiliser un logiciel de calcul symbolique (ex. Mathematica) pour vous aider, mais le problème se réduit à la
+solution d’une équation quadratique.
+</p><p><span class="partie">B</span> Simplifiez ce résultat dans le cas particulier <span class="m">\(m_1=0\)</span>, correspondant à l’effet Compton (photon incident sur un
+électron). Refaites le calcul à partir du début : ne prenez pas la limite <span class="m">\(m_1\to 0\)</span> dans la réponse à la partie
+précédente.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> En mettant <span class="m">\( p_4\)</span> au carré, on trouve <span class="m">\( p_4^2 = m_2^2\)</span>, ou encore </p><div class="equation"><a id="x18-27024r15"></a>\begin{equation} m_2^2 = ( p_1+ p_2- p_3)^2 = p_1^2 + p_2^2 + p_3^2 + 2 p_1\cdot p_2 - 2 p_1\cdot p_3 - 2 p_2\cdot p_3 = m_2^2 + 2m_1^2 + 2( p_1\cdot p_2 - p_1\cdot p_3 - p_2\cdot p_3) \tag{S.15}\end{equation}</div>
+
+<p>donc </p><div class="equation"><a id="x18-27025r16"></a>\begin{equation} m_1^2 + p_1\cdot p_2 - p_1\cdot p_3 - p_2\cdot p_3 = 0 \tag{S.16}\end{equation}</div>
+
+<p>Mais <span class="m">\( p_1\cdot p_2 = m_2E_1\)</span>, <span class="m">\( p_2\cdot p_3 = m_2E_3\)</span> et <span class="m">\( p_1\cdot p_3= E_1E_3-|\pv _1||\pv _3|\cos \t \)</span> et alors cette condition devient </p><div class="equation"><a id="x18-27026r17"></a>\begin{equation} m_1^2 + m_2(E_1-E_3) -E_1E_3 + |\pv _1||\pv _3|\cos \t = 0 \tag{S.17}\end{equation}</div>
+
+<p>Pour isoler <span class="m">\(E_3\)</span>, il faut aussi substituer <span class="m">\(|\pv _3|=\sqrt {E_3^2-m_1^2}\)</span>, isoler le dernier terme et le mettre au carré : </p><div class="equation"><a id="x18-27027r18"></a>\begin{equation} |\pv _1|^2(E_3^2-m_1^2)\cos ^2\t = (m_1^2 + m_2(E_1-E_3) -E_1E_3)^2 \tag{S.18}\end{equation}</div>
+
+<p>On trouve ainsi une équation quadratique pour <span class="m">\(E_3\)</span> dont la solution est </p><div class="equation"><a id="x18-27028r19"></a>\begin{equation} E_3 = {(E_1+m_2)(m_1^2+E_1 m_2)+|\pv _1|^2\cos \t \sqrt {m_2^2-m_1^2\sin ^2\t }\over (m_2+E_1 + |\pv _1|\cos \t ) (m_2+E_1 - |\pv _1|\cos \t ) } \tag{S.19}\end{equation}</div>
+
+<p>(mais la simplification est un peu lourde. On peut s’aider de Mathematica).
+</p><p><span class="partie">B</span> Le problème est plus simple dans le cas <span class="m">\(m_1=m_3=0\)</span>, qui correspond à l’effet Compton. Puisque <span class="m">\(|\pv _1| = E_1\)</span> et <span class="m">\(|\pv _3| = E_3\)</span>, la troisième équation
+ci-haut devient </p><div class="equation"><a id="x18-27029r20"></a>\begin{equation} m_2(E_1-E_3) -E_1E_3 + E_1E_3\cos \t = 0 \tag{S.20}\end{equation}</div>
+
+<p>En divisant par <span class="m">\(E_1E_3\)</span>, on trouve </p><div class="equation"><a id="x18-27030r21"></a>\begin{equation} m_2\left (\frac 1{E_3}-\frac 1{E_1}\right ) -1 + \cos \t = 0 \implies \frac 1{E_3} = \frac 1{E_1} + \frac 1{m_2}(1-\cos \t ) \tag{S.21}\end{equation}</div>
+
+<p>En fonction de la longueur d’onde de de Broglie, ceci s’exprime comme suit : </p><div class="equation"><a id="x18-27031r22"></a>\begin{equation} \lambda _3 = \lambda _1 + \lambda _c(1-\cos \t ) \tag{S.22}\end{equation}</div>
+
+<p>où <span class="m">\(\lambda _c\)</span> est la longueur d’onde de Compton de la particule 2.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse14.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="survol-complet.html">← 2. Le modèle standard : survol</a><a class="apres" href="espace_des_phases-complet.html">4. États et espace des phases →</a></nav>
+</main>
+</div>
+</body>
+</html>

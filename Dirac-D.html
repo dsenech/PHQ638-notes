@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11.D Problèmes – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a><ol><li><a href="Dirac-A.html"><b>A</b> L’équation de Dirac</a></li><li><a href="Dirac-B.html"><b>B</b> Propriétés des matrices de Dirac</a></li><li><a href="Dirac-C.html"><b>C</b> Ondes planes</a></li><li><a aria-current="page" href="Dirac-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="Dirac-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="Dirac.html">11. Le champ de Dirac</a></p>
+
+<h2 id="problemes7"><span class="num">D</span>   <a id="x66-103000D"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x66-103001r1"></a>
+<a id="x66-103002x1"></a>
+<p><span class="boite-num">Problème 11.1</span> Matrices de Dirac
+</p>
+</div>
+<p>Démontrez les propriétés suivantes des matrices de Dirac, à l’aide de la représentation chirale (<a href="Dirac-A.html#eq-DiracMat1">11.4</a>) :
+</p><p><span class="partie">A</span> </p><div class="equation"><a id="x66-103003r37"></a>\begin{equation} \g ^\mu \g ^\nu + \g ^\nu \g ^\mu = 2g^{\mu \nu } \tag{11.37}\end{equation}</div>
+
+<p><span class="partie">B</span> </p><div class="equation"><a id="x66-103004r38"></a>\begin{equation} \g ^0 \g ^\mu \g ^0 = (\g ^\mu )^\dg \tag{11.38}\end{equation}</div>
+
+<details class="solution"><summary>Solution</summary>
+<p>Dans la représentation chirale (<a href="Dirac-A.html#eq-DiracMat1">11.4</a>), toutes les matrices de Dirac ont la forme </p><div class="equation">\begin{equation*} \g ^\mu = \matrixp {0 &amp; \s ^\mu \\ \tilde \s ^\mu &amp; 0} \Quad \s ^\mu = (\idmatrix ,\sigmav ) \qquad \tilde \s ^\mu = (\idmatrix ,-\sigmav ) \end{equation*}</div>
+<p>On utilisera les propriétés des matrices de Pauli : <span class="m">\(\s _j\s _k + \s _k\s _j = 2\delta _{jk}\idmatrix \)</span> et <span class="m">\(\s _k^\dg = \s _k\)</span>.
+</p><p><span class="partie">A</span> Le produit de deux matrices de cette forme est bloc-diagonal : </p><div class="equation">\begin{equation*} \g ^\mu \g ^\nu + \g ^\nu \g ^\mu = \matrixp {\s ^\mu \tilde \s ^\nu + \s ^\nu \tilde \s ^\mu &amp; 0 \\ 0 &amp; \tilde \s ^\mu \s ^\nu + \tilde \s ^\nu \s ^\mu } \end{equation*}</div>
+<p>Examinons les trois cas possibles : </p>
+     <ul class="itemize1">
+     <li class="itemize"><span class="m">\(\mu =\nu =0\)</span> : <span class="m">\(\s ^0\tilde \s ^0 + \s ^0\tilde \s ^0 = 2\idmatrix \)</span>, et de même pour l’autre bloc. On trouve <span class="m">\(2\cdot \idmatrix = 2g^{00}\)</span>.
+     </li>
+     <li class="itemize"><span class="m">\(\mu =0\)</span>, <span class="m">\(\nu =k\)</span> : <span class="m">\(\s ^0\tilde \s ^k + \s ^k\tilde \s ^0 = -\s _k + \s _k = 0\)</span>, et de même <span class="m">\(\tilde \s ^0\s ^k + \tilde \s ^k\s ^0 = \s _k - \s _k = 0\)</span>. On trouve <span class="m">\(0 = 2g^{0k}\)</span>.
+     </li>
+     <li class="itemize"><span class="m">\(\mu =j\)</span>, <span class="m">\(\nu =k\)</span> : <span class="m">\(\s ^j\tilde \s ^k + \s ^k\tilde \s ^j = -(\s _j\s _k + \s _k\s _j) = -2\delta _{jk}\)</span>, et de même pour l’autre bloc. On trouve <span class="m">\(-2\delta _{jk} = 2g^{jk}\)</span>.</li></ul>
+<p>Dans tous les cas, <span class="m">\(\g ^\mu \g ^\nu + \g ^\nu \g ^\mu = 2g^{\mu \nu }\)</span>, avec <span class="m">\(g^{\mu \nu } = \mathrm {diag}(1,-1,-1,-1)\)</span> (le membre de droite étant multiplié par la matrice identité <span class="m">\(4\times 4\)</span>).
+                                                                                         
+                                                                                         
+</p><p><span class="partie">B</span> La matrice <span class="m">\(\g ^0\)</span> est hermitienne et satisfait <span class="m">\((\g ^0)^2 = g^{00} = 1\)</span>, d’après la partie <span class="partie">A</span>. </p>
+     <ul class="itemize1">
+     <li class="itemize">Si <span class="m">\(\mu =0\)</span> : <span class="m">\(\g ^0\g ^0\g ^0 = \g ^0 = (\g ^0)^\dg \)</span>.
+     </li>
+     <li class="itemize">
+     <p>Si <span class="m">\(\mu =k\)</span> : comme <span class="m">\(\g ^k\)</span> anticommute avec <span class="m">\(\g ^0\)</span> (partie <span class="partie">A</span>, avec <span class="m">\(g^{0k}=0\)</span>), <span class="m">\(\g ^0\g ^k\g ^0 = -\g ^k(\g ^0)^2 = -\g ^k\)</span>. D’autre part, puisque les matrices de Pauli sont
+     hermitiennes, </p><div class="equation">\begin{equation*} (\g ^k)^\dg = \matrixp {0 &amp; \s _k \\ -\s _k &amp; 0}^\dg = \matrixp {0 &amp; -\s _k \\ \s _k &amp; 0} = -\g ^k \end{equation*}</div>
+     <p>Donc <span class="m">\(\g ^0\g ^k\g ^0 = (\g ^k)^\dg \)</span>.</p></li></ul>
+<p>On a donc bien <span class="m">\(\g ^0\g ^\mu \g ^0 = (\g ^\mu )^\dg \)</span> pour toutes les valeurs de <span class="m">\(\mu \)</span> : <span class="m">\(\g ^0\)</span> est hermitienne, alors que les <span class="m">\(\g ^k\)</span> sont antihermitiennes. Cette propriété
+garantit que <span class="m">\(\psib \g ^\mu \psi \)</span> est réel, puisque <span class="m">\((\psib \g ^\mu \psi )^* = \psi ^\dg (\g ^\mu )^\dg \g ^0\psi = \psi ^\dg \g ^0\g ^\mu \psi = \psib \g ^\mu \psi \)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x66-103005r2"></a>
+<a id="x66-103006x2"></a>
+<p><span class="boite-num">Problème 11.2</span> Tenseur antisymétrique
+</p>
+</div>
+<p>Montrez que si <span class="m">\(\psi \)</span> est un spineur de Dirac, alors <span class="m">\(\psib \g ^\mu \g ^\nu \psi \)</span> se comporte, lors d’une transformation de Lorentz, comme un
+tenseur de rang 2.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Utilisons la représentation chirale. Comme </p><div class="equation"><a id="x66-103007r110"></a>\begin{equation} \g ^0\g ^\mu = \matrixp {\tilde \s ^\mu &amp; 0 \\ 0 &amp; \s ^\mu } \tag{S.110}\end{equation}</div>
+
+<p>alors </p><div class="equation"><a id="x66-103008r111"></a>\begin{equation} \g ^0\g ^\mu \g ^\nu = \g ^0\g ^\mu \g ^0\g ^0\g ^\nu = \matrixp {0 &amp; \tilde \s ^\mu \s ^\nu \\ \s ^\mu \tilde \s ^\nu &amp; 0 } = \g ^0\matrixp {\s ^\mu \tilde \s ^\nu &amp; 0 \\ 0 &amp; \tilde \s ^\mu \s ^\nu } \tag{S.111}\end{equation}</div>
+
+<p>Dans la représentation chirale, suite à une transformation de Lorentz, </p><div class="equation"><a id="x66-103009r112"></a>\begin{equation} \psi ' = \matrixp {M&amp;0\\ 0&amp;N}\psi \Quad \psib ' = \psi '{}^\dg \g ^0 = \psib \g ^0\matrixp {M^\dg &amp;0\\ 0&amp;N^\dg }\g ^0 \tag{S.112}\end{equation}</div>
+
+<p>et donc </p><div class="equation"><a id="x66-103010r113"></a>\begin{equation} \psib ' \g ^\mu \g ^\nu \psi ' = \psib \g ^0\matrixp {M^\dg &amp;0\\ 0&amp;N^\dg }\g ^0 \matrixp {\s ^\mu \tilde \s ^\nu &amp; 0 \\ 0 &amp; \tilde \s ^\mu \s ^\nu } \matrixp {M&amp;0\\ 0&amp;N}\psi \tag{S.113}\end{equation}</div>
+
+<p>ou encore </p><div class="equation"><a id="x66-103011r114"></a>\begin{equation}\begin{aligned} (\psib \g ^\mu \g ^\nu \psi )' &amp;= \psib \matrixp {N^\dg &amp; 0 \\ 0 &amp; M^\dg } \matrixp {\s ^\mu \tilde \s ^\nu &amp; 0 \\ 0 &amp; \tilde \s ^\mu \s ^\nu } \matrixp {M&amp;0\\ 0&amp;N}\psi \\ &amp;=\psib \matrixp {N^\dg \s ^\mu \tilde \s ^\nu M &amp; 0 \\ 0 &amp; M^\dg \tilde \s ^\mu \s ^\nu N}\psi \end{aligned}\tag{S.114}\end{equation}</div>
+
+<p>En insérant <span class="m">\(1 = NM^\dg \)</span> et <span class="m">\(1 = MN^\dg \)</span> au besoin, on trouve </p><div class="equation"><a id="x66-103012r115"></a>\begin{equation}\begin{aligned} (\psib \g ^\mu \g ^\nu \psi )' &amp;=\psib \matrixp {N^\dg \s ^\mu N M^\dg \tilde \s ^\nu M &amp; 0 \\ 0 &amp; M^\dg \tilde \s ^\mu M N^\dg \s ^\nu N}\psi \\ &amp;=\Lambda ^\mu {}_\alpha \Lambda ^\nu {}_\b \psib \matrixp {\s ^\alpha \tilde \s ^\b &amp; 0 \\ 0 &amp; \tilde \s ^\alpha \s ^\b }\psi = \Lambda ^\mu {}_\alpha \Lambda ^\nu {}_\b \psib \g ^\alpha \g ^\b \psi \end{aligned}\tag{S.115}\end{equation}</div>
+
+<p>ce qui démontre l’assertion.
+</p>
+                                                                                         
+                                                                                         
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x66-103013r3"></a>
+<a id="x66-103014x3"></a>
+<p><span class="boite-num">Problème 11.3</span> Démonstration différente de l’équation de Dirac
+</p>
+</div>
+<p>Essayons maintenant d’arriver à l’équation de Dirac d’une manière différente de celle que nous avons utilisée en
+classe. Dans l’espace réciproque (impulsion et énergie), l’équation de Klein-Gordon prend la forme
+</p><div class="equation"><a id="x66-103015r39"></a>\begin{equation} (g^{\mu \nu }p_\mu p_\nu - m^2)\psi = 0 \tag{11.39}\end{equation}</div>
+
+<p>où <span class="m">\(p_\mu = (E,-\pv )\)</span> est le quadrivecteur d’énergie impulsion.
+</p><p>Dans le but d’avoir une équation du premier ordre en dérivées – et donc linéaire en <span class="m">\(p_\mu \)</span> – essayons de factoriser cette
+équation comme suit : </p><div class="equation"><a id="x66-103016r40"></a>\begin{equation} (g^{\mu \nu }p_\mu p_\nu - m^2) = (\b ^\mu p_\mu +m)(\g ^\nu p_\nu -m) \tag{11.40}\end{equation}</div>
+
+<p>où <span class="m">\(\b ^\mu \)</span> et <span class="m">\(\g ^\nu \)</span> sont des quantités à déterminer.
+</p><p><span class="partie">A</span> Démontrer que <span class="m">\(\b ^\mu \)</span> et <span class="m">\(\g ^\nu \)</span> ne peuvent être des nombres ordinaires (réels ou complexes), c’est-à-dire que la
+factorisation ne peut pas fonctionner dans ce cas. Démontrez en outre que la factorisation fonctionne si les <span class="m">\(\b ^\mu ,\g ^\nu \)</span> sont
+des matrices telles que <span class="m">\(\b ^\mu =\g ^\mu \)</span> et </p><div class="equation"><a id="x66-103017r41"></a>\begin{equation} \g ^\mu \g ^\nu + \g ^\nu \g ^\mu = 2g^{\mu \nu } \tag{11.41}\end{equation}</div>
+
+<p><span class="partie">B</span> Démontrez qu’en dimension 3 d’espace-temps (donc deux dimensions d’espace), on pourrait choisir une
+représentation des matrices de Dirac de dimension 2.
+</p><p><span class="partie">C</span> Démontrez qu’en quatre dimensions d’espace-temps, une représentation de dimension 2 est impossible.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Factoriser l’équation signifie qu’elle prend la forme </p><div class="equation"><a id="x66-103018r116"></a>\begin{equation} (\b ^\mu p_\mu +m)(\g ^\nu p_\nu -m)\psi = 0 \tag{S.116}\end{equation}</div>
+
+<p>et donc qu’une solution est trouvée si <span class="m">\((\g ^\nu p_\nu -m)\psi =0\)</span>. En développant la factorisation, on trouve </p><div class="equation"><a id="x66-103019r117"></a>\begin{equation} (\b ^\mu p_\mu +m)(\g ^\nu p_\nu -m)\psi = (\b ^\mu \g ^\nu p_\mu p_\nu - m \b ^\mu p_\mu + m \g ^\nu p_\nu - m^2)\psi = 0 \tag{S.117}\end{equation}</div>
+
+<p>Si <span class="m">\(\psi \)</span> admet la forme d’une onde plane, avec un facteur exponentiel, alors nous devons avoir une égalité entre ce qui
+s’applique sur <span class="m">\(\psi \)</span> et <span class="m">\(p^2-m^2\)</span> : </p><div class="equation"><a id="x66-103020r118"></a>\begin{equation} \b ^\mu \g ^\nu p_\mu p_\nu - m \b ^\mu p_\mu + m \g ^\nu p_\nu - m^2 = p^2 - m^2 = g^{\mu \nu } p_\mu p_\nu - m^2 \tag{S.118}\end{equation}</div>
+
+<p>Les différentes puissances de <span class="m">\(p\)</span> doivent être identiques de chaque côté (car l’équation est valable pour toute valeur
+de <span class="m">\(p^\mu \)</span>), donc :
+</p><ol><li>La partie symétrique de <span class="m">\(p_\mu p_\nu \)</span> doit être la même de chaque côté : <span class="m">\(g^{\mu \nu } = \hf (\b ^\mu \g ^\nu + \b ^\nu \g ^\mu )\)</span>.
+                                                                                         
+                                                                                         
+     </li><li>Les termes linéaires sont nuls : <span class="m">\(\b ^\mu =\g ^\mu \)</span>.</li></ol>
+<p>Au total, donc, on doit avoir la relation </p><div class="equation" id="eq-eq-clifford"><a id="x66-103023r119"></a>\begin{equation} \g ^\mu \g ^\nu + \g ^\nu \g ^\mu = 2 g^{\mu \nu } \tag{S.119}\end{equation}</div>
+
+<p>Cette relation est impossible à satisfaire pour des nombres réels ou complexes. En particulier, pour <span class="m">\(\mu \ne \nu \)</span>, cette relation
+signifie que <span class="m">\(\g ^\mu \)</span> et <span class="m">\(\g ^\nu \)</span> anticommutent! Par contre, des matrices peuvent anticommuter, et ces matrices (dites matrices de
+Dirac) doivent respecter la condition ci-dessus.
+</p><p><span class="partie">B</span> On sait que les trois matrices de Pauli usuelles <span class="m">\(\s _{1,2,3}\)</span> ont la propriété </p><div class="equation"><a id="x66-103024r120"></a>\begin{equation} \s _i\s _k + \s _k \s _i = 2\delta _{ik} \tag{S.120}\end{equation}</div>
+
+<p>ou, plus précisément, <span class="m">\(\s _i \s _j = \delta _{ij} + i\eps _{ijk}\s _k\)</span>. En dimension 3 d’espace-temps, nous avons besoin de trois matrices de Dirac, et il suffit de
+choisir </p><div class="equation"><a id="x66-103025r121"></a>\begin{equation} \g ^0 = \s ^3 \qquad \g ^1 = i\s ^1 \qquad \g ^2 = i\s ^2 \tag{S.121}\end{equation}</div>
+
+<p>pour respecter la condition <span class="m">\(\g ^\mu \g ^\nu + \g ^\nu \g ^\mu = 2 g^{\mu \nu }\)</span>. Les matrices de Dirac sont alors de dimension 2 au lieu de 4.
+</p><p><span class="partie">C</span> En dimension 4, on doit disposer d’une quatrième matrice <span class="m">\(\g ^3\)</span>. Si une représentation de dimension 2 était possible,
+cette matrice pourrait être exprimée comme une combinaison à coefficients complexes de la matrice identité et
+des trois matrices de Pauli, car ces quatre matrices forment une base des matrices d’ordre 2. On pourrait alors
+écrire </p><div class="equation"><a id="x66-103026r122"></a>\begin{equation} \g ^3 = \beta + \alpha _0\g ^0 + \alpha _1\g ^1 + \alpha _2\g ^2 \tag{S.122}\end{equation}</div>
+
+<p>où <span class="m">\(\alpha _{0,1,2}\)</span> et <span class="m">\(\b \)</span> sont des nombres complexes (<span class="m">\(\beta \)</span> multiplie la matrice identité). Mais en appliquant la condition (<a href="#eq-eq-clifford">S.119</a>) sur <span class="m">\(\mu =3\)</span> et <span class="m">\(\nu =0,1,2\)</span>,
+on trouve </p><div class="equation"><a id="x66-103027r123"></a>\begin{equation} \b \g ^0 + \alpha _0 = 0 \qquad \b \g ^1 - \alpha _1 = 0 \qquad \b \g ^2 - \alpha _2 = 0 \tag{S.123}\end{equation}</div>
+
+<p>En supposant que <span class="m">\(\b \ne 0\)</span>, cela donnerait </p><div class="equation">\[ \g ^0 = -\frac {\alpha _0}\b \qquad \g ^1 = \frac {\alpha _1}\b \qquad \g ^2 = \frac {\alpha _2}\b \]</div>
+<p>ce qui est incompatible avec l’anticommutation de ces matrices. D’autre part, si <span class="m">\(\b =0\)</span>, alors on est forcé d’admettre que
+<span class="m">\(\alpha _0=\alpha _1=\alpha _2=0\)</span>, et donc que <span class="m">\(\g ^3=0\)</span>. Ceci contredit la condition (<a href="#eq-eq-clifford">S.119</a>) pour <span class="m">\(\mu =\nu =3\)</span>, qui exige <span class="m">\((\g ^3)^2 = g^{33} = -1\)</span>. Dans les deux cas on aboutit à une
+contradiction : il n’existe pas de représentation de dimension 2 des matrices de Dirac en quatre dimensions
+d’espace-temps.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x66-103028r4"></a>
+<a id="x66-103029x4"></a>
+<p><span class="boite-num">Problème 11.4</span> Valeur moyenne du spin d’un électron
+</p>
+</div>
+<p><span class="partie">A</span> Étant donné un spineur de Dirac <span class="m">\(\psi \)</span>, comment peut-on calculer la valeur des composantes <span class="m">\((s_x,s_y,s_z)\)</span> du spin dans cet
+état?
+</p><p><span class="partie">B</span> Considérons en particulier un spineur associé à un électron de quantité de mouvement <span class="m">\(\pv = p\zh \)</span>, mais dont l’orientation
+de spin est quelconque, c’est-à-dire une superposition <span class="m">\(\alpha u_1 + \b u_2\)</span>, où <span class="m">\(|\alpha |^2+|\b |^2=1\)</span>. Montrer que la projection du spin sur <span class="m">\(\zh \)</span> est <span class="m">\(\hff (|\alpha |^2-|\b |^2)\)</span>, alors que
+les projections du spin le long de <span class="m">\(\xh \)</span> et <span class="m">\(\yh \)</span> sont </p><div class="equation"><a id="x66-103030r42"></a>\begin{equation} {m\over E_p} \RE (\alpha ^*\b ) \mtext {et} {m\over E_p} \IM (\alpha ^*\b ) \tag{11.42}\end{equation}</div>
+
+                                                                                         
+                                                                                         
+<p><span class="partie">C</span> Que conclure de ceci pour un électron ultrarelativiste?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> L’opérateur de spin est <span class="m">\(\sv = \hff \sigmav \)</span> dans la représentation chirale, c’est-à-dire pour <span class="m">\(\chi ^{(\pm )}\)</span> séparément. Pour un spineur de Dirac,
+dans cette même représentation chirale, c’est donc </p><div class="equation"><a id="x66-103031r124"></a>\begin{equation} \sv = \hff \matrixp {\sigmav &amp; 0 \cr 0 &amp; \sigmav \cr } \tag{S.124}\end{equation}</div>
+
+<p>et c’est la même expression encore dans la représentation de Dirac. Dans un état à une particule spécifié par
+un spineur <span class="m">\(\psi \)</span>, la valeur moyenne de la densité du spin serait <span class="m">\(\L \Sv \R = \psi ^\dg \sv \psi \)</span>. En principe il faudrait intégrer cette
+expression sur tout l’espace, et diviser par la normalisation du spineur. Si le spineur ne dépend de la
+position que via un facteur de phase, comme pour une onde plane, alors on peut se contenter de
+calculer directement <span class="m">\(\psi ^\dg \sv \psi \)</span>, ce qui nous donnera la valeur moyenne du spin si le spineur est normalisé à
+1.
+</p><p><span class="partie">B</span> On pose simplement <span class="m">\(\psi = \alpha u_1 + \b u_2\)</span>, avec <span class="m">\(\pv = p\zh \)</span>, ce qui donne </p><div class="equation">\[ \psi = \frac 1{\sqrt {2E_p(E_p+m)}} \matrixp { (E_p+m)\matrixp {\alpha \\ \b } \\ p\s _3\matrixp {\alpha \\ \b } } \]</div>
+<p>On calcule ensuite <span class="m">\(\psi ^\dg \sv \psi \)</span>. On trouve </p><div class="equation"><a id="x66-103032r125"></a>\begin{equation} \hff {1\over 2E_p}\left \{ (m+E_p)(\alpha ,\b )^*\sigmav \matrixp {\alpha \cr \b \cr } + {\pv ^2\over m+E_p} (\alpha ,\b )^*\sigma _3\sigmav \sigma _3\matrixp {\alpha \cr \b \cr } \right \} \tag{S.125}\end{equation}</div>
+
+<p>car <span class="m">\(\sigmav \cdot \pv = p\sigma _3\)</span> dans ce cas. Ensuite, </p><div class="equation"><a id="x66-103033r126"></a>\begin{equation} \s _3(\s _1,\s _2,\s _3)\s _3 = (-\s _1,-\s _2,\s _3) \tag{S.126}\end{equation}</div>
+
+<p>En regroupant les deux termes et en utilisant la relation <span class="m">\(\pv ^2 = E_p^2-m^2\)</span>, on trouve </p><div class="equation"><a id="x66-103034r127"></a>\begin{equation} \L s_{x,y}\R = \hff {m\over E_p}(\alpha ,\b )^*\s _{1,2} \matrixp {\alpha \cr \b \cr } \mtext {et} \L s_z\R = \hff (\alpha ,\b )^*\s _3 \matrixp {\alpha \cr \b \cr } \tag{S.127}\end{equation}</div>
+
+<p>ce qui mène au résultat annoncé.
+</p><p><span class="partie">C</span> Dans la limite ultrarelativiste, le spin devient essentiellement parallèle à la direction de la particule. Cette
+projection du spin est invariante de Lorentz. Les autres ne le sont pas et sont affectées par la dilatation du temps :
+elles diminuent d’un facteur <span class="m">\(\g = E/m\)</span>. Une particule sans masse est d’office dans la limite ultrarelativiste et n’a de spin que
+dans la direction du mouvement : c’est l’hélicité.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x66-103035r5"></a>
+<a id="x66-103036x5"></a>
+<p><span class="boite-num">Problème 11.5</span> Application de la covariance de l’équation de Dirac
+</p>
+</div>
+<p>À partir de la solution de l’équation de Dirac pour une particule libre au repos, trouvez une expression pour la
+solution correspondant à une particule d’impulsion <span class="m">\(\pv \)</span> et d’énergie positive en appliquant une transformation de
+Lorentz vers le référentiel approprié. Utilisez à cette fin les propriétés de transformation des spineurs droit et
+gauche sous transformation de Lorentz. N’oubliez pas cependant de travailler dans la représentation de Dirac et
+non la représentation chirale.
+</p>
+                                                                                         
+                                                                                         
+<details class="solution"><summary>Solution</summary>
+<p>La matrice qui applique un changement de référentiel de rapidité <span class="m">\(\eta \)</span> dans la direction <span class="m">\(\vh \)</span> est </p><div class="equation">\[ N = P = \cosh \frac \eta 2-\vh \cdot \sigmav \sinh \frac \eta 2 \Quad M = P^{-1} = \cosh \frac \eta 2+\vh \cdot \sigmav \sinh \frac \eta 2 \]</div>
+<p>La quantité de mouvement <span class="m">\(\pv \)</span> de la particule dans ce nouveau référentiel est aussi donnée par une
+transformation de Lorentz : Par exemple, si on suppose <span class="m">\(\pv = p_z\zh \)</span>, on a <span class="m">\(p_z = -m\sinh \eta \)</span> et <span class="m">\(E = m\cosh \eta \)</span>, si on suppose que l’énergie est <span class="m">\(m\)</span> dans le
+référentiel au repos, ce qui correspond à une solution à énergie positive. Si au contraire, on considère
+une solution à énergie négative (<span class="m">\(-m\)</span>), alors <span class="m">\(p_z = m\sinh \eta \)</span> et <span class="m">\(E = -m\cosh \eta \)</span>. Dans une direction quelconque, ceci se généralise à
+</p><div class="equation">\[ E&gt;0 ~:~ \begin{aligned} \pv &amp;= -m\sinh \eta \,\vh \\ E &amp;= m\cosh \eta \end{aligned} \Quad E&lt;0 ~:~ \begin{aligned} \pv &amp;= m\sinh \eta \,\vh \\ E &amp;= -m\cosh \eta \end{aligned} \]</div>
+<p>Introduisons le symbole <span class="m">\(\zeta \)</span>, qui vaut 1 pour les solution à énergie positive, et <span class="m">\(-1\)</span> pour les solutions à énergie négative.
+On a donc <span class="m">\(E=\zeta E_\pv \)</span>, et <span class="m">\(\pv =-m\zeta \sinh \eta \,\vh \)</span>. Étant données les relations </p><div class="equation">\[ \cosh \frac \eta 2 = \sqrt {\frac {\cosh \eta +1}2} \Quad \sinh \frac \eta 2 = \sqrt {\frac {\cosh \eta -1}2} \]</div>
+<p>on peut écrire, dans le cas des solutions à énergie <strong>positive </strong>: </p><div class="equation">\[\begin{aligned} N &amp;= P = \sqrt {\frac {E_\pv +m}{2m}}-\vh \cdot \sigmav \sqrt {\frac {E_\pv -m}{2m}} = \sqrt {\frac {E_\pv +m}{2m}}+\zeta \pv \cdot \sigmav \sqrt {\frac {E_\pv -m}{2m}}\frac 1{m\sinh \eta } \\ M &amp;= P^{-1} = \sqrt {\frac {E_\pv +m}{2m}}+\vh \cdot \sigmav \sqrt {\frac {E_\pv -m}{2m}} = \sqrt {\frac {E_\pv +m}{2m}}-\zeta \pv \cdot \sigmav \sqrt {\frac {E_\pv -m}{2m}}\frac 1{m\sinh \eta } \end{aligned}\]</div>
+<p>Mais </p><div class="equation">\[ \sinh \eta = \sqrt {\cosh ^2\eta -1} = \frac {\sqrt {E_\pv ^2-m^2}}m = \frac {\sqrt {(E_\pv -m)(E_\pv +m)}}m \]</div>
+<p>Donc </p><div class="equation">\[\begin{aligned} N &amp;= \sqrt {\frac {E_\pv +m}{2m}}+\frac {\zeta \pv \cdot \sigmav }{\sqrt {2m(E_\pv +m)}} \\ M &amp;= \sqrt {\frac {E_\pv +m}{2m}}-\frac {\zeta \pv \cdot \sigmav }{\sqrt {2m(E_\pv +m)}} \end{aligned}\]</div>
+<p>Dans la représentation de Dirac, </p><div class="equation"><a id="x66-103037r128"></a>\begin{equation} \psi = \frac 1{\sqrt {2}}\matrixp {\psi _L+\psi _R \\ -\psi _L+\psi _R} \tag{S.128}\end{equation}</div>
+
+<p>Donc, pour la solution au repos <span class="m">\(u_1\)</span>, on a <span class="m">\(\zeta =1\)</span> et </p><div class="equation">\[ u_1 = \matrixp {1 \\ 0 \\ 0 \\ 0} \implies \psi _R = \psi _L = \frac 1{\sqrt {2}} \matrixp {1\\ 0} \]</div>
+<p>et donc, après transformation, on a </p><div class="equation">\[\begin{aligned} \psi '_R &amp;= N\psi _R = \frac 1{\sqrt 2}\left [\sqrt {\frac {E_\pv +m}{2m}}+\frac {\pv \cdot \sigmav }{\sqrt {2m(E_\pv +m)}}\right ] \matrixp {1\\ 0} \\ \psi '_L &amp;= M\psi _L = \frac 1{\sqrt 2}\left [\sqrt {\frac {E_\pv +m}{2m}}-\frac {\pv \cdot \sigmav }{\sqrt {2m(E_\pv +m)}}\right ] \matrixp {1\\ 0} \end{aligned} \]</div>
+<p>et donc le spineur de Dirac transformé est </p><div class="equation">\[ \psi ' = \matrixp { \sqrt {\Frac {E_\pv +m}{2m}} \matrixp {1\\ 0} \\ \Frac {\pv \cdot \sigmav }{\sqrt {2m(E_\pv +m)}} \matrixp {1\\ 0} } \]</div>
+<p>Ceci correspond bien au spineur <span class="m">\(\psi _\pv \)</span> trouvé dans les notes, sauf pour la normalisation qui est différente. En fait, la
+matrice <span class="m">\(N=M^{-1}\)</span> n’est pas unitaire, de sorte que même si le spineur est normalisé dans le référentiel de départ, il ne l’est
+pas dans le référentiel d’arrivée. Il faut donc le normaliser de nouveau pour obtenir le spineur figurant dans les
+notes.
+</p><p>La solution <span class="m">\(u_2\)</span> s’obtient en remplaçant le spineur <span class="m">\((1,0)\)</span> par <span class="m">\((0,1)\)</span> dans l’expression ci-dessus. Pour les solutions à énergie
+négative, il faut simplement poser <span class="m">\(\zeta =-1\)</span>.
+</p><p>Note : les relations hyperboliques citées ci-haut se démontrent ainsi : </p><div class="equation">\[\begin{aligned} \er ^\eta = (\cosh \eta +\sinh \eta ) &amp;= (\cosh \frac \eta 2+\sinh \frac \eta 2)^2 = \cosh ^2\frac \eta 2 + \sinh ^2\frac \eta 2 + 2\cosh \frac \eta 2 \sinh \frac \eta 2 \\ \er ^{-\eta } = (\cosh \eta -\sinh \eta ) &amp;= (\cosh \frac \eta 2-\sinh \frac \eta 2)^2 = \cosh ^2\frac \eta 2 + \sinh ^2\frac \eta 2 - 2\cosh \frac \eta 2 \sinh \frac \eta 2 \\ \end{aligned}\]</div>
+<p>donc, en additionnant, </p><div class="equation">\[ \cosh \eta = \cosh ^2\frac \eta 2 + \sinh ^2\frac \eta 2 = 2\cosh ^2\frac \eta 2 - 1 = 2\sinh ^2\frac \eta 2 + 1 \]</div>
+<p>En isolant <span class="m">\(\sinh \frac \eta 2\)</span> ou <span class="m">\(\cosh \frac \eta 2\)</span> au besoin, on trouve bel et bien les relations ci-haut.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x66-103038r6"></a>
+<a id="x66-103039x6"></a>
+<p><span class="boite-num">Problème 11.6</span> Paradoxe de Klein
+</p>
+</div>
+<p>Considérons une particule de masse <span class="m">\(m\)</span> décrite par l’équation de Dirac, en présence d’une énergie potentielle constante <span class="m">\(V\)</span>
+                                                                                         
+                                                                                         
+dans la région <span class="m">\(z&gt;0\)</span>, et nulle dans la région <span class="m">\(z&lt;0\)</span>. Cette énergie potentielle provient, par exemple, d’un potentiel électrique <span class="m">\(\Phi \)</span>
+constant dans la région <span class="m">\(z&gt;0\)</span> (<span class="m">\(V=e\Phi \)</span>). La particule a un spin polarisé dans la direction <span class="m">\(z\)</span> et se dirige dans la direction <span class="m">\(+z\)</span> avec une
+énergie totale <span class="m">\(E\)</span> (incluant l’énergie de masse). À l’interface (<span class="m">\(z=0\)</span>), une onde réfléchie est générée, ainsi qu’une onde
+transmise. Il s’agit donc du problème de la réflexion et de la transmission par une marche de potentiel, en version
+relativiste.<span class="footnote-mark"><a href="#fn1x11" id="fn1x11-bk"><sup class="textsuperscript">1</sup></a></span><a id="x66-103040f1"></a>
+</p><p>Note : L’équation de Dirac en présence d’un potentiel électrique <span class="m">\(\Phi \)</span> est </p><div class="equation">\[ i\g ^\mu \d _\mu \psi - m\psi -e\g ^0\Phi \psi = 0 \]</div>
+<p>(cela sera démontré au chapitre <a href="EM.html#le-champ-electromagnetique">13</a>).
+</p><p><span class="partie">A</span> En vous servant des solutions d’ondes planes démontrées dans les notes, exprimez la forme de <span class="m">\(\psi \)</span> dans les deux
+régions. Vous pouvez supposer que l’amplitude de l’onde incidente est 1 (ou toute autre valeur); les amplitudes des
+deux autres ondes seront déterminées par la condition de continuité à <span class="m">\(z=0\)</span>. Supposez que l’interface à <span class="m">\(z=0\)</span> n’affecte pas la
+projection de spin (est-ce justifié)?
+</p><p><span class="partie">B</span> Calculez le coefficient de réflexion <span class="m">\(R\)</span> (le rapport du courant réfléchi sur le courant incident) et le coefficient de
+transmission <span class="m">\(T\)</span> (courant transmis sur courant incident). Montrez que <span class="m">\(T+R=1\)</span>.
+</p><p><span class="partie">C</span> Montrez que (i) <span class="m">\(R=1\)</span> si <span class="m">\(|E-V|&lt;m\)</span>, (ii) <span class="m">\(R&gt;1\)</span> si <span class="m">\(V&gt;E+m\)</span> (en choisissant le vecteur d’onde transmis <span class="m">\(q&gt;0\)</span>), et (iii) <span class="m">\(R&lt;1\)</span> sinon. Faites (i) un graphique de <span class="m">\(R\)</span>
+en fonction de <span class="m">\(E\)</span> pour <span class="m">\(V=m\)</span> et <span class="m">\(V=3m\)</span> (domaine de <span class="m">\(E\)</span> : de <span class="m">\(m\)</span> à <span class="m">\(5m\)</span>) et (ii) un graphique de <span class="m">\(R\)</span> en fonction de <span class="m">\(V\)</span> pour <span class="m">\(E=3m/2\)</span> et <span class="m">\(E=3m\)</span>. En quoi ces
+résultats sont-ils paradoxaux? Pouvez-vous expliquer la cause physique de ce paradoxe? Que se passe-t-il si, dans
+le cas <span class="m">\(V&gt;E+m\)</span>, on choisit plutôt le signe de <span class="m">\(q\)</span> de manière que la vitesse de groupe de l’onde transmise soit
+positive?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>En adoptant la forme <span class="m">\(\psi = u\er ^{i(\kv \cdot \rv -Et)}\)</span>, on trouve </p><div class="equation">\[ (E\g ^0 -\kv \cdot \gammav - m -e\Phi \g ^0)u = 0 \]</div>
+<p>C’est donc qu’il suffit de remplacer <span class="m">\(E\)</span> par <span class="m">\(E-e\Phi = E-V\)</span> pour adapter l’équation de Dirac à un potentiel électrique
+constant.
+</p><p><span class="partie">A</span> Posons que le vecteur d’onde de l’onde incidente est <span class="m">\(k\zh \)</span> et son amplitude 1, l’onde réfléchie a un vecteur d’onde <span class="m">\(-k\zh \)</span> et
+une amplitude <span class="m">\(a\)</span>, et l’onde transmise un vecteur d’onde <span class="m">\(q\zh \)</span> et une amplitude <span class="m">\(b\)</span> : </p><div class="equation">\[ \psi (z,t) = \left \{ \begin{aligned} &amp;\psi _i + \psi _r &amp;&amp;= \er ^{i(kz-Et)} u_{k\zh ,1} + a\er ^{i(-kz-Et)} u_{-k\zh ,1} &amp;&amp; (z&lt;0) \\ &amp;\psi _t &amp;&amp;= b\er ^{i(qz-Et)} u_{q\zh ,1} &amp;&amp; (z&gt;0) \end{aligned}\right . \]</div>
+<p>À un facteur multiplicatif constant près, les amplitudes des ondes incidentes, réfléchies et transmises sont
+</p><div class="equation">\[ \psi _i = \er ^{ikz}\matrixp {m+E\\ 0\\ k\\ 0} \qquad \psi _r = a\er ^{-ikz}\matrixp {m+E\\ 0\\ -k\\ 0} \qquad \psi _t = b\er ^{iqz}\matrixp {m+E-V\\ 0\\ q\\ 0} \]</div>
+<p>Les vecteurs d’onde sont déterminés par l’énergie : </p><div class="equation">\[ k = \sqrt {E^2-m^2} \qquad q = \sqrt {(E-V)^2-m^2} \]</div>
+<p>On constate immédiatement que l’onde transmise est en mode de propagation (<span class="m">\(q\)</span> réel) si <span class="m">\(|E-V|&gt;m\)</span>. Sinon, l’onde transmise
+décroit exponentiellement (<span class="m">\(q\)</span> imaginaire). La continuité de toutes les composantes à <span class="m">\(z=0\)</span> entraine les conditions
+suivantes : </p><div class="equation">\[ (1+a)(m+E) = b(m+E-V) \mtext {et} (1-a)k = bq \]</div>
+<p>dont la solution est </p><div class="equation">\[ \boxEq {a = \frac {1-r}{1+r} \mtext {et} b = \frac {2r}{1+r}\frac kq} \qquad \mtext {où} r = \frac qk\frac {m+E}{m+E-V} \]</div>
+<div class="rangee">
+<img src="figs/Klein-paradoxSOL.svg" alt="Figure" loading="lazy" style="width:38.2em;aspect-ratio:396.72/135.36">
+
+</div>
+<p><span class="partie">B</span> La composante en <span class="m">\(z\)</span> de la densité de courant est <span class="m">\(J = \psib \g ^3\psi = \psi ^\dg \g ^0\g ^3\psi \)</span>, ou encore </p><div class="equation">\[ J = \psi ^\dg \matrixp {0 &amp; \s _3\\ \s _3 &amp; 0}\psi \]</div>
+                                                                                         
+                                                                                         
+<p>En appliquant cette forme aux trois ondes, on trouve </p><div class="equation">\[ J_i = 2k(m+E) \qquad \qquad J_r = -2k|a|^2(m+E) \qquad \qquad J_t = 2\RE q|b|^2(m+E-V) \]</div>
+<p>Notons que <span class="m">\(J_r\)</span> est de signe contraire à <span class="m">\(J_i\)</span> (ce qui est normal) et que <span class="m">\(J_t\)</span> est nul si <span class="m">\(q\)</span> est imaginaire (nous avons utilisé le fait
+que <span class="m">\(k\)</span> est réel). Le coefficient de réflexion est </p><div class="equation">\[ R = -\frac {J_r}{J_i} = |a|^2 = \left |\frac {1-r}{1+r}\right |^2 \]</div>
+<p>Le coefficient de transmission est </p><div class="equation">\[ T = \frac {J_t}{J_i} = |b|^2 \frac {m+E-V}{m+E}\frac {\RE q}k = |b|^2 \frac 1r\frac {q\RE q}{k^2} = \left |\frac {2}{1+r}\right |^2 r^*\frac {\RE q}{q^*} \]</div>
+<p>Distinguons deux cas :
+     </p><ol><li>Si <span class="m">\(q\)</span> est imaginaire pur, alors <span class="m">\(r\)</span> l’est aussi et dans ce cas <span class="m">\(R=1\)</span> et <span class="m">\(T\)</span> s’annule, puisque <span class="m">\(\RE q=0\)</span>. Donc on a bien <span class="m">\(R+T=1\)</span>.
+     </li><li>Si <span class="m">\(q\)</span> est réel, alors <span class="m">\(r\)</span> l’est aussi et <span class="m">\(T\)</span> se réduit à <div class="equation">\[ T = \frac {4r}{(1+r)^2} \mtext {et} R = \frac {(1-r)^2}{(1+r)^2}\]</div>
+     <p>On vérifie immédiatement que <span class="m">\(R+T=1\)</span> dans ce cas aussi.</p></li></ol>
+<p><span class="partie">C</span>
+     </p><ol><li>Si <span class="m">\(|E-V|&lt;m\)</span>, alors <span class="m">\(q\)</span> est imaginaire et donc <span class="m">\(R=1\)</span>.
+     </li><li>Si <span class="m">\(V&gt;E+m\)</span>, alors <span class="m">\(q\)</span> est réel et en plus <span class="m">\(r&lt;0\)</span>. Donc <span class="m">\(R&gt;1\)</span> et, en contrepartie, <span class="m">\(T&lt;0\)</span>.
+     </li><li>Le cas restant correspond à <span class="m">\(E-V&gt;m\)</span>. Dans ce cas, <span class="m">\(q\)</span> est réel et <span class="m">\(r&gt;0\)</span>, ce qui mène à <span class="m">\(R&lt;1\)</span>.</li></ol>
+<p><strong>Remarque : </strong>dans le cas <span class="m">\(V&gt;E+m\)</span>, le choix du signe de <span class="m">\(q\)</span> mérite réflexion. Nous avons pris <span class="m">\(q&gt;0\)</span>, en supposant que l’onde
+transmise s’éloigne de l’interface parce que sa vitesse de phase est positive. Mais la vitesse de groupe de l’onde
+transmise, obtenue de <span class="m">\((E-V)^2 = q^2+m^2\)</span>, est </p><div class="equation">\[ v_g = \del Eq = \frac {q}{E-V} \]</div>
+<p>Comme <span class="m">\(E-V&lt;-m&lt;0\)</span>, une vitesse de groupe positive (onde qui s’éloigne de l’interface) exige plutôt <span class="m">\(q&lt;0\)</span>. D’ailleurs, avec <span class="m">\(q&gt;0\)</span>, le
+courant transmis <span class="m">\(J_t = 2q|b|^2(m+E-V)\)</span> est négatif, c’est-à-dire dirigé vers l’interface, ce qui explique que <span class="m">\(T&lt;0\)</span>. Avec le choix physique <span class="m">\(q = -\sqrt {(E-V)^2-m^2}\)</span>, on a
+<span class="m">\(r&gt;0\)</span> et donc <span class="m">\(R&lt;1\)</span> et <span class="m">\(T&gt;0\)</span>, comme dans le cas (iii). Le résultat <span class="m">\(R&gt;1\)</span>, <span class="m">\(T&lt;0\)</span> obtenu avec <span class="m">\(q&gt;0\)</span> admet néanmoins une interprétation : dans la
+région <span class="m">\(z&gt;0\)</span>, l’énergie <span class="m">\(E-V&lt;-m\)</span> correspond au continuum d’énergie négative, c’est-à-dire à des antiparticules; une onde
+transmise d’antiparticules se dirigeant vers l’interface correspond à la création de paires particule-antiparticule à
+l’interface, les particules étant réfléchies vers la gauche (d’où <span class="m">\(R&gt;1\)</span>) et les antiparticules se propageant vers la droite.
+C’est l’interprétation développée ci-dessous.
+</p><p>Les graphiques demandés apparaissent ci-dessous. Dans le graphique de gauche, la courbe pointillée correspond à
+<span class="m">\(V=3m\)</span>, l’autre à <span class="m">\(V=m\)</span>. Dans celui de droite, la courbe pointillée correspond à <span class="m">\(E=3m\)</span>, l’autre à <span class="m">\(E=3m/2\)</span>. L’énergie est mesurée en unités de la
+masse <span class="m">\(m\)</span>. Le paradoxe est le suivant : normalement, on s’attend à ce que le coefficient de réflexion augmente avec la
+hauteur de la barrière. Mais ici le coefficient de réflexion dépasse sa valeur maximale théorique de 1 au-delà d’une
+certaine valeur de <span class="m">\(V\)</span>! La cause du paradoxe est la suivante : nous avons supposé qu’une seule particule est
+présente, avec des probabilités de réflexion et de transmission. Mais une marche de potentiel trop
+abrupte fait intervenir des composantes de Fourier à des vecteurs d’onde arbitrairement grands,
+plus grands que la longueur de Compton inverse. Ceci est l’équivalent de pousser la particule à se
+localiser sur une distance plus petite que sa longueur de Compton. Ces composantes de Fourier du
+potentiel ont la possibilité de créer des paires particule-antiparticule, et c’est le chemin qui serait
+physiquement choisi par le système, plutôt que de faire passer <span class="m">\(R\)</span> à une valeur supérieure à un. Autrement
+dit, plutôt que d’observer réellement un coefficient de réflexion supérieur à un, on observerait des
+particules supplémentaires. Mais un calcul plus sophistiqué serait nécessaire pour en calculer les
+probabilités.
+</p><p>Notez que la version originale du paradoxe de Klein a trait à la transmission à travers une barrière et non sur une
+marche de potentiel. Dans ce cas, on observe que le coefficient de transmission devient égal à un quand la hauteur
+                                                                                         
+                                                                                         
+de la barrière est très grande, ce qui est également paradoxal.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x66-103041x1"></a><span class="note-num"><a href="#fn1x11-bk" id="fn1x11">1.</a></span>O. Klein, <em>Die reflexion von Elektronen an einem Potentialsprung nach der relativischen Dynamik von Dirac</em>, Zeitschrift für Physik <strong>53</strong>,
+157-165 (1929).</p></aside> 
+                                                                               </div> 
+<a id="tailtse54.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="Dirac-C.html">← Ondes planes</a><a class="apres" href="quantif_Dirac.html">12. Quantification du champ de Dirac →</a></nav>
+</main>
+</div>
+</body>
+</html>

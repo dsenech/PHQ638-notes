@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13.C Invariance de jauge en mécanique quantique – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a><ol><li><a href="EM-A.html"><b>A</b> Particule chargée dans un champ électromagnétique</a></li><li><a href="EM-B.html"><b>B</b> Action du champ électromagnétique et équations de Maxwell</a></li><li><a aria-current="page" href="EM-C.html"><b>C</b> Invariance de jauge en mécanique quantique</a></li><li><a href="EM-D.html"><b>D</b> Couplage minimal</a></li><li><a href="EM-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="EM-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="EM.html">13. Le champ électromagnétique</a></p>
+
+<h2 id="invariance-de-jauge-en-mecanique-quantique"><span class="num">C</span>   <a id="x75-116000C"></a>Invariance de jauge en mécanique quantique</h2>
+<p>Le hamiltonien (<a href="EM-A.html#eq-eq-hamiltonien_particule_chargee">13.7</a>) d’une particule de charge <span class="m">\(e\)</span> en présence d’un champ électromagnétique s’obtient de celui
+d’une particule libre en suivant la prescription suivante : </p><div class="equation"><a id="x75-116001r33"></a>\begin{equation} \pv \to \pv -e\Av \mtext {et} H \to H-e\Phi \tag{13.33}\end{equation}</div>
+<p>ou encore, en langage covariant, </p><div class="equation"><a id="x75-116002r34"></a>\begin{equation} p_\mu \to p_\mu - eA_\mu \tag{13.34}\end{equation}</div>
+<p>De par la correspondance <span class="m">\(p_\mu \to i\d _\mu \)</span>, cela revient à faire les substitutions suivantes dans l’équation de Schrödinger ou
+l’équation de Dirac : </p><div class="equation"><a id="x75-116003r35"></a>\begin{equation} \boxEq {\d _\mu \to \Dcal _\mu \define \d _\mu + ie A_\mu } \mtext {ou} \boxEq {\begin{aligned} \D &amp;\to \Dcalv \define \D -ie\Av \\ \pdel {}{t}&amp;\to \Dcal _t \define \pdel {}{t} + ie\Phi \end{aligned}} \tag{13.35}\end{equation}</div>
+<p>L’opérateur <span class="m">\(\Dcal _\mu = (\Dcal _t,\Dcalv )\)</span> est appelé <em>dérivée covariante</em>. En fonction de ces opérateurs différentiels, l’équation de Schrödinger
+prend la forme suivante : </p><div class="equation"><a id="x75-116004r36"></a>\begin{equation} i\Dcal _t\psi = -\frac 1{2m}\Dcalv ^2\psi \tag{13.36}\end{equation}</div>
+<p>et l’équation de Dirac la forme suivante : </p><div class="equation"><a id="x75-116005r37"></a>\begin{equation} i\g ^\mu \Dcal _\mu \psi - m\psi = 0 \tag{13.37}\end{equation}</div>
+<p>La prescription qui consiste à remplacer les dérivées ordinaires par des dérivées covariantes porte le nom de
+<em>couplage minimal</em>. Elle garantit l’invariance des équations d’onde par rapport aux transformations de
+jauge.
+</p><p>Afin qu’une équation différentielle pour une quantité <span class="m">\(\psi \)</span> (telle la fonction d’onde) soit invariante de jauge, il suffit
+que le couplage minimal soit utilisé et que la fonction <span class="m">\(\psi \)</span> se transforme ainsi lors d’une transformation de jauge :
+</p><div class="equation"><a id="x75-116006r38"></a>\begin{equation} \boxEq {\psi \to \er ^{-ie\xi } \psi } \tag{13.38}\end{equation}</div>
+<p>Comme <span class="m">\(\xi \)</span> dépend de la position et du temps en général, il s’agit d’un changement de phase <em>local</em>, par opposition à
+<em>global</em>. La propriété principale des dérivées covariantes est la <em>covariance </em>sous transformation de jauge, c’est-à-dire
+que, lors d’une transformation de jauge, les dérivées covariantes sont modifiées par un simple facteur de phase
+local : </p><div class="equation" id="eq-eq-covariance"><a id="x75-116007r39"></a>\begin{equation} \Dcal _\mu \psi \to \er ^{-ie\xi }\Dcal _\mu \psi \tag{13.39}\end{equation}</div>
+<p>Il est alors manifeste que les équations de Schrödinger et de Dirac sont invariantes de jauge.
+</p><p>La relation (<a href="#eq-eq-covariance">13.39</a>) se démontre facilement : </p><div class="equation"><a id="x75-116008r40"></a>\begin{equation}\begin{aligned} (\Dcal _\mu \psi )' &amp;= (\d _\mu + ie A'_\mu )\left ( \er ^{-ie\xi } \psi \right ) \\ &amp;= \er ^{-ie\xi }\d _\mu \psi -ie\d _\mu \xi \er ^{-ie\xi } \psi + ie A'_\mu \er ^{-ie\xi }\psi \\ &amp;= \er ^{-ie\xi }\d _\mu \psi + ie A_\mu \er ^{-ie\xi } \psi \\ &amp;= \er ^{-ie\xi }\left (\d _\mu + ie A_\mu \right ) \psi = \er ^{-ie\xi }\Dcal _\mu \psi \end{aligned}\tag{13.40}\end{equation}</div>
+<p>où nous avons utilisé la relation <span class="m">\(A'_\mu = A_\mu + \d _\mu \xi \)</span> à la troisième ligne.
+                                                                                         
+                                                                                         
+</p><p>On sait qu’en mécanique quantique la fonction d’onde peut être multipliée par une phase <em>globale </em>sans en
+modifier le sens physique. On apprend ici que la fonction d’onde d’une particule chargée peut être
+multipliée par une phase <em>locale </em>sans non plus modifier son sens physique, pourvu que cette multiplication
+s’accompagne d’un changement des potentiels électromagnétiques, tel qu’en l’éq. (<a href="EM-A.html#eq-eq-transfo_jauge1">13.2</a>). Le fait de
+pouvoir transformer une invariance globale en invariance locale grâce à la présence de potentiels
+scalaire et vecteur est à la base des <em>théories de jauge </em>qui décrivent les interactions forte (QCD), faible et
+électromagnétique.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse61.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="EM-B.html">← Action du champ électromagnétique et équations de Maxwell</a><a class="apres" href="EM-D.html">Couplage minimal →</a></nav>
+</main>
+</div>
+</body>
+</html>

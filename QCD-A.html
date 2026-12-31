@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17.A Symétrie de couleur – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a><ol><li><a aria-current="page" href="QCD-A.html"><b>A</b> Symétrie de couleur</a></li><li><a href="QCD-B.html"><b>B</b> Théorie de Yang-Mills</a></li><li><a href="QCD-C.html"><b>C</b> Champ de jauge et générateurs</a></li><li><a href="QCD-D.html"><b>D</b> Le tenseur de Faraday</a></li><li><a href="QCD-E.html"><b>E</b> Le lagrangien de la QCD</a></li><li><a href="QCD-F.html"><b>F</b> Propriétés de la QCD</a></li><li><a href="QCD-G.html"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="QCD-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="QCD.html">17. La chromodynamique quantique</a></p>
+
+<h2 id="symetrie-de-couleur"><span class="num">A</span>   <a id="x95-152000A"></a>Symétrie de couleur</h2>
+<p>Peu après que Gell-Mann et <span class="nom">G. Zweig </span>aient proposé l’existence des quarks, et malgré le succès explicatif de cette
+hypothèse dans la classification des hadrons, certaines questions se posèrent :
+     </p><ol><li>Toutes  les  combinaisons  possibles  de  quarks  ne  sont  pas  observées.  On  entend  par  là  diverses
+     combinaisons ayant toutes les valeurs de spin possible, etc. Dans le langage de la théorie des groupes
+     – voir le chapitre <a href="hadrons.html#su3-et-organisation-des-hadrons">20</a> – le modèle des quarks prédit l’existence d’un décuplet de baryons, de deux
+     octets et d’un singulet. Seul un des deux octets est observé. Pourquoi? Qu’est-ce qui fixe le spin de
+     cet octet (<span class="m">\(\hf \)</span>) et celui du décuplet (<span class="m">\(\frac 32\)</span>)? Pourquoi n’observe-t-on pas un décuplet de spin <span class="m">\(\hf \)</span> et des octets de
+     spin <span class="m">\(\frac 32\)</span>?
+     </li><li>La particule <span class="m">\(\Delta ^{++}\)</span>, au sommet du décuplet de baryons, comporte trois quarks <span class="m">\(u\)</span> et un spin <span class="m">\(\frac 32\)</span>. On doit en
+     outre présumer que les quarks y sont liés dans un état de fonction d’onde symétrique dans l’espace,
+     comme c’est généralement le cas pour un état fondamental. Ceci signifie que l’état à trois quarks <span class="m">\(u\)</span>
+     est complètement symétrique lors de l’échange de deux quarks, en contradiction avec le principe de
+     Pauli.</li></ol>
+<p>Une solution à ce dilemme fut proposée en 1964 par <span class="nom">O.W. Greenberg </span>et indépendamment par M.Y. <span class="nom">Han</span>
+                                                                                         
+                                                                                         
+and Y. <span class="nom">Nambu </span>et par <span class="nom">N. Bogolioubov</span>, <span class="nom">B. Strouminsky </span>et <span class="nom">A. Tavkhélidzé</span>. Il émit l’hypothèse
+que les quarks possèdent aussi une <em>couleur</em>, c’est-à-dire que chaque saveur de quark existe dans des
+combinaisons linéaires de trois composantes <span class="m">\(\psi _i\)</span> (<span class="m">\(i=1,2,3\)</span>) (nous utilisons des indices latins du milieu de l’alphabet
+pour désigner la couleur, comme l’indice d’isospin ou de saveur aux chapitres <a href="isospin.html#isospin">19</a> et <a href="hadrons.html#su3-et-organisation-des-hadrons">20</a>; il ne faut
+cependant pas confondre les deux concepts). Autrement dit, une symétrie supplémentaire existe, par
+laquelle les trois variétés de chaque espèce de quarks sont combinées par une transformation unitaire.
+Contrairement à la symétrie d’isospin ou à la symétrie de saveur, cette symétrie est exacte et non
+approximative.
+</p><p>Ainsi, l’existence du <span class="m">\(\Delta ^{++}\)</span> perd son mystère dès lors qu’on suppose qu’il est composé de trois quarks de couleurs
+différentes, et donc le principe de Pauli doit être appliqué en tenant compte de la couleur. Spécifiquement, on peut
+supposer que l’état quantique représentant le <span class="m">\(\Delta ^{++}\)</span> est le produit tensoriel d’une partie orbitale, d’une partie spin et
+d’une partie « couleur ». Lors d’une permutation des trois quarks, la partie orbitale et la partie spin sont
+symétriques, alors que la partie couleur est antisymétrique, en accord avec le principe de Pauli. Cette dernière
+prend la forme suivante : </p><div class="equation"><a id="x95-152003r1"></a>\begin{multline} {1\over \sqrt 6}\Big ( |R\R \otimes |G\R \otimes |B\R + |G\R \otimes |B\R \otimes |R\R + |B\R \otimes |R\R \otimes |G\R \\ - |G\R \otimes |R\R \otimes |B\R - |R\R \otimes |B\R \otimes |G\R - |B\R \otimes |G\R \otimes |R\R \Big ) \tag{17.1}\end{multline}</div>
+<p>ou encore, sous une forme un peu abrégée, </p><div class="equation" id="eq-eq-3quarks"><a id="x95-152004r2"></a>\begin{equation} {1\over \sqrt 6}\left ( |RGB\R + |GBR\R + |BRG\R - |GRB\R - |RBG\R - |BGR\R \right ) = {1\over \sqrt 6}\eps _{ijk}|ijk\R \tag{17.2}\end{equation}</div>
+<p>où les indices <span class="m">\(i,j,k\)</span> prennent indépendamment les valeurs 1, 2 et 3 (ou <span class="m">\(R\)</span>, <span class="m">\(G\)</span> et <span class="m">\(B\)</span>) et on somme, comme d’habitude, sur les
+indices répétés. On voit sans peine que cet état de couleur est complètement antisymétrique lors d’une
+permutation des trois particules, ce qui permet de respecter le principe de Pauli.
+</p>
+<figure class="cote" id="fig-17.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/R-ratio.svg" alt="Figure 17.1 – Rapport \(R\) entre les sections efficaces \(\sigma _{e^+e^-\to \mathrm {hadrons}}\) et \(\sigma _{e^+e^-\to \mu ^+\mu ^-}\), en fonction de l’énergie \(E\) dans le repère du centre de masse. Notez les échelles logarithmiques sur les deux axes." loading="lazy" style="width:29.9em;aspect-ratio:346.336/232.32"><a id="x95-152005r1"></a>
+
+<figcaption><span class="fig-num"> Figure 17.1 – </span><span class="content">Rapport <span class="m">\(R\) </span>entre les sections efficaces <span class="m">\(\sigma _{e^+e^-\to \mathrm {hadrons}}\) </span>et <span class="m">\(\sigma _{e^+e^-\to \mu ^+\mu ^-}\)</span>, en fonction de l’énergie <span class="m">\(E\) </span>dans le repère du centre de masse. Notez les échelles
+ logarithmiques sur les deux axes.                                                                   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<p><span class="paragraphHead" id="le-rapport-r"> <a id="x95-153000"></a><strong>Le rapport R</strong></span>
+Une autre évidence expérimentale de l’existence de la couleur est le rapport <span class="m">\(R\)</span> entre la section efficace totale des
+processus <span class="m">\(e^+e^-\to \)</span> hadrons et la section efficace du processus <span class="m">\(e^+e^-\to \mu ^+\mu ^-\)</span> : </p><div class="equation"><a id="x95-153001r3"></a>\begin{equation} R = \frac {\sigma _{e^+e^-\to \mathrm {hadrons}}}{\sigma _{e^+e^-\to \mu ^+\mu ^-}} \tag{17.3}\end{equation}</div>
+<p>Chacun de ces processus peut être calculé à partir du diagramme suivant : </p><div class="equation"><a id="x95-153002r4"></a>\begin{equation} \style{background:url('figs/emep.svg') center/contain no-repeat}{\Space{9.6em}{4.49em}{3.99em}} \tag{17.4}\end{equation}</div>
+<p>où <span class="m">\(f\)</span> représente soit un muon, soit un quark, et <span class="m">\(\bar f\)</span> est son antiparticule. Il faut bien sûr que l’énergie <span class="m">\(E\)</span> de centre de
+masse de la paire <span class="m">\(e\bar e\)</span> soit suffisante pour créer la paire <span class="m">\(f\bar f\)</span>. Le vertex supérieur est proportionnel à <span class="m">\(Q\)</span>, la charge de la
+particule <span class="m">\(f\)</span>. La section efficace s’obtient du carré de l’amplitude, de sorte que le rapport <span class="m">\(R\)</span> ci-dessus devrait être égal à
+</p><div class="equation" id="eq-eq-sumq2"><a id="x95-153003r5"></a>\begin{equation} R = \sum _a Q_a^2 \tag{17.5}\end{equation}</div>
+<p>où <span class="m">\(Q_a\)</span> est la charge du quark de type <span class="m">\(a\)</span> (<span class="m">\(a=u,d,s,c,b,t\)</span>) en multiple de la charge élémentaire. Ce résultat n’est valable que pourvu
+que la théorie des perturbations soit applicable, c’est-à-dire loin des résonances qui correspondent à des états liés
+quark-antiquark. Seuls les quarks dont les masses sont suffisamment petites participent à cette somme, de sorte
+que le rapport <span class="m">\(R\)</span> augmente avec l’énergie <span class="m">\(E\)</span>.
+</p><p>La figure <a href="#fig-17.1">17.1</a> montre la valeur mesurée de ce rapport en fonction de l’énergie de centre de masse de la paire <span class="m">\(e\bar e\)</span>.
+L’escalier en noir représente la valeur de la somme (<a href="#eq-eq-sumq2">17.5</a>), qui augmente au fur et à mesure qu’une nouvelle saveur
+de quark est disponible. On constate que cette somme est insuffisante pour bien représenter les données hors des
+résonances. L’escalier rouge est obtenu en multipliant la somme (<a href="#eq-eq-sumq2">17.5</a>) par trois, pour tenir compte des
+trois couleurs de chaque saveur de quark. On constate que cette fois, l’accord avec les données est
+acceptable.
+
+</p>
+<p><span class="paragraphHead" id="la-neutralite-electrique"> <a id="x95-154000"></a><strong>La neutralité électrique</strong></span>
+Un autre argument, plus théorique cette fois, pour l’existence de la couleur est la neutralité électrique de l’univers.
+Nous avons vu à la section <a href="quantif_Dirac.html#quantification-du-champ-de-dirac">12</a> qu’à chaque espèce de fermion on peut associer une charge <span class="m">\(Q_0\)</span>, la charge contenue
+dans la mer de Dirac. Or la somme de ces charges sur toutes les espèces de fermions devrait s’annuler, par
+neutralité électrique. C’est précisément ce qui se produit, si on tient compte de la couleur : la somme des
+charges électriques des quarks dans une famille donnée est alors <span class="m">\(3\times (\frac 23-\frac 13) = 1\)</span>, ce qui compense la charge <span class="m">\(-1\)</span> de
+l’électron.
+
+</p>
+<p><span class="paragraphHead" id="etats-neutres-en-couleur"> <a id="x95-155000"></a><strong>États neutres en couleur</strong></span>
+Non seulement l’état (<a href="#eq-eq-3quarks">17.2</a>) est-il complètement antisymétrique, mais il est aussi invariant lors d’une
+transformation de couleur, c’est-à-dire d’une rotation unitaire dans l’espace des couleurs. Lors d’une telle
+                                                                                         
+                                                                                         
+transformation, chaque quark subit une rotation de couleur par une matrice unitaire <span class="m">\(U\)</span> : </p><div class="equation"><a id="x95-155001r6"></a>\begin{equation} |i\R \to U_{ij}|j\R \tag{17.6}\end{equation}</div>
+<p>L’état à trois quarks subit la même rotation pour chacun des trois quarks, ce qui se traduit par </p><div class="equation"><a id="x95-155002r7"></a>\begin{equation} |\psi \R \to |\psi '\R = {1\over \sqrt 6} \eps _{ijk}U_{il}U_{jm}U_{kn}|lmn\R \tag{17.7}\end{equation}</div>
+<p>Or, il est facile de vérifier que, pour une matrice quelconque <span class="m">\(M\)</span>, </p><div class="equation"><a id="x95-155003r8"></a>\begin{equation} \eps _{ijk} M_{il}M_{jm}M_{kn} = \eps _{lmn}\,\det M \tag{17.8}\end{equation}</div>
+<p>On trouve donc </p><div class="equation"><a id="x95-155004r9"></a>\begin{equation} |\psi '\R = \eps _{lmn}\,\det U |lmn\R = \det U |\psi \R \tag{17.9}\end{equation}</div>
+<p>Comme la matrice <span class="m">\(U\)</span> est unitaire, son déterminant est un nombre unimodulaire (<span class="m">\(|\det U=1|\)</span>) et donc <span class="m">\(|\psi '\R \)</span> est égal à <span class="m">\(|\psi \R \)</span>, à une phase
+près. De plus, si on impose une contrainte supplémentaire à la matrice <span class="m">\(U\)</span>, à savoir que son déterminant est l’unité (<span class="m">\(\det U=1\)</span>),
+alors l’état est vraiment invariant lors de cette transformation de couleur. L’ensemble des matrices
+unitaires d’ordre 3 et de déterminant unité forme un <em>groupe </em>appelé <span class="m">\(SU(3)\)</span> (voir l’annexe <a href="Annexes-D.html#groupes-definis-par-des-matrices">27.D</a> ou le chapitre
+<a href="hadrons.html#su3-et-organisation-des-hadrons">20</a>).
+</p><p>Bien que le mot « couleur » soit ici une métaphore, on la pousse un peu plus loin en parlant d’états « blancs »
+pour désigner les états neutres en couleurs, c’est-à-dire invariants lors d’une rotation dans l’espace des couleurs.
+Existe-t-il d’autres états neutres, mis à part l’état ci-dessus? On peut montrer, grâce aux techniques de la théorie
+des groupes, que :
+     </p><ol><li>l’état (<a href="#eq-eq-3quarks">17.2</a>) est le seul état neutre en couleurs composé de trois quarks.
+     </li><li>Il n’y a pas d’états neutres en couleurs composés de deux, quatre, ou cinq quarks.
+     </li><li>Des états neutres en couleurs sont évidemment possibles pour un multiple de trois quarks.
+     </li><li>Il existe un état neutre en couleur pour un objet composé d’un quark et d’un antiquark.</li></ol>
+<p>Élaborons sur ce dernier point.
+
+</p>
+<p><span class="paragraphHead" id="etat-quarkantiquark"> <a id="x95-156000"></a><strong>État quark-antiquark</strong></span>
+Lors d’une rotation dans l’espace des couleurs, un état formé d’un antiquark se transforme ainsi : <span class="m">\(|\bar \imath \R \to U_{ik}^*|\bar k\R \)</span>, où la barre sur
+l’indice (<span class="m">\(\bar \imath \)</span>) est utilisée pour insister sur le fait qu’il s’agit d’un antiquark. L’utilisation du conjugué complexe
+de la matrice <span class="m">\(U\)</span> vient du fait que le développement en modes du champ de Dirac <span class="m">\(\psi \)</span> fait intervenir les
+opérateurs d’annihilation des particules, et de création des antiparticules, de sorte que, schématiquement,
+</p><div class="equation"><a id="x95-156001r10"></a>\begin{equation} c_{\kv } \to U c_{\kv } \qquad \text {et}\qquad d^\dg _{\kv } \to U d^\dg _{\kv } \tag{17.10}\end{equation}</div>
+<p>et donc que <span class="m">\(c^\dg _\kv |0\R \)</span> se transforme avec la matrice conjuguée de celle qui transforme <span class="m">\(d^\dg _\kv |0\R \)</span>. Sachant cela, on peut écrire l’état
+suivant pour un méson (c’est-à-dire un ensemble quark-antiquark) : </p><div class="equation" id="eq-eq-2quarks"><a id="x95-156002r11"></a>\begin{equation} |\psi \R = {1\over \sqrt 3}\left (|R\bar R\R + |G\bar G\R + |B\bar B\R \right ) \tag{17.11}\end{equation}</div>
+<p>ou encore </p><div class="equation"><a id="x95-156003r12"></a>\begin{equation} |\psi \R = {1\over \sqrt 3} \sum _{i=1}^3 |i,\bar \imath \R \tag{17.12}\end{equation}</div>
+<p>La somme sur <span class="m">\(i\)</span> sera implicite ci-dessous, comme toute somme sur un indice répété. Lors d’une transformation de
+couleur, </p><div class="equation"><a id="x95-156004r13"></a>\begin{equation} |i\R \to U_{ij}|j\R \mtext {et} |\bar \imath \R \to U_{ik}^*|\bar k\R \tag{17.13}\end{equation}</div>
+<p>et donc </p><div class="equation"><a id="x95-156005r14"></a>\begin{equation} |\psi \R \to |\psi '\R = U_{ij}U_{ik}^* |j,\bar k\R \tag{17.14}\end{equation}</div>
+<p>Comme la matrice <span class="m">\(U\)</span> est unitaire, </p><div class="equation"><a id="x95-156006r15"></a>\begin{equation} U_{ij}U_{ik}^* = (U^\dg )_{ki} U_{ij} = (U^\dg U)_{kj} = \delta _{kj} \tag{17.15}\end{equation}</div>
+<p>et enfin </p><div class="equation"><a id="x95-156007r16"></a>\begin{equation} |\psi '\R = \delta _{kj} |j,\bar k\R = |j,\bar \jmath \R = |\psi \R \tag{17.16}\end{equation}</div>
+<p>Cet état est donc aussi invariant par une transformation de couleur.
+
+</p>
+<p><span class="paragraphHead" id="confinement-de-la-couleur"> <a id="x95-157000"></a><strong>Confinement de la couleur</strong></span>
+L’hypothèse de l’existence de la couleur prend un sens nouveau quand on lui ajoute la condition que seuls les
+états neutres sont observables. Ainsi, les combinaisons de quarks et/ou d’antiquarks qui sont absentes de la
+classification élaborée par Gell-Mann le seraient parce qu’elles ne peuvent pas être réalisées d’une manière neutre
+en couleur.
+</p><p>Se pose alors la question fondamentale suivante : d’où vient ce principe de la neutralité de couleur? Son origine
+doit nécessairement être dynamique, c’est-à-dire qu’il doit découler d’une théorie fondamentale des interactions
+fortes, théorie encore inconnue en 1964. Han et Nambu proposèrent qu’une théorie de l’interaction forte puisse
+justement être basée sur cette symétrie SU(3)<span class="m">\(_c\)</span>, tâche qui fut accomplie plus en détail en 1973 par
+H. <span class="nom">Fritzsch</span>, H. <span class="nom">Leutwyler </span>et Gell-Mann. La même année, D. <span class="nom">Gross</span>, F. <span class="nom">Wilczek </span>et D. <span class="nom">Politzer</span>
+découvrent une propriété de cette théorie : la liberté asymptotique (voir plus bas). Cette théorie, appelée
+<em>chromodynamique quantique </em>ou QCD, est basée sur l’idée d’une symétrie de jauge, généralisation de
+l’électrodynamique quantique, proposée par <span class="nom">Yang </span>et <span class="nom">Mills </span>en 1954, que nous allons maintenant
+expliquer.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse77.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="QCD.html">← 17. La chromodynamique quantique</a><a class="apres" href="QCD-B.html">Théorie de Yang-Mills →</a></nav>
+</main>
+</div>
+</body>
+</html>

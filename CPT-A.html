@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>18.A Symétries en mécanique quantique – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a><ol><li><a aria-current="page" href="CPT-A.html"><b>A</b> Symétries en mécanique quantique</a></li><li><a href="CPT-B.html"><b>B</b> La parité, ou inversion de l’espace (P)</a></li><li><a href="CPT-C.html"><b>C</b> La conjugaison de charge (C)</a></li><li><a href="CPT-D.html"><b>D</b> L’inversion du temps (T)</a></li><li><a href="CPT-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="CPT-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="CPT.html">18. Les symétries P, C et T</a></p>
+
+<h2 id="symetries-en-mecanique-quantique"><span class="num">A</span>   <a id="x103-174000A"></a>Symétries en mécanique quantique</h2>
+<p>La symétrie est une caractéristique centrale des théories des particules élémentaires. On peut affirmer que ces
+théories ont évolué au cours du XXe siècle en donnant à la symétrie un rôle de plus en plus important. En
+particulier, les théories des interactions fondamentales (forte, électromagnétique et faible) sont basées sur le
+concept de symétrie locale, ou symétrie de jauge. Également importante est la manière dont certaines symétries,
+présentes à un niveau fondamental, sont dissimulées dans les faits par un phénomène appelé « brisure spontanée
+de la symétrie ». Même imparfaites, les symétries constituent un aspect extrêmement important de notre
+compréhension de l’Univers.
+
+</p>
+<p><span class="paragraphHead" id="theoreme-de-wigner"> <a id="x103-175000"></a><strong>Théorème de Wigner</strong></span>
+Une opération de symétrie est une transformation affectant une ou plusieurs quantités physiques, ou
+observables (en mécanique quantique). C’est Eugene <span class="nom">Wigner </span>qui, le premier, en 1931, énonça les
+conséquences générales des symétries en mécanique quantique. Soit une opération de symétrie générale,
+dont l’effet sur les états quantiques est représenté par un opérateur <span class="m">\(S\)</span> : <span class="m">\(|S\psi \R \)</span> représentant le nouvel état
+quantique, suite à l’application de la transformation (par exemple, une rotation, une translation,
+ou une réflexion). L’exigence de symétrie revient à poser que, pour toute paire d’états <span class="m">\(|\psi _1\R \)</span> et <span class="m">\(\psi _2\R \)</span>, on ait
+</p><div class="equation"><a id="x103-175001r1"></a>\begin{equation} |\L S\psi _2| S\psi _1\R |^2 = |\L \psi _2|\psi _1\R |^2 \tag{18.1}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Le théorème de Wigner<span class="footnote-mark"><a href="#fn1x18" id="fn1x18-bk"><sup class="textsuperscript">1</sup></a></span><a id="x103-175002f1"></a>
+stipule que <span class="m">\(S\)</span> est un opérateur soit unitaire ou antiunitaire : </p><div class="equation">\begin{align*} (i) &amp;: \L S\psi _2| S\psi _1\R = \L \psi _2|\psi _1\R \implies S^\dg S = 1 &amp;&amp; \mbox {(unitaire)} \\ (ii) &amp;: \L S\psi _2| S\psi _1\R = \L \psi _1|\psi _2\R = \L \psi _2|\psi _1\R ^* = 1 &amp;&amp; \mbox {(antiunitaire)} \\ \end{align*}</div>
+<p>Par définition, une transformation <span class="m">\(f(A)\)</span> agissant sur un espace vectoriel est <em>antilinéaire </em>si <span class="m">\(f(\lambda A + \eta B) = \lambda ^*f(A) + \eta ^*f(B)\)</span>. En particulier, une
+transformation est <em>antiunitaire </em>si <span class="m">\(\L f(A)|f(B)\R = \L B|A\R = \L A|B\R ^*\)</span>. Le produit de deux transformations antilinéaires est une transformation
+linéaire. On peut tout de même représenter une transformation antilinéaire par une matrice, mais ce choix de
+matrice non seulement dépend de la base choisie, mais ne se transforme pas comme une matrice lorsqu’on
+procède à un changement de base.
+</p><p>Parmi les symétries de la nature, trois jouent un rôle particulier, du fait de leur simplicité :
+     </p><ol><li>La  symétrie  miroir,  par  laquelle  on  effectue  une  réflexion  de  l’espace,  comme  si  l’Univers  était
+     examiné dans un miroir. En trois dimensions, cette réflexion est équivalente à une inversion des
+     coordonnées <span class="m">\(\rv \mapsto -\rv \)</span>; elle porte aussi le nom de <em>transformation de parité </em>et est notée par la lettre <span class="m">\(P\)</span>.
+     </li><li>L’échange entre matière et antimatière, aussi appelé <em>conjugaison de charge </em>et noté <span class="m">\(C\)</span>.
+     </li><li>L’<em>inversion du temps</em>, ou <em>inversion du mouvement</em>, qui est obtenue en changeant le signe du temps <span class="m">\(t\)</span>
+     dans les équations microscopiques. Cette opération est notée <span class="m">\(T\)</span>.</li></ol>
+<p>Ces trois opérations de symétrie discrètes ont ceci de particulier que leur carré est égal à l’unité : <span class="m">\(P^2=C^2=T^2=1\)</span>. On peut aussi
+démontrer que le produit <span class="m">\(CPT\)</span> des trois opérations est une symétrie exacte de toute théorie raisonnable, même si les
+symétries individuelles <span class="m">\(P\)</span>, <span class="m">\(C\)</span> et <span class="m">\(T\)</span> peuvent être brisées par certaines interactions fondamentales (en particulier les
+interactions faibles). Nous allons commencer ce chapitre en étudiant ces trois symétries à tour de
+rôle.
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x103-175003x"></a><span class="note-num"><a href="#fn1x18-bk" id="fn1x18">1.</a></span>E.P. Wigner, <em>Gruppentheorie und ihre Anwendung auf die Quantenmechanik des Atomspektren</em>, Braunschweig 1931. Pour une
+démonstration plus complète, voir S. Weinberg, <em>the quantum theory of fields</em>, Cambridge (1995), annexe 2.A.</p></aside> 
+              </div> 
+<a id="tailtse84.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="CPT.html">← 18. Les symétries P, C et T</a><a class="apres" href="CPT-B.html">La parité, ou inversion de l’espace (P) →</a></nav>
+</main>
+</div>
+</body>
+</html>

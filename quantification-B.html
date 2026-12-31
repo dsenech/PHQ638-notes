@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8.B Opérateurs de création et d’annihilation – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a><ol><li><a href="quantification-A.html"><b>A</b> Hamiltonien</a></li><li><a aria-current="page" href="quantification-B.html"><b>B</b> Opérateurs de création et d’annihilation</a></li><li><a href="quantification-C.html"><b>C</b> Particules en tant que quanta du champ</a></li><li><a href="quantification-D.html"><b>D</b> Fonctions de base générales</a></li><li><a href="quantification-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="quantification-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quantification.html">8. Quantification du champ scalaire</a></p>
+
+<h2 id="operateurs-de-creation-et-dannihilation"><span class="num">B</span>   <a id="x44-67000B"></a>Opérateurs de création et d’annihilation</h2>
+<p>Nous pouvons alors introduire les opérateurs d’échelle : </p><div class="equation" id="eq-aadag"><a id="x44-67001r18"></a>\begin{equation} a_\pv = \sqrt {\Frac {\om _\pv }{2\vol }}\left ( \phi _\pv + i\frac {\pi _\pv }{\om _\pv }\right ) \Quad a_\pv ^\dg = \sqrt {\Frac {\om _\pv }{2\vol }}\left ( \phi _\pv ^\dg - i\frac {\pi _\pv ^\dg }{\om _\pv }\right ) \tag{8.22}\end{equation}</div>
+<p>Notons que, contrairement à <span class="m">\(\phi _\pv \)</span> et <span class="m">\(\pi _\pv \)</span>, on a <span class="m">\(a^\dg _\pv \ne a_{-\pv }\)</span>. Ces opérateurs obéissent aux relations de commutation <span class="m">\([a_\pv ,a_\qv ^\dg ] = \delta _{\pv \qv }\)</span>. En effet,
+</p><div class="equation"><a id="x44-67002r19"></a>\begin{align} [a_\pv ,a_\qv ^\dg ] &amp;= -i\frac 1{2\vol }\sqrt {\Frac {\om _\pv }{\om _\qv }} [\phi _\pv , \pi _\qv ^\dg ] +i\frac 1{2\vol }\sqrt {\Frac {\om _\qv }{\om _\pv }} [\pi _\pv , \phi _\qv ^\dg ] \tag{8.23}\\ &amp;= \frac 12\sqrt {\Frac {\om _\pv }{\om _\qv }} \delta _{\pv ,\qv } +\frac 12\sqrt {\Frac {\om _\qv }{\om _\pv }} \delta _{\pv ,\qv } \tag{8.24}\\ &amp;= \delta _{\pv ,\qv } \tag{8.25}\end{align}</div>
+<p>D’autre part, </p><div class="equation"><a id="x44-67003r20"></a>\begin{align} [a_\pv ,a_\qv ] &amp;= i\frac 1{2\vol }\sqrt {\Frac {\om _\pv }{\om _\qv }} [\phi _\pv , \pi _\qv ] +i\frac 1{2\vol }\sqrt {\Frac {\om _\qv }{\om _\pv }} [\pi _\pv , \phi _\qv ] \tag{8.26}\\ &amp;= -\frac 12\sqrt {\Frac {\om _\pv }{\om _\qv }} \delta _{\pv ,-\qv } +\frac 12\sqrt {\Frac {\om _\qv }{\om _\pv }} \delta _{\pv ,-\qv } \tag{8.27}\\ &amp;= 0 \tag{8.28}\end{align}</div>
+<p>Calculons ce qui devrait être l’opérateur du nombre pour l’oscillateur harmonique : </p><div class="equation"><a id="x44-67004r21"></a>\begin{align} N_\pv = a_\pv ^\dg a_\pv &amp;= \frac 1\vol \left [ \frac {\om _\pv }2 \phi _\pv ^\dg \phi _\pv + \frac 1{2\om _\pv } \pi _\pv ^\dg \pi _\pv +\frac i2 \phi ^\dg _\pv \pi _\pv -\frac i2\pi ^\dg _\pv \phi _\pv \right ] \tag{8.29}\\ &amp;= \frac 1\vol \left [ \hff \om _\pv \phi _\pv ^\dg \phi _\pv + \Frac 1{2\om _\pv } \pi _\pv ^\dg \pi _\pv +\frac i2 \phi ^\dg _\pv \pi _\pv -\frac i2\phi _\pv \pi ^\dg _\pv \right ] -\frac 12 \tag{8.30}\\ &amp;= \frac 1\vol \left [ \hff \om _\pv \phi _\pv ^\dg \phi _\pv + \Frac 1{2\om _\pv } \pi _\pv ^\dg \pi _\pv +\frac i2 \phi _{-\pv }\pi _\pv -\frac i2\phi _\pv \pi _{-\pv }\right ] -\frac 12 \tag{8.31}\end{align}</div>
+<p>En combinant <span class="m">\(\pv \)</span> et <span class="m">\(-\pv \)</span> et en divisant par deux, on trouve </p><div class="equation"><a id="x44-67005r22"></a>\begin{equation} \hff a_\pv ^\dg a_\pv + \hff a_{-\pv }^\dg a_{-\pv } = \frac 1\vol \left [ \hff \om _\pv \phi _\pv ^\dg \phi _\pv + \Frac 1{2\om _\pv } \pi _\pv ^\dg \pi _\pv \right ] -\frac 12 \tag{8.32}\end{equation}</div>
+<p>En multipliant par <span class="m">\(\om _\pv = \om _{-\pv }\)</span> et en sommant sur <span class="m">\(\pv \)</span>, on trouve enfin </p><div class="equation"><a id="x44-67006r23"></a>\begin{equation} \sum _\pv \om _\pv (a_\pv ^\dg a_\pv +\hff ) = \frac 1\vol \sum _\pv \left [ \hff \om ^2_\pv \phi _\pv ^\dg \phi _\pv + \hff \pi _\pv ^\dg \pi _\pv \right ] \tag{8.33}\end{equation}</div>
+<p>ce qui constitue effectivement le hamiltonien (<a href="quantification-A.html#eq-eq-scal_hamil0">8.9</a>) du système : </p><div class="equation" id="eq-eq-scalaire_hamiltonien"><a id="x44-67007r24"></a>\begin{equation} H = \sum _\pv \om _\pv (a_\pv ^\dg a_\pv +\hff ) \tag{8.34}\end{equation}</div>
+<p>Enfin, <span class="m">\(\phi _\pv \)</span> peut s’exprimer ainsi en fonction des opérateurs d’échelle : </p><div class="equation"><a id="x44-67008r25"></a>\begin{equation} \phi _\pv = \sqrt {\vol \over 2\om _\pv } \left ( a_\pv + a_{-\pv }^\dg \right ) \tag{8.35}\end{equation}</div>
+<p>et donc </p><div class="equation"><a id="x44-67009r26"></a>\begin{equation} \phi (\rv ) = \frac 1{\sqrt {\vol }}\sum _\pv \frac 1{\sqrt {2\om _\pv }} \left ( a_\pv + a_{-\pv }^\dg \right )\er ^{i\pv \cdot \rv } \tag{8.36}\end{equation}</div>
+<p>En faisant le changement <span class="m">\(\pv \to -\pv \)</span> dans le deuxième terme de la somme, on trouve finalement : </p><div class="equation" id="eq-eq-champ-scalaire"><a id="x44-67010r27"></a>\begin{equation} \boxEq {\phi (\rv ) = \frac 1{\sqrt {\vol }}\sum _\pv \frac 1{\sqrt {2\om _\pv }} \left ( a_\pv \er ^{i\pv \cdot \rv } + a_{\pv }^\dg \er ^{-i\pv \cdot \rv }\right )} \tag{8.37}\end{equation}</div>
+
+<a id="tailtse35.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="quantification-A.html">← Hamiltonien</a><a class="apres" href="quantification-C.html">Particules en tant que quanta du champ →</a></nav>
+</main>
+</div>
+</body>
+</html>

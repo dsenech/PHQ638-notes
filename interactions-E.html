@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9.E Potentiel de Yukawa – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a><ol><li><a href="interactions-A.html"><b>A</b> Hamiltonien d’interaction</a></li><li><a href="interactions-B.html"><b>B</b> Diffusion entre particules : exemple</a></li><li><a href="interactions-C.html"><b>C</b> Calcul de la section efficace</a></li><li><a href="interactions-D.html"><b>D</b> Règles de Feynman</a></li><li><a aria-current="page" href="interactions-E.html"><b>E</b> Potentiel de Yukawa</a></li><li><a href="interactions-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="interactions-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="interactions.html">9. Interactions et diagrammes de Feynman</a></p>
+
+<h2 id="potentiel-de-yukawa1"><span class="num">E</span>   <a id="x53-76000E"></a>Potentiel de Yukawa</h2>
+<p>Nous allons montrer dans cette section que l’interaction portée par les particules virtuelles correspond à un
+potentiel de la forme suivante : </p><div class="equation"><a id="x53-76001r32"></a>\begin{equation} U(r) = \frac {\er ^{-mr}}r ~~. \tag{9.32}\end{equation}</div>
+<p>Ce potentiel, dit <em>potentiel de Yukawa</em>, est semblable au potentiel coulombien en ce qu’il décroit comme l’inverse de
+la distance, mais diffère de ce dernier par un facteur exponentiel qui accentue la décroissance du potentiel, sur une
+distance caractéristique <span class="m">\(m^{-1}\)</span>. Cette distance est appelée la <em>portée </em>du potentiel. La portée du potentiel est
+en fait la longueur d’onde réduite de Compton <span class="m">\(\hbar /mc\)</span> de la particule médiatrice, si on restaure les unités
+habituelles.
+
+</p>
+<p><span class="likeparagraphHead" id="premiere-methode"> <a id="x53-77000"></a>Première méthode</span>
+Ajoutons au lagrangien (<a href="quantification-A.html#eq-eq-lagrangien_scalaire">8.3</a>) le terme suivant : </p><div class="equation"><a id="x53-77001r33"></a>\begin{equation} \Lcal \to \Lcal + \rho (\rv )\phi (\rv ) ~~. \tag{9.33}\end{equation}</div>
+<p>Si on retourne au lagrangien d’origine (<a href="champ_scalaire-A.html#eq-eq-phonons1">7.1</a>), ce terme revient à exercer une force constante <span class="m">\(\rho (x_r)\)</span> sur la bille située à la
+position <span class="m">\(x_r\)</span>, un peu comme si une charge mécanique était attachée à la bille. Par le principe d’action-réaction, la
+bille, et donc le champ <span class="m">\(\phi \)</span>, va exercer une force égale et opposée sur la charge <span class="m">\(\rho (x)\)</span>. Le hamiltonien du système serait
+modifié de la façon suivante : </p><div class="equation" id="eq-eq-scalaire_source"><a id="x53-77002r34"></a>\begin{equation} H \to \int \dr ^3r\,\left [ \hff \pi (x)^2 + \hff m^2\phi ^2 + \hff (\D \phi )^2 -\rho \phi \right ]~~. \tag{9.34}\end{equation}</div>
+<p>La stratégie est ici de déterminer comment l’ajout de cette charge modifie l’énergie du système. L’imposition
+d’une force constante sur chaque bille du système (<a href="champ_scalaire-A.html#eq-eq-phonons1">7.1</a>) va résulter en un déplacement de l’équilibre. Une nouvelle
+configuration d’équilibre va s’établir; on peut la déterminer simplement en solutionnant les équations du
+mouvement en supposant une configuration stationnaire, c’est-à-dire indépendante du temps. Remarquons à cet
+effet que l’équation du mouvement du champ <span class="m">\(\phi \)</span>, suite à l’ajout de la charge <span class="m">\(\rho \)</span>, est simplement l’équation de
+Klein-Gordon inhomogène : </p><div class="equation"><a id="x53-77003r35"></a>\begin{equation} (\d _\mu \d ^\mu + m^2)\phi = -\rho \mtext {ou, dans le cas stationnaire,} -\D ^2\phi + m^2\phi = -\rho ~~. \tag{9.35}\end{equation}</div>
+<p>En fonction des transformées de Fourier <span class="m">\(\tilde \phi (\pv )\)</span> et <span class="m">\(\tilde \rho (\pv )\)</span>, cette dernière équation s’écrit simplement </p><div class="equation"><a id="x53-77004r36"></a>\begin{equation} (\pv ^2+m^2)\tilde \phi = -\tilde \rho \implies \tilde \phi = -\frac 1{\pv ^2+m^2}\tilde \rho ~~. \tag{9.36}\end{equation}</div>
+<p>Quant à l’énergie de la configuration, elle est simplement donnée par </p><div class="equation"><a id="x53-77005r37"></a>\begin{equation} E[\rho ] = \int \dr ^3r\,\left [ \hff m^2\phi ^2 + \hff (\D \phi )^2 -\rho \phi \right ] = \int \frac {\dr ^3p}{(2\pi )^3}\left [ \hff (\pv ^2+m^2)\tilde \phi ^*(\pv )\tilde \phi (\pv ) -\tilde \rho ^*(\pv )\tilde \phi (\pv ) \right ]~~, \tag{9.37}\end{equation}</div>
+<p>où nous avons utilisé le théorème de Parseval pour passer à la dernière expression. En substituant ce que vaut <span class="m">\(\tilde \phi \)</span> en
+fonction de <span class="m">\(\tilde \rho \)</span>, on trouve </p><div class="equation"><a id="x53-77006r38"></a>\begin{equation} E[\rho ] = -\hff \int \frac {\dr ^3p}{(2\pi )^3}\frac {\tilde \rho ^*(\pv )\tilde \rho (\pv )}{\pv ^2+m^2} = -\hff \int \dr ^3r\,\dr ^3r'\,\rho (\rv )\rho (\rv ')\int \frac {\dr ^3p}{(2\pi )^3}\frac {1}{\pv ^2+m^2}\er ^{i\pv \cdot (\rv -\rv ')}~~. \tag{9.38}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>En définissant le potentiel </p><div class="equation"><a id="x53-77007r39"></a>\begin{equation} V(\rv ) = -\int \frac {\dr ^3p}{(2\pi )^3}\frac {1}{\pv ^2+m^2}\er ^{i\pv \cdot \rv } = -\frac {\er ^{-mr}}{4\pi r} = U(r) \qquad r=|\rv | \tag{9.39}\end{equation}</div>
+<p>(voir la section <a href="collisions-B.html#diffusion-par-un-potentiel">6.B</a> pour le calcul de la transformée de Fourier) on trouve l’expression finale </p><div class="equation"><a id="x53-77008r40"></a>\begin{equation} E[\rho ] = \hff \int \dr ^3r\,\dr ^3r'\,\rho (\rv )\rho (\rv ')U(|\rv -\rv '|)~~. \tag{9.40}\end{equation}</div>
+<p>Cette dernière expression démontre clairement que la fonction <span class="m">\(U(r)\)</span> représente l’énergie potentielle d’interaction entre
+des charges séparées par une distance <span class="m">\(r\)</span>, de sorte que l’énergie potentielle totale d’une distribution de charge est
+donnée par la somme des contributions provenant de toutes les paires de charges possibles (d’où le préfacteur <span class="m">\(\hff \)</span>).
+En électrostatique, une expression semblable représente l’énergie potentielle électrique associée à
+une distribution de charge électrique. Le signe négatif dans <span class="m">\(U(r)\)</span> signifie bien sûr que l’interaction est
+attractive.
+</p><p>Le calcul que nous venons de présenter suppose que la distribution de charge <span class="m">\(\rho \)</span> est statique. La force qui agit entre
+les phonons en vertu de l’interaction (<a href="interactions-A.html#eq-eq-scalaire_interaction">9.7</a>) est de même nature et décroit de même manière avec la distance.
+Cependant, elle est proportionnelle à la constante de couplage <span class="m">\(g\)</span> et, plus important, elle est <em>retardée</em>, c’est-à-dire
+qu’elle prend un certain temps à se propager. Elle ne peut donc pas être décrite par un potentiel d’interaction qui
+ne dépend que de la distance. Ce serait en fait possible dans la limite où les particules en interaction sont lentes en
+comparaison des particules qui transmettent l’interaction, mais dans le cas qui nous occupe les particules qui
+subissent l’interaction et celles qui la transmettent sont de même nature. On remarque cependant l’intervention
+du facteur <span class="m">\((q^2-m^2)^{-1}\)</span> en relation avec la particule virtuelle dans les amplitudes (<a href="interactions-B.html#eq-eq-scalaire_feynman">9.20</a>). Ce facteur, qu’on appelle
+<em>propagateur</em>, devient, dans le cas statique, <span class="m">\(-(\qv ^2+m^2)\)</span>, ce qui est précisément la transformée de Fourier du potentiel de
+Yukawa.
+
+</p>
+<p><span class="likeparagraphHead" id="deuxieme-methode"> <a id="x53-78000"></a>Deuxième méthode</span>
+Une autre façon de comprendre l’émergence du potentiel de Yukawa est de considérer l’équation de Klein-Gordon
+en présence d’une source ponctuelle située à l’origine, dans la limite statique : </p><div class="equation" id="eq-eq-KG_source"><a id="x53-78001r41"></a>\begin{equation} -\D ^2\phi + m^2\phi = -g\delta (\rv )~~. \tag{9.41}\end{equation}</div>
+<p>Cette équation est l’analogue, pour un champ scalaire massif, de l’équation de Poisson pour le potentiel électrique
+<span class="m">\(\Phi \)</span> : </p><div class="equation"><a id="x53-78002r42"></a>\begin{equation} \D ^2 \Phi = -e\delta (\rv ) \tag{9.42}\end{equation}</div>
+<p>dont la solution est bien connue : </p><div class="equation"><a id="x53-78003r43"></a>\begin{equation} \Phi (\rv ) = \frac e{4\pi r}~~. \tag{9.43}\end{equation}</div>
+<p>Dans le cas du champ scalaire, nous allons montrer que la solution est </p><div class="equation" id="eq-eq-yukawa2"><a id="x53-78004r44"></a>\begin{equation} \phi (\rv ) = -g\frac {\er ^{-mr}}{4\pi r}~~. \tag{9.44}\end{equation}</div>
+<p>Pour ce faire, passons en coordonnées sphériques et remarquons que la solution ne doit pas dépendre des angles.
+L’équation se simplifie alors comme suit : </p><div class="equation"><a id="x53-78005r45"></a>\begin{equation} -\frac 1r \pdel {^2}{r^2} (r\phi ) + m^2\phi = -g\delta (\rv )~~. \tag{9.45}\end{equation}</div>
+<p>En dehors de l’origine et en fonction de la variable <span class="m">\(u=r\phi \)</span>, cette équation différentielle devient </p><div class="equation"><a id="x53-78006r46"></a>\begin{equation} -\del {^2u}{r^2} + m^2 u = 0 \qquad \text {dont la solution générale est}\qquad u(r) = A\er ^{-mr} + B\er ^{mr} \tag{9.46}\end{equation}</div>
+<p>où <span class="m">\(A\)</span> et <span class="m">\(B\)</span> sont des constantes. Afin d’en tirer une solution physique à énergie finie, on pose <span class="m">\(B=0\)</span> et il reste à déterminer la
+                                                                                         
+                                                                                         
+constante <span class="m">\(A\)</span>. Là encore, on peut procéder de deux manières.
+</p><p>La première façon consiste à intégrer l’équation différentielle (<a href="#eq-eq-KG_source">9.41</a>) dans une sphère infinitésimale <span class="m">\(S\)</span> de rayon <span class="m">\(\epsilon \)</span>
+centrée à l’origine. On trouve alors </p><div class="equation"><a id="x53-78007r47"></a>\begin{equation} -\int _S \dr ^3r\,\diver \grad \left (A\frac {\er ^{-mr}}r\right ) + m^2\int _S \dr ^3r\, A\frac {\er ^{-mr}}r = -g~~. \tag{9.47}\end{equation}</div>
+<p>Le premier terme peut être intégré à l’aide du théorème de la divergence, ce qui donne </p><div class="equation"><a id="x53-78008r48"></a>\begin{equation} -\int _{\partial S} \dr \av \cdot \grad \left (A\frac {\er ^{-mr}}r\right ) + m^2\int _S \dr ^3r\, A\frac {\er ^{-mr}}r = -g~~. \tag{9.48}\end{equation}</div>
+<p>En développant le gradient et en supposant par la suite que <span class="m">\(\epsilon \to 0\)</span>, on trouve </p><div class="equation"><a id="x53-78009r49"></a>\begin{equation} 4\pi \epsilon ^2 \left (A\frac 1{r^2} + mA\frac 1r \right )\bigg |_{r=\epsilon } + 4\pi m^2\int _0^\epsilon r^2\dr r\, \frac {A}r = -g~~, \tag{9.49}\end{equation}</div>
+<p>ce qui donne </p><div class="equation"><a id="x53-78010r50"></a>\begin{equation} 4\pi A + 4\pi Am\epsilon + 2\pi A m^2\epsilon ^2 \to 4\pi A = -g \qquad \text {ou encore}\qquad A = -\frac g{4\pi }~~, \tag{9.50}\end{equation}</div>
+<p>ce qui confirme la solution (<a href="#eq-eq-yukawa2">9.44</a>).
+</p><p>La deuxième façon, plus simple encore, utilise l’analyse dimensionnelle. La constante <span class="m">\(A\)</span> doit être sans
+unités, car <span class="m">\(e^{-mr}/r\)</span> a déjà les unités de l’énergie (en unités naturelles, bien sûr). Donc elle ne peut pas faire
+intervenir la masse <span class="m">\(m\)</span>, seulement la constante de couplage <span class="m">\(g\)</span> et des nombres purs. Or dans la limite <span class="m">\(m\to 0\)</span>, on
+sait qu’elle doit être égale à <span class="m">\(-g/4\pi \)</span>. Donc cette expression doit aussi être la bonne pour toute valeur de
+<span class="m">\(m\)</span>.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Un terme anharmonique <span class="m">\(u_r^3\)</span> ajouté au modèle des billes devient, dans la limite continue, un hamiltonien
+     d’interaction <span class="m">\(H_1=(g/6)\int \dr ^3x\,\phi ^3\)</span>. Développé en opérateurs de création et d’annihilation (<a href="interactions-A.html#eq-eq-scalaire_interaction">9.7</a>), il contient huit types
+     de termes, chacun conservant la quantité de mouvement – conséquence directe de l’invariance par
+     translation du hamiltonien de départ.
+     </li><li>Les particules ne sont donc plus des états propres exacts, et la théorie des perturbations (<a href="interactions-B.html#eq-regledor2">9.9</a>) donne
+     leur probabilité de transition. Pour une collision <span class="m">\(2\to 2\)</span>, l’amplitude au premier ordre est nulle, <span class="m">\(H_1\)</span> changeant
+     le nombre de particules de <span class="m">\(\pm 1\)</span> ou <span class="m">\(\pm 3\)</span> : il faut aller au second ordre, dont six états intermédiaires seulement
+     contribuent (fig. <a href="interactions-B.html#fig-9.1">9.1</a>). Les six permutations à chaque vertex compensent exactement le facteur <span class="m">\(\frac 16\)</span> placé
+     devant <span class="m">\(g\)</span>.
+     </li><li>Regroupés deux à deux, ces états intermédiaires donnent des amplitudes manifestement invariantes
+     de Lorentz (<a href="interactions-B.html#eq-eq-scalaire_feynman">9.20</a>), représentées par les <em>diagrammes de Feynman </em>de la figure <a href="interactions-B.html#fig-9.2">9.2</a>. La <em>théorie covariante
+     des  perturbations  </em>ne  distingue  pas  les  deux  ordres  temporels,  mais  fait  intervenir  des  <em>particules
+     virtuelles </em>échangées entre les particules réelles.
+     </li><li>La quadri-impulsion d’une particule virtuelle est fixée par sa conservation à chaque vertex, ce qui
+     garantit sa conservation globale; mais elle n’est pas sur la <em>couche de masse </em><span class="m">\(p^2=m^2\)</span>. Ainsi <span class="m">\(p_1-p_3\)</span> est de genre espace
+     et <span class="m">\((p_1+p_2)^2&gt;m^2\)</span> : aucun des deux ne peut décrire une particule observable. Cette lecture en termes d’échange
+                                                                                         
+                                                                                         
+     de particules virtuelles vaut pour toutes les interactions fondamentales, mais reste tributaire de la
+     théorie des perturbations et perd son sens si le couplage est trop fort.
+     </li><li>L’amplitude complète (<a href="interactions-C.html#eq-eq-scal_amplitudes">9.21</a>) comprend un troisième terme, obtenu en échangeant les deux particules
+     finales. Dans le référentiel du centre de masse, elle donne la section différentielle (<a href="interactions-C.html#eq-eq-section_scalaire">9.28</a>), avec un
+     facteur <span class="m">\(\hf \)</span> qui évite de compter deux fois des états finaux indiscernables. Échanger les deux produits
+     revient à <span class="m">\(\t \to \t -\pi \)</span> et laisse effectivement la section inchangée (fig. <a href="interactions-C.html#fig-9.3">9.3</a>). Dans la limite ultrarelativiste, elle
+     se  réduit  à  <span class="m">\((1/\sin ^2\t -1/4)^2\)</span>,  fortement  piquée  vers  l’avant  et  globalement  atténuée  d’un  facteur  <span class="m">\(\g ^6\)</span>  –  deux  traits
+     caractéristiques de cette limite.
+     </li><li>Les  <em>règles  de  Feynman  </em>(§<a href="interactions-D.html#regles-de-feynman">9.D</a>)  résument  la  théorie  covariante  des  perturbations  sans  qu’il  soit
+     nécessaire  d’en  maitriser  tous  les  replis  :  un  facteur  <span class="m">\(-ig\)</span>  par  vertex  avec  conservation  de  la
+     quadri-impulsion, un <em>propagateur </em><span class="m">\(-i/(q^2-m^2+i0^+)\)</span> par ligne interne, et une intégration sur chaque quadri-impulsion
+     interne – triviale en l’absence de boucle, mais devenant la principale difficulté du calcul dès qu’une
+     boucle apparait (<a href="interactions-D.html#eq-eq-scalairesO4">9.31</a>).
+     </li><li>L’interaction portée par ces particules virtuelles correspond au <em>potentiel de Yukawa </em><span class="m">\(\er ^{-mr}/r\)</span> : comme le
+     potentiel coulombien, il décroit en <span class="m">\(1/r\)</span>, mais l’exponentielle lui donne une <em>portée </em>finie <span class="m">\(m^{-1}\)</span>, qui n’est autre
+     que la longueur d’onde de Compton réduite <span class="m">\(\hbar /mc\)</span> de la particule médiatrice.
+     </li><li>Une  première  démonstration  ajoute  une  source  statique  <span class="m">\(\rho \phi \)</span>  au  lagrangien (<a href="#eq-eq-scalaire_source">9.34</a>)  :  l’équation  de
+     Klein-Gordon inhomogène donne <span class="m">\(\tilde \phi =-\tilde \rho /(\pv ^2+m^2)\)</span>, et l’énergie de la configuration prend la forme d’une somme sur
+     les paires de charges du potentiel <span class="m">\(U(r)=-\er ^{-mr}/4\pi r\)</span> – attractif, comme le signe l’indique. Le facteur <span class="m">\((q^2-m^2)^{-1}\)</span> du propagateur se
+     réduit précisément, dans le cas statique, à la transformée de Fourier de ce potentiel. La force réelle
+     entre particules est toutefois <em>retardée </em>et n’est donc pas descriptible par un potentiel ne dépendant
+     que de la distance.
+     </li><li>Une   seconde   démonstration   résout   directement   l’équation   de   Klein-Gordon   avec   source
+     ponctuelle (<a href="#eq-eq-KG_source">9.41</a>),  analogue  massif  de  l’équation  de  Poisson.  La  solution  générale  en  <span class="m">\(A\er ^{-mr}/r\)</span>  voit  sa
+     constante  fixée  soit  par  intégration  sur  une  sphère  infinitésimale,  soit  –  plus  rapidement  –  par
+     analyse dimensionnelle : <span class="m">\(A\)</span> étant sans unités, elle ne peut dépendre de <span class="m">\(m\)</span> et vaut donc pour toute masse
+     ce qu’elle vaut à <span class="m">\(m=0\)</span>, soit <span class="m">\(-g/4\pi \)</span> (<a href="#eq-eq-yukawa2">9.44</a>).</li></ol>
+</div>
+
+
+<a id="tailtse43.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="interactions-D.html">← Règles de Feynman</a><a class="apres" href="interactions-F.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

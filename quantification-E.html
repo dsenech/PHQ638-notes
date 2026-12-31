@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8.E Problèmes – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a><ol><li><a href="quantification-A.html"><b>A</b> Hamiltonien</a></li><li><a href="quantification-B.html"><b>B</b> Opérateurs de création et d’annihilation</a></li><li><a href="quantification-C.html"><b>C</b> Particules en tant que quanta du champ</a></li><li><a href="quantification-D.html"><b>D</b> Fonctions de base générales</a></li><li><a aria-current="page" href="quantification-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="quantification-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quantification.html">8. Quantification du champ scalaire</a></p>
+
+<h2 id="problemes4"><span class="num">E</span>   <a id="x47-70000E"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x47-70001r1"></a>
+<a id="x47-70002x1"></a>
+<p><span class="boite-num">Problème 8.1</span> États à une et deux particules
+</p>
+</div>
+<p><span class="partie">A</span> Écrivez l’état à une particule du champ scalaire le plus général possible.
+</p><p><span class="partie">B</span> Écrivez l’état à deux particules le plus général possible.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> </p><div class="equation">\begin{equation*} |\Psi \R = \sum _\pv \psi _\pv a^\dg _\pv |0\R \end{equation*}</div>
+<p>où <span class="m">\(\psi _\pv \)</span> est une amplitude quelconque.
+</p><p><span class="partie">B</span> </p><div class="equation">\begin{equation*} |\Psi \R = \sum _{\pv ,\pv '} \psi _{\pv ,\pv '} a^\dg _\pv a^\dg _{\pv '}|0\R \end{equation*}</div>
+<p>où <span class="m">\(\psi _{\pv ,\pv '}\)</span> est une amplitude quelconque qui dépend indépendamment de deux vecteurs d’onde. Il faut contraster cette
+réponse (correcte) avec celle-ci (incorrecte) : </p><div class="equation">\begin{equation*} |\Psi \R = \sum _{\pv } \psi _{\pv } (a^\dg _\pv )^2 |0\R \end{equation*}</div>
+<p>ou encore avec cette autre réponse incorrecte : </p><div class="equation">\begin{equation*} |\Psi \R = \sum _{\pv ,\pv '} \psi _{\pv }\psi '_{\pv '} a^\dg _\pv a^\dg _{\pv '}|0\R \end{equation*}</div>
+<p>où <span class="m">\(\psi _\pv \)</span> et <span class="m">\(\psi '_\pv \)</span> seraient des amplitudes quelconques. Autrement dit, <span class="m">\(\psi _{\pv ,\pv '}\)</span> n’est pas le produit tensoriel de deux amplitudes à
+une particule.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x47-70003r2"></a>
+<a id="x47-70004x2"></a>
+                                                                                         
+                                                                                         
+<p><span class="boite-num">Problème 8.2</span> Fluctuations d’un champ scalaire
+</p>
+</div>
+<p>Considérons un champ quantique scalaire <span class="m">\(\phi \)</span>, dont le développement en modes est le suivant : </p><div class="equation"><a id="x47-70005r50"></a>\begin{equation} \phi (\rv ) = \sum _\qv \frac 1{\sqrt {2\vol \om _q}}\left ( a_\qv \er ^{i\qv \cdot \rv }+ a^\dg _\qv \er ^{-i\qv \cdot \rv }\right ) \tag{8.60}\end{equation}</div>
+
+<p>Imaginons que nous avons un moyen de « mesurer » ce champ en un endroit donné, mais que nos appareils sont
+entachés d’une certaine erreur, de sorte qu’ils ne mesurent pas le champ <span class="m">\(\phi (\rv )\)</span> directement, mais une certaine moyenne
+de ce champ autour d’une position donnée, qu’on définit comme </p><div class="equation"><a id="x47-70006r51"></a>\begin{equation} \Phi (\rv ) = \int \dr ^3r' \, \phi (\rv ')f(\rv -\rv ') \tag{8.61}\end{equation}</div>
+
+<p>où <span class="m">\(f\)</span> est une fonction qui ne dépend que de la distance, qu’on prend comme étant une gaussienne de largeur <span class="m">\(R\)</span> :
+</p><div class="equation"><a id="x47-70007r52"></a>\begin{equation} f(r) = A\exp -{r^2\over R^2}\Quad A = {1\over (\pi R^2)^{3/2}} \tag{8.62}\end{equation}</div>
+
+<p>La constante <span class="m">\(A\)</span> est choisie de manière à normaliser la fonction <span class="m">\(f\)</span> à l’unité. Cette fonction caractérise l’imprécision de
+l’appareil de mesure et <span class="m">\(R\)</span> est en quelque sorte la résolution de l’appareil.
+</p><p><span class="partie">A</span> Montrez que la valeur moyenne dans le vide du « champ flou » <span class="m">\(\Phi (0)\)</span> est nulle.
+</p><p><span class="partie">B</span> Calculez la fluctuation de ce champ dans le vide, c’est-à-dire sa variance, définie dans ce cas-ci comme <span class="m">\(\Delta \Phi ^2 = \L 0|\Phi (0)^2|0\R \)</span>. Montrez
+que </p><div class="equation"><a id="x47-70008r53"></a>\begin{equation} \Delta \Phi ^2 = {1\over 4\pi ^2}\int _0^\infty \dr q\, {q^2\over \om _q}\er ^{-q^2R^2/2} \tag{8.63}\end{equation}</div>
+
+<p><span class="partie">C</span> Montrez que cette variance tend vers l’infini quand <span class="m">\(R\to 0\)</span>. Calculez l’intégrale dans les deux cas limites où (i) <span class="m">\(m\gg 1/R\)</span> et (ii) <span class="m">\(m\ll 1/R\)</span>, <span class="m">\(m\)</span>
+étant la masse du champ <span class="m">\(\phi \)</span> (le résultat est fini dans les deux cas).
+</p><p>Indice : n’hésitez pas à vous servir du théorème de Parseval et de la notion de convolution. Toutes
+les intégrales en jeu se font analytiquement, mais l’usage de tables ou de Mathematica est bien sûr
+permis.
+</p><p>Ceci démontre que les champs quantiques sont des quantités aux très fortes fluctuations...
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>La définition du champ flou est en fait une convolution, de sorte que la transformée de Fourier du champ flou est
+un produit de transformées de Fourier : </p><div class="equation"><a id="x47-70009r90"></a>\begin{equation} \Phi (\rv ) = \int \dr ^3r' \, \phi (\rv ')f(\rv -\rv ') \to \Phi _\qv = \phi _\qv f_\qv \tag{S.90}\end{equation}</div>
+
+<p><span class="partie">A</span> La valeur moyenne de <span class="m">\(\Phi (\rv )\)</span> s’annule parce que la valeur moyenne de <span class="m">\(\phi (\rv )\)</span> s’annule, et ce parce que <span class="m">\(\L 0|a_\qv |0\R = \L 0|a^\dg _\qv |0\R = 0\)</span>.
+</p><p><span class="partie">B</span> Comme </p><div class="equation"><a id="x47-70010r91"></a>\begin{equation} \Phi (0) = {1\over \vol }\sum _\qv \Phi _\qv \tag{S.91}\end{equation}</div>
+
+<p>on trouve </p><div class="equation"><a id="x47-70011r92"></a>\begin{equation} \L 0|\Phi (0)^2|0\R = {1\over \vol ^2}\sum _{\qv ,\qv '} \L 0|\Phi _\qv \Phi _{\qv '}|0\R = {1\over \vol ^2}\sum _{\qv ,\qv '} f_\qv f_{\qv '}\L 0|\phi _\qv \phi _{\qv '}|0\R \tag{S.92}\end{equation}</div>
+
+<p>Mais </p><div class="equation"><a id="x47-70012r93"></a>\begin{equation} \L 0|\phi _\qv \phi _{\qv '}|0\R = {\vol \over 2\sqrt {\om _q\om _{q'}}}\L 0| (a_\qv +a^\dg _{-\qv })(a_{\qv '}+a^\dg _{-\qv '})|0\R \tag{S.93}\end{equation}</div>
+
+<p>Le seul terme non nul dans la valeur moyenne est <span class="m">\(\L 0|a_\qv a^\dg _{-\qv '}|0\R \)</span>, qui vaut <span class="m">\(\delta _{\qv ,-\qv '}\)</span>. On se retrouve donc avec </p><div class="equation"><a id="x47-70013r94"></a>\begin{equation} \L 0|\Phi (0)^2|0\R = \sum _{\qv } f_\qv f_{-\qv } {1\over 2\vol \om _q} = \sum _{\qv } |f_\qv |^2 {1\over 2\vol \om _q} \tag{S.94}\end{equation}</div>
+                                                                                         
+                                                                                         
+
+<p>Il faut maintenant calculer la transformée de Fourier <span class="m">\(f_\qv \)</span> : </p><div class="equation"><a id="x47-70014r95"></a>\begin{equation} f_\qv = A\int \dr ^3r\, \er ^{-i\qv \cdot \rv }\er ^{-r^2/R^2} = A\left \{\int \dr x\, \er ^{-iq_x x}\er ^{-x^2/R^2}\right \} \left \{\int \dr y\, \er ^{-iq_y y}\er ^{-y^2/R^2}\right \} \left \{\int \dr z\, \er ^{-iq_z z}\er ^{-z^2/R^2}\right \} \tag{S.95}\end{equation}</div>
+
+<p>Ces trois intégrales sont identiques, et se font en complétant le carré dans l’exposant. On trouve en général
+</p><div class="equation"><a id="x47-70015r96"></a>\begin{equation} \int \dr x\,\er ^{-ax^2+bx} = \er ^{b^2/4a}\sqrt {\pi \over a} \tag{S.96}\end{equation}</div>
+
+<p>ce qui mène à </p><div class="equation"><a id="x47-70016r97"></a>\begin{equation} f_\qv = A(\pi R^2)^{3/2} \er ^{-(q_x^2+q_y^2+q_z^2)R^2/4} = \er ^{-q^2R^2/4} \tag{S.97}\end{equation}</div>
+
+<p>La variance de <span class="m">\(\Phi \)</span> devient alors </p><div class="equation"><a id="x47-70017r98"></a>\begin{equation} \L 0|\Phi (0)^2|0\R = \sum _{\qv }\er ^{-q^2R^2/2} {1\over 2\vol \om _q} = {1\over 2(2\pi )^3}\int \dr ^3 q \, {\er ^{-q^2R^2/2}\over \om _q} \tag{S.98}\end{equation}</div>
+
+<p>Nous avons converti la somme sur les vecteurs d’onde en intégrale, par la relation </p><div class="equation"><a id="x47-70018r99"></a>\begin{equation} \sum _\kv \to \vol \int {\dr ^3 k\over (2\pi )^3} \tag{S.99}\end{equation}</div>
+
+<p>En coordonnées sphériques, on peut intégrer sur les angles et obtenir </p><div class="equation"><a id="x47-70019r100"></a>\begin{equation} \L 0|\Phi (0)^2|0\R = {1\over 4\pi ^2}\int _0^\infty \dr q \, {q^2 \over \om _q} \er ^{-q^2R^2/2} \tag{S.100}\end{equation}</div>
+
+<p><span class="partie">C</span> Comme <span class="m">\(\om _q=\sqrt {q^2+m^2}\)</span>, La variance de <span class="m">\(\Phi \)</span> est </p><div class="equation"><a id="x47-70020r101"></a>\begin{equation} \L 0|\Phi (0)^2|0\R = {1\over 4\pi ^2}\int _0^\infty \dr q \, {q^2 \over \sqrt {q^2+m^2}} \er ^{-q^2R^2/2} \tag{S.101}\end{equation}</div>
+
+<p>Dans la limite <span class="m">\(R\to 0\)</span>, la gaussienne devient l’unité et il reste une intégrale divergente, car l’intégrant croit comme <span class="m">\(q\)</span>
+quand <span class="m">\(q\)</span> est grand devant <span class="m">\(m\)</span>. Quand <span class="m">\(R\gg 1/m\)</span>, alors la gaussienne est très étroite et négligeable sauf quand <span class="m">\(q\)</span> est bien en deçà de
+<span class="m">\(m\)</span>. On peut donc négliger <span class="m">\(q\)</span> devant <span class="m">\(m\)</span> dans <span class="m">\(\om _q\)</span> et écrire </p><div class="equation"><a id="x47-70021r102"></a>\begin{equation} \L 0|\Phi (0)^2|0\R = {1\over 4\pi ^2 m}\int _0^\infty \dr q \, q^2 \er ^{-q^2R^2/2} = {1\over 4\pi \sqrt {2\pi }}{1\over mR^3} \tag{S.102}\end{equation}</div>
+
+<p>Dans l’autre cas (<span class="m">\(R\ll 1/m\)</span>), la gaussienne est très large et la portion de l’intégrale où <span class="m">\(m\)</span> est non négligeable devant <span class="m">\(q\)</span> ne
+contribue pratiquement pas au total. Dans ce cas, </p><div class="equation"><a id="x47-70022r103"></a>\begin{equation} \L 0|\Phi (0)^2|0\R = {1\over 4\pi ^2}\int _0^\infty \dr q \, q \er ^{-q^2R^2/2} = {1\over 4\pi ^2 R^2} \tag{S.103}\end{equation}</div>
+
+<p>Dans les deux cas, les fluctuations divergent dans la limite <span class="m">\(R\to 0\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x47-70023r3"></a>
+<a id="x47-70024x3"></a>
+<p><span class="boite-num">Problème 8.3</span> Oscillations entre deux types de bosons
+</p>
+</div>
+<p>Une théorie impliquant deux champs scalaires <span class="m">\(\phi _1\)</span> et <span class="m">\(\phi _2\)</span> est définie par la densité lagrangienne suivante :
+</p><div class="equation">\[ \Lcal = \hf \left ( \d _\mu \phi _1\d ^\mu \phi _1 + \d _\mu \phi _2\d ^\mu \phi _2 -m^2\phi _1^2 - m^2\phi _2^2\right ) - \g \phi _1\phi _2 \]</div>
+<p><span class="partie">A</span> Expliquez comment exprimer cette théorie plus simplement, et décrivez son contenu physique. Indice : il est
+utile de concevoir les deux champs <span class="m">\(\phi _1\)</span> et <span class="m">\(\phi _2\)</span> comme les composantes d’un vecteur abstrait à deux composantes <span class="m">\(\Phi =(\phi _1,\phi _2)\)</span>, et de
+transformer ce vecteur vers une autre base dans lequel il s’exprime à l’aide de deux autres champs scalaires <span class="m">\(\chi _1\)</span> et <span class="m">\(\chi _2\)</span> qui
+sont alors découplés.
+                                                                                         
+                                                                                         
+</p><p><span class="partie">B</span> Trouver comment exprimer les opérateurs d’annihilation <span class="m">\(a_{1\kv }\)</span> et <span class="m">\(a_{2\kv }\)</span> des champs <span class="m">\(\phi _{1,2}\)</span> en fonction de ceux des champs <span class="m">\(\chi _{1,2}\)</span>, qui
+seront notés <span class="m">\(b_{1\kv }\)</span> et <span class="m">\(b_{2\kv }\)</span>. Exprimez ces nouveaux opérateurs dans la limite <span class="m">\(\g \ll m^2\)</span>. Indice : exprimer le hamiltonien complet en
+fonction des opérateurs <span class="m">\(a_{i\kv }\)</span> et <span class="m">\(a^\dg _{i\kv }\)</span>. Des termes quadratiques en <span class="m">\(a\)</span> et quadratiques en <span class="m">\(a^\dg \)</span> feront partie de l’expression. Afin de
+ramener le hamiltonien à une forme habituelle, il faut procéder à une transformation, dite de Bogolioubov, qui
+mélange les opérateurs de création et d’annihilation.
+</p><p><span class="partie">C</span> Supposons maintenant que seul le champ <span class="m">\(\phi _1\)</span> interagit avec les autres champs (ou lui-même), alors que <span class="m">\(\phi _2\)</span> n’apparait
+dans aucune interaction. Cela signifie que seules les particules associées au champ <span class="m">\(\phi _1\)</span> peuvent être créées lors de
+collisions ou détectées. Supposons qu’un quantum du champ <span class="m">\(\phi _1\)</span> créé à <span class="m">\(x=0\)</span> se propage avec une quantité de mouvement
+<span class="m">\(p\)</span> vers la droite, tout en étant non relativiste. Si un détecteur efficace à <span class="m">\(100\,\mathrm {\%}\)</span> est placé à une distance <span class="m">\(x\)</span> de la source,
+obtenez une expression pour la probabilité <span class="m">\(P(x)\)</span> de détecter cette particule en fonction de <span class="m">\(x\)</span>. Placez-vous toujours dans
+la limite <span class="m">\(\g \ll m^2\)</span>. Indice : les quanta du champ <span class="m">\(\phi _1\)</span> ne sont pas des états propres du hamiltonien, même en oubliant les
+interactions.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> On peut récrire le lagrangien comme suit en fonction de <span class="m">\(\Phi \)</span> : </p><div class="equation">\[ \hf \left ( \d _\mu \Phi ^T\d ^\mu \Phi - \Phi ^T M\Phi \right ) \Quad M = \matrixp {m^2 &amp; \g \\ \g &amp; m^2} \]</div>
+<p>où <span class="m">\(\Phi ^T\)</span> désigne le vecteur transposé de <span class="m">\(\Phi \)</span>. Comme la matrice <span class="m">\(M\)</span> est symétrique, elle peut être diagonalisée par une
+matrice orthogonale <span class="m">\(R\)</span> : <span class="m">\(M = R^TDR\)</span>, où <span class="m">\(D\)</span> est diagonal et <span class="m">\(R^T = R^{-1}\)</span>. Les éléments diagonaux de <span class="m">\(D\)</span> sont les valeurs propres de <span class="m">\(M\)</span> (désignons-les
+par <span class="m">\(m_1^2\)</span> et <span class="m">\(m_2^2\)</span>). En définissant un nouveau champ <span class="m">\(\tilde \Phi =(\chi _1,\chi _2)=R\Phi \)</span>, on obtient alors une action qui ne mélange pas les deux composantes
+de <span class="m">\(\tilde \Phi \)</span> : </p><div class="equation">\[ \hf \left ( \d _\mu \tilde \Phi ^T\d ^\mu \tilde \Phi -\tilde \Phi ^T D\tilde \Phi \right ) \]</div>
+<p>ou encore </p><div class="equation">\[ \hf \left ( \d _\mu \chi _1\d ^\mu \chi _1 -m^2_1\chi _1^2 + \d _\mu \chi _2\d ^\mu \chi _2 -m^2_2\chi _2^2 \right ) \]</div>
+<p>Autrement dit, nous avons affaire à deux champs découplés, décrivant respectivement des particules de masses <span class="m">\(m_1\)</span> et
+<span class="m">\(m_2\)</span>.
+</p><p>Comme le produit des valeurs propres est le déterminant de la matrice et la somme est la trace, on trouve
+</p><div class="equation">\[ m^2_1+m^2_2 = 2m^2 \qquad m^2_1m^2_2 = m^4-\g ^2 \mtext {et donc} m^2_1 = m^2+\g \qquad m^2_2 = m^2-\g \]</div>
+<p>Le vecteur propre normalisé <span class="m">\(\uv _1\)</span> associé à la valeur propre <span class="m">\(m^2_1\)</span> est la solution à l’équation suivante : </p><div class="equation">\[ 0 = \matrixp {m^2-m^2_1 &amp; \g \\ \g &amp; m^2-m^2_1}\uv _1 = \matrixp {-\g &amp; \g \\ \g &amp; -\g }\uv _1 \implies \uv _1 = \frac 1{\sqrt 2}\matrixp {1\\ 1} \]</div>
+<p>et le vecteur propre <span class="m">\(\uv _2\)</span> associé à l’autre valeur propre lui est orthogonal, soit <span class="m">\(\uv _2 = (1,-1)/\sqrt 2\)</span>. Donc au total la matrice <span class="m">\(R\)</span>, dont les
+rangées sont les vecteurs propres, est </p><div class="equation">\[ R = \frac 1{\sqrt 2}\matrixp {1 &amp; 1 \\ 1 &amp; -1} \]</div>
+<p>Cela entraine que les nouveaux champs sont </p><div class="equation">\[ \chi _1 = \frac {\phi _1+\phi _2}{\sqrt 2} \mtext {et} \chi _2 = \frac {\phi _1-\phi _2}{\sqrt 2} \]</div>
+<p>et que leurs masses sont </p><div class="equation">\[ m_1 = \sqrt {m^2+\g } \mtext {et} m_2 = \sqrt {m^2-\g } \]</div>
+<p>La notation utilisée sous-entend que <span class="m">\(m_2^2\)</span> est positif, et donc que la condition <span class="m">\(|\g | &lt; m^2\)</span> est respectée. Si ce n’était pas le cas, la
+forme quadratique décrivant l’énergie potentielle associée au champ <span class="m">\(\Phi \)</span> ne serait pas définie positive et l’énergie
+potentielle du champ n’aurait pas de borne inférieure : le système serait alors mal défini et la théorie n’aurait pas
+de sens.
+</p><p><span class="partie">B</span> En fonction des opérateurs <span class="m">\(a_{i\kv }\)</span>, le hamiltonien complet est </p><div class="equation">\[ H = \sum _{i,\kv } \om _\kv a_{i\kv }^\dg a_{i\kv } + \g \int \dr ^3x\, \sum _{\kv ,\kv '} \frac 1{2\vol \om _\kv } \left ( a_{1\kv }\er ^{i\kv \cdot \rv }+a^\dg _{1\kv }\er ^{-i\kv \cdot \rv }\right ) \left ( a_{2\kv '}\er ^{i\kv '\cdot \rv }+a^\dg _{2\kv '}\er ^{-i\kv '\cdot \rv }\right ) \]</div>
+<p>En intégrant sur la position, on trouve </p><div class="equation">\[ H = \sum _{i,\kv } \om _\kv a_{i\kv }^\dg a_{i\kv } + \g \sum _{\kv } \frac 1{2\om _\kv } \left ( a_{1\kv }a_{2-\kv }+ a_{1\kv }^\dg a_{2\kv } + \ch \right ) \]</div>
+<p>Cette expression mélange les opérateurs à <span class="m">\(\kv \)</span> et à <span class="m">\(-\kv \)</span> et elle serait plus malléable si elle était symétrisée par rapport à
+l’inversion <span class="m">\(\kv \to -\kv \)</span> : </p><div class="equation">\[ H = \frac 12\sum _{i,\kv } \om _\kv \left (a_{i\kv }^\dg a_{i\kv } + a_{i-\kv }^\dg a_{i-\kv }\right ) + \frac \g 2\sum _{\kv } \frac 1{2\om _\kv } \left ( a_{1\kv }a_{2-\kv }+ a_{1\kv }^\dg a_{2\kv } + a_{1-\kv }a_{2\kv }+ a_{1-\kv }^\dg a_{2-\kv } + \ch \right ) \]</div>
+                                                                                         
+                                                                                         
+<p>Introduisons un opérateur à 4 composantes, disposées ainsi : </p><div class="equation">\[ A_\kv = (a_{1\kv },a_{1-\kv }^\dg ,a_{2\kv },a_{2-\kv }^\dg ) \]</div>
+<p>On peut alors exprimer le hamiltonien ainsi, à une constante additive près : </p><div class="equation">\[ H = \frac 12\sum _\kv A^\dg _\kv L_\kv A_\kv \qquad \text {où}\qquad L_\kv = \matrixp { \om _\kv &amp; 0 &amp; \g /2\om _\kv &amp; \g /2\om _\kv \\ 0 &amp; \om _\kv &amp; \g /2\om _\kv &amp; \g /2\om _\kv \\ \g /2\om _\kv &amp; \g /2\om _\kv &amp; \om _\kv &amp; 0 \\ \g /2\om _\kv &amp; \g /2\om _\kv &amp; 0 &amp; \om _\kv } \]</div>
+<p>L’objectif est maintenant de trouver un changement de variables <span class="m">\(A_\kv \to B_\kv = XA_\kv \)</span>, où <span class="m">\(X\)</span> est une matrice, tel que le Hamiltonien soit
+diagonal en fonction des composantes de <span class="m">\(B_\kv \)</span>. : </p><div class="equation">\[ A^\dg _\kv L_\kv A_\kv = B^\dg _\kv D_\kv B_\kv \]</div>
+<p>où <span class="m">\(D_\kv \)</span> est diagonal, ou encore <span class="m">\(L_\kv = X^\dg D_\kv X\)</span>, ou enfin </p><div class="equation">\[ D_\kv = (X^\dg )^{-1}L_\kv X^{-1} \]</div>
+<p>Écrivons <span class="m">\(L_\kv \)</span> à l’aide d’un produit tensoriel ainsi : </p><div class="equation">\[ L_\kv = \om _\kv \idmatrix \otimes \idmatrix + \frac \g {2\om _\kv } F\otimes \s _1 \qquad F = \matrixp {1&amp;1\\ 1&amp;1} \]</div>
+<p>Il faut aussi que ces composantes obéissent aux mêmes relations de commutations que celles de <span class="m">\(A_\kv \)</span> afin que
+l’interprétation en fonction d’opérateurs de création et d’annihilation soit la même. Comme les relations de
+commutations entre les composantes de <span class="m">\(A_\kv \)</span> sont </p><div class="equation">\[ [(A_\kv )_i,(A^\dg _\kv )_j] = (\s _3\otimes \idmatrix )_{ij} = \matrixp {1 &amp; 0 &amp; 0 &amp; 0\\ 0 &amp; -1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -1}_{ij} \]</div>
+<p>Il faut donc que </p><div class="equation">\[ X (\s _3\otimes \idmatrix ) X^\dg = \s _3\otimes \idmatrix \]</div>
+<p>Établissons la valeur de <span class="m">\(X\)</span> par étapes. Premièrement, supposons <span class="m">\(X=YU\)</span>, où <span class="m">\(U\)</span> est unitaire, de la forme <span class="m">\(U=\idmatrix \otimes u\)</span>, <span class="m">\(u\)</span> étant unitaire <span class="m">\(2\times 2\)</span>. La
+condition ci-dessus devient alors </p><div class="equation">\[ YU (\s _3\otimes \idmatrix ) U^\dg Y^\dg = Y(\s _3\otimes uu^\dg ) Y^\dg = Y(\s _3\otimes \idmatrix )Y^\dg = \s _3\otimes \idmatrix \]</div>
+<p>Donc <span class="m">\(Y\)</span> doit satisfaire à la même condition que <span class="m">\(X\)</span>. Par contre, la condition de diagonalisation devient
+</p><div class="equation">\[ D_\kv = (Y^\dg )^{-1}\left [\om _\kv \idmatrix \otimes \idmatrix + \frac \g {2\om _\kv } F\otimes (u\s _1 u^\dg )\right ]Y^{-1} \]</div>
+<p>Pour que <span class="m">\(u\s _1u^\dg \)</span> soit diagonal, le résultat doit être <span class="m">\(\s _3\)</span> et <span class="m">\(u\)</span> doit représenter une rotation de <span class="m">\(\pi /2\)</span> par rapport à l’axe <span class="m">\(y\)</span>, soit
+</p><div class="equation">\[ u = \cos \frac \pi 4 + i\s _2 \sin \frac \pi 4 = \frac 1{\sqrt 2}\matrixp {1 &amp; 1 \\ -1 &amp; 1} \]</div>
+<p>Il reste donc </p><div class="equation">\[ D_\kv = (Y^\dg )^{-1}\left [\om _\kv \idmatrix \otimes \idmatrix + \frac \g {2\om _\kv } F\otimes \s _3\right ]Y^{-1} \]</div>
+<p>Il est clair que nous avons maintenant deux problèmes séparés, car la matrice entre crochets est diagonale par
+blocs. On peut donc écrire <span class="m">\(Y=M_1\oplus M_2\)</span> et <span class="m">\(D_\kv =D_{1\kv }\oplus D_{2\kv }\)</span>, où </p><div class="equation">\[\begin{aligned} D_{1\kv } &amp;= (M_1^\dg )^{-1}\left [\om _\kv \idmatrix + \frac \g {2\om _\kv } F\right ]M_1^{-1} \\ D_{2\kv } &amp;= (M_2^\dg )^{-1}\left [\om _\kv \idmatrix - \frac \g {2\om _\kv } F\right ]M_2^{-1} \end{aligned}\]</div>
+<p>Les matrices <span class="m">\(M_{1,2}\)</span> doivent respecter la condition <span class="m">\(M_{a}\s _3 M_{a}^\dg = \s _3\)</span>. Cette condition est formellement la même que celle de l’invariance
+de Lorentz du tenseur métrique (si on ne conserve que les coordonnées <span class="m">\(t\)</span> et <span class="m">\(z\)</span>). <span class="m">\(M_a\)</span> doit donc avoir la forme d’une
+transformation de Lorentz. Définissons donc </p><div class="equation">\[ M(\theta ) = \matrixp {\cosh \t &amp; \sinh \t \\ \sinh \t &amp; \cosh \t } \]</div>
+<p>Notons que <span class="m">\(M^\dg (\t ) = M(\t )\)</span>, <span class="m">\(M^{-1}(\t ) = M(-\t )\)</span> et <span class="m">\(M(\t _1)M(\t _2)=M(\t _1+\t _2)\)</span>. Donc Les relations de diagonalisation ci-dessus s’écrivent donc </p><div class="equation">\[\begin{aligned} D_{1\kv } &amp;= M(-\t _1)\left [\om _\kv \idmatrix + \frac \g {2\om _\kv } F\right ]M(-\t _1) \\ D_{2\kv } &amp;= M(-\t _2)\left [\om _\kv \idmatrix - \frac \g {2\om _\kv } F\right ]M(-\t _2) \end{aligned}\]</div>
+<p>Comme <span class="m">\(M(\t )FM(\t ) = \er ^{2\t }F\)</span>, on trouve </p><div class="equation">\[\begin{aligned} D_{1\kv } &amp;= \om _\kv M(-2\t _1) + \frac \g {2\om _\kv }\er ^{-2\t _1} F \\ D_{2\kv } &amp;= \om _\kv M(-2\t _2) - \frac \g {2\om _\kv }\er ^{-2\t _2} F \end{aligned}\]</div>
+<p>Afin que les composantes hors diagonales de <span class="m">\(D_{a\kv }\)</span> soient nulles, il faut respecter les conditions suivantes :
+</p><div class="equation">\[\begin{aligned} 0 &amp;= -\om _\kv \sinh (2\t _1) + \frac \g {2\om _\kv }\er ^{-2\t _1} \\ 0 &amp;= -\om _\kv \sinh (2\t _2) - \frac \g {2\om _\kv }\er ^{-2\t _2} \end{aligned}\]</div>
+<p>ce qui permet de déterminer <span class="m">\(\t _1\)</span> et <span class="m">\(\t _2\)</span> : </p><div class="equation">\[ \t _1 = \frac 14 \ln \left (1+\frac \g {\om ^2_\kv }\right ) \qquad \t _2 = \frac 14 \ln \left (1-\frac \g {\om ^2_\kv }\right ) \]</div>
+<p>Comme <span class="m">\(\g &lt;m^2\)</span>, les quantités ci-dessus sont toujours bien définies.
+</p><p>Remarquons que, étant données ces valeurs, la diagonale de <span class="m">\(D_{a\kv }\)</span> est donnée par </p><div class="equation">\[\begin{aligned} D_{1\kv } &amp;= \om _\kv \cosh (2\t _1) + \frac \g {2\om _\kv }\er ^{-2\t _1} = \om _\kv \cosh (2\t _1) + \om _\kv \sinh (2\t _1) = \om _\kv \er ^{2\t _1} = \sqrt {\om ^2_\kv +\g } \\ D_{2\kv } &amp;= \om _\kv \cosh (2\t _2) - \frac \g {2\om _\kv }\er ^{-2\t _2} = \om _\kv \cosh (2\t _2) + \om _\kv \sinh (2\t _2) = \om _\kv \er ^{2\t _2} = \sqrt {\om ^2_\kv -\g } \end{aligned}\]</div>
+<p>soit le résultat attendu pour des masses <span class="m">\(m_{1,2} = \sqrt {m^2\pm \g }\)</span>.
+</p><p>La transformation complète est donc </p><div class="equation">\[ b_{1\kv } = \frac 1{\sqrt 2} M(\t _1)\matrixp {a_{1\kv } + a_{2\kv } \\ a^\dg _{1-\kv } + a^\dg _{2-\kv } } \Quad b_{2\kv } = \frac 1{\sqrt 2} M(\t _2)\matrixp {-a_{1\kv } + a_{2\kv } \\ -a^\dg _{1-\kv } + a^\dg _{2-\kv } } \]</div>
+<p>Notons enfin que, dans la limite <span class="m">\(\g \ll m^2\)</span>, </p><div class="equation">\[ \t _1 \approx \frac \g {4\om ^2_\kv } \qquad \cosh \t _1\approx 1 \qquad \sinh \t _1 \approx \t _1 \]</div>
+<p>et alors </p><div class="equation">\begin{gather*} b_{1\kv } = \frac 1{\sqrt 2}\left [ a_{1\kv } + a_{2\kv } + \frac \g {4\om ^2_\kv } \left ( a^\dg _{1-\kv } + a^\dg _{2-\kv }\right )\right ] \\ b_{2\kv } = \frac 1{\sqrt 2}\left [ -a_{1\kv } + a_{2\kv } - \frac \g {4\om ^2_\kv } \left ( -a^\dg _{1-\kv } + a^\dg _{2-\kv }\right )\right ] \end{gather*}</div>
+<p>À l’ordre zéro en <span class="m">\(\g \)</span>, ceci devient en pratique </p><div class="equation">\[ b_{1\kv } = \frac 1{\sqrt 2}\left [ a_{1\kv } + a_{2\kv }\right ] \Quad b_{2\kv } = \frac 1{\sqrt 2}\left [ -a_{1\kv } + a_{2\kv }\right ] \]</div>
+<p><span class="partie">C</span> Les quanta du champ <span class="m">\(\phi _1\)</span>, créés par les opérateurs <span class="m">\(a_{1,\pv }^\dg \)</span>, ne sont pas des états propres de l’énergie, même si ce sont des
+                                                                                         
+                                                                                         
+états propres de la quantité de mouvement. En fait, on devrait définir de nouveaux opérateurs d’annihilation
+associés aux champs <span class="m">\(\chi _1\)</span> et <span class="m">\(\chi _2\)</span>, comme ci-dessus, ou encore, en inversant, </p><div class="equation">\[ a_{1,\pv } = \frac 1{\sqrt 2}\left [ b_{1,\pv }-b_{2,\pv }\right ] \mtext {et} a_{2,\pv } = \frac 1{\sqrt 2}\left [ b_{1,\pv }+b_{2,\pv }\right ] \]</div>
+<p>L’état créé au moment de la collision qui crée le quanta <span class="m">\(\phi _1\)</span> initial au temps <span class="m">\(t=0\)</span> est donc </p><div class="equation">\[ |\psi (0)\R = a_{1,\pv }^\dg |0\R = \frac 1{\sqrt 2}\left ( b_{1,\pv }^\dg |0\R - b_{2,\pv }^\dg |0\R \right ) \]</div>
+<p>Cet état évolue dans le temps de la manière suivante : </p><div class="equation">\[\begin{aligned} |\psi (t)\R &amp;= \frac 1{\sqrt 2}\left ( b_{1,\pv }^\dg |0\R \er ^{-iE_1 t} -b_{2,\pv }^\dg |0\R \er ^{-iE_2 t} \right ) \\ &amp;= \frac 12\left ( a_{1,\pv }^\dg |0\R \left [\er ^{-iE_1 t}+\er ^{-iE_2 t}\right ] + a_{2,\pv }^\dg |0\R \left [\er ^{-iE_1 t}-\er ^{-iE_2 t}\right ] \right ) \end{aligned}\]</div>
+<p>où <span class="m">\(E_1 = \sqrt {\pv ^2+m_1^2}\)</span> et <span class="m">\(E_2 = \sqrt {\pv ^2+m_2^2}\)</span>. La question est maintenant de calculer la probabilité que cet état, au temps <span class="m">\(t\)</span>, décrive une particule de type <span class="m">\(\phi _1\)</span>,
+c’est-à-dire retourne à l’état initial <span class="m">\(|\psi (0)\R \)</span>. L’amplitude de probabilité est donc </p><div class="equation">\[ \Mcal = \L \psi (0)|\psi (t)\R = \frac 12\left (\er ^{-iE_1 t}+\er ^{-iE_2 t}\right ) \]</div>
+<p>et la probabilité est </p><div class="equation">\[ |\Mcal |^2 = \frac 12\left ( 1 + \cos (E_1-E_2)t\right ) = \frac 12\left ( 1 + \cos (\Delta mt)\right ) \Quad \Delta m\define m_1-m_2 \]</div>
+<p>où, à la dernière égalité, nous avons supposé que les particules étaient non relativistes, et donc que leur
+énergie est essentiellement égale à leur masse au repos. Comme la particule se déplace vers l’axe des <span class="m">\(x\)</span>
+positifs à une vitesse <span class="m">\(v=p/m\)</span> (on pense ici à un paquet d’ondes), la relation entre <span class="m">\(x\)</span> et <span class="m">\(t\)</span> est simplement <span class="m">\(x=pt/m\)</span> et donc
+</p><div class="equation">\[ P(x) = |\Mcal |^2 = \frac 12\left ( 1 + \cos \frac {mx\Delta m}{p}\right ) \]</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x47-70025r4"></a>
+<a id="x47-70026x4"></a>
+<p><span class="boite-num">Problème 8.4</span> Énergie et impulsion du champ scalaire
+</p>
+</div>
+<p><span class="partie">A</span> On définit le tenseur énergie-impulsion du champ scalaire comme suit : </p><div class="equation"><a id="x47-70027r54"></a>\begin{equation} T^{\mu \nu } = \d ^\mu \phi \d ^\nu \phi - g^{\mu \nu }\Lcal = \d ^\mu \phi \d ^\nu \phi - \hff g^{\mu \nu }\d _\rho \phi \d ^\rho \phi + \hff g^{\mu \nu }m^2\phi ^2~~. \tag{8.64}\end{equation}</div>
+
+<p>Montrez que <span class="m">\(\d _\mu T^{\mu \nu } = 0\)</span> si l’équation de Klein-Gordon <span class="m">\(\d _\mu \d ^\mu \phi + m^2\phi =0\)</span> est respectée.
+</p><p><span class="partie">B</span> Expliquez comment la relation <span class="m">\(\d _\mu T^{\mu \nu } = 0\)</span> permet de définir 4 quantités conservées, chacune avec une densité et une
+densité de courant.
+</p><p><span class="partie">C</span> Les composantes spatiales <span class="m">\(T^{0i}\)</span> (<span class="m">\(i=1,2,3\)</span>) forment la densité de quantité de mouvement associée au champ scalaire. Montrez
+que la quantité de mouvement totale du champ est donnée par </p><div class="equation"><a id="x47-70028r55"></a>\begin{equation} \Pv = \sum _\kv \kv a^\dg _\kv a_\kv \tag{8.65}\end{equation}</div>
+
+<p>Indice : utilisez l’expression du champ scalaire <span class="m">\(\phi (\rv )\)</span> en fonction des opérateurs de création et d’annihilation. Ajoutez la
+dépendance temporelle appropriée et substituez dans l’expression de <span class="m">\(\int \dr ^3r\;T^{0i}\)</span>. En quoi l’expression ci-dessus
+renforce-t-elle l’interprétation du champ en fonction de particules (quanta)?
+</p><p><span class="partie">D</span> Vérifiez que la densité d’énergie <span class="m">\(T^{00}\)</span> correspond bien au hamiltonien du champ, lorsqu’exprimé en fonction de <span class="m">\(\phi \)</span> et
+de ses dérivées.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> </p><div class="equation">\begin{align*} \d _\mu T^{\mu \nu } &amp;= \d _\mu \d ^\mu \phi \d ^\nu \phi + \d ^\mu \phi \d _\mu \d ^\nu \phi - \d ^\nu \Lcal \\ &amp;= \d _\mu \d ^\mu \phi \d ^\nu \phi + \d ^\mu \phi \d _\mu \d ^\nu \phi - \d ^\nu \d _\rho \phi \d ^\rho \phi + m^2\phi \d ^\nu \phi \end{align*}</div>
+<p>où les deux termes du milieu se compensent exactement. Il reste </p><div class="equation">\begin{equation*} \d _\mu T^{\mu \nu } = (\d _\mu \d ^\mu \phi + m^2\phi )\d ^\nu \phi \end{equation*}</div>
+<p>ce qui s’annule en vertu de l’équation de Klein-Gordon.
+                                                                                         
+                                                                                         
+</p><p><span class="partie">B</span> On définit un quadricourant <span class="m">\(j^\mu = (\rho ,\;\jv )\)</span> pour chaque valeur de <span class="m">\(\nu \)</span> : </p><div class="equation">\begin{equation*} \rho = T^{0\nu } \qquad j^i = T^{i\nu } \qquad (\nu =0,1,2,3) \end{equation*}</div>
+<p>La relation <span class="m">\(\d _\mu T^{\mu \nu }=0\)</span> s’écrit alors <span class="m">\(\d _\mu j^\mu = 0\)</span>, soit l’équation de continuité : </p><div class="equation">\begin{equation*} \pdel \rho t + \diver \jv = 0 \end{equation*}</div>
+<p>Par l’argument habituel, cette équation signifie que la quantité </p><div class="equation">\begin{equation*} Q = \int \dr ^3 r\; \rho = \int \dr ^3 r\; T^{0\nu } \end{equation*}</div>
+<p>est conservée : la dérivée de son intégrale dans un volume <span class="m">\(V\)</span> donné est égale à l’opposé du flux de la densité de
+courant à travers la surface, en vertu du théorème de la divergence : </p><div class="equation">\begin{equation*} \del Qt = \int _V\dr ^3 r\; \pdel \rho t = -\int _V\dr ^3 r\; \diver \jv = -\oint _{\d V} \jv \cdot d^2\av ~~. \end{equation*}</div>
+<p><span class="partie">C</span> Dans le cas <span class="m">\(\nu =i=1,2,3\)</span>, on a </p><div class="equation">\begin{equation*} T^{0i} = \d ^0\phi \d ^i\phi = -\phid \d _i\phi \quad \mbox {ou, vectoriellement,}\quad -\phid \grad \phi \end{equation*}</div>
+<p>On s’intéresse donc à la quantité suivante : </p><div class="equation">\begin{equation*} \Pv = -\int \dr ^3r \phid \grad \phi \end{equation*}</div>
+<p>On part du développement suivant : </p><div class="equation">\begin{equation*} \phi (\rv ,t) = \sum _\kv \frac 1{\sqrt {2\om _\kv \vol }} \left ( a_\kv \er ^{i(\kv \cdot \rv -\om _\kv t)} + a^\dg _\kv \er ^{-i(\kv \cdot \rv -\om _\kv t)}\right ) \end{equation*}</div>
+<p>Donc </p><div class="equation">\begin{equation*} \phid (\rv ,t) = i\sum _\kv \frac {\om _\kv }{\sqrt {2\om _\kv \vol }} \left ( -a_\kv \er ^{i\kv \cdot \rv } + a^\dg _\kv \er ^{-i\kv \cdot \rv }\right ) \end{equation*}</div>
+<p>(on a posé <span class="m">\(t=0\)</span> après avoir calculé la dérivée par rapport au temps). Également, </p><div class="equation">\begin{equation*} \grad \phi (\rv ,t) = i\sum _\kv \frac {\kv }{\sqrt {2\om _\kv \vol }} \left ( a_\kv \er ^{i\kv \cdot \rv } - a^\dg _\kv \er ^{-i\kv \cdot \rv }\right ) \end{equation*}</div>
+<p>Donc </p><div class="equation">\begin{align*} \Pv &amp;= \int \dr ^3r \sum _{\kv ,\kv '} \frac {\kv '}{2\vol }\sqrt {\frac {\om _\kv }{\om _{\kv '}}} \left ( -a_\kv \er ^{i\kv \cdot \rv } + a^\dg _\kv \er ^{-i\kv \cdot \rv }\right )\left ( a_{\kv '} \er ^{i\kv '\cdot \rv } - a^\dg _{\kv '} \er ^{-i\kv '\cdot \rv }\right ) \\ &amp;= \int \dr ^3r \sum _{\kv ,\kv '} \frac {\kv '}{2\vol }\sqrt {\frac {\om _\kv }{\om _{\kv '}}} \left ( -a_\kv a_{\kv '} \er ^{i(\kv +\kv ')\cdot \rv } - a^\dg _\kv a^\dg _{\kv '} \er ^{-i(\kv +\kv ')\cdot \rv } \right . \\ &amp;\hspace {4cm}\left . + a^\dg _\kv a_{\kv '} \er ^{-i(\kv -\kv ')\cdot \rv } + a_\kv a^\dg _{\kv '} \er ^{i(\kv -\kv ')\cdot \rv }\right ) \end{align*}</div>
+<p>L’intégrale sur les positions donne <span class="m">\(\vol \delta _{\kv ',-\kv }\)</span> pour les deux premiers termes et <span class="m">\(\vol \delta _{\kv ',\kv }\)</span> pour les deux derniers. Dans tous les cas <span class="m">\(\om _{\kv '}=\om _\kv \)</span>,
+alors que le préfacteur <span class="m">\(\kv '\)</span> devient <span class="m">\(-\kv \)</span> dans les deux premiers termes et <span class="m">\(\kv \)</span> dans les deux derniers. Il reste donc
+</p><div class="equation">\begin{equation*} \Pv = \sum _{\kv } \frac {\kv }{2} \left ( a_\kv a_{-\kv } + a^\dg _\kv a^\dg _{-\kv } + a^\dg _\kv a_{\kv } + a_\kv a^\dg _{\kv }\right ) \end{equation*}</div>
+<p>Les deux premiers termes ci-dessus sont impairs quand <span class="m">\(\kv \to -\kv \)</span> en raison du préfacteur <span class="m">\(\kv \)</span> et du fait que <span class="m">\(a_\kv \)</span> commute avec <span class="m">\(a_{-\kv }\)</span> (de
+même pour <span class="m">\(a^\dg _\kv \)</span> et <span class="m">\(a^\dg _{-\kv }\)</span>); leur somme sur <span class="m">\(\kv \)</span> est donc nulle. Enfin, <span class="m">\(a_\kv a^\dg _\kv = a^\dg _\kv a_\kv + 1\)</span> et la constante additionnelle donne une contribution <span class="m">\(\hf \sum _\kv \kv = 0\)</span>,
+encore par imparité. Donc </p><div class="equation">\begin{equation*} \Pv = \sum _{\kv } \kv a^\dg _\kv a_{\kv } \end{equation*}</div>
+<p>Cette expression renforce l’interprétation du champ en fonction de particules : la quantité de mouvement totale
+du champ est la somme des quantités de mouvement <span class="m">\(\kv \)</span> de chaque quantum, <span class="m">\(a^\dg _\kv a_\kv = n_\kv \)</span> étant le nombre de quanta dans le
+mode <span class="m">\(\kv \)</span>. Combinée au hamiltonien <span class="m">\(H = \sum _\kv \om _\kv (a^\dg _\kv a_\kv + \hf )\)</span>, elle montre que chaque quantum du mode <span class="m">\(\kv \)</span> porte une énergie <span class="m">\(\om _\kv \)</span> et une quantité
+de mouvement <span class="m">\(\kv \)</span> reliées par <span class="m">\(\om _\kv ^2 = \kv ^2+m^2\)</span> : c’est exactement la relation énergie-impulsion d’une particule de masse <span class="m">\(m\)</span>. Autrement
+dit, à l’énergie du point zéro près, <span class="m">\(P^\mu = \sum _\kv k^\mu n_\kv \)</span> et l’état <span class="m">\(a^\dg _\kv |0\R \)</span> est un état propre de l’énergie et de l’impulsion, comme une particule
+libre de quadri-impulsion <span class="m">\(k^\mu =(\om _\kv ,\kv )\)</span>.
+</p><p><span class="partie">D</span> </p><div class="equation">\begin{equation*} T^{00} = \phid ^2 - \Lcal = \phid ^2 - \hff \phid ^2 + \hff (\grad \phi )^2 + \hff m^2\phi ^2 = \hff \phid ^2 + \hff (\grad \phi )^2 + \hff m^2\phi ^2 ~~. \end{equation*}</div>
+<p>Cela correspond bien au hamiltonien, si on remplace le moment conjugué <span class="m">\(\pi (\rv )\)</span> par <span class="m">\(\phid \)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x47-70029r5"></a>
+<a id="x47-70030x5"></a>
+<p><span class="boite-num">Problème 8.5</span> Fonctionnelle d’onde
+</p>
+</div>
+<p>Le champ scalaire comporte formellement une infinité de degrés de liberté, et l’équivalent des coordonnées
+généralisées <span class="m">\(q_i\)</span> de la mécanique lagrangienne est alors une fonction <span class="m">\(\phi (\rv )\)</span>. En mécanique quantique, la fonction d’onde <span class="m">\(\psi (q_i)\)</span>
+est justement une fonction des coordonnées généralisées. C’est donc qu’on pourrait concevoir une «fonction
+d’onde» du champ scalaire comme une <em>fonctionnelle </em>du champ <span class="m">\(\phi (\rv )\)</span> qu’on note <span class="m">\(\Psi [\phi ]\)</span> (nous utilisons les crochets pour
+                                                                                         
+                                                                                         
+encadrer les arguments d’une fonctionnelle). Généralement, nous exprimons les états quantiques du champ
+scalaire dans la notation de Dirac et non à l’aide de fonctionnelles. Cependant, il est intéressant de voir ce que cela
+donne dans un cas simple.
+</p><p>Ce problème consiste à écrire la fonctionnelle d’onde <span class="m">\(\Psi [\phi ]\)</span> de l’état fondamental <span class="m">\(|0\R \)</span> du champ scalaire. Pour cela, vous
+devez utiliser la forme de la fonction d’onde de l’état fondamental de l’oscillateur harmonique. Ne
+vous occupez pas de la normalisation de la fonctionnelle d’onde. Indice : la fonction d’onde (non
+normalisée) du fondamental d’un oscillateur harmonique de masse unité et de fréquence <span class="m">\(\om \)</span> est <span class="m">\(\psi (x)=\exp (-\om x^2/2)\)</span>; elle dépend
+donc de la fréquence de l’oscillateur, et non seulement de son énergie potentielle <span class="m">\(\hf \om ^2x^2\)</span>. Décomposez le
+champ en modes normaux (des oscillateurs indépendants) et tenez compte de la fréquence <span class="m">\(\om _\kv \)</span> de chaque
+mode.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>La fonction d’onde (non normalisée) du fondamental d’un oscillateur harmonique de masse unité et de fréquence <span class="m">\(\om \)</span>,
+dont le lagrangien est <span class="m">\(L=\hf \dot x^2 - \hf \om ^2x^2\)</span>, est </p><div class="equation">\begin{equation*} \psi (x) = \exp -\om x^2/2 \end{equation*}</div>
+<p>Notons que l’exposant n’est pas l’énergie potentielle <span class="m">\(\hf \om ^2x^2\)</span> : il est proportionnel à <span class="m">\(\om \)</span> et non à <span class="m">\(\om ^2\)</span>. Il faut donc
+décomposer le champ en oscillateurs indépendants, c’est-à-dire en modes de Fourier, et tenir compte de la
+fréquence de chacun. Avec la transformée de Fourier <span class="m">\(\phi _\kv = \int \dr ^3r\;\er ^{-i\kv \cdot \rv }\phi (\rv )\)</span> utilisée dans les notes, le lagrangien s’écrit
+</p><div class="equation">\begin{equation*} L = \frac 1{\vol }\sum _{\kv *} \left [ \phid ^*_\kv \phid _\kv - \om _\kv ^2\phi ^*_\kv \phi _\kv \right ] \qquad (\om _\kv = \sqrt {\kv ^2+m^2}) \end{equation*}</div>
+<p>où la somme porte sur un seul vecteur de chaque paire <span class="m">\(\{\kv ,-\kv \}\)</span>, puisque <span class="m">\(\phi _{-\kv }=\phi ^*_\kv \)</span>. Posons <span class="m">\(\phi _\kv = \sqrt {\vol /2}\,(u_\kv + iv_\kv )\)</span>, où <span class="m">\(u_\kv \)</span> et <span class="m">\(v_\kv \)</span> sont réels. Alors
+</p><div class="equation">\begin{equation*} L = \sum _{\kv *} \left [ \hf \dot u_\kv ^2 + \hf \dot v_\kv ^2 - \hf \om _\kv ^2(u_\kv ^2 + v_\kv ^2) \right ] \end{equation*}</div>
+<p>soit une collection d’oscillateurs indépendants de masse unité et de fréquences <span class="m">\(\om _\kv \)</span>. La fonction d’onde du
+fondamental est le produit des fonctions d’onde des fondamentaux de chaque oscillateur : </p><div class="equation">\begin{equation*} \Psi [\phi ] = \prod _{\kv *} \exp -\frac {\om _\kv }{2}(u_\kv ^2+v_\kv ^2) = \exp -\frac 1\vol \sum _{\kv *}\om _\kv |\phi _\kv |^2 = \exp -\frac 1{2\vol }\sum _{\kv }\om _\kv |\phi _\kv |^2 \end{equation*}</div>
+<p>En revenant à l’espace réel, on écrit </p><div class="equation">\begin{equation*} \frac 1{\vol }\sum _\kv \om _\kv |\phi _\kv |^2 = \int \dr ^3r\dr ^3r'\;\phi (\rv )\left [\frac 1\vol \sum _\kv \om _\kv \er ^{i\kv \cdot (\rv -\rv ')}\right ]\phi (\rv ') = \int \dr ^3r\;\phi (\rv )\left (-\lap +m^2\right )^{1/2}\phi (\rv ) \end{equation*}</div>
+<p>car les ondes planes <span class="m">\(\er ^{i\kv \cdot \rv }\)</span> sont fonctions propres de l’opérateur <span class="m">\(-\lap +m^2\)</span> avec valeurs propres <span class="m">\(\om _\kv ^2\)</span>. Donc </p><div class="equation"><a id="x47-70031r104"></a>\begin{equation} \Psi [\phi ] = \exp -\frac 12\int \dr ^3r\;\phi (\rv )\left (-\lap +m^2\right )^{1/2}\phi (\rv ) \tag{S.104}\end{equation}</div>
+
+<p>La fonctionnelle d’onde n’est donc pas l’exponentielle de l’énergie potentielle du champ, <span class="m">\(-\hf \int \dr ^3r\,[(\grad \phi )^2+m^2\phi ^2]\)</span>, mais fait intervenir la
+racine carrée de l’opérateur <span class="m">\(-\lap +m^2\)</span> : c’est une fonctionnelle non locale du champ.
+</p><p>Voici une autre solution, plus complète, valable pour le cas général où champ source serait présent. On fait référence ici à la
+section <a href="quantification-D.html#fonctions-de-base-generales">8.D</a>. Nous avons une collection quasi-infinie d’oscillateurs harmoniques de coordonnées <span class="m">\(\phi _n\) </span>et de fréquences <span class="m">\(\sqrt {\eps _n}\)</span>. Donc
+</p><div class="equation">\begin{align*} \Psi [\phi ] &amp;= \prod _n \exp -\sqrt {\eps _n} \phi _n^2/2 \\ &amp;= \exp -\frac 12\sum _n\sqrt {\eps _n} \phi _n^2 \\ &amp;= \exp -\frac 12\sum _n\sqrt {\eps _n}\int \dr ^3r\dr ^3r' \phi (\rv )\p _n(\rv )\phi (\rv ')\p _n(\rv ') \end{align*}</div>
+<p>mais </p><div class="equation"><a id="x47-70032r105"></a>\begin{equation} \int \dr ^3r' \sqrt {\eps _n}\phi (\rv ')\p _n(\rv ') = \int \dr ^3r'\;\phi (\rv ')\Kcal ^{1/2}\p _n(\rv ') = \int \dr ^3r'\; \Kcal ^{1/2}\phi (\rv ')\p _n(\rv ') \tag{S.105}\end{equation}</div>
+
+<p>la dernière égalité utilisant le fait que l’opérateur <span class="m">\(\Kcal ^{1/2}\) </span>est hermitien. La fonctionnelle d’onde devient donc </p><div class="equation"><a id="x47-70033r106"></a>\begin{equation} \Psi [\phi ] = \exp -\frac 12\sum _n \int \dr ^3r\dr ^3r'\;\phi (\rv )\Kcal ^{1/2}\phi (\rv ')\p _n(\rv ')\p _n(\rv ) \tag{S.106}\end{equation}</div>
+
+<p>En utilisant la relation de fermeture des fonctions <span class="m">\(\p _n\) </span>on trouve : </p><div class="equation"><a id="x47-70034r107"></a>\begin{equation} \Psi [\phi ] = \exp -\frac 12\int \dr ^3r\dr ^3r'\;\phi (\rv )\Kcal ^{1/2}\phi (\rv ')\delta (\rv -\rv ') = \exp -\frac 12\int \dr ^3r\;\phi (\rv )\Kcal ^{1/2}\phi (\rv ) \tag{S.107}\end{equation}</div>
+
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse38.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="quantification-D.html">← Fonctions de base générales</a><a class="apres" href="interactions.html">9. Interactions et diagrammes de Feynman →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4.B Normalisation continue des états – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a><ol><li><a href="espace_des_phases-A.html"><b>A</b> Normalisation discrète des états</a></li><li><a aria-current="page" href="espace_des_phases-B.html"><b>B</b> Normalisation continue des états</a></li><li><a href="espace_des_phases-C.html"><b>C</b> Normalisation relativiste des états</a></li></ol><p class="vue"><a href="espace_des_phases-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="espace_des_phases.html">4. États et espace des phases</a></p>
+
+<h2 id="normalisation-continue-des-etats"><span class="num">B</span>   <a id="x21-30000B"></a>Normalisation continue des états</h2>
+<p>L’avantage de la normalisation discrète des états est sa clarté du point de vue du décompte des états. Son
+désavantage est la référence au volume <span class="m">\(\vol \)</span> de l’espace physique, qui est artificiel (la limite <span class="m">\(\vol \to \infty \)</span> doit être prise à la fin des
+calculs, et le résultat final ne doit pas dépendre de <span class="m">\(\vol \)</span>). Un autre désavantage de cette normalisation est qu’elle n’est
+pas invariante de Lorentz : en effet, le volume est contracté d’un facteur <span class="m">\(\g =1/\sqrt {1-\b ^2}\)</span> lorsqu’on passe d’un référentiel où le
+volume est au repos, à un référentiel où il est en mouvement à une vitesse <span class="m">\(\b \)</span>. Comme l’invariance de Lorentz est
+une symétrie fondamentale de la nature, particulièrement visible dans le domaine des particules élémentaires, il
+est souhaitable d’adopter une autre normalisation des états d’impulsion, sans référence à un volume fini de
+l’espace.
+</p><p>À cette fin, notons premièrement que la somme sur les vecteurs d’onde peut être remplacée par une intégrale, dans
+la limite où le volume <span class="m">\(\vol \)</span> est grand : </p><div class="equation"><a id="x21-30001r10"></a>\begin{equation} \sum _\pv \to \vol \int {\dr ^3p\over (2\pi )^3} \tag{4.10}\end{equation}</div>
+<p>Ceci provient directement de (<a href="espace_des_phases-A.html#eq-dndk">4.6</a>). En conséquence, le delta de Kronecker <span class="m">\(\delta _{\pv ,\pv '}\)</span> peut être remplacé par une fonction
+delta de Dirac : </p><div class="equation"><a id="x21-30002r11"></a>\begin{equation} \delta _{\pv ,\pv '} \to {(2\pi )^3\over \vol }\delta ^3(\pv -\pv ') \tag{4.11}\end{equation}</div>
+<p>Il suffit, pour s’en convaincre, de constater l’équivalence de </p><div class="equation"><a id="x21-30003r12"></a>\begin{equation} \sum _\pv \delta _{\pv ,\pv '} \mtext {avec} \vol \int {\dr ^3p\over (2\pi )^3} {(2\pi )^3\over \vol }\delta ^3(\pv -\pv ') \tag{4.12}\end{equation}</div>
+<p>Une première modification à la normalisation ND serait de supprimer le facteur de volume, c’est-à-dire de
+considérer des états d’impulsion dans le spectre continu tels que </p><div class="equation" id="eq-NC"><a id="x21-30004r13"></a>\begin{equation} \L \pv '|\pv \R = (2\pi )^3\delta ^3(\pv -\pv ') \mtext {et} \int {\dr ^3p\over (2\pi )^3} |\pv \R \L \pv | = 1 \Quad \mtext {(NC)} \tag{4.13}\end{equation}</div>
+<p>La fonction d’onde associée est alors </p><div class="equation"><a id="x21-30005r14"></a>\begin{equation} \L \rv |\pv \R = \er ^{i\pv \cdot \rv } \tag{4.14}\end{equation}</div>
+<p>Cependant, cette normalisation continue (appelons-la NC) n’est toujours pas invariante de Lorentz. En effet,
+la mesure d’intégration <span class="m">\(\dr ^3p\)</span> n’est pas invariante : il s’agit d’un élément de volume dans l’espace des
+impulsions. Lors d’un changement de référentiel, cet élément de volume est contracté d’un facteur
+<span class="m">\(\g \)</span>.
+</p><p>Notons que ce changement de normalisation des états peut aussi se formuler ainsi (on indique en indice NC ou
+ND pour préciser la normalisation utilisée) : </p><div class="equation" id="eq-eq-ND2NC"><a id="x21-30006r15"></a>\begin{equation} |\pv \R _{\rm NC} = \sqrt {\vol } |\pv \R _{\rm ND} \tag{4.15}\end{equation}</div>
+<p>Notons qu’on ne peut pas faire disparaitre le facteur de volume de cette conversion.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse16.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="espace_des_phases-A.html">← Normalisation discrète des états</a><a class="apres" href="espace_des_phases-C.html">Normalisation relativiste des états →</a></nav>
+</main>
+</div>
+</body>
+</html>

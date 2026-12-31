@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>18. Les symétries P, C et T – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a><ol><li><a href="#symetries-en-mecanique-quantique"><b>A</b> Symétries en mécanique quantique</a></li><li><a href="#la-parite-ou-inversion-de-lespace-p"><b>B</b> La parité, ou inversion de l’espace (P)</a></li><li><a href="#la-conjugaison-de-charge-c"><b>C</b> La conjugaison de charge (C)</a></li><li><a href="#linversion-du-temps-t"><b>D</b> L’inversion du temps (T)</a></li><li><a href="#problemes12"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="CPT.html">Une page par section</a></p></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<h1><a id="les-symetries-p-c-et-t"></a><a id="x102-17300018"></a><span class="num">18</span> Les symétries P, C et T</h1>
+
+
+
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+<div class="footnotes"></div> 
+<a id="tailtch18.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="symetries-en-mecanique-quantique"><span class="num">A</span>   <a id="x103-174000A"></a>Symétries en mécanique quantique</h2></summary>
+
+
+<p>La symétrie est une caractéristique centrale des théories des particules élémentaires. On peut affirmer que ces
+théories ont évolué au cours du XXe siècle en donnant à la symétrie un rôle de plus en plus important. En
+particulier, les théories des interactions fondamentales (forte, électromagnétique et faible) sont basées sur le
+concept de symétrie locale, ou symétrie de jauge. Également importante est la manière dont certaines symétries,
+présentes à un niveau fondamental, sont dissimulées dans les faits par un phénomène appelé « brisure spontanée
+de la symétrie ». Même imparfaites, les symétries constituent un aspect extrêmement important de notre
+compréhension de l’Univers.
+
+</p>
+<p><span class="paragraphHead" id="theoreme-de-wigner"> <a id="x103-175000"></a><strong>Théorème de Wigner</strong></span>
+Une opération de symétrie est une transformation affectant une ou plusieurs quantités physiques, ou
+observables (en mécanique quantique). C’est Eugene <span class="nom">Wigner </span>qui, le premier, en 1931, énonça les
+conséquences générales des symétries en mécanique quantique. Soit une opération de symétrie générale,
+dont l’effet sur les états quantiques est représenté par un opérateur <span class="m">\(S\)</span> : <span class="m">\(|S\psi \R \)</span> représentant le nouvel état
+quantique, suite à l’application de la transformation (par exemple, une rotation, une translation,
+ou une réflexion). L’exigence de symétrie revient à poser que, pour toute paire d’états <span class="m">\(|\psi _1\R \)</span> et <span class="m">\(\psi _2\R \)</span>, on ait
+</p><div class="equation"><a id="x103-175001r1"></a>\begin{equation} |\L S\psi _2| S\psi _1\R |^2 = |\L \psi _2|\psi _1\R |^2 \tag{18.1}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Le théorème de Wigner<span class="footnote-mark"><a href="#fn1x18" id="fn1x18-bk"><sup class="textsuperscript">1</sup></a></span><a id="x103-175002f1"></a>
+stipule que <span class="m">\(S\)</span> est un opérateur soit unitaire ou antiunitaire : </p><div class="equation">\begin{align*} (i) &amp;: \L S\psi _2| S\psi _1\R = \L \psi _2|\psi _1\R \implies S^\dg S = 1 &amp;&amp; \mbox {(unitaire)} \\ (ii) &amp;: \L S\psi _2| S\psi _1\R = \L \psi _1|\psi _2\R = \L \psi _2|\psi _1\R ^* = 1 &amp;&amp; \mbox {(antiunitaire)} \\ \end{align*}</div>
+<p>Par définition, une transformation <span class="m">\(f(A)\)</span> agissant sur un espace vectoriel est <em>antilinéaire </em>si <span class="m">\(f(\lambda A + \eta B) = \lambda ^*f(A) + \eta ^*f(B)\)</span>. En particulier, une
+transformation est <em>antiunitaire </em>si <span class="m">\(\L f(A)|f(B)\R = \L B|A\R = \L A|B\R ^*\)</span>. Le produit de deux transformations antilinéaires est une transformation
+linéaire. On peut tout de même représenter une transformation antilinéaire par une matrice, mais ce choix de
+matrice non seulement dépend de la base choisie, mais ne se transforme pas comme une matrice lorsqu’on
+procède à un changement de base.
+</p><p>Parmi les symétries de la nature, trois jouent un rôle particulier, du fait de leur simplicité :
+     </p><ol><li>La  symétrie  miroir,  par  laquelle  on  effectue  une  réflexion  de  l’espace,  comme  si  l’Univers  était
+     examiné dans un miroir. En trois dimensions, cette réflexion est équivalente à une inversion des
+     coordonnées <span class="m">\(\rv \mapsto -\rv \)</span>; elle porte aussi le nom de <em>transformation de parité </em>et est notée par la lettre <span class="m">\(P\)</span>.
+     </li><li>L’échange entre matière et antimatière, aussi appelé <em>conjugaison de charge </em>et noté <span class="m">\(C\)</span>.
+     </li><li>L’<em>inversion du temps</em>, ou <em>inversion du mouvement</em>, qui est obtenue en changeant le signe du temps <span class="m">\(t\)</span>
+     dans les équations microscopiques. Cette opération est notée <span class="m">\(T\)</span>.</li></ol>
+<p>Ces trois opérations de symétrie discrètes ont ceci de particulier que leur carré est égal à l’unité : <span class="m">\(P^2=C^2=T^2=1\)</span>. On peut aussi
+démontrer que le produit <span class="m">\(CPT\)</span> des trois opérations est une symétrie exacte de toute théorie raisonnable, même si les
+symétries individuelles <span class="m">\(P\)</span>, <span class="m">\(C\)</span> et <span class="m">\(T\)</span> peuvent être brisées par certaines interactions fondamentales (en particulier les
+interactions faibles). Nous allons commencer ce chapitre en étudiant ces trois symétries à tour de
+rôle.
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x103-175003x"></a><span class="note-num"><a href="#fn1x18-bk" id="fn1x18">1.</a></span>E.P. Wigner, <em>Gruppentheorie und ihre Anwendung auf die Quantenmechanik des Atomspektren</em>, Braunschweig 1931. Pour une
+démonstration plus complète, voir S. Weinberg, <em>the quantum theory of fields</em>, Cambridge (1995), annexe 2.A.</p></aside> 
+              </div> 
+<a id="tailtse84.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="la-parite-ou-inversion-de-lespace-p"><span class="num">B</span>   <a id="x104-176000B"></a>La parité, ou inversion de l’espace (P)</h2></summary>
+
+
+
+<p><span class="paragraphHead" id="definition"> <a id="x104-177000"></a><strong>Définition</strong></span>
+En général, la transformation de parité est définie par la réflexion de l’espace par rapport à un plan donné, par
+exemple le plan <span class="m">\(x=0\)</span>. Son effet sur les coordonnées dans l’espace-temps serait donc </p><div class="equation"><a id="x104-177001r2"></a>\begin{equation} (t,x,y,z) \mapsto (t,-x,y,z) \Quad \text {(réflexion)} \tag{18.2}\end{equation}</div>
+<p>Comme on suppose généralement que les lois fondamentales de la Nature soient invariantes par rotation dans
+l’espace, on peut ajouter à cette réflexion, en trois dimensions, une rotation de <span class="m">\(\pi \)</span> par rapport à l’axe des <span class="m">\(x\)</span>, ce qui fait
+qu’une transformation équivalente est l’inversion de l’espace : </p><div class="equation"><a id="x104-177002r3"></a>\begin{equation} (t,x,y,z) \mapsto (t,-x,-y,-z) \Quad \text {(inversion)} \tag{18.3}\end{equation}</div>
+<p>Cette équivalence n’est cependant pas valable en deux dimensions, ou plus généralement dans un nombre pair de
+dimensions spatiales.
+
+</p>
+<p><span class="paragraphHead" id="rotations-et-pseudorotations"> <a id="x104-178000"></a><strong>Rotations et pseudo-rotations</strong></span>
+Une rotation est définie comme une transformation préservant la norme des vecteurs <em>et </em>qui peut être obtenue de
+manière continue de la transformation identité. On montre facilement qu’une rotation est caractérisée par une
+matrice orthogonale <span class="m">\(R\)</span>, donc une matrice telle que <span class="m">\(R^TR=\idmatrix \)</span>. Cependant, toutes les matrices orthogonales ne sont pas des
+rotations : la matrice <span class="m">\(-\idmatrix \)</span>, qui effectue une inversion de l’espace, est orthogonale, et toute matrice de la forme <span class="m">\(-R\)</span>, où <span class="m">\(R\)</span> est
+une matrice de rotation, est aussi orthogonale. Plus précisément, une matrice orthogonale <span class="m">\(O\)</span> satisfait
+nécessairement à la propriété <span class="m">\(\det (O^TO)=(\det O)^2=1\)</span>, d’où <span class="m">\(\det O=\pm 1\)</span>. Les matrices <span class="m">\(R\)</span> dont le déterminant est 1 peuvent être obtenues de
+manière continue de la matrice identité et correspondent aux vraies rotations. Les autres peuvent
+toujours être mises sous la forme <span class="m">\(-R\)</span>, où <span class="m">\(R\)</span> est une vraie rotation, et constituent ce qu’on appelle des
+<em>pseudo-rotations</em>.
+
+                                                                                         
+                                                                                         
+</p>
+<p><span class="paragraphHead" id="scalaires-pseudoscalaires-vecteurs-polaires-et-axiaux"> <a id="x104-179000"></a><strong>Scalaires, pseudo-scalaires, vecteurs polaires et axiaux</strong></span>
+Généralement, une quantité invariante par rotation est qualifiée de <em>scalaire</em>, alors qu’une quantité qui se
+transforme comme les coordonnées <span class="m">\((x,y,z)\)</span> lors d’une rotation est qualifiée de <em>vecteur</em>. Cette définition
+doit être nuancée de la manière suivante : un vrai scalaire est invariant suite à une rotation ou à
+une pseudo-rotation. Par contre, un <em>pseudo-scalaire </em>est une quantité qui, tout en étant invariante
+suite à une vraie rotation, change de signe suite à une pseudo-rotation, c’est-à-dire une inversion de
+l’espace.
+</p><p>De même, un <em>vecteur polaire </em>se transforme comme les coordonnées suite à une rotation ou une pseudo-rotation;
+en particulier, il change de signe suite à une inversion de l’espace. Par contre, un <em>vecteur axial </em>se transforme
+comme un vecteur suite à une rotation, mais ne change pas de signe suite à une inversion. Parmi les vecteurs
+polaires, on note la position <span class="m">\(\rv \)</span> et ses dérivées par rapport au temps (vitesse, accélération), l’impulsion <span class="m">\(\pv \)</span>, le champ
+électrique <span class="m">\(\Ev \)</span>. Les vecteurs axiaux, quant à eux, impliquent généralement un produit vectoriel : le moment cinétique <span class="m">\(\Jv \)</span>
+(orbital ou de spin), le champ magnétique <span class="m">\(\Bv \)</span>. Le produit scalaire d’un vecteur polaire par un vecteur axial, par
+exemple <span class="m">\(\Ev \cdot \Bv \)</span>, est un pseudo-scalaire.
+
+</p>
+<p><span class="paragraphHead" id="operation-de-parite-en-mecanique-quantique"> <a id="x104-180000"></a><strong>Opération de parité en mécanique quantique</strong></span>
+Selon les règles générales de la mécanique quantique, cette transformation de symétrie doit correspondre à un
+opérateur unitaire <span class="m">\(\Pi \)</span> agissant dans l’espace des phases, tel que <span class="m">\(\Pi ^2=1\)</span> et donc tel que <span class="m">\(\Pi ^\dg =\Pi \)</span>. Suite à une telle transformation, le
+hamiltonien <span class="m">\(H\)</span> est généralement modifié comme suit : </p><div class="equation"><a id="x104-180001r4"></a>\begin{equation} H' = \Pi H\Pi \tag{18.4}\end{equation}</div>
+<p>Si le système décrit par le hamiltonien <span class="m">\(H\)</span> est invariant par inversion de l’espace, alors <span class="m">\(H'=H\)</span> et l’opérateur <span class="m">\(\Pi \)</span> commute avec
+le hamiltonien : <span class="m">\([H,\Pi ]=0\)</span>. Les états propres du hamiltonien sont alors des états propres de <span class="m">\(\Pi \)</span>. Comme <span class="m">\(\Pi ^2=1\)</span>, les valeurs propres de <span class="m">\(\Pi \)</span>
+sont <span class="m">\(\pm 1\)</span>.
+</p><p>Dans le cadre de la mécanique quantique non relativiste à une particule, un système invariant par inversion est
+souvent décrit par un potentiel <span class="m">\(V(\rv )\)</span> tel que <span class="m">\(V(-\rv ) = V(\rv )\)</span>. En particulier, en une dimension d’espace, un potentiel
+symétrique <span class="m">\(V(-x)=V(x)\)</span> mène à des solutions à l’équation de Schrödinger qui sont soit paires (<span class="m">\(\Pi |\psi \R = |\psi \R \)</span>) ou impaires
+(<span class="m">\(\Pi |\psi \R = -|\psi \R \)</span>).
+</p><p>L’opérateur du moment cinétique <span class="m">\(\Lv \)</span> étant un vecteur axial, on a la relation opératorielle <span class="m">\(\Pi \Lv \Pi =\Lv \)</span>, ou encore <span class="m">\([\Pi ,\Lv ]=0\)</span>. Ceci signifie
+que les états propres d’une composante de <span class="m">\(\Lv \)</span> auront aussi une parité bien définie (ce seront des états propres de <span class="m">\(\Pi \)</span>).
+On montre sans peine, d’après l’expression des harmoniques sphériques, qu’une fonction d’onde appartenant à un
+multiplet de nombre quantique orbital <span class="m">\(l\)</span> a une parité <span class="m">\((-1)^l\)</span>.
+
+</p>
+<p><span class="paragraphHead" id="parite-du-champ-de-dirac"> <a id="x104-181000"></a><strong>Parité du champ de Dirac</strong></span>
+Quel est l’effet de l’inversion de l’espace sur un spineur de Dirac <span class="m">\(\psi \)</span>? Rappelons que, dans la représentation chirale,
+le spineur de Dirac à quatre composantes est formé des spineurs droit et gauche à deux composantes de la
+manière suivante : </p><div class="equation"><a id="x104-181001r5"></a>\begin{equation} \psi = \matrixp {\chi _L \\ \chi _R } \Quad \mtext {(rep. chirale)} \tag{18.5}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>(dorénavant la notation <span class="m">\(\chi _{L,R}\)</span> est utilisée pour les spineurs de Weyl). On est donc en droit de supposer que l’opération
+d’inversion va simplement échanger les deux spineurs de Weyl, ce qui est obtenu d’une multiplication par la
+matrice <span class="m">\(\g ^0\)</span> (la représentation chirale des matrices de Dirac est la plus appropriée pour cet exercice, mais le résultat
+est indépendant de la représentation). On définit donc l’opération d’inversion sur un spineur de Dirac comme
+</p><div class="equation" id="eq-eq-parite"><a id="x104-181002r6"></a>\begin{equation} \psi (\rv ,t) \to \mathcal {P}\psi (\rv ,t) = \eta \g ^0 \psi (-\rv ,t) \tag{18.6}\end{equation}</div>
+<p>où <span class="m">\(\eta =\pm 1\)</span> est la <em>parité intrinsèque </em>du champ de Dirac considéré. Un état de fermion ou d’antifermion avec vecteur
+d’onde <span class="m">\(\kv \)</span> non nul n’est pas un état propre de la parité, puisque <span class="m">\(\kv \)</span> serait transformé en <span class="m">\(-\kv \)</span> suite à une inversion de
+l’espace. Par contre, si on considère les états représentant des particules au repos, alors on voit clairement, à partir
+de la représentation de Dirac de la matrice <span class="m">\(\g ^0\)</span> et les équations (<a href="Dirac-C.html#eq-eq-Dirac_repos">11.29</a>) que les antifermions ont une parité opposée à
+celle des fermions.
+
+</p>
+<p><span class="paragraphHead" id="composantes-droite-et-gauche-dun-spineur-de-dirac"> <a id="x104-182000"></a><strong>Composantes droite et gauche d’un spineur de Dirac</strong></span>
+Dans le but d’extraire ces composantes dans le cadre de spineurs à quatre composantes, on introduit la matrice
+suivante : </p><div class="equation"><a id="x104-182001r7"></a>\begin{equation} \g ^5 = i\g ^0\g ^1\g ^2\g ^3 \tag{18.7}\end{equation}</div>
+<p>La forme explicite de cette matrice est la suivante, dans les deux représentations utilisées des matrices de Dirac :
+</p><div class="equation"><a id="x104-182002r8"></a>\begin{equation} \g ^5 = \matrixp {-1 &amp; 0 \\ 0 &amp; 1}\mtext {(rep. chirale)} \Quad \matrixp {0&amp;1\\ 1&amp;0}\mtext {(rep. de Dirac)} \tag{18.8}\end{equation}</div>
+<p>On montre facilement les propriétés suivantes de <span class="m">\(\g ^5\)</span> : </p><div class="equation" id="eq-eq-gamma5prop"><a id="x104-182003r9"></a>\begin{equation} \{\g ^5,\g ^\mu \} = 0 \qquad (\g ^5)^2 = 1 \qquad \g ^5 = (\g ^5)^\dg \tag{18.9}\end{equation}</div>
+<p>On définit ensuite les composantes droite et gauche du spineur de Dirac comme </p><div class="equation" id="eq-psiLR"><a id="x104-182004r10"></a>\begin{equation} \boxEq {\psi _R = \hff (1+\g ^5)\psi \Quad \psi _L = \hff (1-\g ^5)\psi } \tag{18.10}\end{equation}</div>
+<p>En effet, dans la représentation chirale, </p><div class="equation"><a id="x104-182005r11"></a>\begin{equation} \begin{aligned} \psi _R =\hff (1+\g ^5)\psi &amp;= \matrixp {0 &amp; 0 \\ 0 &amp; 1}\psi = \matrixp {0\\ \chi _R } \\ \psi _L =\hff (1-\g ^5)\psi &amp;= \matrixp {1 &amp; 0 \\ 0 &amp; 0}\psi = \matrixp {\chi _L\\ 0 } \end{aligned} \tag{18.11}\end{equation}</div>
+<p>Notons que les spineurs droit et gauche à 4 composantes (<span class="m">\(\psi _R\)</span> et <span class="m">\(\psi _L\)</span>) contiennent la même information que les spineurs
+de Weyl à deux composantes correspondants (<span class="m">\(\chi _R\)</span> et <span class="m">\(\chi _L\)</span>). Il est toutefois utile de disposer de cette représentation à 4
+composantes pour les spineurs chiraux. Notons aussi que la définition (<a href="#eq-psiLR">18.10</a>) est valable dans toutes les
+représentations des matrices de Dirac; c’est la forme matricielle précise de <span class="m">\(\g ^5\)</span> qui change d’une représentation à
+l’autre.
+</p><p>Les spineurs conjugués droit et gauche sont obtenus en changeant le signe de <span class="m">\(\g ^5\)</span> : </p><div class="equation"><a id="x104-182006r12"></a>\begin{equation} \boxEq {\psib _R = \psib \hff (1-\g ^5) \Quad \psib _L = \psib \hff (1+\g ^5)} \tag{18.12}\end{equation}</div>
+<p>En effet, toujours dans la représentation chirale, </p><div class="equation"><a id="x104-182007r13"></a>\begin{equation} \begin{aligned} \psib _R = \psib \hff (1-\g ^5) &amp;= \psi ^\dg \matrixp {0 &amp; 1 \\ 1 &amp; 0} \matrixp {1 &amp; 0 \\ 0 &amp; 0} = \left (\chi _R^\dg ~, 0\right ) \\ \psib _L = \psib \hff (1+\g ^5) &amp;= \psi ^\dg \matrixp {0 &amp; 1 \\ 1 &amp; 0} \matrixp {0 &amp; 0 \\ 0 &amp; 1} = \left (0,\chi _L^\dg \right ) \end{aligned} \tag{18.13}\end{equation}</div>
+<p>En fonction de ces spineurs chiraux, on vérifie facilement que l’action de Dirac a la forme suivante :
+</p><div class="equation" id="eq-eq-DiracLR"><a id="x104-182008r14"></a>\begin{equation} \Lcal _D = i\psib _L \g ^\mu \d _\mu \psi _L + i\psib _R \g ^\mu \d _\mu \psi _R - m(\psib _L\psi _R+\psib _R\psi _L) \tag{18.14}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>On constate que le terme de masse couple les spineurs gauches et droits, alors que le reste du lagrangien se sépare
+bien en deux termes, l’un gauche et l’autre droit.
+</p><p>Dans le cas sans masse, les spineurs droit et gauche décrivent des particules d’hélicité bien définie, comme nous
+l’avons entrevu à la section <a href="spin-E.html#helicite">10.E</a>. Dans ce cas, les spineurs droit et gauche peuvent être considérés séparément,
+c’est-à-dire qu’on peut définir une théorie ne comportant que la composante gauche ou que la composante droite,
+car les deux ne sont pas couplées par le terme de masse et donc sont indépendantes. Dans le cas massif,
+les composantes chirales ne décrivent plus des particules d’hélicité bien définie, mais demeurent
+utiles dans la description d’interactions qui brisent la parité, comme nous le verrons au chapitre
+suivant.
+</p><p>Étant donnés deux spineurs de Dirac <span class="m">\(\psi _1\)</span> et <span class="m">\(\psi _2\)</span>, la matrice <span class="m">\(\g ^5\)</span> nous permet de définir un pseudo-scalaire et un
+pseudo-vecteur : </p><div class="equation"><a id="x104-182009r15"></a>\begin{equation} \psib _1\g ^5\psi _2 \mtext {et} \psib _1\g ^\mu \g ^5\psi _2 \tag{18.15}\end{equation}</div>
+<p>Ces deux quantités se transforment respectivement comme un scalaire et un vecteur lors des transformations de
+Lorentz qui n’impliquent pas d’inversion de l’espace. On vérifie, à l’aide de la forme donnée ci-haut de la
+transformation de parité sur un spineur de Dirac, que la première quantité (<span class="m">\(i\psib _1\g ^5\psi _2\)</span>) change de signe lors d’une réflexion
+de l’espace : c’est un <em>pseudo-scalaire</em>. De même, la partie spatiale de la deuxième quantité (<span class="m">\(\psib _1\g ^\mu \g ^5\psi _2 \)</span>) est un vecteur
+<em>axial</em>.
+
+</p>
+<p><span class="paragraphHead" id="parite-du-champ-electromagnetique"> <a id="x104-183000"></a><strong>Parité du champ électromagnétique</strong></span>
+Le champ électromagnétique <span class="m">\(A_\mu \)</span> se transforme comme suit lors d’une inversion de l’espace : </p><div class="equation"><a id="x104-183001r16"></a>\begin{equation} A_0'(\rv ,t) = A_0(-\rv ,t) \Quad \Av '(\rv ,t) = -\Av (-\rv ,t) \tag{18.16}\end{equation}</div>
+<p>Autrement dit, le potentiel électrique <span class="m">\(A_0\)</span> est un scalaire et le potentiel vecteur est un vecteur polaire, en raison de la
+relation de ces quantités avec les champs électrique (vecteur polaire) et magnétique (vecteur axial) :
+</p><div class="equation"><a id="x104-183002r17"></a>\begin{equation} \Ev = -\grad A_0 - \pdel \Av t \Quad \Bv = \rot \Av \tag{18.17}\end{equation}</div>
+<p>Étant donné un quadrivecteur <span class="m">\(B_\mu \)</span>, on désigne par <span class="m">\(\tilde B_\mu \)</span> le quadrivecteur obtenu en inversant les composantes spatiales
+seulement : </p><div class="equation"><a id="x104-183003r18"></a>\begin{equation} \tilde B_0 = B_0 \Quad \tilde B_i = -B_i\qquad (i=1,2,3) \tag{18.18}\end{equation}</div>
+<p>L’effet de l’inversion de l’espace sur le champ électromagnétique peut donc s’écrire </p><div class="equation" id="eq-eq-parite_A"><a id="x104-183004r19"></a>\begin{equation} A_\mu (\rv ,t) \to \mathcal {P}A_\mu (\rv ,t) = \At _\mu (-\rv ,t) \tag{18.19}\end{equation}</div>
+<p>Notons qu’un état à un photon de vecteur d’onde déterminé n’est pas invariant par inversion de l’espace, puisque <span class="m">\(\kv \mapsto -\kv \)</span>.
+Ces états n’ont donc pas une parité bien déterminée. Par contre, une onde sphérique, développée en harmoniques
+sphériques, est un état propre de la parité. On montre, par exemple, qu’un photon émis radialement par
+rayonnement dipolaire a une parité négative.
+
+</p>
+<p><span class="paragraphHead" id="invariance-de-lequation-de-dirac"> <a id="x104-184000"></a><strong>Invariance de l’équation de Dirac</strong></span>
+                                                                                         
+                                                                                         
+L’équation de Dirac en présence d’un champ électromagnétique prend la forme suivante : </p><div class="equation"><a id="x104-184001r20"></a>\begin{equation} i\g ^\mu \d _\mu \psi -e\g ^\mu A_\mu \psi - m\psi = 0 \tag{18.20}\end{equation}</div>
+<p>Vérifions que cette équation est inchangée lorsqu’on remplace les champs <span class="m">\(\psi (\rv ,t)\)</span> et <span class="m">\(A_\mu (\rv ,t)\)</span> par les champs transformés par
+parité selon les équations (<a href="#eq-eq-parite">18.6</a>) et (<a href="#eq-eq-parite_A">18.19</a>). Nous allons supposer que l’équation est encore valable pour les champs
+transformés et vérifier à la fin que cette hypothèse est compatible avec l’équation de Dirac originale. Soit donc <span class="m">\(\psi '(\rv ,t) = \eta \g ^0 \psi (-\rv ,t)\)</span>
+une nouvelle configuration du champ de Dirac et de même <span class="m">\(A'_\mu (\rv ,t) = \At _\mu (-\rv ,t)\)</span> une nouvelle configuration du champ
+électromagnétique. Vérifions que l’équation de Dirac ci-dessus s’applique encore à ces nouvelles configurations,
+produites par l’inversion de l’espace : </p><div class="equation"><a id="x104-184002r21"></a>\begin{align} i\g ^\mu \d _\mu \psi '(\rv ,t) -&amp;e\g ^\mu A'_\mu (\rv ,t)\psi '(\rv ,t) - m\psi '(\rv ,t)\big ] = 0 \notag \\ &amp;= i\eta \g ^\mu \g ^0\d _\mu \psi (-\rv ,t) -e\eta \g ^\mu \At _\mu (-\rv ,t)\g ^0\psi (-\rv ,t) - m\eta \g ^0\psi (-\rv ,t) \notag \\ &amp;= i\eta \g ^\mu \g ^0\tilde \d _\mu \psi (\rv ,t) -e\eta \g ^\mu \g ^0\At _\mu (\rv ,t)\psi (\rv ,t) - m\eta \g ^0\psi (\rv ,t)\notag \\ &amp;= i\g ^0\g ^\mu \g ^0\tilde \d _\mu \psi (\rv ,t) -e\g ^0\g ^\mu \g ^0\At _\mu (\rv ,t)\psi (\rv ,t) - m\psi (\rv ,t) \tag{18.21}\end{align}</div>
+<p>À la deuxième ligne nous avons procédé au changement <span class="m">\(\rv \to -\rv \)</span>, ce qui entraine un changement correspondant des
+dérivées <span class="m">\(\d _\mu \to \tilde \d _\mu \)</span>. À la troisième ligne nous avons prémultiplié par <span class="m">\(\g ^0\)</span> et divisé par <span class="m">\(\eta \)</span>. Étant données les relations
+d’anticommutation des matrices de Dirac, on constate facilement que </p><div class="equation"><a id="x104-184003r22"></a>\begin{equation} \g ^0 \g ^\mu \g ^0 = \tilde \g ^\mu \tag{18.22}\end{equation}</div>
+<p>et donc on obtient l’équation suivante : </p><div class="equation"><a id="x104-184004r23"></a>\begin{equation} i\tilde \g ^\mu \tilde \d _\mu \psi (\rv ,t) -e\tilde \g ^\mu \At _\mu (\rv ,t)\psi (\rv ,t) - m\psi (\rv ,t)= 0 \tag{18.23}\end{equation}</div>
+<p>Or, évidemment, pour tout produit de quadrivecteurs, <span class="m">\(\At _\mu \tilde B^\mu = A_\mu B^\mu \)</span> et donc l’équation ci-dessus devient identique à l’équation
+de Dirac originale. Donc l’équation de Dirac demeure inchangée lors d’une transformation de parité affectant à la
+fois le champ électronique <span class="m">\(\psi \)</span> et le champ électromagnétique <span class="m">\(A_\mu \)</span>.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse85.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="la-conjugaison-de-charge-c"><span class="num">C</span>   <a id="x105-185000C"></a>La conjugaison de charge (C)</h2></summary>
+
+
+
+<p><span class="paragraphHead" id="definition1"> <a id="x105-186000"></a><strong>Définition</strong></span>
+L’opération de conjugaison de charge est définie intuitivement comme l’échange des particules et des
+antiparticules. Dans l’espace de Hilbert, cette opération est représentée par un opérateur unitaire <span class="m">\(C\)</span>, dont l’action
+sur les opérateurs de création et d’annihilation doit être la suivante : </p><div class="equation" id="eq-eq-conj_charge"><a id="x105-186001r24"></a>\begin{equation} C c_{\pv ,s} C^{-1} = \xi _c d_{\pv ,s} \Quad C d_{\pv ,s} C^{-1} = \xi _c c_{\pv ,s}~~, \tag{18.24}\end{equation}</div>
+<p>où <span class="m">\(\xi _c\)</span> est une phase qui peut sans peine être choisie égale à l’unité. Cette phase <span class="m">\(\xi _c\)</span> doit être la même pour les deux
+polarisations de spin (<span class="m">\(s=1,2\)</span>) car la conjugaison de charge, en tant qu’opération, doit commuter avec les rotations dans
+l’espace des spins (ces symétries sont indépendantes). Notons donc que la deuxième des équations ci-dessus est
+une conséquence de la première et que les mêmes équations s’appliquent aux opérateurs de création :
+<span class="m">\(C c^\dg _{\pv ,s} C^{-1} = d^\dg _{\pv ,s}\)</span>.
+</p><p>Nous allons montrer que la conjugaison de charge a l’effet suivant sur le champ de Dirac et sur le champ
+électromagnétique : </p><div class="equation" id="eq-eq-C"><a id="x105-186002r25"></a>\begin{equation} \psi \to \psi ^c = C\psi C^{-1} = i\xi _c\g ^2\psi ^* = \xi _c\mathcal {C}\psib ^T \Quad A_\mu \to A^c_\mu = -A_\mu \tag{18.25}\end{equation}</div>
+<p>où la matrice <span class="m">\(\mathcal {C}\)</span> est <span class="m">\(i\g ^2\g ^0\)</span>. Comme cette transformation n’affecte aucunement l’espace et le temps, nous
+n’écrivons pas explicitement les arguments <span class="m">\((\rv ,t)\)</span> des champs impliqués. Notons que la transformation <span class="m">\(\psi \to \psi ^c = i\g ^2\psi ^*\)</span>
+n’est pas vraiment représentable par une matrice, car c’est une transformation <em>antilinéaire</em>, en
+raison de la conjugaison complexe. Cette opération antilinéaire agit dans l’espace des spineurs de
+Dirac, alors que l’opération <span class="m">\(C\)</span> dans l’espace de Hilbert est représentée par un opérateur linéaire et
+unitaire.<span class="footnote-mark"><a href="#fn2x18" id="fn2x18-bk"><sup class="textsuperscript">2</sup></a></span><a id="x105-186003f2"></a>
+Nous allons maintenant vérifier que la transformation (<a href="#eq-eq-C">18.25</a>) laisse l’équation de Dirac inchangée.
+
+</p>
+<p><span class="paragraphHead" id="effet-sur-lequation-de-dirac"> <a id="x105-187000"></a><strong>Effet sur l’équation de Dirac</strong></span>
+Appliquons une conjugaison complexe à l’équation de Dirac en présence d’un champ électromagnétique :
+</p><div class="equation"><a id="x105-187001r26"></a>\begin{equation} (-i\d _\mu -eA_\mu )\g ^{\mu *}\psi ^* - m\psi ^* = 0 \tag{18.26}\end{equation}</div>
+<p>Multiplions ensuite par <span class="m">\(\g ^2\)</span>, en insérant <span class="m">\(-(\g ^2)^2=1\)</span> devant <span class="m">\(\psi ^*\)</span> dans le premier terme : </p><div class="equation"><a id="x105-187002r27"></a>\begin{equation} (i\d _\mu +eA_\mu )\g ^2\g ^{\mu *}\g ^2\g ^2\psi ^* - m\g ^2\psi ^* = 0 \tag{18.27}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Il reste à calculer <span class="m">\(\g ^2\g ^{\mu *}\g ^2\)</span>. Signalons avant tout que <span class="m">\(\g ^{2*}=-\g ^2\)</span>. Donc <span class="m">\(\g ^2\g ^{\mu *}\g ^2 = (\g ^2\g ^\mu \g ^2)^*\)</span>. Si <span class="m">\(\mu \ne 2\)</span>, l’anticommutation donne <span class="m">\(\g ^2\g ^\mu \g ^2 = -\g ^\mu \g ^2\g ^2 = \g ^\mu \)</span>, et ensuite <span class="m">\(\g ^{\mu *}=\g ^\mu \)</span>. Si, au contraire, <span class="m">\(\mu =2\)</span>,
+alors <span class="m">\((\g ^2\g ^\mu \g ^2)^* = -\g ^{2*}=\g ^2 = \g ^\mu \)</span>, car <span class="m">\(\g ^2\)</span> est purement imaginaire, alors que les autres matrices de Dirac sont réelles. On trouve donc <span class="m">\(\g ^2\g ^{\mu *}\g ^2 = \g ^\mu \)</span> et
+</p><div class="equation"><a id="x105-187003r28"></a>\begin{equation} (i\d _\mu +eA_\mu )\g ^\mu (\g ^2\psi ^*) - m\g ^2\psi ^* = 0 \tag{18.28}\end{equation}</div>
+<p>En multipliant par <span class="m">\(i\)</span> on peut exprimer cette équation en fonction de <span class="m">\(\psi ^c\)</span>, ce qui donne </p><div class="equation"><a id="x105-187004r29"></a>\begin{equation} (i\d _\mu + eA_\mu )\g ^\mu \psi ^c - m\psi ^c = 0 \tag{18.29}\end{equation}</div>
+<p>On retrouve donc l’équation de Dirac pour <span class="m">\(\psi ^c\)</span>, mais avec une charge opposée (<span class="m">\(e\to -e\)</span>). Pour retrouver l’équation de Dirac
+originale, il faut aussi appliquer la conjugaison de charge au champ électromagnétique, c’est-à-dire remplacer <span class="m">\(A_\mu \)</span> par
+<span class="m">\(-A^c_\mu \)</span> : </p><div class="equation"><a id="x105-187005r30"></a>\begin{equation} (i\d _\mu - eA^c_\mu )\g ^\mu \psi ^c - m\psi ^c = 0 \tag{18.30}\end{equation}</div>
+<p>La transformation définie en (<a href="#eq-eq-C">18.25</a>) est donc une symétrie de l’électrodynamique quantique.
+
+</p>
+<p><span class="paragraphHead" id="effet-sur-les-spineurs-de-base"> <a id="x105-188000"></a><strong>Effet sur les spineurs de base</strong></span>
+Le fait que la conjugaison de charge appliquée sur le champ de Dirac nécessite l’inversion de la charge électrique
+(<span class="m">\(e\to -e\)</span>) si on ne transforme pas convenablement le champ <span class="m">\(A_\mu \)</span> confirme faiblement l’interprétation de cette transformation
+comme un échange des particules et des antiparticules. Pour confirmer cette interprétation plus solidement, on
+doit appliquer la transformation aux spineurs de base <span class="m">\(u_{\pv ,s}\)</span> et <span class="m">\(v_{\pv ,s}\)</span>. On vérifie sans peine, à l’aide des expressions (<a href="Dirac-C.html#eq-eq-Dirac-libre1">11.33</a>),
+(<a href="Dirac-C.html#eq-eq-Dirac-libre2">11.35</a>) et (<a href="quantif_Dirac-D.html#eq-DiracLibre2">12.37</a>), que </p><div class="equation" id="eq-eq-C_spineursA"><a id="x105-188001r31"></a>\begin{equation} u^c_{\pv ,1} = v_{\pv ,1} \qquad u^c_{\pv ,2} = -v_{\pv ,2} \qquad v^c_{\pv ,1} = u_{\pv ,1} \qquad v^c_{\pv ,2} = -u_{\pv ,2} \tag{18.31}\end{equation}</div>
+<p>On constate que les spineurs décrivant les électrons ont été échangés avec ceux décrivant les positrons, modulo
+un signe. Or ce signe est embêtant : on préfère qu’il soit le même pour les deux polarisations, étant donné que la
+phase <span class="m">\(\xi _c\)</span> doit être la même pour les deux polarisations. Il suffit pour cela de changer le signe de <span class="m">\(v_{\pv ,2}\)</span>, ce qui est
+parfaitement légitime, suite à quoi les relations ci-dessus deviennent </p><div class="equation" id="eq-eq-C_spineurs"><a id="x105-188002r32"></a>\begin{equation} u^c_{\pv ,1} = v_{\pv ,1} \qquad u^c_{\pv ,2} = v_{\pv ,2} \qquad v^c_{\pv ,1} = u_{\pv ,1} \qquad v^c_{\pv ,2} = u_{\pv ,2} ~~. \tag{18.32}\end{equation}</div>
+<p>Insistons sur le fait que ce changement est requis afin que l’opération de conjugaison de charge commute avec les
+opérations de rotation dans l’espace des spins; il ne serait pas nécessaire si la transformation <span class="m">\(\eqref {eq:C}\)</span> n’était pas
+antilinéaire dans l’espace des spineurs de Dirac.
+</p><p>En substituant le développement en modes du champ de Dirac, la correspondance entre <span class="m">\(C\psi C^{-1}\)</span> et <span class="m">\(\psi ^c\)</span> s’exprime comme
+suit : </p><div class="equation"><a id="x105-188003r33"></a>\begin{align} C\psi C^{-1} &amp;= {1\over \sqrt \vol }\sum _\pv \sum _{s=1,2} \left ( Cc_{\pv ,s}C^{-1}\; u_{\pv ,s}\er ^{i\pv \cdot \rv } + Cd^\dg _{\pv ,s}C^{-1}\; v_{\pv ,s}\er ^{-i\pv \cdot \rv } \right ) \notag \\ &amp;= {1\over \sqrt \vol }\sum _\pv \sum _{s=1,2} \left ( d_{\pv ,s}\; u_{\pv ,s}\er ^{i\pv \cdot \rv } + c^\dg _{\pv ,s}\; v_{\pv ,s}\er ^{-i\pv \cdot \rv } \right ) \tag{18.33}\end{align}</div>
+<p>En revanche, en appliquant la conjugaison de charge sur le champ <span class="m">\(\psi \)</span> directement, en interprétant la
+conjugaison complexe comme un conjugué hermitien lorsqu’elle s’applique sur des opérateurs, on trouve
+</p><div class="equation"><a id="x105-188004r34"></a>\begin{align} \psi ^c &amp;= {1\over \sqrt \vol }\sum _\pv \sum _{s=1,2} \left ( c^\dg _{\pv ,s}\; i\g ^2 u^*_{\pv ,s}\er ^{-i\pv \cdot \rv } + d_{\pv ,s}\; i\g ^2 v^*_{\pv ,s}\er ^{i\pv \cdot \rv } \right ) \notag \\ &amp;= {1\over \sqrt \vol }\sum _\pv \sum _{s=1,2} \left ( c^\dg _{\pv ,s} v_{\pv ,s}\er ^{-i\pv \cdot \rv } + d_{\pv ,s} u_{\pv ,s}\er ^{i\pv \cdot \rv } \right ) \tag{18.34}\end{align}</div>
+<p>On constate que les deux expressions <span class="m">\(C\psi C^{-1}\)</span> et <span class="m">\(\psi ^c\)</span> coïncident, ce qui confirme la définition (<a href="#eq-eq-C">18.25</a>) de la conjugaison de
+charge sur un spineur de Dirac.
+</p><p>Remarques :
+     </p><ol><li>dans une représentation des matrices différente de celle de Dirac, la matrice de conjugaison de charge <span class="m">\(\Ccal \) </span>n’aura plus la
+     forme (<a href="#eq-eq-C">18.25</a>), soit <span class="m">\(\Ccal = i\g ^2\g ^0\)</span>. Par contre, elle respectera toujours la propriété <div class="equation"><a id="x105-188006r35"></a>\begin{equation} \Ccal \tilde \g ^\mu \Ccal ^{-1} = -\g ^\mu \tag{18.35}\end{equation}</div>
+
+     </li><li>Une autre façon de voir comment la parité des antiparticules est l’opposée de celle des particules est de noter que les
+     opérations d’inversion de l’espace et de conjugaison de charge sur un spineur de Dirac anticommutent,
+     en raison de l’anticommutation des matrices <span class="m">\(\g ^0\) </span>et <span class="m">\(\g ^2\)</span>. Ainsi, la parité agit sur le champ conjugué ainsi :
+     <div class="equation"><a id="x105-188008r36"></a>\begin{equation} \mathcal {P}\mathcal {C}\psi (\rv ,t) = i\xi _c\eta \g ^0\g ^2\psi ^*(-\rv ,t) \tag{18.36}\end{equation}</div>
+
+     <p>Si on conjugue le résultat de nouveau, on trouve </p><div class="equation"><a id="x105-188009r37"></a>\begin{equation} \mathcal {C}\mathcal {P}\mathcal {C}\psi (\rv ,t) = i\xi _c\g ^2\left (i\xi _c\eta \g ^0\g ^2\psi ^*(-\rv ,t)\right )^* = -\eta \g ^0\psi (-\rv ,t) = -\mathcal {P}\psi (\rv ,t) \tag{18.37}\end{equation}</div>
+
+     <p>où on a tenu compte du fait que <span class="m">\(i\g ^2\) </span>est réel et que <span class="m">\(\g ^2\g ^0\g ^2 = \g ^0\)</span>. Cela signifie que si on applique la parité dans un univers «conjugué
+     de charge» et qu’on revient ensuite à notre univers, le signe de la parité intrinsèque a changé : les antiparticules ont
+     une parité opposée aux particules.</p></li></ol>
+
+<p><span class="paragraphHead" id="conjugaison-de-charge-du-photon"> <a id="x105-189000"></a><strong>Conjugaison de charge du photon</strong></span>
+Une particule qui est sa propre antiparticule est en principe un état propre de l’opérateur <span class="m">\(C\)</span> de conjugaison de
+charge. Comme le champ électromagnétique <span class="m">\(A_\mu \)</span> ne fait que changer de signe lors de la conjugaison de charge, les
+états à un photon sont donc des états propres de l’opérateur <span class="m">\(C\)</span>, avec valeur propre <span class="m">\(-1\)</span>.
+
+</p>
+<p><span class="paragraphHead" id="champ-scalaire-complexe"> <a id="x105-190000"></a><strong>Champ scalaire complexe</strong></span>
+L’opération de conjugaison de charge sur un champ scalaire complexe <span class="m">\(\phi \)</span> est simplement définie comme une
+conjugaison complexe, multipliée par une phase intrinsèque : </p><div class="equation"><a id="x105-190001r38"></a>\begin{equation} \phi ^c = \eta _C \phi ^* \tag{18.38}\end{equation}</div>
+<p>Il est plutôt évident que l’équation de Klein-Gordon pour le champ complexe ne sera pas affectée par cette
+transformation, et que le couplage minimal au champ électromagnétique restera inchangé si le champ
+électromagnétique subit aussi la transformation <span class="m">\(A_\mu \mapsto A^c_\mu = -A_\mu \)</span>.
+
+</p>
+<p><span class="paragraphHead" id="application-desintegration-du-pion-neutre-et-du-positronium"> <a id="x105-191000"></a><strong>Application : désintégration du pion neutre et du positronium</strong></span>
+<a id="x105-191000doc"></a>
+Le pion neutre <span class="m">\(\pi ^0\)</span> est un état lié d’un quark <span class="m">\(q\)</span> et de son antiquark <span class="m">\(\bar q\)</span> (en fait, principalement la superposition de deux
+états liés, <span class="m">\(u\bar u\)</span> et <span class="m">\(d\bar d\)</span>, mais ce détail n’est pas important ici). On est en droit d’affirmer que la fonction d’onde du quark <span class="m">\(q\)</span> et
+de l’antiquark <span class="m">\(\bar q\)</span> est spatialement symétrique, comme c’est le cas généralement pour l’état fondamental d’un
+système de deux particules. Par contre, le pion possède un spin nul, et est donc dans un état de singulet de spin,
+qui est antisymétrique lors de l’échange du quark et de l’antiquark. Symboliquement, l’état de spin du pion est
+donc </p><div class="equation"><a id="x105-191001r39"></a>\begin{equation} |\pi ^0\R = \frac 1{\sqrt 2}\left ( |q_\ups \bar q_\dn \R - |q_\dn \bar q_\ups \R \right ) \tag{18.39}\end{equation}</div>
+<p>L’opération de conjugaison de charge va échanger le quark <span class="m">\(q\)</span> de spin <span class="m">\(s\)</span> avec l’antiquark <span class="m">\(\bar q\)</span> de même spin, comme à
+l’éq. (<a href="#eq-eq-conj_charge">18.24</a>), de sorte que l’effet net sur l’état du pion est : </p><div class="equation"><a id="x105-191002r40"></a>\begin{equation} C|\pi ^0\R = \frac 1{\sqrt 2}\left (|\bar q_\ups q_\dn \R -|\bar q_\dn q_\ups \R \right ) \tag{18.40}\end{equation}</div>
+<p>Comme les états à plusieurs fermions sont antisymétriques lors de l’échange de deux particules, on retrouve l’état
+original si on met le quark et l’antiquark dans le même ordre qu’au départ : </p><div class="equation"><a id="x105-191003r41"></a>\begin{equation} C|\pi ^0\R = \frac 1{\sqrt 2}\left ( |q_\ups \bar q_\dn \R - |q_\dn \bar q_\ups \R \right ) = |\pi ^0\R \tag{18.41}\end{equation}</div>
+<p>On conclut que le pion a une valeur propre de <span class="m">\(C\)</span> égale à <span class="m">\(+1\)</span>. Si l’état quark-antiquark était de spin <span class="m">\(s\)</span> et de moment
+cinétique orbital <span class="m">\(l\)</span> au lieu de <span class="m">\(s=0\)</span> et <span class="m">\(l=0\)</span> comme le <span class="m">\(\pi ^0\)</span>, la valeur propre de <span class="m">\(C\)</span> serait plutôt <span class="m">\((-1)^{s+l}\)</span>. Ce raisonnement s’applique à tout
+état formé d’un fermion et de son antifermion. En particulier, le positronium dans son état singulet de spin (ou
+<em>parapositronium</em>) aurait aussi une valeur <span class="m">\(C=1\)</span>, alors que dans son état triplet (ou <em>orthopositronium</em>), il aurait la valeur
+<span class="m">\(C=-1\)</span>.
+</p><p>Le pion neutre ayant donc <span class="m">\(C=1\)</span>, les produits de sa désintégration doivent aussi, au total, avoir <span class="m">\(C=1\)</span>. Le photon ayant <span class="m">\(C=-1\)</span>, le
+pion ne peut donc pas se désintégrer en un seul photon. Bien sûr, le pion ne pourrait pas se désintégrer en un seul
+photon pour de simples raisons cinématiques, mais l’interdiction du processus par la conservation de <span class="m">\(C\)</span> vaut pour
+des photons virtuels également, de sorte que la désintégration <span class="m">\(\pi ^0\to e\bar e\)</span>, via un photon virtuel, est également interdite. Le
+mode dominant de désintégration du <span class="m">\(\pi ^0\)</span> est en deux photons : <span class="m">\(\pi ^0\to 2\g \)</span> (<span class="m">\(98{,}8\,\mathrm {\%}\)</span>), alors que le rapport d’embranchement pour <span class="m">\(\pi ^0\to e\bar e\)</span> est de
+<span class="m">\(6\ala {-8}\)</span>, signe d’une très faible violation de la symétrie <span class="m">\(C\)</span> dans ce processus (vraisemblablement par l’intermédiaire des
+interactions faibles).
+</p><p>De même, le parapositronium se désintègre en deux photons, avec une vie moyenne de <span class="m">\({0{,}1244\,\mathrm{ns}}\)</span>. L’orthopositronium, lui,
+doit se désintégrer en un nombre impair de photons. Comme il ne peut se désintégrer en un seul photon car ce
+processus ne pourrait conserver à la fois l’énergie et la quantité de mouvement, il se désintègre en trois photons,
+avec une probabilité plus faible (c’est un processus du troisième ordre et non du deuxième ordre) et donc une vie
+moyenne plus longue, de <span class="m">\({138{,}6\,\mathrm{ns}}\)</span>.
+</p><p><span class="marge">Parité du pion</span>À noter que la parité du <span class="m">\(\pi ^0\)</span> doit être <span class="m">\(-1\)</span>, par l’argument suivant : l’inversion de l’espace se trouve à
+inverser la coordonnée relative du quark et de son antiquark, ce qui donne un signe <span class="m">\(+1\)</span> car la fonction d’onde est
+symétrique dans l’état fondamental. Par contre, la parité intrinsèque de l’antiquark étant l’opposée de celle du
+quark, l’effet net de la transformation de parité sur le <span class="m">\(\pi ^0\)</span> est <span class="m">\(-1\)</span>.<a id="x105-191003rdoc"></a> Le pion (chargé ou neutre) est donc une particule
+<em>pseudo-scalaire</em>, c’est-à-dire que le champ décrivant cette particule devrait être un pseudo-scalaire et non un
+champ scalaire. Si le moment orbital de la paire quark-antiquark était <span class="m">\(l\)</span>, alors la parité serait <span class="m">\((-1)^{l+1}\)</span>. La même
+combinaison de quark-antiquark avec <span class="m">\(l=1\)</span> représente en fait un méson de spin <span class="m">\(J=1\)</span> formant un <em>vecteur polaire</em>, le
+<span class="m">\(\rho \)</span>.
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x105-186004x"></a><span class="note-num"><a href="#fn2x18-bk" id="fn2x18">2.</a></span>Voir à cet effet <a class="url" href="https://hal.archives-ouvertes.fr/file/index/docid/316047/filename/QFTfermions.pdf">https://hal.archives-ouvertes.fr/file/index/docid/316047/filename/QFTfermions.pdf</a></p></aside> 
+     </div> 
+<a id="tailtse86.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="linversion-du-temps-t"><span class="num">D</span>   <a id="x106-192000D"></a>L’inversion du temps (T)</h2></summary>
+
+
+<p>La dernière des trois grandes symétries discrètes est l’inversion du temps, qui revient à changer <span class="m">\(t\)</span> en <span class="m">\(-t\)</span> dans les
+équations fondamentales. L’inversion du temps est parfois appelée <em>inversion du mouvement</em>, car elle revient à
+passer le film des évènements à l’envers. Les quantités qui changent de signe lors de l’inversion du
+temps sont celles qui sont habituellement associées à une vitesse, comme l’impulsion <span class="m">\(\pv \)</span>, le moment
+cinétique <span class="m">\(\Jv \)</span> et le champ magnétique <span class="m">\(\Bv \)</span>. Comme l’irréversibilité est une caractéristique fondamentale des
+phénomènes complexes, il semble que l’inversion du cours du temps ne soit pas une symétrie de la
+nature. Par contre, sauf une très rare exception qui sera discutée au chapitre suivant, les phénomènes
+microscopiques semblent respecter cette symétrie. C’est vrai en mécanique classique si on excepte les
+processus dissipatifs, et c’est vrai en mécanique quantique si on assortit l’inversion d’une conjugaison
+complexe.
+
+</p>
+<p><span class="paragraphHead" id="invariance-de-lequation-de-dirac1"> <a id="x106-193000"></a><strong>Invariance de l’équation de Dirac</strong></span>
+L’effet de l’inversion du temps sur le champ de Dirac et sur le champ électromagnétique peut être définie de la
+manière suivante : </p><div class="equation"><a id="x106-193001r42"></a>\begin{equation} \psi (\rv ,t) \to \psi '(\rv ,t) = i\g ^1\g ^3\psi ^*(\rv ,-t) \Quad A_\mu (\rv ,t)\to A'_\mu (\rv ,t) = \At _\mu (\rv ,-t) \tag{18.42}\end{equation}</div>
+<p>La transformation de <span class="m">\(A_\mu \)</span> consiste à inverser le signe des composantes spatiales, soit le signe du potentiel vecteur, ce
+qui revient à changer le signe du champ magnétique sans changer celui du champ électrique. Supposons que les
+champs transformés respectent encore l’équation de Dirac et vérifions que l’équation originale est récupérée à la
+fin : </p><div class="equation"><a id="x106-193002r43"></a>\begin{align} i\g ^\mu \d _\mu \psi '(\rv ,t) -&amp;e\g ^\mu A_\mu '(\rv ,t)\psi '(\rv ,t) - m\psi '(\rv ,t) = 0 \notag \\ &amp;= i\g ^\mu \g ^1\g ^3\d _\mu \psi ^*(\rv ,-t) -e\g ^\mu \At _\mu (\rv ,-t)\g ^1\g ^3\psi ^*(\rv ,-t) - m\g ^1\g ^3\psi ^*(\rv ,-t) \notag \\ &amp;= i\g ^3\g ^1\g ^\mu \g ^1\g ^3\d _\mu \psi ^*(\rv ,-t) -e\g ^3\g ^1\g ^\mu \At _\mu (\rv ,-t)\g ^1\g ^3\psi ^*(\rv ,-t) - m\psi ^*(\rv ,-t) \notag \\ &amp;= -i\g ^3\g ^1\g ^\mu \g ^1\g ^3\tilde \d _\mu \psi ^*(\rv ,t) -e\g ^3\g ^1\g ^\mu \At _\mu (\rv ,t)\g ^1\g ^3\psi ^*(\rv ,t) - m\psi ^*(\rv ,t) \tag{18.43}\end{align}</div>
+<p>À la deuxième ligne nous avons omis le facteur <span class="m">\(i\)</span> dans <span class="m">\(\psi '\)</span> puisqu’il apparait partout. À la troisième ligne nous avons
+multiplié par <span class="m">\(\g ^3\g ^1\)</span> et à la ligne suivante nous avons changé <span class="m">\(t\)</span> en <span class="m">\(-t\)</span>, ce qui change le signe des dérivées temporelles, donc <span class="m">\(\d _\mu \to -\tilde \d _\mu \)</span>.
+Appliquons ensuite une conjugaison complexe, sachant que seul <span class="m">\(\g ^2\)</span> est imaginaire, les autres matrices étant réelles :
+</p><div class="equation"><a id="x106-193003r44"></a>\begin{equation} i\g ^3\g ^1\g ^{\mu *} \g ^1\g ^3\tilde \d _\mu \psi (\rv ,t) -e\g ^3\g ^1\g ^{\mu *}\g ^1\g ^3\At _\mu (\rv ,t)\psi - m\psi = 0 \tag{18.44}\end{equation}</div>
+<p>On vérifie sans peine que </p><div class="equation"><a id="x106-193004r45"></a>\begin{equation} \g ^3\g ^1\g ^{0*} \g ^1\g ^3 = \g ^{0} \Quad \g ^3\g ^1\g ^{1,2,3*} \g ^1\g ^3 = -\g ^{1,2,3} \tag{18.45}\end{equation}</div>
+<p>ou encore <span class="m">\(\g ^3\g ^1\g ^{\mu *} \g ^1\g ^3 = \tilde \g ^\mu \)</span>. Au total, cela nous permet d’écrire </p><div class="equation"><a id="x106-193005r46"></a>\begin{equation} i\tilde \g ^\mu \tilde \d _\mu \psi (\rv ,t) -e\tilde \g ^\mu \At _\mu (\rv ,t)\psi - m\psi = 0 \tag{18.46}\end{equation}</div>
+<p>ce qui revient à </p><div class="equation"><a id="x106-193006r47"></a>\begin{equation} i\g ^\mu \d _\mu \psi (\rv ,t) -e\g ^\mu A_\mu (\rv ,t)\psi - m\psi = 0 \tag{18.47}\end{equation}</div>
+<p>soit l’équation de Dirac originale.
+
+</p>
+<p><span class="paragraphHead" id="inversion-du-temps-en-mecanique-quantique"> <a id="x106-194000"></a><strong>Inversion du temps en mécanique quantique</strong></span>
+Considérons l’équation de Schrödinger générale : </p><div class="equation"><a id="x106-194001r48"></a>\begin{equation} i\pdel {}t|\psi \R = H|\psi \R \tag{18.48}\end{equation}</div>
+<p>En appliquant une conjugaison complexe en même temps que la transformation <span class="m">\(t\mapsto -t\)</span>, on obtient </p><div class="equation"><a id="x106-194002r49"></a>\begin{equation} i\pdel {}t|\psi \R ^* = H^*|\psi \R ^* \tag{18.49}\end{equation}</div>
+<p>L’équation de Schrödinger est encore valable pour le nouvel état <span class="m">\(|\psi \R ^*\)</span>, pourvu que <span class="m">\(H=H^*\)</span>. L’invariance par inversion du
+temps de l’équation de Schrödinger impose donc une condition au hamiltonien, qui n’est pas toujours respectée
+pour un hamiltonien non fondamental. Par exemple, l’imposition du champ magnétique statique brise l’invariance
+par inversion du temps.
+
+</p>
+<p><span class="paragraphHead" id="t-est-antilineaire"> <a id="x106-195000"></a><span class="m">\(T\) </span><strong>est antilinéaire</strong></span>
+L’opération d’inversion du temps n’est pas représentée par un opérateur, comme <span class="m">\(\Pi \)</span> ou <span class="m">\(C\)</span>, avec des valeurs propres
+bien définies, même si le carré de cette opération est manifestement l’unité. La raison en est que, d’après Wigner,
+l’opération d’inversion du temps est représentée par un opérateur <em>antilinéaire</em>, c’est-à-dire un opérateur <span class="m">\(T\)</span> tel que
+</p><div class="equation"><a id="x106-195001r50"></a>\begin{equation} T\lambda |\psi \R = \lambda ^* T|\psi \R \tag{18.50}\end{equation}</div>
+<p>Un opérateur antilinéaire qui préserve la norme des états est qualifié d’<em>antiunitaire</em>. Un opérateur antilinéaire ne
+peut pas vraiment être représenté par une matrice, et la notion de valeur propre n’a pas de sens dans ce cas. Par
+contre, un opérateur <span class="m">\(A\)</span> devient <span class="m">\(TAT^{-1}\)</span> par inversion du temps.
+</p><p>Comment voir que l’opérateur <span class="m">\(T\)</span> doit être antilinéaire? Considérons l’opérateur d’évolution <span class="m">\(\er ^{-iHt}\)</span>, dont l’action sur un
+état est <span class="m">\(\er ^{-iHt}|\Psi (0)\R =|\Psi (t)\R \)</span>. Appliquer l’opérateur d’évolution <span class="m">\(\er ^{iHt}\)</span> dans le sens contraire du temps sur l’état <span class="m">\(T|\Psi (0)\R \)</span>, et ensuite
+appliquer l’opérateur inverse <span class="m">\(T^{-1}\)</span>, devrait donner la même chose que d’évoluer l’état original dans le sens
+direct du temps, en supposant que le hamiltonien soit lui-même invariant par inversion du temps :
+</p><div class="equation"><a id="x106-195002r51"></a>\begin{equation} T^{-1} \er ^{iHt} T|\Psi (0)\R = \er ^{-iHt}|\Psi (0)\R \tag{18.51}\end{equation}</div>
+<p>En développant cette expression pour des temps petits, on trouve </p><div class="equation"><a id="x106-195003r52"></a>\begin{equation} T^{-1}iHT = -iH \tag{18.52}\end{equation}</div>
+<p>Si <span class="m">\(T\)</span> était un opérateur unitaire, on pourrait diviser par <span class="m">\(i\)</span> et conclure que <span class="m">\(HT=-TH\)</span>. Mais dans ce cas, on pourrait conclure, à
+tort, qu’à tout état propre <span class="m">\(|\Psi \R \)</span> du hamiltonien, d’énergie <span class="m">\(E\)</span>, correspond un autre état, <span class="m">\(T|\Psi \R \)</span>, d’énergie <span class="m">\(-E\)</span>. En effet, <span class="m">\(TH|\Psi \R = TE|\Psi \R = -HT|\Psi \R \)</span>
+donc <span class="m">\(HT|\Psi \R =-ET|\Psi \R \)</span>. Une telle conclusion est bien sûr absurde. Une autre façon de démontrer que <span class="m">\(T\)</span> ne peut pas être
+                                                                                         
+                                                                                         
+unitaire est d’appliquer la transformation au commutateur <span class="m">\([X,P_x]=i\)</span> entre les opérateurs position et quantité de
+mouvement. Comme l’inversion du temps n’affecte pas <span class="m">\(X\)</span> mais change le signe de <span class="m">\(P_x\)</span>, on a <span class="m">\(TXT^{-1}=X\)</span> et <span class="m">\(TP_xT^{-1}=-P_x\)</span> et donc
+</p><div class="equation"><a id="x106-195004r53"></a>\begin{equation} T[X,P_x]T^{-1} = [TXT^{-1}, TP_xT^{-1}] = -[X,P_x] \tag{18.53}\end{equation}</div>
+<p>Mais comme <span class="m">\(TiT^{-1} = i\)</span>, on arrive à une contradiction.
+</p><p>Si, au contraire, l’opérateur est antiunitaire, on a plutôt <span class="m">\(TiT^{-1} = -i\)</span> et la relation de commutation canonique est préservée. En
+plus, </p><div class="equation"><a id="x106-195005r54"></a>\begin{equation} T^{-1}iHT = -iT^{-1}HT = -iH \implies [T,H] = 0 \tag{18.54}\end{equation}</div>
+<p>et donc <span class="m">\(H\)</span> commute avec l’opérateur <span class="m">\(T\)</span>. Cependant, un opérateur antilinéaire ne possède pas les propriétés
+habituelles d’un opérateur linéaire, en particulier l’existence de vecteurs et valeurs propres. En effet, si on pose <span class="m">\(T|\Psi \R = \lambda |\Psi \R \)</span>,
+alors <span class="m">\(Ti|\Psi \R = -i\lambda |\Psi \R \)</span>, de sorte que la notion de sous-espace propre et de valeur propre n’a pas de sens pour un tel
+opérateur.
+
+</p>
+<p><span class="paragraphHead" id="carre-de-loperateur-t"> <a id="x106-196000"></a><strong>Carré de l’opérateur </strong><span class="m">\(T\)</span></span>
+Le carré de l’opérateur <span class="m">\(T\)</span> n’est pas nécessairement l’unité. En particulier, pour une particule de spin <span class="m">\(\hf \)</span>, on montre que
+<span class="m">\(T^2=-1\)</span>. Expliquons : le fait que l’opérateur du spin change de signe lors de l’inversion du temps peut s’écrire <span class="m">\(T\Sv = -\Sv T\)</span>. Autrement
+dit, mesurer le moment cinétique sur un état inversé dans le temps devrait produire l’opposé de la valeur obtenue
+sur l’état original. Nous allons vérifier que cette propriété est vérifiée si l’action de <span class="m">\(T\)</span> sur les états propres du spin <span class="m">\(\uket \)</span>
+et <span class="m">\(\dket \)</span> est </p><div class="equation"><a id="x106-196001r55"></a>\begin{equation} T\uket = i\dket \qquad \mbox {et}\qquad T\dket = -i\uket \tag{18.55}\end{equation}</div>
+<p>Calculons maintenant l’effet de <span class="m">\(T\)</span> sur <span class="m">\(S_z\uket \)</span> et <span class="m">\(S_z\dket \)</span> : </p><div class="equation"><a id="x106-196002r56"></a>\begin{equation} TS_z\uket = T\hf \uket = \frac i2 \dket \qquad \mbox {et}\qquad TS_z\dket = -T\hf \dket = \frac i2 \uket \tag{18.56}\end{equation}</div>
+<p>alors que, dans l’ordre inverse, </p><div class="equation"><a id="x106-196003r57"></a>\begin{equation} S_zT\uket = S_z i\dket = -\frac i2 \dket \qquad \mbox {et}\qquad S_zT\dket = -S_z i\uket = -\frac i2 \uket \tag{18.57}\end{equation}</div>
+<p>On constate que le résultat de l’opération est opposé, comme attendu. Pour <span class="m">\(S_x\)</span>, on trouve </p><div class="equation"><a id="x106-196004r58"></a>\begin{equation} TS_x\uket = T\hf \dket = -\frac i2 \uket \qquad \mbox {et}\qquad TS_x\dket = T\hf \uket = \frac i2 \dket \tag{18.58}\end{equation}</div>
+<p>et, dans l’ordre inverse, </p><div class="equation"><a id="x106-196005r59"></a>\begin{equation} S_xT\uket = S_x i\dket = \frac i2 \uket \qquad \mbox {et}\qquad S_xT\dket = -S_x i\uket = -\frac i2 \dket \tag{18.59}\end{equation}</div>
+<p>Encore une fois, les résultats sont opposés. Finissons par <span class="m">\(S_y\)</span> : </p><div class="equation"><a id="x106-196006r60"></a>\begin{equation} TS_y\uket = T(-\frac i2\dket ) = \frac i2T\dket = -\frac 12 \uket \qquad \mbox {et}\qquad TS_y\dket = T(\frac i2\uket ) = -\frac i2T\uket = \frac 12 \dket \tag{18.60}\end{equation}</div>
+<p>et, dans l’ordre inverse, </p><div class="equation"><a id="x106-196007r61"></a>\begin{equation} S_yT\uket = -iS_y\dket = \frac 12 \uket \qquad \mbox {et}\qquad S_yT\dket = iS_y\uket = -\frac 12 \dket \tag{18.61}\end{equation}</div>
+<p>ce qui est encore une fois le résultat attendu. Donc notre hypothèse sur l’action de <span class="m">\(T\)</span> dans cette base est vérifiée.
+Par contre, il est clair que <span class="m">\(T^2 = -1\)</span>. Cette conclusion est générale, pour tous les systèmes comportant des spins
+demi-entiers.
+
+</p>
+                                                                                         
+                                                                                         
+<p><span class="paragraphHead" id="degenerescence-de-kramers"> <a id="x106-197000"></a><strong>Dégénérescence de Kramers</strong></span>
+Une des conséquences de l’invariance par inversion du temps est la dégénérescence de Kramers : dans tout
+système comportant un moment cinétique demi-entier, les états propres du hamiltonien sont doublement
+dégénérés. En effet, soit <span class="m">\(|\Psi \R \)</span> un état propre de <span class="m">\(H\)</span> avec valeur propre <span class="m">\(E\)</span>. L’état <span class="m">\(T|\Psi \R \)</span> est aussi un état propre de <span class="m">\(H\)</span>
+avec la même valeur propre, car <span class="m">\([H,T]=0\)</span>. Par contre, si cet état était non dégénéré, il faudrait que <span class="m">\(T|\Psi \R = \alpha |\Psi \R \)</span> et alors <span class="m">\(T^2|\Psi \R = |\alpha |^2|\Psi \R \)</span>,
+ce qui est impossible si <span class="m">\(T^2=-1\)</span>. Donc <span class="m">\(T|\Psi \R \)</span> n’est pas proportionnel à <span class="m">\(|\Psi \R \)</span> et le niveau <span class="m">\(E\)</span> est au moins doublement
+dégénéré.
+
+</p>
+<p><span class="paragraphHead" id="bilan-detaille"> <a id="x106-198000"></a><strong>Bilan détaillé</strong></span>
+Une conséquence immédiate de la symétrie d’inversion du temps est le principe du <em>bilan détaillé </em>ou encore de
+<em>micro réversibilité</em>, qui stipule qu’une réaction qui se produit dans un sens (<span class="m">\(A+B\to C+D\)</span>) doit aussi se produire dans l’autre
+sens (<span class="m">\(C+D\to A+B\)</span>) pour des conditions identiques d’énergie, si on échange les états initiaux et finaux. C’est ce qui est observé
+dans le cadre des interactions électromagnétiques et fortes; seules les interactions faibles pourraient en principe
+briser (très faiblement) ce principe, mais leur faiblesse empêche toute confirmation expérimentale de cette
+violation de la micro réversibilité.
+
+</p>
+<p><span class="paragraphHead" id="absence-de-dipole-electrique-permanent"> <a id="x106-199000"></a><strong>Absence de dipôle électrique permanent</strong></span>
+Une autre conséquence de la symétrie <span class="m">\(T\)</span> est qu’une particule subatomique ne doit pas posséder de moment
+dipolaire électrique permanent si elle possède un spin. L’argument est le suivant : l’opérateur <span class="m">\(\dv \)</span> du
+dipôle électrique est un vecteur polaire qui ne change pas de signe lors de l’inversion du temps :
+</p><div class="equation"><a id="x106-199001r62"></a>\begin{equation} \Pi \dv \Pi = -\dv \Quad T\dv T^{-1} = \dv ~~, \tag{18.62}\end{equation}</div>
+<p>ce qui est exactement le contraire de l’opérateur du spin : </p><div class="equation"><a id="x106-199002r63"></a>\begin{equation} \Pi \Sv \Pi = \Sv \Quad T\Sv T^{-1} = -\Sv ~~, \tag{18.63}\end{equation}</div>
+<p>(notons que <span class="m">\(\Pi =\Pi ^{-1}\)</span> alors que <span class="m">\(T^{-1}=\pm T\)</span>, selon le système étudié). Si <span class="m">\(|\Psi \R \)</span> est l’état fondamental de la particule, alors le
+moment dipolaire électrique de cette particule est <span class="m">\(\L \dv \R = \L \Psi |\dv |\Psi \R \)</span>. Appliquons la relation ci-haut pour la parité :
+</p><div class="equation"><a id="x106-199003r64"></a>\begin{equation} \L \dv \R = \L \Psi |\dv |\Psi \R = -\L \Psi |\Pi \dv \Pi |\Psi \R \tag{18.64}\end{equation}</div>
+<p>Si la parité est conservée, alors <span class="m">\(\Pi |\Psi \R = \pm |\Psi \R \)</span> et cette dernière expression devient <span class="m">\(-\L \Psi |\dv |\Psi \R \)</span>, d’où on conclut que <span class="m">\(\L \dv \R =0\)</span> : le dipôle
+électrique permanent est nul, conséquence de l’invariance par inversion. Cette conclusion ne s’applique
+pas au spin <span class="m">\(\L \Sv \R \)</span>, qui est un vecteur axial. Comme la symétrie <span class="m">\(P\)</span> est violée dans les interactions faibles
+de manière importante, cet argument ne suffit pas à interdire la présence d’un moment dipolaire
+électrique permanent. Considérons alors le même argument, cette fois en utilisant la symétrie <span class="m">\(T\)</span> :
+</p><div class="equation"><a id="x106-199004r65"></a>\begin{equation} \L \dv \R = \L \Psi |\dv |\Psi \R = \L \Psi |T\dv T^{-1}|\Psi \R \tag{18.65}\end{equation}</div>
+<p>La relation correspondante pour le spin est </p><div class="equation"><a id="x106-199005r66"></a>\begin{equation} \L \Sv \R = \L \Psi |\Sv |\Psi \R = -\L \Psi |T\Sv T^{-1}|\Psi \R \tag{18.66}\end{equation}</div>
+<p>Or, si le spin est non nul et que <span class="m">\(T\)</span> est conservé, la relation ci-dessus entraine que <span class="m">\(T^{-1}|\Psi \R = \alpha |\Psi '\R \)</span> et <span class="m">\(\L \Psi |T = \b \L \Psi '|\)</span> avec des constantes <span class="m">\(\alpha \)</span> et <span class="m">\(\b \)</span> telles
+que <span class="m">\(\alpha \b =-1\)</span>. Les mêmes constantes dans l’équation précédente mènent à la conclusion que <span class="m">\(\L \dv \R = - \L \dv \R \)</span>, ce qui conclut la preuve que <span class="m">\(\L \dv \R = 0\)</span>.
+L’expérience la plus précise à ce sujet donne la limite supérieure suivante au moment dipolaire électrique du
+neutron : <span class="m">\(|\dv /e| &lt; {6\times 10^{-27}\,\mathrm{m}}\)</span>.
+
+</p>
+<p><span class="paragraphHead" id="theoreme-cpt"> <a id="x106-200000"></a><strong>Théorème CPT</strong></span>
+Un théorème célèbre, attribué à <span class="nom">Schwinger</span>, <span class="nom">Lüders </span>et <span class="nom">Pauli</span>, stipule que pour toute théorie des champs
+invariante de Lorentz, l’action consécutive de <span class="m">\(C\)</span>, <span class="m">\(P\)</span> et <span class="m">\(T\)</span> doit laisser la théorie invariante, même si l’une des trois
+opérations n’est pas une symétrie de la théorie. Autrement dit, si on échange particules et antiparticules, qu’on
+reflète l’Univers dans un miroir et qu’on inverse le sens du temps, on devrait observer les mêmes processus avec
+les mêmes probabilités.
+</p><p>Une conséquence du théorème CPT est que la masse d’une particule doit être strictement égale à celle de son
+antiparticule. Ceci est vérifié de manière très précise dans les systèmes de kaons neutres, où la différence relative
+de masse entre le <span class="m">\(K^0\)</span> et le <span class="m">\(\bar K^0\)</span> est inférieure à <span class="m">\(6\ala {-19}\)</span>.
+</p><p>Nous verrons que le modèle standard comporte une violation faible de la combinaison <span class="m">\(CP\)</span>, ce qui revient alors à une
+violation de la symétrie <span class="m">\(T\)</span>. Cette violation est importante pour expliquer l’asymétrie matière-antimatière dans
+l’Univers. Elle peut aussi permettre l’existence d’un moment dipolaire électrique pour le neutron, mais à la
+hauteur de <span class="m">\(|\dv /e| \sim 10^{-31}\)</span>m seulement, ce qui est beaucoup plus petit que la limite observée actuellement.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Le  <em>théorème  de  Wigner  </em>(1931)  établit  qu’une  opération  de  symétrie,  préservant  les  modules
+     des  amplitudes,  est  nécessairement  représentée  par  un  opérateur  unitaire  ou  <em>antiunitaire</em>.  Trois
+     symétries discrètes jouent un rôle privilégié : la parité <span class="m">\(P\)</span>, la conjugaison de charge <span class="m">\(C\)</span> et l’inversion du
+     temps <span class="m">\(T\)</span>, toutes trois de carré unité. Chacune peut être brisée par les interactions faibles, mais leur
+     produit <span class="m">\(CPT\)</span> est une symétrie exacte de toute théorie raisonnable.
+     </li><li>En trois dimensions – mais non en dimension paire –, la réflexion par rapport à un plan équivaut, à
+     une rotation près, à l’inversion <span class="m">\(\rv \mapsto -\rv \)</span>. Les matrices orthogonales de déterminant <span class="m">\(-1\)</span> ne sont pas des rotations
+     mais des <em>pseudo-rotations</em>, ce qui impose de distinguer scalaires et <em>pseudo-scalaires</em>, vecteurs <em>polaires</em>
+     (<span class="m">\(\rv \)</span>, <span class="m">\(\pv \)</span>, <span class="m">\(\Ev \)</span>) et vecteurs <em>axiaux  </em>(<span class="m">\(\Jv \)</span>, <span class="m">\(\Bv \)</span>), ces derniers naissant d’un produit vectoriel. Le produit d’un vecteur
+     polaire par un vecteur axial, comme <span class="m">\(\Ev \cdot \Bv \)</span>, est un pseudo-scalaire.
+     </li><li>L’opérateur <span class="m">\(\Pi \)</span> est unitaire et hermitien, de valeurs propres <span class="m">\(\pm 1\)</span>. S’il commute avec le hamiltonien, les
+     états propres de l’énergie ont une parité définie; un multiplet de moment orbital <span class="m">\(l\)</span> a la parité <span class="m">\((-1)^l\)</span>. Sur un
+     spineur de Dirac, l’inversion échange les composantes droite et gauche, d’où la transformation (<a href="#eq-eq-parite">18.6</a>)
+                                                                                         
+                                                                                         
+     avec la <em>parité intrinsèque </em><span class="m">\(\eta \)</span>; les antifermions au repos ont une parité opposée à celle des fermions.
+     </li><li>La matrice <span class="m">\(\g ^5\)</span>, de propriétés (<a href="#eq-eq-gamma5prop">18.9</a>), projette les composantes chirales (<a href="#eq-psiLR">18.10</a>) – définition valable dans
+     toute représentation. L’action de Dirac s’écrit alors (<a href="#eq-eq-DiracLR">18.14</a>) : seul le terme de masse couple gauche et
+     droite. Sans masse, les deux chiralités sont indépendantes et coïncident avec des hélicités définies;
+     avec masse, elles restent l’outil naturel pour décrire les interactions qui violent la parité. La matrice
+     <span class="m">\(\g ^5\)</span> permet en outre de former un pseudo-scalaire <span class="m">\(\psib _1\g ^5\psi _2\)</span> et un vecteur axial <span class="m">\(\psib _1\g ^\mu \g ^5\psi _2\)</span>.
+     </li><li>Le  potentiel  <span class="m">\(A_0\)</span>  est  un  scalaire  et  <span class="m">\(\Av \)</span>  un  vecteur  polaire (<a href="#eq-eq-parite_A">18.19</a>).  La  vérification  explicite  montre  que
+     l’équation de Dirac couplée au champ électromagnétique est inchangée sous parité, grâce à <span class="m">\(\g ^0\g ^\mu \g ^0=\tilde \g ^\mu \)</span>.
+     </li><li>La <em>conjugaison de charge </em>échange particules et antiparticules (<a href="#eq-eq-conj_charge">18.24</a>); sur les champs, elle prend la
+     forme (<a href="#eq-eq-C">18.25</a>), <em>antilinéaire </em>dans l’espace des spineurs bien que <span class="m">\(C\)</span> soit unitaire dans l’espace de Hilbert.
+     Appliquée à l’équation de Dirac, elle en renverse la charge, que la transformation <span class="m">\(A_\mu \to -A_\mu \)</span> rétablit : c’est
+     bien une symétrie de la QED. Sur les spineurs de base (<a href="#eq-eq-C_spineurs">18.32</a>), elle échange effectivement électrons
+     et positrons, une fois le signe de <span class="m">\(v_{\pv ,2}\)</span> ajusté pour que <span class="m">\(C\)</span> commute avec les rotations de spin.
+     </li><li>Le photon, étant sa propre antiparticule et le champ <span class="m">\(A_\mu \)</span> changeant simplement de signe, est état propre
+     de <span class="m">\(C\)</span> avec la valeur <span class="m">\(-1\)</span>. Un état lié fermion-antifermion de spin <span class="m">\(s\)</span> et de moment orbital <span class="m">\(l\)</span> a, lui, la valeur <span class="m">\((-1)^{s+l}\)</span>.
+     </li><li>D’où des règles de sélection : le <span class="m">\(\pi ^0\)</span>, de <span class="m">\(C=+1\)</span>, ne peut se désintégrer en un seul photon, même virtuel – ce qui
+     interdit aussi <span class="m">\(\pi ^0\to e\bar e\)</span>, observé au niveau <span class="m">\(6\ala {-8}\)</span> seulement; son mode dominant est <span class="m">\(2\g \)</span>. De même le parapositronium
+     se désintègre en deux photons (<span class="m">\({0{,}124\,\mathrm{ns}}\)</span>) et l’orthopositronium en trois, d’où une vie moyenne bien plus
+     longue (<span class="m">\({139\,\mathrm{ns}}\)</span>). La parité du pion vaut <span class="m">\(-1\)</span>, l’antiquark ayant la parité opposée au quark : le pion est une
+     particule <em>pseudo-scalaire</em>, tandis que la même paire avec <span class="m">\(l=1\)</span> donne le <span class="m">\(\rho \)</span>, vecteur polaire.
+     </li><li>L’<em>inversion du temps </em>change le signe des quantités de type vitesse (<span class="m">\(\pv \)</span>, <span class="m">\(\Jv \)</span>, <span class="m">\(\Bv \)</span>). Elle laisse l’équation de Dirac
+     invariante et, en mécanique quantique, l’équation de Schrödinger pourvu qu’on l’assortisse d’une
+     conjugaison complexe. C’est là le signe que <span class="m">\(T\)</span> est <em>antilinéaire </em>: le supposer unitaire conduirait à un
+     spectre d’énergie symétrique absurde, ou contredirait <span class="m">\([X,P_x]=i\)</span>.
+     </li><li>N’étant  pas  linéaire,  <span class="m">\(T\)</span>  n’a  ni  vecteurs  ni  valeurs  propres.  Pour  un  spin  demi-entier,  <span class="m">\(T^2=-1\)</span>,  d’où  la
+     <em>dégénérescence de Kramers </em>: tout niveau y est au moins doublement dégénéré. La symétrie <span class="m">\(T\)</span> implique
+     aussi le <em>bilan détaillé </em>– toute réaction se produit dans les deux sens à énergie égale – et l’absence
+     de moment dipolaire électrique permanent pour une particule de spin non nul, <span class="m">\(\dv \)</span> et <span class="m">\(\Sv \)</span> se comportant
+     en sens contraires sous <span class="m">\(P\)</span> comme sous <span class="m">\(T\)</span>. La limite expérimentale pour le neutron est <span class="m">\(|\dv /e|&lt;{6\times 10^{-27}\,\mathrm{m}}\)</span>.
+     </li><li>Le <em>théorème CPT  </em>(<span class="nom">Schwinger</span>, <span class="nom">Lüders</span>, <span class="nom">Pauli</span>) affirme que toute théorie des champs invariante de
+     Lorentz est invariante sous le produit des trois opérations, même si aucune ne l’est séparément. Il
+     impose l’égalité stricte des masses d’une particule et de son antiparticule – vérifiée à <span class="m">\(6\ala {-19}\)</span> près pour les
+     kaons neutres. La violation de <span class="m">\(CP\)</span> que comporte le modèle standard équivaut donc à une violation de <span class="m">\(T\)</span>;
+     elle importe pour l’asymétrie matière-antimatière et autorise un dipôle électrique du neutron, mais
+     à <span class="m">\(\sim {1\times 10^{-31}\,\mathrm{m}}\)</span>, bien au-dessous de la limite actuelle.</li></ol>
+</div>
+
+
+<a id="tailtse87.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes12"><span class="num">E</span>   <a id="x107-201000E"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x107-201001r1"></a>
+<a id="x107-201002x1"></a>
+<p><span class="boite-num">Problème 18.1</span> Parité
+</p>
+</div>
+<p>On définit l’opération de parité – ou inversion de l’espace – par la transformation <span class="m">\(\rv \to -\rv \)</span>. L’effet de cette transformation
+sur le champ de Dirac est le suivant : </p><div class="equation"><a id="x107-201003r67"></a>\begin{equation} \psi (\rv ,t) \to \psi '(\rv ,t) = \eta \g ^0 \psi (-\rv ,t) \tag{18.67}\end{equation}</div>
+
+<p>où <span class="m">\(\eta =\pm 1\)</span> est la <em>parité intrinsèque </em>du champ de Dirac.
+</p><p>Partez de l’action associée au champ de Dirac : </p><div class="equation"><a id="x107-201004r68"></a>\begin{equation} S = \int \dr ^4x\, (i\bar \psi \g ^\mu \d _\mu \psi - m\bar \psi \psi ) \tag{18.68}\end{equation}</div>
+
+<p>et démontrez que cette action est invariante lorsqu’on procède à une transformation de parité.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Il s’agit ici de remplacer la fonction <span class="m">\(\psi (\rv ,t)\)</span> par la nouvelle fonction <span class="m">\(\psi '(\rv ,t) = \eta \g ^0 \psi (-\rv ,t)\)</span> dans l’action. Notons que </p><div class="equation">\[ \bar \psi '(\rv ,t) = (\psi '(\rv ,t))^\dg \g ^0 = \eta [\g ^0 \psi (-\rv ,t)]^\dg \g ^0 = \eta \psi (-\rv ,t)^\dg \g ^0\g ^0 = \eta \bar \psi (-\rv ,t) \g ^0 \]</div>
+<p>On trouve alors </p><div class="equation">\[\begin{aligned} S' &amp;= \int \dr ^4x\, \left \{ i\bar \psi '\g ^\mu \d _\mu \psi ' - m\bar \psi '\psi '\right \} \\ &amp;= \int \dr ^4x\, \left \{i\bar \psi (-\rv ,t)\g ^0\g ^0\g ^0\d _0\psi (-\rv ,t) + i\bar \psi (-\rv ,t)\g ^0\gammav \cdot \g ^0\D \psi (-\rv ,t) - m\bar \psi (-\rv ,t)\g ^0\g ^0\psi (-\rv ,t)\right \} \\ &amp;= \int \dr ^4x\,\left \{i\bar \psi (\rv ,t)\g ^0\d _0\psi (\rv ,t) - i\bar \psi (\rv ,t)\g ^0\gammav \cdot \g ^0\D \psi (\rv ,t) - m\bar \psi (\rv ,t)\psi (\rv ,t)\right \} \\ &amp;= \int \dr ^4x\, \left \{i\bar \psi (\rv ,t)\g ^0\d _0\psi (\rv ,t) + i\bar \psi (\rv ,t)\gammav \cdot \D \psi (\rv ,t) - m\bar \psi (\rv ,t)\psi (\rv ,t)\right \} \\ &amp;= S \end{aligned}\]</div>
+<p>Nous avons procédé à un changement de variable d’intégration <span class="m">\(\rv \to -\rv \)</span>, qui ne change pas la mesure d’intégration (le
+jacobien est <span class="m">\(-1\)</span>, mais les bornes d’intégration sont également échangées). Notons aussi que, en vertu des relations
+d’anticommutation des matrices de Dirac, <span class="m">\(\g ^0\gammav \g ^0 = -\gammav \)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x107-201005r2"></a>
+<a id="x107-201006x2"></a>
+<p><span class="boite-num">Problème 18.2</span> Matrice <span class="m">\(\gamma ^5\)</span>
+</p>
+                                                                                         
+                                                                                         
+</div>
+<p>Démontrez les propriétés suivantes de la matrice <span class="m">\(\g ^5\)</span>, dans une représentation quelconque des matrices de Dirac :
+</p><div class="equation"><a id="x107-201007r69"></a>\begin{equation} \{\g ^5,\g ^\mu \} = 0 \qquad (\g ^5)^2 = 1 \qquad \g ^5 = (\g ^5)^\dg \tag{18.69}\end{equation}</div>
+
+<details class="solution"><summary>Solution</summary>
+<p>Partons de la définition <span class="m">\(\g ^5 = i\g ^0\g ^1\g ^2\g ^3\)</span> et n’utilisons que les propriétés des matrices de Dirac qui sont communes à toutes les
+représentations : </p><div class="equation"><a id="x107-201008r218"></a>\begin{equation} \{\g ^\mu ,\g ^\nu \} = 2g^{\mu \nu } \Quad \g ^0\g ^\mu \g ^0 = (\g ^\mu )^\dg \tag{S.225}\end{equation}</div>
+
+<p>La première relation signifie que deux matrices de Dirac différentes anticommutent, et que <span class="m">\((\g ^0)^2=1\)</span> alors
+que <span class="m">\((\g ^i)^2=-1\)</span> (<span class="m">\(i=1,2,3\)</span>). La seconde, combinée à <span class="m">\((\g ^0)^2=1\)</span>, signifie que <span class="m">\(\g ^0\)</span> est hermitienne et que les <span class="m">\(\g ^i\)</span> sont antihermitiennes :
+<span class="m">\((\g ^i)^\dg = \g ^0\g ^i\g ^0 = -\g ^i(\g ^0)^2 = -\g ^i\)</span>.
+
+</p>
+<p><span class="paragraphHead" id="anticommutation"> <a id="x107-202000"></a><strong>Anticommutation</strong></span>
+Considérons le produit <span class="m">\(\g ^\mu \g ^5 = i\g ^\mu \g ^0\g ^1\g ^2\g ^3\)</span> et déplaçons <span class="m">\(\g ^\mu \)</span> vers la droite, jusqu’à l’extrémité du produit. Parmi les quatre matrices <span class="m">\(\g ^0,\g ^1,\g ^2,\g ^3\)</span>,
+l’une est <span class="m">\(\g ^\mu \)</span> elle-même, qui commute avec <span class="m">\(\g ^\mu \)</span>, alors que les trois autres anticommutent avec <span class="m">\(\g ^\mu \)</span>. Chaque déplacement
+au-delà d’une de ces trois matrices produit un signe <span class="m">\(-1\)</span>, donc </p><div class="equation"><a id="x107-202001r219"></a>\begin{equation} \g ^\mu \g ^5 = (-1)^3\, i\g ^0\g ^1\g ^2\g ^3\g ^\mu = -\g ^5\g ^\mu \mtext {c.-à-d.} \{\g ^5,\g ^\mu \} = 0 \tag{S.226}\end{equation}</div>
+
+
+<p><span class="paragraphHead" id="carre"> <a id="x107-203000"></a><strong>Carré</strong></span>
+Dans le produit <span class="m">\((\g ^5)^2 = i^2\,\g ^0\g ^1\g ^2\g ^3\g ^0\g ^1\g ^2\g ^3\)</span>, déplaçons le deuxième <span class="m">\(\g ^0\)</span> vers la gauche, au-delà de <span class="m">\(\g ^3\)</span>, <span class="m">\(\g ^2\)</span> et <span class="m">\(\g ^1\)</span> (trois signes <span class="m">\(-1\)</span>), puis utilisons <span class="m">\((\g ^0)^2=1\)</span> :
+</p><div class="equation"><a id="x107-203001r220"></a>\begin{equation} (\g ^5)^2 = -(-1)^3 (\g ^0)^2\g ^1\g ^2\g ^3\g ^1\g ^2\g ^3 = \g ^1\g ^2\g ^3\g ^1\g ^2\g ^3 \tag{S.227}\end{equation}</div>
+
+<p>On procède de même avec le deuxième <span class="m">\(\g ^1\)</span> (deux signes <span class="m">\(-1\)</span>), puis avec le deuxième <span class="m">\(\g ^2\)</span> (un signe <span class="m">\(-1\)</span>) : </p><div class="equation"><a id="x107-203002r221"></a>\begin{equation} (\g ^5)^2 = (\g ^1)^2\g ^2\g ^3\g ^2\g ^3 = -(\g ^1)^2(\g ^2)^2(\g ^3)^2 = -(-1)^3 = 1 \tag{S.228}\end{equation}</div>
+
+
+<p><span class="paragraphHead" id="hermiticite"> <a id="x107-204000"></a><strong>Hermiticité</strong></span>
+Le conjugué hermitien d’un produit est le produit des conjugués en ordre inverse : </p><div class="equation"><a id="x107-204001r222"></a>\begin{equation} (\g ^5)^\dg = -i(\g ^3)^\dg (\g ^2)^\dg (\g ^1)^\dg (\g ^0)^\dg = -i(-\g ^3)(-\g ^2)(-\g ^1)\g ^0 = i\g ^3\g ^2\g ^1\g ^0 \tag{S.229}\end{equation}</div>
+
+<p>Il reste à remettre les quatre matrices dans l’ordre <span class="m">\(\g ^0\g ^1\g ^2\g ^3\)</span>. Comme elles anticommutent deux à deux, il faut compter le
+nombre de transpositions de matrices voisines nécessaires pour inverser l’ordre de quatre objets : <span class="m">\(3+2+1=6\)</span>. Le signe total
+est donc <span class="m">\((-1)^6=1\)</span> et </p><div class="equation"><a id="x107-204002r223"></a>\begin{equation} (\g ^5)^\dg = i\g ^0\g ^1\g ^2\g ^3 = \g ^5 \tag{S.230}\end{equation}</div>
+
+<p>Aucune de ces démonstrations n’a fait appel à une forme explicite des matrices de Dirac; les propriétés sont donc
+                                                                                         
+                                                                                         
+valables dans toute représentation.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x107-204003r3"></a>
+<a id="x107-204004x3"></a>
+<p><span class="boite-num">Problème 18.3</span> Spineurs chiraux
+</p>
+</div>
+<p>Vérifiez l’équation (<a href="#eq-eq-DiracLR">18.14</a>) en substituant les expressions des projections droite et gauche et en utilisant les
+propriétés de la matrice <span class="m">\(\g ^5\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Introduisons les projecteurs <span class="m">\(P_\pm = \hff (1\pm \g ^5)\)</span>. Comme <span class="m">\((\g ^5)^2=1\)</span>, ce sont bien des projecteurs complémentaires : </p><div class="equation">\begin{equation*} P_\pm ^2 = P_\pm \Quad P_+P_- = P_-P_+ = 0 \Quad P_++P_- = 1 \end{equation*}</div>
+<p>Les définitions (<a href="#eq-psiLR">18.10</a>) s’écrivent <span class="m">\(\psi _R = P_+\psi \)</span>, <span class="m">\(\psi _L = P_-\psi \)</span>, et les spineurs conjugués correspondants sont <span class="m">\(\psib _R = \psib P_-\)</span> et <span class="m">\(\psib _L = \psib P_+\)</span>. De plus, comme <span class="m">\(\g ^5\)</span>
+anticommute avec chacune des matrices <span class="m">\(\g ^\mu \)</span>, on a <span class="m">\(P_\pm \g ^\mu = \g ^\mu P_\mp \)</span>.
+
+</p>
+<p><span class="paragraphHead" id="terme-cinetique"> <a id="x107-205000"></a><strong>Terme cinétique.</strong></span>
+Substituons <span class="m">\(\psi = \psi _L+\psi _R\)</span> et <span class="m">\(\psib = \psib _L+\psib _R\)</span> dans le terme cinétique. Les termes croisés s’annulent : </p><div class="equation">\begin{equation*} \psib _L\g ^\mu \d _\mu \psi _R = \psib P_+\g ^\mu P_+\d _\mu \psi = \psib \g ^\mu P_-P_+\d _\mu \psi = 0 \end{equation*}</div>
+<p>et de même <span class="m">\(\psib _R\g ^\mu \d _\mu \psi _L = \psib \g ^\mu P_+P_-\d _\mu \psi = 0\)</span>. Par contre, </p><div class="equation">\begin{equation*} \psib _L\g ^\mu \d _\mu \psi _L = \psib P_+\g ^\mu P_-\d _\mu \psi = \psib \g ^\mu P_-^2\d _\mu \psi = \psib \g ^\mu P_-\d _\mu \psi \end{equation*}</div>
+<p>et <span class="m">\(\psib _R\g ^\mu \d _\mu \psi _R = \psib \g ^\mu P_+\d _\mu \psi \)</span>. La somme de ces deux termes redonne <span class="m">\(\psib \g ^\mu (P_-+P_+)\d _\mu \psi = \psib \g ^\mu \d _\mu \psi \)</span>. Donc </p><div class="equation">\begin{equation*} i\psib \g ^\mu \d _\mu \psi = i\psib _L\g ^\mu \d _\mu \psi _L + i\psib _R\g ^\mu \d _\mu \psi _R \end{equation*}</div>
+<p>Le terme cinétique ne couple que des composantes de même chiralité.
+
+</p>
+<p><span class="paragraphHead" id="terme-de-masse"> <a id="x107-206000"></a><strong>Terme de masse.</strong></span>
+Cette fois, ce sont les termes diagonaux qui s’annulent : </p><div class="equation">\begin{equation*} \psib _L\psi _L = \psib P_+P_-\psi = 0 \Quad \psib _R\psi _R = \psib P_-P_+\psi = 0 \end{equation*}</div>
+<p>alors que <span class="m">\(\psib _L\psi _R = \psib P_+^2\psi = \psib P_+\psi \)</span> et <span class="m">\(\psib _R\psi _L = \psib P_-\psi \)</span>, dont la somme est <span class="m">\(\psib \psi \)</span>. Donc </p><div class="equation">\begin{equation*} m\psib \psi = m\left (\psib _L\psi _R+\psib _R\psi _L\right ) \end{equation*}</div>
+<p>Le terme de masse couple les deux chiralités. En combinant les deux résultats, on obtient bien l’expression (<a href="#eq-eq-DiracLR">18.14</a>).
+</p><p>La différence de comportement provient du nombre de matrices de Dirac : un nombre impair de matrices <span class="m">\(\g ^\mu \)</span> (ici
+une seule) entre <span class="m">\(\psib \)</span> et <span class="m">\(\psi \)</span> préserve la chiralité, un nombre pair (ici zéro) la renverse. C’est pourquoi un
+fermion de masse nulle peut être décrit par une seule composante chirale, et pourquoi une théorie
+où <span class="m">\(\psi _L\)</span> et <span class="m">\(\psi _R\)</span> se transforment différemment (comme la théorie électrofaible) interdit un terme de masse
+                                                                                         
+                                                                                         
+explicite.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x107-206001r4"></a>
+<a id="x107-206002x4"></a>
+<p><span class="boite-num">Problème 18.4</span> Pseudo-vecteurs et pseudo-scalaires
+</p>
+</div>
+<p><span class="partie">A</span> Démontrez, à partir de la transformation de parité (<a href="#eq-eq-parite">18.6</a>), que l’expression <span class="m">\(\psib _1\g ^5\psi _2\)</span> est un pseudo-scalaire. <span class="m">\(\psi _1\)</span> et <span class="m">\(\psi _2\)</span> sont deux
+spineurs de Dirac quelconques ayant la même parité intrinsèque.
+</p><p><span class="partie">B</span> De même, démontrez que <span class="m">\(\psib _1\g ^5\g ^\mu \psi _2\)</span> est un pseudovecteur, c’est-à-dire que sa partie spatiale est un vecteur axial et que sa
+composante temporelle change de signe suite à l’opération de parité.
+</p><p><span class="partie">C</span> Démontrer que si <span class="m">\(\psi _2=\psi _1=\psi \)</span>, alors <span class="m">\(i\psib \g ^5\psi \)</span> et <span class="m">\(\psib \g ^5\g ^\mu \psi \)</span> sont réels.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Lors d’une opération de parité, </p><div class="equation">\begin{align*} \psib _1\g ^5\psi _2 &amp;\to |\eta |^2(\g ^0\psi _1)^\dg \g ^0 \g ^5 \g ^0\psi _2 \\ &amp;= \psi _1^\dg \g ^0{}^\dg \g ^0\g ^5\g ^0\psi _2 \\ &amp;= \psib _1\g ^0\g ^5\g ^0\psi _2 \\ &amp;= -\psib _1(\g ^0)^2\g ^5\psi _2 \\ &amp;= -\psib _1\g ^5\psi _2 \end{align*}</div>
+<p><span class="partie">B</span> Lors d’une opération de parité, </p><div class="equation">\begin{align*} \psib _1\g ^5\g ^\mu \psi _2 &amp;\to |\eta |^2(\g ^0\psi _1)^\dg \g ^0 \g ^5\g ^\mu \g ^0\psi _2 \\ &amp;= \psi _1^\dg \g ^0{}^\dg \g ^0\g ^5\g ^\mu \g ^0\psi _2 \\ &amp;= \psib _1\g ^0\g ^5\g ^\mu \g ^0\psi _2 \\ &amp;= \psib _1\g ^0\g ^5\g ^0\tilde \g ^\mu \psi _2 \\ &amp;= -\psib _1(\g ^0)^2\g ^5\tilde \g ^\mu \psi _2 \\ &amp;= -\psib _1\g ^5\tilde \g ^\mu \psi _2 \end{align*}</div>
+<p>où <span class="m">\(\tilde \g ^\mu = (\g ^0, -\g ^1, -\g ^2, -\g ^3)\)</span>. Donc les composantes spatiales sont inchangées (vecteur axial) alors que la composante temporelle change de
+signe.
+</p><p><span class="partie">C</span> Vérifions que <span class="m">\(i\psib \g ^5\psi \)</span> est réel : </p><div class="equation">\begin{align*} (i\psib \g ^5\psi )^\dg &amp;= -i\psi ^\dg \g ^5{}^\dg \g ^0{}^\dg \psi \\ &amp;= -i\psi ^\dg \g ^5 \g ^0\psi \\ &amp;= i\psi ^\dg \g ^0\g ^5\psi = i\psib \g ^5\psi \\ \end{align*}</div>
+<p>Vérifions ensuite que <span class="m">\(\psib \g ^5\g ^\mu \psi \)</span> est réel : </p><div class="equation">\begin{align*} (\psib \g ^5\g ^\mu \psi )^\dg &amp;= \psi ^\dg \g ^\mu {}^\dg \g ^5{}^\dg \g ^0{}^\dg \psi \\ &amp;= \psi ^\dg \g ^0\g ^\mu \g ^0\g ^5 \g ^0\psi \\ &amp;= -\psib \g ^\mu (\g ^0)^2\g ^5\psi \\ &amp;= -\psib \g ^\mu \g ^5\psi \\ &amp;= \psib \g ^5\g ^\mu \psi \\ \end{align*}</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x107-206003r5"></a>
+<a id="x107-206004x5"></a>
+<p><span class="boite-num">Problème 18.5</span> Spineur de Majorana
+</p>
+</div>
+<p><span class="partie">A</span> Étant donné un spineur de Weyl <span class="m">\(\psi _L\)</span> (ou <span class="m">\(\psi _R\)</span>), on définit un spineur conjugué de la manière suivante :
+</p><div class="equation">\[ \psi _L^c = i\s _2 \psi _L^* \Quad \psi _R^c = i\s _2 \psi _R^* \]</div>
+<p>Démontrez que, lors des rotations et transformations de Lorentz, <span class="m">\(\psi _L^c\)</span> se transforme comme <span class="m">\(\psi _R\)</span> et vice-versa : le conjugué
+d’un spineur gauche se comporte comme un spineur droit et le conjugué d’un spineur droit comme un spineur
+gauche.
+</p><p><span class="partie">B</span> On définit un <em>spineur de Majorana </em>comme formé d’un spineur de Weyl et de son conjugué : </p><div class="equation">\[ \psi _M = \matrixp {\psi _L \\ \psi _L^c} \mtext {(représentation chirale)} \]</div>
+                                                                                         
+                                                                                         
+<p>Montrez qu’une particule décrite par un spineur de Majorana est nécessairement sa propre antiparticule et que
+son développement en mode est donné par </p><div class="equation">\[ \psi _M(\rv ) = {1\over \sqrt \vol }\sum _\pv \left ( c_{\pv ,1} u_{\pv ,1}\er ^{i\pv \cdot \rv } + c_{\pv ,2} u_{\pv ,2}\er ^{i\pv \cdot \rv } - c^\dg _{\pv ,1} v_{\pv ,1}\er ^{-i\pv \cdot \rv } + c^\dg _{\pv ,2} v_{\pv ,2}\er ^{-i\pv \cdot \rv } \right ) \]</div>
+<p>Indice : montrez que <span class="m">\(\psi _M^c \propto \psi _M\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Par définition, </p><div class="equation">\[ (\psi _L^c)' = i\s _2(\psi '_L)^* = i\s _2 M^*\psi _L^* = i\s _2 M^*\s _2\s _2\psi _L^* = \s _2 M^*\s _2 \psi _L^c \]</div>
+<p>Autrement dit, <span class="m">\(\psi _L^c\)</span> se transforme avec la matrice <span class="m">\(\s _2 M^*\s _2\)</span>. De même, on montre immédiatement que <span class="m">\(\psi _R^c\)</span> se transforme avec la
+matrice <span class="m">\(\s _2 N^*\s _2\)</span>. Rappelons que <span class="m">\(M = P^{-1}R\)</span> et <span class="m">\(N = PR\)</span>, où </p><div class="equation">\[ R(\nv ,\t ) = \cos \t /2 + i\nv \cdot \sigmav \sin \t /2 \Quad P(\vh ,\eta ) = \cosh \eta /2 - \vh \cdot \sigmav \sinh \eta /2 \]</div>
+<p>Or, on voit facilement que </p><div class="equation">\[ \s _2 \sigmav ^* \s _2 = -\sigmav \]</div>
+<p>parce que <span class="m">\(\s _2\)</span> anticommute avec <span class="m">\(\s _1\)</span> et <span class="m">\(\s _3\)</span>, et que <span class="m">\(\s _2\)</span> est purement imaginaire. Donc </p><div class="equation">\[ \s _2 R(\nv ,\t )^* \s _2 = R(\nv ,\t ) \mtext {et} \s _2 P(\vh ,\eta )^* \s _2 = P(-\vh ,\eta ) = P(\vh ,\eta )^{-1} \]</div>
+<p>et </p><div class="equation">\[\begin{aligned} \s _2 M^* \s _2 &amp;= \s _2 P^{-1*} \s _2 \s _2 R^* \s _2 = PR = N \\ \s _2 N^* \s _2 &amp;= \s _2 P^{*} \s _2 \s _2 R^* \s _2 = P^{-1}R = M \end{aligned}\]</div>
+<p>Ceci prouve notre assertion que <span class="m">\(\psi _L^c\)</span> se transforme à l’aide de <span class="m">\(N\)</span>, donc comme <span class="m">\(\psi _R\)</span>, et que <span class="m">\(\psi _R^c\)</span> se transforme avec <span class="m">\(M\)</span>, donc comme
+<span class="m">\(\psi _L\)</span>.
+</p><p><span class="partie">B</span> L’opération de conjugaison de charge sur un spineur de Dirac est définie comme <span class="m">\(\psi ^c = i\g ^2\psi ^*\)</span>. Appliquons cette opération
+sur un spineur de Majorana dans la représentation chirale : </p><div class="equation">\[ \psi _M^c = \matrixp {0 &amp; i\s _2 \\ -i\s _2 &amp; 0} \matrixp {\psi _L^* \\ \psi _L^{c*}} = \matrixp {-\psi _L \\ -\psi _L^c} = -\psi _M \]</div>
+<p>Donc, à un signe multiplicatif près (qui n’a pas vraiment d’importance), <span class="m">\(\psi _M\)</span> est son propre conjugué. La contrainte <span class="m">\(\psi _M^c = \psi _M\)</span>
+entraine que les 4 coefficients du développement en mode de <span class="m">\(\psi \)</span> (qui deviennent les opérateurs de création et
+d’annihilation après quantification) ne sont pas indépendants. Il est démontré dans les notes (éq. (<a href="#eq-eq-C_spineursA">18.31</a>)) que
+</p><div class="equation">\[ u^c_{\pv ,1} = v_{\pv ,1} \qquad u^c_{\pv ,2} = -v_{\pv ,2} \qquad v^c_{\pv ,1} = u_{\pv ,1} \qquad v^c_{\pv ,2} = -u_{\pv ,2} \]</div>
+<p>Le développement en modes (avant quantification) est justement </p><div class="equation">\[ \psi _M(\rv ) = {1\over \sqrt \vol }\sum _\pv \left ( c_{\pv ,1} u_{\pv ,1}\er ^{i\pv \cdot \rv } + c_{\pv ,2} u_{\pv ,2}\er ^{i\pv \cdot \rv } +d^*_{\pv ,1} v_{\pv ,1}\er ^{-i\pv \cdot \rv } + d^*_{\pv ,2} v_{\pv ,2}\er ^{-i\pv \cdot \rv } \right ) \]</div>
+<p>et donc </p><div class="equation">\[ \psi _M^c(\rv ) = {1\over \sqrt \vol }\sum _\pv \left ( c_{\pv ,1}^* v_{\pv ,1}\er ^{-i\pv \cdot \rv } - c_{\pv ,2}^* v_{\pv ,2}\er ^{-i\pv \cdot \rv } + d_{\pv ,1} u_{\pv ,1}\er ^{i\pv \cdot \rv } - d_{\pv ,2} u_{\pv ,2}\er ^{i\pv \cdot \rv } \right ) \]</div>
+<p>Mais comme <span class="m">\(\psi _M^c=-\psi _M\)</span>, et ce pour toute valeur de <span class="m">\(\rv \)</span>, on est forcé d’admettre que </p><div class="equation">\[ d_{\pv ,1} = -c_{\pv ,1} \mtext {et} d_{\pv ,2} = c_{\pv ,2} \]</div>
+<p>Donc </p><div class="equation">\[ \psi _M(\rv ) = {1\over \sqrt \vol }\sum _\pv \left ( c_{\pv ,1} u_{\pv ,1}\er ^{i\pv \cdot \rv } + c_{\pv ,2} u_{\pv ,2}\er ^{i\pv \cdot \rv } -c^*_{\pv ,1} v_{\pv ,1}\er ^{-i\pv \cdot \rv } + c^*_{\pv ,2} v_{\pv ,2}\er ^{-i\pv \cdot \rv } \right ) \]</div>
+<p>ce qui devient le développement annoncé après quantification, c’est-à-dire après avoir remplacé <span class="m">\(c^*_{\pv ,s}\)</span> par
+<span class="m">\(c^\dg _{\pv ,s}\)</span>.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse88.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="QCD-complet.html">← 17. La chromodynamique quantique</a><a class="apres" href="isospin-complet.html">19. Isospin →</a></nav>
+</main>
+</div>
+</body>
+</html>

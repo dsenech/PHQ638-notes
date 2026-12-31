@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7.A Un modèle simple en dimension 1 – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a><ol><li><a aria-current="page" href="champ_scalaire-A.html"><b>A</b> Un modèle simple en dimension 1</a></li><li><a href="champ_scalaire-B.html"><b>B</b> Limite continue</a></li><li><a href="champ_scalaire-C.html"><b>C</b> Équation de Klein-Gordon</a></li><li><a href="champ_scalaire-D.html"><b>D</b> Invariance de Lorentz de la théorie du champ scalaire</a></li><li><a href="champ_scalaire-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="champ_scalaire-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="champ_scalaire.html">7. Le champ scalaire</a></p>
+
+<h2 id="un-modele-simple-en-dimension-1"><span class="num">A</span>   <a id="x37-52000A"></a>Un modèle simple en dimension 1</h2>
+<p>Comme prélude à l’étude des champs quantiques, nous allons étudier un modèle simple décrivant les vibrations
+d’un cristal en dimension 1. Ce modèle simple servira de base microscopique à la théorie du champ scalaire.
+L’objectif n’est pas du tout de décrire de manière réaliste les phonons existant dans les solides, qui
+sont caractérisés par plusieurs bandes et polarisations, mais uniquement d’illustrer comment des
+excitations, ou particules, peuvent émerger d’un modèle comportant un nombre quasi infini de degrés de
+liberté.
+</p><p>Considérons une chaine de <span class="m">\(N\)</span> billes (ou «atomes») de masse <span class="m">\(\mu \)</span> distribuées le long d’une droite en dimension 1
+(Fig. <a href="#fig-7.1">7.1</a>). Ces billes sont reliées par des ressorts de fréquence caractéristique <span class="m">\(\Om \)</span> à des points d’ancrage
+régulièrement espacés, formant un réseau unidimensionnel de pas <span class="m">\(a\)</span>. En plus, les billes sont reliées à leurs voisines
+immédiates par d’autres ressorts, de fréquence caractéristique <span class="m">\(\Gamma \)</span>. À l’équilibre, les billes demeurent sur leurs points
+                                                                                         
+                                                                                         
+d’ancrage. Mais un déplacement quelconque par rapport à cet équilibre cause l’apparition d’ondes longitudinales
+se propageant le long de cette chaine. Si <span class="m">\(u_r\)</span> désigne le déplacement de la bille n<span class="m">\(^{\rm \underline o}\)</span> <span class="m">\(r\)</span> par rapport à sa position
+d’équilibre, alors le lagrangien de ce système est </p><div class="equation" id="eq-eq-phonons1"><a id="x37-52001r1"></a>\begin{equation} L = \hf \mu \sum _{r=1}^N \left \{ \dot u_r^2 - \Om ^2 u_r^2 - \Gamma ^2(u_r-u_{r+1})^2 \right \} \tag{7.1}\end{equation}</div>
+<p>Nous pouvons supposer, pour simplifier, que ce système possède des conditions aux limites périodiques,
+c’est-à-dire que <span class="m">\(u_{N+1}\equiv u_1\)</span>. La longueur du système est <span class="m">\(\ell =Na\)</span>.
+</p>
+<figure class="dessous" id="fig-7.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/phonons.svg" alt="Figure 7.1 – Chaine unidimensionnelle d’oscillateurs couplés." loading="lazy" style="width:29.2em;aspect-ratio:338.895/48.533"><a id="x37-52002r1"></a>
+
+<figcaption><span class="fig-num"> Figure 7.1 – </span><span class="content">Chaine unidimensionnelle d’oscillateurs couplés.                                                </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Les équations de Lagrange associées sont les suivantes : </p><div class="equation" id="eq-eq-phonons2"><a id="x37-52003r2"></a>\begin{equation} \del {}t\pdel L{\dot u_r}-\pdel L{u_r} = 0 = \ddot u_r + \Om ^2 u_r + \Gamma ^2(2u_r-u_{r+1}-u_{r-1}) \tag{7.2}\end{equation}</div>
+<p>Il ne faut pas oublier, en dérivant ces équations, que le terme impliquant <span class="m">\(u_s\)</span> dans le dernier terme du lagrangien (<a href="#eq-eq-phonons1">7.1</a>)
+apparait dans deux des termes de la somme : <span class="m">\(r=s\)</span> et <span class="m">\(r=s-1\)</span>. Ces équations forment un système d’équations
+linéaires couplées. Cherchons-en une solution ayant la forme d’une onde progressive, c’est-à-dire
+</p><div class="equation"><a id="x37-52004r3"></a>\begin{equation} u_r = A \er ^{i(qr-\om t)} \tag{7.3}\end{equation}</div>
+<p>Comme la variable <span class="m">\(u_r\)</span> est réelle, il est sous-entendu ici que nous prenons la partie réelle de cette expression et que
+l’amplitude <span class="m">\(A\)</span> peut être complexe. Le paramètre <span class="m">\(q\)</span> ne peut prendre que des valeurs comprises dans l’ensemble <span class="m">\(2\pi \ZZ /N\)</span>, en
+raison de la condition de périodicité. De plus, deux valeurs de <span class="m">\(q\)</span> séparées de <span class="m">\(2\pi \)</span> sont entièrement équivalentes. Il n’y a
+donc que <span class="m">\(N\)</span> valeurs physiquement distinctes de <span class="m">\(q\)</span> : </p><div class="equation"><a id="x37-52005r4"></a>\begin{equation} q = \frac {2\pi j}N \Quad j=0,1,\dots ,N-1 \tag{7.4}\end{equation}</div>
+<p>ou tout autre ensemble de <span class="m">\(N\)</span> entiers <span class="m">\(j\)</span> décalés de <span class="m">\(N\)</span> par rapport à celui-ci. En substituant cette forme dans l’équation
+(<a href="#eq-eq-phonons2">7.2</a>), on trouve la condition </p><div class="equation"><a id="x37-52006r5"></a>\begin{equation} -\om ^2 + \Om ^2 + \Gamma ^2\left [ 2 - \er ^{iq} - \er ^{-iq} \right ] = 0 \tag{7.5}\end{equation}</div>
+<p>La fréquence de l’onde est donc donnée par l’expression suivante : </p><div class="equation" id="eq-eq-om_q"><a id="x37-52007r6"></a>\begin{equation} \om _q = \sqrt {\Om ^2+2\Gamma ^2(1-\cos q)} = \sqrt {\Om ^2+4\Gamma ^2\sin ^2(q/2)} \tag{7.6}\end{equation}</div>
+<p>Cette dernière relation constitue la <em>relation de dispersion</em>, soit la relation entre la fréquence et le nombre d’onde
+d’une onde progressive.
+</p><p>Comme l’équation (<a href="#eq-eq-phonons2">7.2</a>) est linéaire, sa solution générale est une combinaison linéaire des solutions particulières
+trouvées ci-dessus, pour toutes les valeurs distinctes de <span class="m">\(q\)</span> : </p><div class="equation" id="eq-eq-u_r-t-"><a id="x37-52008r7"></a>\begin{equation} u_r(t) = \frac 1{\sqrt {N}} \sum _q \ut _q \er ^{i(qr-\om _q t)} \tag{7.7}\end{equation}</div>
+<p>où <span class="m">\(\ut _q\)</span> est une amplitude qui doit être déterminée d’après les conditions initiales du problème. Le facteur <span class="m">\(1/\sqrt {N}\)</span> a été
+introduit par convention, afin de fixer la normalisation de chacune des solutions indépendantes qui sont
+combinées. Cette solution générale est une superposition de modes de fréquences définies <span class="m">\(\om _q\)</span>. Du point de vue
+classique, le problème est dès lors résolu.
+</p><p>Les ondes qui se propagent ainsi sont des <em>modes collectifs </em>et ont, en mécanique quantique, un caractère
+corpusculaire autant qu’ondulatoire. Autrement dit, l’énergie contenue dans ces vibrations est quantifiée en
+multiples entiers de <span class="m">\(\hbar \om _q\)</span>, et chaque quantum d’oscillation se comporte comme une particule. En physique du solide,
+les quanta de vibration du réseau cristallin sont appelés <em>phonons</em>, et c’est ainsi que nous pourrions appeler les
+particules qui émergent du modèle simple (<a href="#eq-eq-phonons1">7.1</a>), même si à proprement parler on ne peut pas parler de phonons ici
+en raison du terme en <span class="m">\(\Om ^2\)</span> qui n’existe pas sur un véritable réseau cristallin. Mais ces phonons ne sont
+pas les billes d’origine qui, elles, sont liées et ne peuvent se propager; ce sont plutôt des particules
+<em>émergentes</em>.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse29.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="champ_scalaire.html">← 7. Le champ scalaire</a><a class="apres" href="champ_scalaire-B.html">Limite continue →</a></nav>
+</main>
+</div>
+</body>
+</html>

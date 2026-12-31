@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9.F Problèmes – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a><ol><li><a href="interactions-A.html"><b>A</b> Hamiltonien d’interaction</a></li><li><a href="interactions-B.html"><b>B</b> Diffusion entre particules : exemple</a></li><li><a href="interactions-C.html"><b>C</b> Calcul de la section efficace</a></li><li><a href="interactions-D.html"><b>D</b> Règles de Feynman</a></li><li><a href="interactions-E.html"><b>E</b> Potentiel de Yukawa</a></li><li><a aria-current="page" href="interactions-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="interactions-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="interactions.html">9. Interactions et diagrammes de Feynman</a></p>
+
+<h2 id="problemes5"><span class="num">F</span>   <a id="x54-79000F"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x54-79001r1"></a>
+<a id="x54-79002x1"></a>
+<p><span class="boite-num">Problème 9.1</span> Diagrammes de Feynman à l’ordre 4 pour le champ scalaire
+</p>
+</div>
+<p>Dessinez tous les diagrammes contribuant à l’amplitude de diffusion boson-boson au quatrième ordre de la
+théorie des perturbations. Trois sont déjà illustrés à l’éq. (<a href="interactions-D.html#eq-eq-scalairesO4">9.31</a>).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Partons du premier diagramme au 2e ordre (échange de <span class="m">\(q=p_1-p_3\)</span>). Chacune des 5 pattes (4 lignes externes et la ligne
+interne) peut porter une correction de self-énergie, ce qui fait 5 diagrammes :
+</p>
+<div class="rangee">
+<img src="figs/SOL-scalaireO4A.svg" alt="Figure" loading="lazy" style="width:100%;aspect-ratio:388/89">
+
+</div>
+<p>Chacun des deux vertex peut porter une correction de vertex, ce qui en fait 2 autres (les deux premiers
+diagrammes ci-dessous). On peut appliquer ces 7 corrections à chacun des trois diagrammes du 2e ordre (les deux
+autres s’obtiennent en échangeant <span class="m">\(p_3\leftrightarrow p_4\)</span>, ou en remplaçant l’échange en canal <span class="m">\(t\)</span> par l’annihilation en canal <span class="m">\(s\)</span>, <span class="m">\(q=p_1+p_2\)</span>), ce qui fait
+21 diagrammes. En plus, on peut ajouter les corrections en échelle, ou diagrammes en boîte, où les quatre
+particules externes sont attachées à une même boucle de quatre propagateurs. Il y en a trois, selon l’ordre dans
+lequel les pattes externes sont attachées à la boucle : <span class="m">\((1,2,4,3)\)</span>, <span class="m">\((1,2,3,4)\)</span> et <span class="m">\((1,4,2,3)\)</span> (les trois derniers diagrammes ci-dessous; les deux
+premiers de ces boîtes sont ceux de l’éq. (<a href="interactions-D.html#eq-eq-scalairesO4">9.31</a>), et le premier diagramme ci-dessous est le troisième de cette
+équation) :
+</p>
+<div class="rangee">
+<img src="figs/SOL-scalaireO4B.svg" alt="Figure" loading="lazy" style="width:100%;aspect-ratio:388/89">
+                                                                                         
+                                                                                         
+
+</div>
+<p>Au total, on compte donc 24 diagrammes.
+</p><p>Remarques : </p>
+     <ul class="itemize1">
+     <li class="itemize">
+     <p>Il existe aussi à cet ordre des diagrammes dits <em>têtards </em>(angl. <em>tadpoles</em>), dans lesquels une ligne se
+     termine sur une boucle fermée attachée par un seul vertex, comme dans les deux exemples suivants :
+</p>
+     <div class="rangee">
+     <img src="figs/SOL-scalaireO4C.svg" alt="Figure" loading="lazy" style="width:40%;aspect-ratio:150/89">
+
+     </div>
+     <p>On  peut  en  attacher  un  à  chacune  des  5  lignes  de  chacun  des  trois  diagrammes  du  2e  ordre
+     (15  diagrammes  en  tout).  La  partie  «têtard»  est  une  amplitude  pour  qu’une  seule  particule  de
+     quadri-impulsion nulle soit créée à partir du vide (ou absorbée par celui-ci) : elle traduit le fait
+     qu’en présence d’un terme en <span class="m">\(\phi ^3\)</span>, la valeur moyenne <span class="m">\(\L 0|\phi |0\R \)</span> dans le vide n’est plus nulle. On l’élimine en
+     redéfinissant le champ, <span class="m">\(\phi \to \phi -\L \phi \R \)</span> (ou en ajoutant au lagrangien un contre-terme linéaire en <span class="m">\(\phi \)</span>), de sorte que <span class="m">\(\L \phi \R =0\)</span> à
+     chaque ordre : ces diagrammes sont absorbés dans cette renormalisation de <span class="m">\(\L \phi \R \)</span> et on peut les omettre.
+     </p></li>
+     <li class="itemize">De même, les corrections de self-énergie sur les pattes externes (les quatre premiers diagrammes de
+     la première rangée) ne sont normalement pas incluses dans l’amplitude <span class="m">\(\Mcal \)</span> : elles servent à renormaliser
+     la masse et la normalisation du champ des particules externes. Seules les self-énergies sur les lignes
+     internes, les corrections de vertex et les boîtes contribuent alors directement à <span class="m">\(\Mcal \)</span> (3 + 6 + 3 = 12
+     diagrammes).</li></ul>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x54-79003r2"></a>
+<a id="x54-79004x2"></a>
+<p><span class="boite-num">Problème 9.2</span> Théorie en <span class="m">\(\phi ^4\)</span>
+</p>
+</div>
+<p>Supposons que le terme d’interaction entre des particules décrites par un champ scalaire <span class="m">\(\phi \)</span> ait la forme <span class="m">\(\frac g{4!} \phi ^4\)</span>, au lieu de <span class="m">\(\frac g{3!} \phi ^3\)</span>.
+Le seul changement à apporter aux règles de Feynman est que quatre lignes doivent émerger d’un vertex au lieu
+de trois.
+</p><p><span class="partie">A</span> Écrivez l’amplitude de diffusion <span class="m">\(\Mcal \)</span> pour le processus de collision comportant deux particules dans l’état initial et
+deux particules dans l’état final, à l’ordre le plus bas de la théorie des perturbations. Calculez ensuite la section
+différentielle de diffusion correspondante dans le référentiel du centre de masse (vous pouvez utiliser à cette fin la
+formule donnée dans le problème <a href="collisions-E.html#x35-50026x3">6.3</a> sans la démontrer, mais n’oubliez pas que les deux particules de l’état final
+                                                                                         
+                                                                                         
+sont identiques; voir l’éq. (<a href="interactions-C.html#eq-eq-section_scalaire">9.28</a>)).
+</p><p><span class="partie">B</span> Dessinez tous les diagrammes de Feynman qui corrigent cette amplitude à l’ordre suivant en théorie des
+perturbations.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> D’après les règles de Feynman, l’amplitude <span class="m">\(\Mcal \)</span> est donnée par <span class="m">\(i\Mcal = -ig\)</span>, donc <span class="m">\(\Mcal =-g\)</span>. La section différentielle dans le repère du
+centre de masse est donnée par </p><div class="equation"><a id="x54-79005r108"></a>\begin{equation} \del \s \Om = \frac 12{|\Mcal _{fi}|^2\over (8\pi )^2 E_\mathrm {tot}^2} \frac {|\pv _3|}{|\pv _1|} \tag{S.108}\end{equation}</div>
+
+<p>où <span class="m">\(E_\mathrm {tot}\)</span> est l’énergie totale des réactants, soit <span class="m">\(2E\)</span> si <span class="m">\(E\)</span> est l’énergie d’un des deux projectiles. Le préfacteur <span class="m">\(\hf \)</span> tient compte de
+l’identité des deux particules de l’état final, comme à l’éq. (<a href="interactions-C.html#eq-eq-section_scalaire">9.28</a>) : les configurations qui ne diffèrent que par
+l’échange des deux particules finales ne doivent être comptées qu’une fois (avec cette convention, la section
+efficace totale s’obtient en intégrant sur tout l’angle solide). Comme toutes les masses sont égales ici, <span class="m">\(|\pv _3|=|\pv _1|\)</span> et on obtient
+simplement </p><div class="equation"><a id="x54-79006r109"></a>\begin{equation} \del \s \Om = \frac 12\frac {g^2}{(8\pi )^2 4E^2} = \frac 12 \pfrac {g}{16\pi E}^2 \tag{S.109}\end{equation}</div>
+
+<p>ce qui est indépendant des angles. La section efficace totale est donc <span class="m">\(\s = 4\pi \times \frac 12\pfrac {g}{16\pi E}^2 = \frac {g^2}{128\pi E^2}\)</span>.
+</p><p><span class="partie">B</span>
+</p>
+<div class="rangee">
+<img src="figs/SOL-phi4.svg" alt="Figure" loading="lazy" style="width:25.7em;aspect-ratio:268/94">
+
+</div>
+<p>Plus les insertions de self-énergie sur chacune des pattes du diagramme d’ordre 1 calculé en <span class="partie">A</span> (4 autres
+diagrammes).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x54-79007r3"></a>
+<a id="x54-79008x3"></a>
+<p><span class="boite-num">Problème 9.3</span> Interaction entre deux types de bosons
+</p>
+</div>
+<p>Deux espèces de particules, de masses respectives <span class="m">\(m_1\)</span> et <span class="m">\(m_2\)</span>, sont décrites par des champ scalaires notés
+<span class="m">\(\phi _1\)</span> et <span class="m">\(\phi _2\)</span>. La densité lagrangienne décrivant leur comportement est définie par l’expression suivante :
+</p><div class="equation"><a id="x54-79009r51"></a>\begin{equation} \Lcal = \hff \left (\d _\mu \phi _1\d ^\mu \phi _1 - m_1^2\phi _1^2\right ) + \hff \left (\d _\mu \phi _2\d ^\mu \phi _2 - m_2^2\phi _2^2\right ) - \hff g\left (\phi _1\phi _2^2 + \phi _1^2\phi _2 \right ) \tag{9.51}\end{equation}</div>
+
+<p>Les règles de Feynman associées à cette théorie sont les mêmes que pour une champ scalaire simple, sauf
+que
+                                                                                         
+                                                                                         
+     </p><ol><li>Il faut distinguer les lignes associées au champ <span class="m">\(\phi _1\)</span> de celles associées au champ <span class="m">\(\phi _2\)</span>, par exemple en utilisant
+     des lignes tiretées pour le champ <span class="m">\(\phi _2\)</span> et des lignes pleines pour le champ <span class="m">\(\phi _1\)</span>.
+     </li><li>Il y a deux types de vertex, chacun associé à un facteur <span class="m">\(ig\)</span> : ceux desquels émergent deux lignes de
+     type 1 et une ligne de type 2, et ceux desquels émergent une ligne de type 1 et deux lignes de type
+     2.</li></ol>
+<p><span class="partie">A</span> Dessinez tous les diagrammes qui contribuent, à l’ordre <span class="m">\(g^2\)</span>, à l’amplitude du processus de collision <span class="m">\(1+1\to 1+1\)</span>
+(c’est-à-dire la collision de deux particules de type 1 donnant encore deux particules de type 1 dans l’état
+final).
+</p><p><span class="partie">B</span> Dessinez tous les diagrammes qui contribuent, à l’ordre <span class="m">\(g^2\)</span>, à l’amplitude du processus de collision <span class="m">\(1+1\to 2+2\)</span>
+(c’est-à-dire la collision de deux particules de type 1 donnant cette fois deux particules de type 2 dans l’état
+final).
+</p><p><span class="partie">C</span> Dessinez tous les diagrammes qui contribuent, à l’ordre <span class="m">\(g^2\)</span>, à l’amplitude du processus de collision <span class="m">\(1+2\to 1+2\)</span> (c’est-à-dire la
+collision de deux particules de types différents donnant encore deux particules de types différents dans l’état
+final).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span>
+</p>
+<div class="rangee">
+<img src="figs/SOL-phi1_phi2A.svg" alt="Figure" loading="lazy" style="width:25.7em;aspect-ratio:268/94">
+
+</div>
+<p><span class="partie">B</span>
+</p>
+<div class="rangee">
+<img src="figs/SOL-phi1_phi2B.svg" alt="Figure" loading="lazy" style="width:34.9em;aspect-ratio:364/94">
+
+</div>
+<p><span class="partie">C</span>
+</p>
+<div class="rangee">
+<img src="figs/SOL-phi1_phi2C.svg" alt="Figure" loading="lazy" style="width:34.9em;aspect-ratio:364/94">
+
+</div>
+</details></div>
+
+                                                                                         
+                                                                                         
+<div class="boite probleme"><div class="boite-titre">
+<a id="x54-79012r4"></a>
+<a id="x54-79013x4"></a>
+<p><span class="boite-num">Problème 9.4</span> Production de particules par une source externe
+</p>
+</div>
+<p>Un champ scalaire <span class="m">\(\phi (\rv ,t)\)</span> est couplé à une fonction oscillante <span class="m">\(f(\rv )\cos \Om t\)</span> via un terme qui s’ajoute à la densité lagrangienne
+habituelle : </p><div class="equation"><a id="x54-79014r52"></a>\begin{equation} \Lcal _1 = g \phi (\rv ,t)f(\rv )\cos \Om t \tag{9.52}\end{equation}</div>
+
+<p><span class="partie">A</span> Comment l’équation de Klein-Gordon est-elle modifiée par l’ajout de ce terme?
+</p><p><span class="partie">B</span> Écrivez le hamiltonien correspondant à <span class="m">\(\Lcal _1\)</span> en fonction des opérateurs de création et d’annihilation (<span class="m">\(a_\pv \)</span>, <span class="m">\(a^\dg _\pv \)</span>) et de la
+transformée de Fourier <span class="m">\(f_\pv \)</span> définie de la manière habituelle : </p><div class="equation"><a id="x54-79015r53"></a>\begin{equation} f(\rv ) = \frac 1\vol \sum _\pv f_\pv \er ^{i\pv \cdot \rv } \tag{9.53}\end{equation}</div>
+
+<p><span class="partie">C</span> La règle d’or de Fermi prend la forme suivante pour un système sur lequel s’applique une perturbation
+dépendant du temps <span class="m">\(H_1=V\cos \Om t\)</span> : </p><div class="equation"><a id="x54-79016r54"></a>\begin{equation} \Gamma _{i\to f} = 2\pi \ffrac 14|M_{fi}|^2\left [ \delta (E_f-E_i-\Om ) + \delta (E_f-E_i+\Om ) \right ] \tag{9.54}\end{equation}</div>
+
+<p>où, au premier ordre, <span class="m">\(M_{fi}=\L f|V|i\R \)</span>. Comme la perturbation dépend du temps, l’énergie n’est plus conservée, mais peut changer
+par <span class="m">\(\pm \Om \)</span> si la perturbation est harmonique.
+</p><p>À partir de cette formule, montrez que le taux de production <span class="m">\(\Gamma \)</span> de particules causé par la source <span class="m">\(f\)</span> est
+</p><div class="equation">\[ \Gamma = \frac {g^2}{8\pi } \sqrt {\Om ^2-m^2} |f_{\sqrt {\Om ^2-m^2}}|^2 \]</div>
+<p>Supposez que <span class="m">\(f\)</span> ne dépend que de la distance <span class="m">\(|\rv |\)</span> par rapport à l’origine.
+</p><p><span class="partie">D</span> Supposons que <span class="m">\(f\)</span> soit une fonction sans unités. Quelles sont les unités de <span class="m">\(g\)</span>? Les unités finales du taux de
+production sont-elles correctes?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> L’équation de Klein-Gordon s’obtient des équations de Lagrange pour un système continu : </p><div class="equation">\[ \pdel {}{x^\mu }\pdel {\Lcal }{\partial _\mu \phi } - \pdel \Lcal \phi = 0 \]</div>
+<p>À partir du lagrangien habituel </p><div class="equation">\[ \Lcal = \hff \d _\mu \phi \d ^\mu \phi - \hff m^2\phi ^2 \]</div>
+<p>cela donne </p><div class="equation">\[ \pdel {}{x^\mu }\d ^\mu \phi + m^2\phi = \d _\mu \d ^\mu \phi + m^2\phi = 0 \]</div>
+<p>Avec le terme supplémentaire </p><div class="equation">\[ \Lcal _1 = g\phi f\cos \Om t \]</div>
+<p>cette équation est modifiée ainsi : </p><div class="equation">\[ \d _\mu \d ^\mu \phi + m^2\phi - gf\cos \Om t = 0 \mtext {ou} \phidd -\lap \phi +m^2\phi = gf\cos \Om t \]</div>
+<p><span class="partie">B</span> Le hamiltonien correspondant à <span class="m">\(\Lcal _1\)</span> est </p><div class="equation">\[ H_1 = -g\cos \Om t \int \dr ^3 r\; \phi (\rv ,t)f(\rv ) \]</div>
+<p>On doit substituer l’expression de <span class="m">\(\phi \)</span> dans la représentation de Schrödinger (c’est-à-dire sans la dépendance en
+temps des opérateurs de création et d’annihilation) : </p><div class="equation">\[ \phi (\rv ) = \frac 1{\sqrt {\vol }}\sum _\pv \frac 1{\sqrt {2\om _\pv }} \left ( a_\pv \er ^{i\pv \cdot \rv } + a_{\pv }^\dg \er ^{-i\pv \cdot \rv }\right )~~. \]</div>
+<p>La perturbation a donc l’expression suivante : </p><div class="equation">\begin{align*} H_1 &amp;= -g\cos \Om t \frac 1{\vol ^{3/2}}\sum _{\pv ,\pv '}\int \dr ^3 r\; \frac 1{\sqrt {2\om _\pv }} \left ( a_\pv \er ^{i\pv \cdot \rv } + a_{\pv }^\dg \er ^{-i\pv \cdot \rv }\right ) f_{\pv '} \er ^{i\pv '\cdot \rv } \\ &amp;= -g\cos \Om t \frac 1{\vol ^{1/2}}\sum _{\pv ,\pv '} \frac 1{\sqrt {2\om _\pv }} \left ( a_\pv \delta _{\pv +\pv '}+ a_{\pv }^\dg \delta _{\pv -\pv '}\right ) f_{\pv '} \\ &amp;= -g\cos \Om t \frac 1{\vol ^{1/2}}\sum _{\pv } \frac 1{\sqrt {2\om _\pv }} \left ( a_\pv f_{-\pv }+ a_{\pv }^\dg f_{\pv }\right ) \\ \end{align*}</div>
+<p><span class="partie">C</span> L’état initial est le vide : <span class="m">\(|i\R = |0\R \)</span>. L’état final comporte un seul boson : <span class="m">\(|f\R = |\qv \R \)</span>. L’élément de matrice est </p><div class="equation">\begin{align*} \L f|V|i\R &amp;= -g\frac 1{\vol ^{1/2}} \sum _{\pv } \frac 1{\sqrt {2\om _\pv }} \L 0|a_\qv \left ( a_\pv f_{-\pv }+ a_{\pv }^\dg f_{\pv }\right ) |0\R \\ &amp;= -g\frac 1{\vol ^{1/2}} \frac 1{\sqrt {2\om _\qv }} \L 0|a_\qv a_\qv ^\dg |0\R f_{\qv } \\ &amp;= -g\frac 1{\vol ^{1/2}} \frac 1{\sqrt {2\om _\qv }} f_{\qv } \end{align*}</div>
+                                                                                         
+                                                                                         
+<p>Donc </p><div class="equation">\[ \Gamma _{i\to f} = 2\pi \ffrac 14 g^2 \frac 1\vol \frac 1{2\om _\qv } |f_{\qv } |^2 \delta (E_f-E_i-\Om ) \]</div>
+<p>Seule la première fonction delta contribue, car <span class="m">\(E_f&gt;E_i\)</span> et <span class="m">\(\Om &gt;0\)</span>. En sommant sur les vecteurs d’onde, on trouve le taux total de
+production </p><div class="equation">\[ \Gamma = 2\pi \ffrac 14 g^2 \frac 1\vol \sum _\qv \frac 1{2\om _\qv } |f_{\qv } |^2 \delta (E_f-E_i-\Om ) = 2\pi \ffrac 14 g^2\int \frac {\dr ^3 q}{(2\pi )^3}\frac 1{2\om _\qv } |f_{\qv } |^2 \delta (\om _\qv -\Om ) \]</div>
+<p>Comme <span class="m">\(f(\rv )\)</span> est isotrope, sa transformée de Fourier l’est aussi (donc on peut la noter <span class="m">\(f_q\)</span>, comme on peut noter <span class="m">\(\om _\qv =\om _q=\sqrt {q^2+m^2}\)</span>) et on
+peut passer en coordonnées sphériques : </p><div class="equation">\[ \Gamma =\frac {g^2}{8\pi }\int _0^\infty \dr q q^2\frac 1{\om _q} |f_q |^2 \delta (\om _q-\Om ) \]</div>
+<p>Afin de profiter de la fonction delta, nous procédons au changement de variable <span class="m">\(q\to E=\om _q=\sqrt {q^2+m^2}\)</span>, tel que <span class="m">\(q\dr q = E\dr E\)</span>. La variable <span class="m">\(E\)</span> varie de <span class="m">\(m\)</span> à
+l’infini et donc </p><div class="equation">\[ \Gamma =\frac {g^2}{8\pi }\int _m^\infty \dr E\; q |f_q |^2 \delta (E-\Om ) = \frac {g^2}{8\pi } q|f_q |^2 \mtext {où} q=\sqrt {\Om ^2-m^2} \]</div>
+<p>Cette dernière égalité ne vaut que si <span class="m">\(\Om \geq m\)</span>, bien sûr. Dans le cas contraire, la fonction delta n’appartient pas au
+domaine d’intégration et le résultat est nul. Physiquement, cela provient du fait que la fréquence <span class="m">\(\Om \)</span> n’est
+alors pas assez élevée pour créer des quanta d’énergie minimale <span class="m">\(m\)</span>. Le résultat final peut donc s’écrire
+</p><div class="equation">\[ \Gamma = \frac {g^2}{8\pi } \sqrt {\Om ^2-m^2} |f_{\sqrt {\Om ^2-m^2}}|^2 \]</div>
+<p>Notons que <span class="m">\(f\)</span> doit avoir une composante de Fourier à la valeur <span class="m">\(\sqrt {\Om ^2-m^2}\)</span>. Par exemple, si <span class="m">\(f(\rv )\)</span> est uniforme, sa transformée de
+Fourier est une fonction delta à <span class="m">\(\qv =0\)</span> et donc le taux de production est nul. Si, au contraire, la fonction <span class="m">\(f(\rv )\)</span> est une fonction
+delta, alors <span class="m">\(f_q\)</span> est uniforme et le taux de production est non nul. Le taux augmente alors avec <span class="m">\(\Om \)</span> en raison de l’espace
+des phases accru.
+</p><p><span class="partie">D</span> Si <span class="m">\(f\)</span> est sans unités, alors <span class="m">\(g\phi \)</span> a les unités d’une densité lagrangienne, soit <span class="m">\(1/L^4\)</span>. Ce sont aussi les unités de <span class="m">\(m^2\phi ^2\)</span>, donc <span class="m">\(\phi \)</span> a les
+unités de <span class="m">\(1/L\)</span>. Donc <span class="m">\([g] = L^{-3}\)</span>. Comme <span class="m">\(f\)</span> est sans unités, <span class="m">\([f_\qv ]=L^3\)</span>. Donc <span class="m">\([gf_\qv ]=1\)</span>. Donc, en fin de compte, <span class="m">\([\Gamma ]=[\Om ]=L^{-1}\)</span>, soit une fréquence, ce qui est
+correct.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x54-79017r5"></a>
+<a id="x54-79018x5"></a>
+<p><span class="boite-num">Problème 9.5</span> champ scalaire dans un potentiel externe
+</p>
+</div>
+<p>Une façon de décrire l’interaction du champ scalaire <span class="m">\(\phi \)</span> avec un potentiel externe donné est d’ajouter le terme
+suivant à la densité lagrangienne : </p><div class="equation"><a id="x54-79019r55"></a>\begin{equation} \Lcal _1 = -\phi ^2 V(x) \tag{9.55}\end{equation}</div>
+
+<p>où <span class="m">\(V(x)\)</span> est une fonction donnée de l’espace-temps (le «potentiel»).
+</p><p><span class="partie">A</span> Comment l’équation du mouvement (l’équation de Klein-Gordon) est-elle modifiée par l’ajout de ce
+terme?
+</p><p><span class="partie">B</span> Dans le cas où <span class="m">\(V(x)\)</span> ne dépend pas du temps (donc dans un référentiel particulier, celui associé au potentiel externe),
+quelle forme prend le hamiltonien de la perturbation <span class="m">\(H_1\)</span> exprimé en fonction des opérateurs de création et
+d’annihilation du champ et de la transformée de Fourier <span class="m">\(V_\qv \)</span> du potentiel <span class="m">\(V(\rv )\)</span>?
+</p><p><span class="partie">C</span> En présence d’un potentiel externe <span class="m">\(V(\rv )\)</span> indépendant du temps, quelle est l’amplitude <span class="m">\(\Mcal \)</span> de diffusion d’un quantum du
+champ d’un état de quantité de mouvement <span class="m">\(\pv _1\)</span> vers un état de quantité de mouvement <span class="m">\(\pv _2\)</span>? Commencez le
+calcul dans la normalisation discrète des états et donner la réponse finale dans la normalisation
+relativiste.
+                                                                                         
+                                                                                         
+</p><p><span class="partie">D</span> Normalement, un processus par lequel une particule initiale de quantité de mouvement <span class="m">\(\pv _1\)</span> produit dans
+l’état final deux particules de quantités de mouvement <span class="m">\(\pv _2\)</span> et <span class="m">\(\pv _3\)</span> sous l’influence d’une interaction en <span class="m">\(\phi ^3\)</span> est
+impossible (expliquez pourquoi!), mais en présence d’un potentiel externe, cela est différent. Expliquez
+comment ce processus est possible au deuxième ordre de la théorie des perturbation (en considérant
+à la fois l’interaction en <span class="m">\(\phi ^3\)</span> et le potentiel externe comme des perturbations d’ordres équivalents) et
+illustrez les états intermédiaires possibles à l’aide de diagrammes du même genre que ceux de la
+fig. <a href="interactions-B.html#fig-9.1">9.1</a>.
+</p><p><span class="partie">E</span> En rapport avec la partie précédente, quelle genre de section différentielle de diffusion devrait-on considérer?
+Autrement dit, quels seraient les éléments différentiels de la section efficace? Par unité d’angle solide de quelles
+particules et par unité différentielle de quelle autre quantité?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> On doit ajouter au terme en <span class="m">\(m^2\phi \)</span> de l’équation un terme en <span class="m">\(V(x)\phi \)</span>, car en fait <span class="m">\(m^2\)</span> se comporte comme un potentiel constant :
+il intervient de la même manière dans l’action. Donc l’équation modifiée est </p><div class="equation">\begin{equation*} \phidd - \lap \phi + m^2\phi = -2V(x)\phi \end{equation*}</div>
+<p><span class="partie">B</span> Le hamiltonien associé au potentiel est </p><div class="equation">\begin{align*} H_1 &amp;= \int \dr ^3 r\; \phi (\rv )^2V(\rv ) \\ &amp;= \frac 1{\vol }\sum _{\pv ,\pv '}\int \dr ^3 r\;\frac 1{\sqrt {4\om _\pv \om _{\pv '}}} \left ( a_\pv \er ^{i\pv \cdot \rv } + a_{\pv }^\dg \er ^{-i\pv \cdot \rv }\right )\left ( a_{\pv '}\er ^{i\pv '\cdot \rv } + a_{\pv '}^\dg \er ^{-i\pv '\cdot \rv }\right )V(\rv ) \\ &amp;= \frac 1{\vol }\sum _{\pv ,\pv '}\int \dr ^3 r\;\frac 1{\sqrt {4\om _\pv \om _{\pv '}}} \left ( a_\pv a_{\pv '}\er ^{i(\pv +\pv ')\cdot \rv } + a_\pv a^\dg _{\pv '}\er ^{i(\pv -\pv ')\cdot \rv } + a^\dg _\pv a_{\pv '}\er ^{i(-\pv +\pv ')\cdot \rv } + a^\dg _\pv a^\dg _{\pv '}\er ^{-i(\pv +\pv ')\cdot \rv } \right )V(\rv ) \\ &amp;= \frac 1{\vol }\sum _{\pv ,\pv '}\frac 1{\sqrt {4\om _\pv \om _{\pv '}}}\left ( a_\pv a_{\pv '}V_{-\pv -\pv '} + a_\pv a^\dg _{\pv '}V_{-\pv +\pv '} + a^\dg _\pv a_{\pv '}V_{\pv -\pv '} + a^\dg _\pv a^\dg _{\pv '}V_{\pv +\pv '} \right ) \\ &amp;= \frac 1{\vol }\sum _{\pv ,\qv }\frac 1{\sqrt {4\om _\pv \om _{\pv +\qv }}}V_{\qv }\left ( a_\pv a_{-\qv -\pv } + a_\pv a^\dg _{\pv +\qv }+ a^\dg _{\pv +\qv } a_{\pv } + a^\dg _{-\pv } a^\dg _{\pv +\qv } \right ) \end{align*}</div>
+<p>Notons que chaque terme de cette expression ajoute au système une quantité de mouvement <span class="m">\(\qv \)</span>, qui est le transfert
+de quantité de mouvement effectué par le potentiel externe.
+</p><p><span class="partie">C</span> Les états initial et final sont </p><div class="equation">\begin{equation*} |i\R = a_{p_1}^\dg |0\R \Quad |f\R = a_{p_2}^\dg |0\R \end{equation*}</div>
+<p>Au premier ordre en théorie des perturbations en <span class="m">\(V\)</span>, l’amplitude <span class="m">\(M\)</span> pour passer de <span class="m">\(|i\R \)</span> à <span class="m">\(|f\R \)</span> est </p><div class="equation">\begin{equation*} M = \L f|H_1|i\R = \L 0|a_{\pv _2}H_1 a_{\pv _1}^\dg |0\R \end{equation*}</div>
+<p>Deux termes dans la somme de la partie <span class="partie">B</span> contribuent : (i) <span class="m">\(a^\dg _{\pv +\qv } a_{\pv }V_{\qv }\)</span> où <span class="m">\(\pv =\pv _1\)</span> et <span class="m">\(\pv +\qv =\pv _2\)</span>, soit <span class="m">\(\qv =\pv _2-\pv _1\)</span> et (ii) <span class="m">\(a_\pv a^\dg _{\pv +\qv }V_{\qv }\)</span> où <span class="m">\(\pv =\pv _1\)</span> et <span class="m">\(\pv +\qv =\pv _2\)</span>, soit encore <span class="m">\(\qv = \pv _2-\pv _1\)</span>. Les deux
+contributions sont identiques (les éléments de matrice sont 1) et il reste </p><div class="equation">\begin{equation*} M = \frac 2\vol \frac 1{\sqrt {4\om _{\pv _1}\om _{\pv _2}}}V_{\pv _2-\pv _1} \end{equation*}</div>
+<p>En passant à la normalisation relativiste, on se débarrasse du facteur volume et des facteurs <span class="m">\(2\om _{\pv _{1,2}}\)</span> et il reste simplement
+</p><div class="equation">\begin{equation*} M = 2V_{\pv _2-\pv _1} \end{equation*}</div>
+<p>ce qui nous ramène au cas étudié plus tôt de la diffusion par un potentiel (section <a href="collisions-B.html#diffusion-par-un-potentiel">6.B</a>).
+</p><p><span class="partie">D</span> Le processus d’une particule de masse <span class="m">\(m\)</span> se désintégrant en deux particules de masse <span class="m">\(m\)</span> est impossible simplement
+par conservation de l’énergie et de la quantité de mouvement, comme on le constate si on se place dans le
+référentiel de la particule initiale : l’énergie initiale y est <span class="m">\(m\)</span>, alors que l’énergie finale est au moins <span class="m">\(2m\)</span>. De manière
+invariante : <span class="m">\(p_1^2=m^2\)</span>, alors que <span class="m">\((p_2+p_3)^2\geq 4m^2\)</span>.
+</p><p>Cela n’est plus vrai si un potentiel externe est présent, car la quantité de mouvement des particules n’est plus
+conservée : le potentiel fournit la quantité de mouvement <span class="m">\(\qv = \pv _2+\pv _3-\pv _1\)</span>. Comme le potentiel est indépendant du temps,
+l’énergie est toujours conservée (<span class="m">\(\om _1=\om _2+\om _3\)</span>), ce qui exige que l’énergie de la particule incidente soit au moins <span class="m">\(2m\)</span> dans le
+référentiel du potentiel.
+</p><p>La perturbation compte maintenant deux termes de natures différentes : le potentiel externe (<span class="m">\(H_1\)</span>, qui change le
+nombre de particules de <span class="m">\(0\)</span> ou <span class="m">\(\pm 2\)</span>) et la perturbation en <span class="m">\(g\phi ^3\)</span> (<span class="m">\(H_2\)</span>, qui le change de <span class="m">\(\pm 1\)</span> ou <span class="m">\(\pm 3\)</span>). Comme le nombre de particules passe
+de 1 à 2, ni l’un ni l’autre ne peut agir seul au premier ordre, et au deuxième ordre chacun des deux termes doit
+contribuer un facteur à l’amplitude : on doit compter des contributions en <span class="m">\(\L f|H_2|n\R \L n|H_1|i\R \)</span> (le potentiel agit en premier) et en <span class="m">\(\L f|H_1|n\R \L n|H_2|i\R \)</span> (le
+vertex <span class="m">\(g\)</span> agit en premier). Il y a six états intermédiaires possibles, illustrés sur la figure ci-dessous (point noir :
+vertex <span class="m">\(g\)</span>; disque rouge : potentiel <span class="m">\(V_\qv \)</span>) :
+     </p><ol><li>Le terme <span class="m">\(a^\dg a\)</span> de <span class="m">\(H_1\)</span> diffuse la particule initiale : <span class="m">\(|n\R = a^\dg _{\pv _1+\qv }|0\R \)</span>; ensuite un terme <span class="m">\(a^\dg a^\dg a\)</span> de <span class="m">\(H_2\)</span> la transforme en deux particules <span class="m">\(\pv _2\)</span> et
+     <span class="m">\(\pv _3\)</span>.
+     </li><li>Un terme <span class="m">\(a^\dg a^\dg a\)</span> de <span class="m">\(H_2\)</span> transforme la particule initiale en deux particules : <span class="m">\(|n\R = a^\dg _{\pv _3}a^\dg _{\pv _2-\qv }|0\R \)</span>; ensuite le terme <span class="m">\(a^\dg a\)</span> de <span class="m">\(H_1\)</span> diffuse la
+     particule <span class="m">\(\pv _2-\qv \)</span> vers <span class="m">\(\pv _2\)</span>.
+     </li><li>Comme (B), avec <span class="m">\(\pv _2\)</span> et <span class="m">\(\pv _3\)</span> échangés : <span class="m">\(|n\R = a^\dg _{\pv _2}a^\dg _{\pv _3-\qv }|0\R \)</span>.
+     </li><li>Le terme <span class="m">\(a^\dg a^\dg \)</span> de <span class="m">\(H_1\)</span> crée une paire à partir du vide : <span class="m">\(|n\R = a^\dg _{\pv _1}a^\dg _{\pv _2}a^\dg _{\qv -\pv _2}|0\R \)</span>; ensuite un terme <span class="m">\(a^\dg a a\)</span> de <span class="m">\(H_2\)</span> absorbe la particule initiale et
+     la particule <span class="m">\(\qv -\pv _2\)</span> et produit la particule <span class="m">\(\pv _3\)</span>.
+     </li><li>Comme (D), avec <span class="m">\(\pv _2\)</span> et <span class="m">\(\pv _3\)</span> échangés : <span class="m">\(|n\R = a^\dg _{\pv _1}a^\dg _{\pv _3}a^\dg _{\qv -\pv _3}|0\R \)</span>.
+     </li><li>Le terme <span class="m">\(a^\dg a^\dg a^\dg \)</span> de <span class="m">\(H_2\)</span> crée trois particules à partir du vide : <span class="m">\(|n\R = a^\dg _{\pv _1}a^\dg _{\pv _2}a^\dg _{\pv _3}a^\dg _{-\pv _2-\pv _3}|0\R \)</span>; ensuite le terme <span class="m">\(aa\)</span> de <span class="m">\(H_1\)</span> annihile la particule initiale
+     et la particule <span class="m">\(-\pv _2-\pv _3 = -\pv _1-\qv \)</span>.</li></ol>
+<p>Il n’y a pas d’autre possibilité : par exemple, si <span class="m">\(H_1\)</span> crée une paire <span class="m">\(\pv _2,\pv _3\)</span>, il faudrait ensuite que <span class="m">\(H_2\)</span> fasse disparaitre la particule
+<span class="m">\(\pv _1\)</span> seule, ce qu’il ne peut faire (un terme <span class="m">\(a^\dg aa\)</span> qui annihilerait <span class="m">\(\pv _1\)</span> et <span class="m">\(\pv _2\)</span> pour recréer <span class="m">\(\pv _2\)</span> ne conserve la quantité de mouvement
+que si <span class="m">\(\pv _1=0\)</span>). Comme dans le cas de la diffusion étudiée dans ce chapitre, ces six contributions se regroupent deux à
+deux en trois diagrammes de Feynman, qui ne diffèrent que par l’ordre temporel des deux vertex : (A) et
+(F) correspondent au diagramme où le potentiel agit sur la ligne de la particule initiale, (B) et (D)
+à celui où il agit sur la ligne de la particule <span class="m">\(\pv _2\)</span>, (C) et (E) à celui où il agit sur la ligne de la particule
+<span class="m">\(\pv _3\)</span>.
+</p>
+<div class="figure-nc">
+<img src="figs/SOL-pot_externe.svg" alt="Figure" loading="lazy" style="width:35.4em;aspect-ratio:498.657/272.375">
+
+</div>
+<p><span class="partie">E</span> Dans l’état final, les direction des deux particules ne sont pas déterminées par une loi de conservation, ni
+l’énergie de l’une des particules (même si l’énergie totale des deux particules est déterminée par
+la conservation de l’énergie). On doit considérer ici une section efficace différentielle de la forme
+</p><div class="equation">\begin{equation*} \frac {\dr \sigma }{\dr \Om _1 \dr \Om _2\dr E_2} \end{equation*}</div>
+<p>par unité d’angle solide de chacune des deux particules, et par unité d’énergie d’une des deux particules (disons, la
+deuxième).
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse44.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="interactions-E.html">← Potentiel de Yukawa</a><a class="apres" href="spin.html">10. Spin et transformations de Lorentz →</a></nav>
+</main>
+</div>
+</body>
+</html>

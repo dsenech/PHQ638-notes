@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>14.B Photons – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a><ol><li><a href="photons-A.html"><b>A</b> Quantification du champ électromagnétique</a></li><li><a aria-current="page" href="photons-B.html"><b>B</b> Photons</a></li><li><a href="photons-C.html"><b>C</b> Problèmes</a></li></ol><p class="vue"><a href="photons-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="photons.html">14. Photons</a></p>
+
+<h2 id="photons1"><span class="num">B</span>   <a id="x80-125000B"></a>Photons</h2>
+<p>L’interprétation de ce résultat est identique à celle qui a été établie pour les quanta du champ scalaire. À chaque
+vecteur d’onde <span class="m">\(\qv \)</span> et polarisation <span class="m">\(j=1,2\)</span> du champ électromagnétique correspond un oscillateur harmonique de fréquence <span class="m">\(\om _q = q =|\qv |\)</span>.
+L’état fondamental du champ électromagnétique est le produit tensoriel des états fondamentaux de tous les
+oscillateurs. On le note encore <span class="m">\(|0\R \)</span>. L’opérateur </p><div class="equation"><a id="x80-125001r20"></a>\begin{equation} N_{j\qv } = a^\dg _{j\qv }a_{j\qv } \tag{14.20}\end{equation}</div>
+<p>représente le nombre de photons de vecteur d’onde <span class="m">\(\qv \)</span> et de polarisation <span class="m">\(j\)</span>. L’énergie du champ est alors la somme des
+énergies des photons : </p><div class="equation"><a id="x80-125002r21"></a>\begin{equation} H = \sum _{j,\qv } \om _q N_{j\qv } \tag{14.21}\end{equation}</div>
+<p>Il est également simple de démontrer que la quantité de mouvement du champ, définie comme </p><div class="equation"><a id="x80-125003r22"></a>\begin{equation} \Pv = \int \dr ^3 r\, \Ev \pvec \Bv \tag{14.22}\end{equation}</div>
+<p>s’exprime ainsi en fonction des opérateurs de nombre : </p><div class="equation"><a id="x80-125004r23"></a>\begin{equation} \Pv = \sum _{j,\qv } \qv N_{j\qv } \tag{14.23}\end{equation}</div>
+<p>Donc les quantités physiques (énergie, quantité de mouvement) sont quantifiées, et <span class="m">\(N_{j\qv }\)</span> représente le
+nombre de ces quanta associés à un vecteur d’onde et une polarisation donnés, donc le nombre de
+photons. La différence essentielle entre le champ électromagnétique et le champ scalaire est la nature
+vectorielle du premier, qui entraine l’existence de polarisations. Par contre, la condition (<a href="photons-A.html#eq-eq-jauge_de_coulomb2">14.10</a>) interdit la
+polarisation longitudinale (dans la direction du vecteur d’onde) et il ne reste que deux polarisations
+transverses.
+</p><p>Notons enfin que le photon n’a pas de masse. Pour qu’il en ait une, il faudrait ajouter au lagrangien du champ
+électromagnétique le terme suivant : </p><div class="equation"><a id="x80-125005r24"></a>\begin{equation} \ffrac 12 m^2 A_\mu A^\mu \tag{14.24}\end{equation}</div>
+<p>Notez le signe positif devant <span class="m">\(m^2\)</span>, à la différence du champ scalaire. Dans la jauge de Coulomb, cela se traduirait par
+un ajout <span class="m">\(-m^2\Av _\qv \cdot \Av _{-\qv }\)</span> dans le lagrangien, ou l’opposé dans le hamiltonien, ce qui mènerait effectivement à la relation de
+dispersion <span class="m">\(\om _\qv ^2 = m^2 + \qv ^2\)</span> associée à une particule de masse <span class="m">\(m\)</span>. Voir aussi le problème <a href="champ_scalaire-E.html#x41-63002x1">7.1</a>. <span class="marge">Prob. <a href="champ_scalaire-E.html#x41-63002x1">7.1</a></span> Par contre, comme mentionné
+à la page <span class="renvoi-page"><a href="EM-B.html#x74-115005rdoc">13.B</a></span>, un terme en <span class="m">\(A_\mu A^\mu \)</span> n’est pas invariant de jauge et ne peut donc pas figurer dans le lagrangien du champ
+électromagnétique.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+                                                                                         
+                                                                                         
+<ol><li>L’invariance de jauge complique la quantification du champ électromagnétique : il faut d’abord <em>fixer
+     une jauge</em>. On impose ici la <em>jauge de Coulomb </em><span class="m">\(\diver \Av =0\)</span> (<a href="photons-A.html#eq-eq-jauge_de_coulomb">14.1</a>), toujours réalisable puisque l’équation <span class="m">\(\lap \xi =\diver \Av \)</span> admet
+     une solution explicite. En l’absence de sources, la loi de Gauss se réduit alors à <span class="m">\(\lap \Phi =0\)</span>, dont la solution
+     dans l’espace infini est <span class="m">\(\Phi =0\)</span>.
+     </li><li>Le  lagrangien  libre  se  réduit  à  <span class="m">\(\hf (\Ev ^2-\Bv ^2)\)</span>,  le  moment  conjugué  au  potentiel  vecteur  est  <span class="m">\(\piv =\d _t\Av \)</span>,  et  la  densité
+     hamiltonienne redonne bien <span class="m">\(\hf (\Ev ^2+\Bv ^2)\)</span>.
+     </li><li>En transformées de Fourier (<a href="photons-A.html#eq-eq-TdF">14.8</a>), la condition de jauge devient <span class="m">\(\qv \cdot \Av _\qv =0\)</span> (<a href="photons-A.html#eq-eq-jauge_de_coulomb2">14.10</a>) : le potentiel vecteur est
+     perpendiculaire au vecteur d’onde – d’où le nom de <em>jauge transverse </em>– et n’a que deux composantes
+     indépendantes. Développé sur deux vecteurs de polarisation orthogonaux à <span class="m">\(\qv \)</span>, le lagrangien devient
+     celui de deux champs scalaires indépendants de fréquence <span class="m">\(\om _q=|\qv |\)</span>.
+     </li><li>La quantification suit alors exactement celle du champ scalaire : deux familles d’opérateurs d’échelle
+     <span class="m">\(a_{j\qv }\)</span>, un hamiltonien <span class="m">\(\sum \om _q(a^\dg a+\hf )\)</span>, et le développement en modes (<a href="photons-A.html#eq-Avsa">14.19</a>) du potentiel vecteur.
+     </li><li>L’interprétation est la même que pour le champ scalaire : à chaque couple <span class="m">\((\qv ,j)\)</span> correspond un oscillateur
+     harmonique, et <span class="m">\(N_{j\qv }=a^\dg _{j\qv }a_{j\qv }\)</span> compte les <em>photons </em>de ce mode. L’énergie du champ et sa quantité de mouvement <span class="m">\(\Pv =\int \dr ^3r\,\Ev \pvec \Bv \)</span>
+     s’expriment toutes deux comme des sommes pondérées de ces nombres d’occupation.
+     </li><li>La seule vraie différence avec le champ scalaire tient à la nature vectorielle du champ, qui introduit
+     la polarisation. La condition transverse interdit cependant la polarisation longitudinale : il ne reste
+     que deux polarisations.
+     </li><li>Le photon est sans masse. Lui en donner une exigerait un terme <span class="m">\(\hf m^2A_\mu A^\mu \)</span> – avec un signe opposé à celui du
+     champ scalaire –, qui produirait bien la dispersion <span class="m">\(\om ^2_\qv =m^2+\qv ^2\)</span>, mais qui n’est pas invariant de jauge et ne peut
+     donc figurer dans le lagrangien.</li></ol>
+</div>
+
+
+<a id="tailtse65.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="photons-A.html">← Quantification du champ électromagnétique</a><a class="apres" href="photons-C.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

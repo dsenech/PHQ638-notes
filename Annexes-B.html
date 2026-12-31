@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>27.B Unités électromagnétiques – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a><ol><li><a href="Annexes-A.html"><b>A</b> Constantes physiques et facteurs de conversion</a></li><li><a aria-current="page" href="Annexes-B.html"><b>B</b> Unités électromagnétiques</a></li><li><a href="Annexes-C.html"><b>C</b> Vecteurs et tenseurs</a></li><li><a href="Annexes-D.html"><b>D</b> Groupes définis par des matrices</a></li><li><a href="Annexes-E.html"><b>E</b> Tableau des principales particules subatomiques</a></li></ol><p class="vue"><a href="Annexes-complet.html">Tout le chapitre sur une page</a></p></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="Annexes.html">27. Annexes</a></p>
+
+<h2 id="unites-electromagnetiques"><span class="num">B</span>   <a id="x146-283000B"></a>Unités électromagnétiques</h2>
+<p>Les unités électromagnétiques sont souvent l’objet de confusion, car plusieurs systèmes différents sont utilisés en
+physique. Le tableau ci-dessous résume les différents systèmes (nous avons restauré la vitesse de la lumière
+<span class="m">\(c\)</span>, pour rendre la discussion indépendante du système d’unités naturelles). On y définit plusieurs
+constantes, en fonction desquelles les équations de Maxwell microscopiques prennent la forme suivante :
+</p><div class="equation"><a id="x146-283001r1"></a>\begin{equation} \begin{aligned} \diver \Ev &amp; = 4 \pi k_c \rho &amp; \diver \Bv &amp; = 0 \\ \rot \Ev + \alpha _L \pdel \Bv t &amp; = 0 \Quad &amp; \rot \Bv - \frac {\alpha _B}{k_c} \pdel \Ev t &amp; = 4 \pi \alpha _B \Jv \end{aligned} \tag{27.1}\end{equation}</div>
+<p>D’autre part, la loi de Coulomb et la loi de Biot-Savart prennent les formes suivantes : </p><div class="equation"><a id="x146-283002r2"></a>\begin{equation} \Fv = k_c\frac {q_1 q_2}{r^2} \Quad \dr \Bv = \alpha _B I \frac {\dr \lv \pvec \rv }{r^3} \tag{27.2}\end{equation}</div>
+<p>La force par unité de longueur entre deux fils parallèles séparés d’une distance <span class="m">\(d\)</span> et portant des courants <span class="m">\(I_1\)</span> et <span class="m">\(I_2\)</span> est
+</p><div class="equation"><a id="x146-283003r3"></a>\begin{equation} \frac {\dr F}{\dr L} = 2 k_a\frac {I_1 I_2}{d} \tag{27.3}\end{equation}</div>
+<p>et la force magnétique s’exprime comme </p><div class="equation"><a id="x146-283004r4"></a>\begin{equation} \Fv = \alpha _L q \vv \pvec \Bv \tag{27.4}\end{equation}</div>
+<p>Les champs macroscopiques <span class="m">\(\Hv \)</span> et <span class="m">\(\Dv \)</span> sont définis de la manière suivante : </p><div class="equation"><a id="x146-283005r5"></a>\begin{equation} \Dv = \epsilon _0 \Ev + \lambda \Pv \Quad \Hv = \frac 1{\mu _0}\Bv - \lambda '\Mv \tag{27.5}\end{equation}</div>
+<p>De sorte que les équations de Maxwell pour les champs macroscopiques prennent la forme </p><div class="equation"><a id="x146-283006r6"></a>\begin{equation} \begin{aligned} \diver \Dv &amp; = 4 \pi \epsilon _0 k_c \rho &amp; \diver \Bv &amp; = 0 \\ \rot \Ev + \alpha _L \pdel \Bv t &amp; = 0 \Quad &amp; \rot \Hv - \frac {\alpha _B}{k_c\mu _0\epsilon _0} \pdel \Dv t &amp; = \frac {4 \pi \alpha _B}{\mu _0} \Jv \end{aligned} \tag{27.6}\end{equation}</div>
+<div class="table">
+                                                                                         
+                                                                                         
+<figure class="dessous" id="tab-27.1"><span></span>
+                                                                                         
+                                                                                         
+
+<figcaption><span class="fig-num"> Table 27.1 – </span><span class="content">Constantes électromagnétiques dans les différents systèmes d’unités en usage                             </span></figcaption>
+<div class="center">
+
+<div class="tabular"> <table><tr><td> système                  </td><td> <span class="m">\(k_c\)</span> </td><td> <span class="m">\(\alpha _B\)</span> </td><td> <span class="m">\(\epsilon _0\)</span> </td><td> <span class="m">\(\mu _0\)</span> </td><td> <span class="m">\(k_a=\Frac {k_c}{c^2}\)</span> </td><td> <span class="m">\(\alpha _L=\Frac {k_c}{\alpha _Bc^2}\)</span> </td><td> <span class="m">\(\lambda =4\pi k_c\cdot \epsilon _0\)</span> </td><td> <span class="m">\(\lambda '\)</span> </td>
+</tr><tr><td> ESU (ou stat-)          </td><td> <span class="m">\(1\)</span> </td><td> <span class="m">\(c^{-2}\)</span> </td><td> <span class="m">\(1\)</span> </td><td> <span class="m">\(c^{-2}\)</span> </td><td> <span class="m">\(c^{-2}\)</span> </td><td> <span class="m">\(1\)</span> </td><td> <span class="m">\(4\pi \)</span> </td><td> <span class="m">\(4\pi \)</span> </td>
+</tr><tr><td> EMU (ou ab-)          </td><td> <span class="m">\(c^2\)</span> </td><td> <span class="m">\(1\)</span> </td><td> <span class="m">\(c^{-2}\)</span> </td><td> <span class="m">\(1\)</span> </td><td> <span class="m">\(1\)</span> </td><td> <span class="m">\(1\)</span> </td><td> <span class="m">\(4\pi \)</span> </td><td> <span class="m">\(4\pi \)</span> </td>
+</tr><tr><td> gaussien                  </td><td> <span class="m">\(1\)</span> </td><td> <span class="m">\(c^{-1}\)</span> </td><td> <span class="m">\(1\)</span> </td><td> <span class="m">\(1\)</span> </td><td> <span class="m">\(c^{-2}\)</span> </td><td> <span class="m">\(c^{-1}\)</span> </td><td> <span class="m">\(4\pi \)</span> </td><td> <span class="m">\(4\pi \)</span> </td>
+</tr><tr><td> Heaviside-Lorentz  </td><td> <span class="m">\(\Frac {1}{4\pi }\)</span> </td><td> <span class="m">\(\Frac {1}{4\pi c}\)</span> </td><td> <span class="m">\(1\)</span> </td><td> <span class="m">\(1\)</span> </td><td> <span class="m">\(\Frac {1}{4\pi c^2}\)</span> </td><td> <span class="m">\(c^{-1}\)</span> </td><td> <span class="m">\(1\)</span> </td><td> <span class="m">\(1\)</span> </td>
+</tr><tr><td> SI                             </td><td> <span class="m">\(\Frac 1{4\pi \epsilon _0}\)</span> </td><td> <span class="m">\(\Frac {\mu _0}{4\pi }\)</span> </td><td> <span class="m">\(\epsilon _0\)</span> </td><td> <span class="m">\(\mu _0\)</span> </td><td> <span class="m">\(\mu _0\)</span> </td><td> <span class="m">\(1\)</span> </td><td> <span class="m">\(1\)</span> </td><td> <span class="m">\(1\)</span> </td>
+</tr></table>                                                                     </div></div>
+</figure>
+</div>
+<p>Un système dans lequel les facteurs géométriques liés à la dimension de l’espace (comme <span class="m">\(4\pi \)</span>) n’apparaissent pas
+dans les équations de Maxwell est qualifié de <em>rationalisé</em>. Seuls le système SI et celui de Heaviside-Lorentz le
+sont.
+</p><p>Le système de Heaviside-Lorentz est celui qui combine le plus d’avantages fondamentaux :
+     </p><ol><li>Il est rationalisé, de sorte que les équations fondamentales sont indépendantes de la dimension de
+     l’espace.
+     </li><li>Tous les champs ont les mêmes unités, car <span class="m">\(\epsilon _0=\mu _0=\lambda =\lambda '=1\)</span>.
+     </li><li>La vitesse de la lumière y apparait explicitement et aucune constante artificielle ne figure dans les
+     équations fondamentales.</li></ol>
+<div class="table">
+                                                                                         
+                                                                                         
+<figure class="dessous" id="tab-27.2"><span></span>
+                                                                                         
+                                                                                         
+
+<figcaption><span class="fig-num"> Table 27.2 – </span><span class="content">Relations électromagnétiques dans les trois principaux systèmes d’unités.                                </span></figcaption>
+<div class="tabular"> <table><tr><td> Formule                        </td><td> <span class="m">\(\mbox {Heaviside-Lorentz}\)</span> </td><td> <span class="m">\(\mbox {gaussien}\)</span> </td><td> <span class="m">\(\mbox {SI}\)</span> </td></tr><tr><td> Force de Lorentz </td><td> <span class="m">\(\Fv = q\left (\Ev + \frac 1c \vv \pvec \Bv \right )\)</span> </td><td> <span class="m">\(\Fv = q\left (\Ev + \frac 1c \vv \pvec \Bv \right )\)</span> </td><td> <span class="m">\(\Fv = q\left (\Ev + \vv \pvec \Bv \right )\)</span> </td>
+</tr><tr><td> Lois de Coulomb           </td><td> <span class="m">\(F = \frac 1{4\pi }\frac {q_1q_2}{r^2}\)</span> </td><td> <span class="m">\(F = \frac {q_1q_2}{r^2}\)</span> </td><td> <span class="m">\(F = \frac 1{4\pi \eps _0}\frac {q_1q_2}{r^2}\)</span> </td></tr><tr><td> Loi de Biot &amp; Savart </td><td> <span class="m">\(\Bv = \frac I{4\pi c}\oint \frac {\dr \lv \pvec \rh }{r^2}\)</span> </td><td> <span class="m">\(\Bv = \frac I{c}\oint \frac {\dr \lv \pvec \rh }{r^2}\)</span> </td><td> <span class="m">\(\Bv = \frac {\mu _0 I}{4\pi }\oint \frac {\dr \lv \pvec \rh }{r^2}\)</span> </td>
+</tr><tr><td> induction électrique     </td><td> <span class="m">\(\Dv = \Ev + \Pv \)</span> </td><td> <span class="m">\(\Dv = \Ev + 4\pi \Pv \)</span> </td><td> <span class="m">\(\Dv = \eps _0\Ev + \Pv \)</span> </td>
+</tr><tr><td> induction magnétique  </td><td> <span class="m">\(\Bv = \Hv + \Mv \)</span> </td><td> <span class="m">\(\Bv = \Hv + 4\pi \Mv \)</span> </td><td> <span class="m">\(\Bv = \mu _0(\Hv + \Mv )\)</span> </td>
+</tr><tr><td> loi de Gauss                   </td><td> <span class="m">\(\diver \Ev = \rho \)</span> </td><td> <span class="m">\(\diver \Ev = 4\pi \rho \)</span> </td><td> <span class="m">\(\diver \Ev = \frac {\rho }{\eps _0}\)</span> </td>
+</tr><tr><td> loi de Faraday               </td><td> <span class="m">\(\rot \Ev = -\frac 1c \pdel \Bv t\)</span> </td><td> <span class="m">\(\rot \Ev = -\frac 1c \pdel \Bv t\)</span> </td><td> <span class="m">\(\rot \Ev = -\pdel \Bv t\)</span> </td>
+</tr><tr><td> loi d’Ampère                 </td><td> <span class="m">\(\rot \Bv - \frac 1c\pdel \Ev t = \frac 1c \Jv \)</span> </td><td> <span class="m">\(\rot \Bv - \frac 1c\pdel \Ev t = \frac {4\pi }c \Jv \)</span> </td><td> <span class="m">\(\rot \Bv - \eps _0\mu _0\pdel \Ev t = \mu _0 \Jv \)</span> </td>
+</tr></table>                                                                    </div>
+                                                                                         
+                                                                                         
+</figure>
+</div>
+                                                                                         
+                                                                                         
+
+<a id="tailtse118.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="Annexes-A.html">← Constantes physiques et facteurs de conversion</a><a class="apres" href="Annexes-C.html">Vecteurs et tenseurs →</a></nav>
+</main>
+</div>
+</body>
+</html>

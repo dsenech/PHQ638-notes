@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5.C Loi exponentielle de désintégration – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a><ol><li><a href="desintegration-A.html"><b>A</b> Règle d’or de Fermi</a></li><li><a href="desintegration-B.html"><b>B</b> Forme générale du taux de désintégration</a><ol><li><a href="desintegration-B.html#exemple-desintegration-a-deux-corps"><b>1</b> Exemple : Désintégration à deux corps</a></li></ol></li><li><a aria-current="page" href="desintegration-C.html"><b>C</b> Loi exponentielle de désintégration</a></li><li><a href="desintegration-D.html"><b>D</b> Relation d’incertitude temps-énergie</a></li><li><a href="desintegration-E.html"><b>E</b> Annexe : distribution de Poisson</a></li><li><a href="desintegration-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="desintegration-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="desintegration.html">5. Processus de désintégration</a></p>
+
+<h2 id="loi-exponentielle-de-desintegration"><span class="num">C</span>   <a id="x26-36000C"></a>Loi exponentielle de désintégration</h2>
+<p>Le processus de désintégration est caractérisé principalement par le taux de désintégration <span class="m">\(\Gamma \)</span>. Une
+probabilité constante de transition par unité de temps mène directement à une loi exponentielle de
+désintégration : si <span class="m">\(N(t)\)</span> représente la population de particules se désintégrant à un instant <span class="m">\(t\)</span>, alors le nombre de
+désintégrations ayant lieu entre les temps <span class="m">\(t\)</span> et <span class="m">\(t+\dr t\)</span> est <span class="m">\(N(t)\Gamma \dr t\)</span>. Donc on trouve l’équation différentielle suivante :
+</p><div class="equation"><a id="x26-36001r22"></a>\begin{equation} N(t+\dr t) = N(t) - \Gamma N \dr t \implies \del N t = -\Gamma N \tag{5.22}\end{equation}</div>
+<p>dont la solution est la loi exponentielle </p><div class="equation"><a id="x26-36002r23"></a>\begin{equation} N(t) = N(0) \er ^{-\Gamma t} \tag{5.23}\end{equation}</div>
+<p>où <span class="m">\(N(0)\)</span> est le nombre de particules au temps <span class="m">\(t=0\)</span>.
+</p><p>Quelques définitions :
+     </p><dl class="description"><dt class="description"><a id="x26-36003xC"></a>
+<strong>vie moyenne</strong> </dt><dd class="description">
+     <p><span class="m">\(\tau =1/\Gamma \)</span>. Durée moyenne de la vie d’une particule.
+     </p></dd><dt class="description"><a id="x26-36004xC"></a>
+<strong>Demi-vie </strong>ou <strong>période</strong> </dt><dd class="description">
+     <p><span class="m">\(t_{1/2} = \tau \ln 2\)</span>, temps au bout duquel la moitié de la population initiale s’est désintégrée.</p></dd></dl>
+<p>Remarques :
+     </p><ol><li>La loi exponentielle est statistique. Il s’agit de probabilités. Lorsque la population de particules n’est
+     pas très grande, les fluctuations peuvent être importantes. Ces fluctuations sont gouvernées par la
+     loi de Poisson (voir l’annexe <a href="desintegration-E.html#annexe-distribution-de-poisson">5.E</a>).
+     </li><li>L’<em>activité  </em><span class="m">\(I\)</span>  (ou  intensité)  d’une  source  radioactive  est  définie  simplement  comme  le  nombre  de
+     désintégrations par unité de temps. Dans le cas d’un échantillon ne contenant qu’une espèce de
+     particule instable, <span class="m">\(I=\Gamma N=-\dr N/\dr t\)</span>. L’activité se mesure fondamentalement en secondes inverses : un <em>Becquerel </em>(Bq)
+     est l’activité d’une source qui produit une désintégration par seconde. Un <em>Curie </em>(Ci) est l’activité
+     d’un gramme de radium pur, soit <span class="m">\({3{,}7\times 10^{10}\,\mathrm {Bq}}\)</span>.
+     </li><li>La loi exponentielle suppose qu’aucun processus de régénération n’existe. En général, un noyau instable est
+     lui-même le fruit de la désintégration d’un autre noyau. Les équations de population d’espèces sont dans ce
+     cas plus complexes, mais impliquent toujours des fonctions exponentielles. Par exemple, si un noyau 1 se
+     désintègre en un noyau 2 avec un taux <span class="m">\(\Gamma _1\)</span>, et que le noyau 2 se désintègre en autre chose avec un taux <span class="m">\(\Gamma _2\)</span>, les
+                                                                                         
+                                                                                         
+     populations <span class="m">\(N_1\)</span> et <span class="m">\(N_2\)</span> des deux espèces seraient régies par les équations différentielles suivantes :
+     <div class="equation"><a id="x26-36008r24"></a>\begin{equation}\begin{aligned} \del {N_1}t &amp;= -\Gamma _1 N_1 \\ \del {N_2}t &amp;= -\Gamma _2 N_2 -\del {N_1}t = -\Gamma _2 N_2 +\Gamma _1 N_1 \end{aligned}\tag{5.24}\end{equation}</div>
+
+     <p>et des modèles plus complexes sont possibles.
+     </p></li><li>La loi exponentielle est étroitement liée à l’existence du continuum d’états finaux <span class="m">\(|f\R \)</span>. S’il n’y avait qu’un seul
+     état final de même énergie que l’état initial, il n’y aurait pas décroissance exponentielle de l’état initial, mais
+     plutôt oscillation entre les deux états (les oscillations de Rabi). La notion subtile de <em>décohérence </em>intervient
+     également.
+     </li><li>Une particule ou noyau instable peut avoir plusieurs modes de désintégration, c’est-à-dire plusieurs types
+     de produits. Dans ce cas, chaque mode est caractérisé par son propre taux de désintégration. Par exemple, si
+     deux modes sont possibles, deux taux (<span class="m">\(\Gamma _1\)</span> et <span class="m">\(\Gamma _2\)</span>) existent et le taux total de désintégration en est la somme : <span class="m">\(\Gamma =\Gamma _1+\Gamma _2\)</span>.
+     Dans un intervalle de temps donné, le rapport des nombres <span class="m">\(N_1\)</span> et <span class="m">\(N_2\)</span> de désintégrations des deux types et
+     <span class="m">\(N_1/N_2 = \Gamma _1/\Gamma _2\)</span>.</li></ol>
+                                                                                         
+                                                                                         
+
+<a id="tailtse20.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="desintegration-B.html">← Forme générale du taux de désintégration</a><a class="apres" href="desintegration-D.html">Relation d’incertitude temps-énergie →</a></nav>
+</main>
+</div>
+</body>
+</html>

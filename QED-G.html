@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>15.G Problèmes – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a><ol><li><a href="QED-A.html"><b>A</b> Hamiltonien d’interaction électron-photon</a></li><li><a href="QED-B.html"><b>B</b> Règles de Feynman</a></li><li><a href="QED-C.html"><b>C</b> Exemples de processus</a></li><li><a href="QED-D.html"><b>D</b> Interaction de Yukawa</a></li><li><a href="QED-E.html"><b>E</b> Champ scalaire chargé</a></li><li><a href="QED-F.html"><b>F</b> Théorie de Yukawa-Stückelberg de l’interaction forte</a></li><li><a aria-current="page" href="QED-G.html"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="QED-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="QED.html">15. L’électrodynamique quantique</a></p>
+
+<h2 id="problemes10"><span class="num">G</span>   <a id="x89-141000G"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x89-141001r1"></a>
+<a id="x89-141002x1"></a>
+<p><span class="boite-num">Problème 15.1</span> Champ scalaire complexe
+</p>
+</div>
+<p>On peut définir un champ scalaire complexe en fonction de ses composantes réelles <span class="m">\(\phi _1\)</span> et <span class="m">\(\phi _2\)</span> comme suit :
+</p><div class="equation">\[ \phi = \frac 1{\sqrt 2}\left ( \phi _1 + i\phi _2 \right ) \]</div>
+<p>Si <span class="m">\(a_{\alpha ,\kv }\)</span> est l’opérateur d’annihilation du champ réel <span class="m">\(\phi _\alpha \)</span> (<span class="m">\(\alpha =1,2\)</span>), on définit les opérateurs suivants pour le champ complexe :
+</p><div class="equation">\[ a_\kv = \frac 1{\sqrt 2}(a_{1\kv }+i a_{2\kv }) \mtext {et} \bar a_\kv = \frac 1{\sqrt 2}(a_{1\kv }-i a_{2\kv }) \]</div>
+<p><span class="partie">A</span> Vérifiez que les opérateurs ci-dessus et leurs conjugués hermitiens obéissent aux relation de commutations
+appropriées
+</p><p><span class="partie">B</span> Écrivez l’expression du champ complexe <span class="m">\(\phi \)</span> en fonction de ces opérateurs <span class="m">\(a_\kv \)</span> et <span class="m">\(\bar a_\kv \)</span>.
+</p><p><span class="partie">C</span> En vous basant sur l’expression suivante du courant électromagnétique : </p><div class="equation">\[ J^\mu = 2e\IM (\phi ^*\d ^\mu \phi ) \]</div>
+<p>Écrivez l’expression de l’opérateur charge électrique <span class="m">\(\hat Q\)</span> en fonction des opérateurs <span class="m">\(a_{\kv }\)</span> et <span class="m">\(\bar a_{\kv }\)</span>. Vous devez considérer la
+dépendance temporelle du champ <span class="m">\(\phi \)</span> (dans le but de calculer <span class="m">\(J^0\)</span> ci-dessus), ce qui se fait en remplaçant <span class="m">\(a_{\alpha ,\kv }\)</span> par <span class="m">\(a_{\alpha ,\kv }\er ^{-i\om _\kv t}\)</span> dans le
+développement en modes de <span class="m">\(\phi _\alpha \)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Les opérateurs d’annihilation pour les champs scalaires <span class="m">\(\phi _1\)</span> et <span class="m">\(\phi _2\)</span> étant notés <span class="m">\(a_1\)</span> et <span class="m">\(a_2\)</span> respectivement (les indices de vecteur
+d’onde sont supprimés), on peut définir les combinaisons </p><div class="equation">\[ a_\kv = \frac 1{\sqrt 2}(a_{1\kv }+i a_{2\kv }) \mtext {et} \bar a_\kv = \frac 1{\sqrt 2}(a_{1\kv }-i a_{2\kv }) \]</div>
+                                                                                         
+                                                                                         
+<p>ainsi que les conjugués </p><div class="equation">\[ a_\kv ^\dg = \frac 1{\sqrt 2}(a_{1\kv }^\dg -i a_{2\kv }^\dg ) \mtext {et} \bar a^\dg _\kv = \frac 1{\sqrt 2}(a_{1\kv }^\dg + i a_{2\kv }^\dg ) \]</div>
+<p>On vérifie sans peine que les relations de commutation de ces opérateurs sont appropriées pour des opérateurs de
+création et d’annihilation de particules différentes : </p><div class="equation">\[ [a_\kv ^\dgf , a^\dg _{\kv '} ] = \delta _{\kv \kv '} \qquad [\bar a^\dgf _\kv , \bar a^\dg _{\kv '} ] = \delta _{\kv \kv '} \qquad [a_\kv ^\dgf , \bar a^\dg _{\kv '} ] = 0 \]</div>
+<p>(les autres commutateurs sont nuls).
+</p><p>Le développement en mode du champ scalaire est </p><div class="equation">\[ \phi _j(\rv ,t) = \sum _\kv \sqrt {\frac 1{2\om _k\vol }} \left ( a_{j\kv }\er ^{i(\kv \cdot \rv -\om _k t)} + a_{j\kv }^\dg \er ^{-i(\kv \cdot \rv -\om _k t)} \right ) \qquad (j=1,2) \]</div>
+<p>(nous avons ajouté la dépendance en temps du champ, afin de pouvoir calculer sa dérivée par rapport au temps).
+Le développement correspondant pour le champ complexe est alors </p><div class="equation">\[ \phi (\rv ,t) = \sum _\kv \sqrt {\frac {1}{2\om _k\vol }} \left ( a_\kv \er ^{i(\kv \cdot \rv -\om _k t)} + \bar a_\kv ^\dg \er ^{-i(\kv \cdot \rv -\om _k t)} \right ) \]</div>
+<div class="equation">\[ \phi ^\dg (\rv ,t) = \sum _\kv \sqrt {\frac {1}{2\om _k\vol }} \left ( a_\kv ^\dg \er ^{-i(\kv \cdot \rv -\om _k t)} + \bar a_\kv \er ^{i(\kv \cdot \rv -\om _k t)} \right ) \]</div>
+<p>Pour montrer que les objets créés par <span class="m">\(\bar a_\kv ^\dg \)</span> sont les antiparticules de ceux créés par <span class="m">\(a_\kv ^\dg \)</span>, il faut calculer l’expression de la
+charge électrique. Celle-ci est l’intégrale de la composante temporelle du quadricourant </p><div class="equation">\[ Q = 2e\int \dr ^3r\, \IM (\phi ^\dg \d _0\phi ) \]</div>
+<p>(on a remplacé <span class="m">\(\phi ^*\)</span> par <span class="m">\(\phi ^\dg \)</span> parce qu’on parle désormais d’opérateurs). D’après le développement en mode, la dérivée par
+rapport au temps (évaluée à <span class="m">\(t=0\)</span>) est </p><div class="equation">\[ \d _0\phi (\rv ,t) = i\sum _\kv \sqrt {\frac {\om _k}{2\vol }} \left ( -a_\kv \er ^{i\kv \cdot \rv } + \bar a_\kv ^\dg \er ^{-i\kv \cdot \rv } \right ) \]</div>
+<p>Évaluons ensuite l’argument de <span class="m">\(\IM ()\)</span> dans l’expression de <span class="m">\(Q\)</span> ci-haut, toujours à <span class="m">\(t=0\)</span> (la charge étant conservée, elle ne
+dépend pas du temps) : </p><div class="equation">\[\begin{aligned} \int \dr ^3r\, \phi ^\dg \d _0\phi &amp;= \frac {i}{2\vol }\int \dr ^3r\,\sum _{\kv ,\qv }\sqrt {\frac {\om _q}{\om _k}} \left ( a_\kv ^\dg \er ^{-i\kv \cdot \rv } + \bar a_\kv \er ^{i\kv \cdot \rv } \right ) \left ( -a_\qv \er ^{i\qv \cdot \rv } + \bar a_\qv ^\dg \er ^{-i\qv \cdot \rv } \right ) \\ &amp;= \frac i2\sum _\kv \left ( -a_\kv ^\dg a_\kv + \bar a_\kv \bar a_\kv ^\dg + a_\kv ^\dg \bar a_{-\kv }^\dg - \bar a_\kv a_{-\kv } \right ) \\ &amp;= \frac i2\sum _\kv \left ( -a_\kv ^\dg a_\kv + \bar a_\kv ^\dg \bar a_\kv + a_\kv ^\dg \bar a_{-\kv }^\dg - \bar a_{-\kv } a_\kv \right ) + \cst \end{aligned}\]</div>
+<p>où nous avons effectué le changement de variable de sommation <span class="m">\(\kv \to -\kv \)</span> dans le dernier terme ci-haut, et commuté les
+deux opérateurs dans le deuxième. Comme dans le cas du champ de Dirac, on laisse tomber la constante additive à
+la charge électrique. Les deux derniers termes dans la parenthèse forment une expression réelle (c.-à-d.
+hermitienne) si on tient compte du préfacteur <span class="m">\(i\)</span> : </p><div class="equation">\[ \left [\frac i2\left (a_\kv ^\dg \bar a_{-\kv }^\dg - \bar a_{-\kv } a_\kv \right )\right ]^\dg = -\frac i2\left (\bar a_{-\kv }a_\kv - a_\kv ^\dg \bar a_{-\kv }^\dg \right ) = \frac i2\left (a_\kv ^\dg \bar a_{-\kv }^\dg - \bar a_{-\kv }a_\kv \right ) \]</div>
+<p>Donc ils n’ont pas de partie imaginaire et seuls les deux premiers termes comptent : </p><div class="equation">\[ Q = e\sum _\kv \left ( -a_\kv ^\dg a_\kv + \bar a_\kv ^\dg \bar a_\kv \right ) \]</div>
+<p>et on constate que les deux types de particules ont des charges opposées.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x89-141003r2"></a>
+<a id="x89-141004x2"></a>
+<p><span class="boite-num">Problème 15.2</span> Diffusion électron-muon
+</p>
+</div>
+<p>Ce problème vise à compléter le calcul de la section différentielle de la diffusion entre deux fermions de types
+différents (par ex. électron sur muon, électron sur proton, etc.). Un seul diagramme de Feynman contribue au
+processus et est illustré dans les notes; les quadri-impulsions seront numérotées conformément à cette
+illustration.
+</p><p><span class="partie">A</span> À partir des règles de Feynman, démontrez l’expression suivante pour l’amplitude du processus :
+</p><div class="equation"><a id="x89-141005r43"></a>\begin{equation} \Mcal = {4\pi \alpha \over (p_1-p_3)^2}g_{\mu \nu }[\bar u_{p_3,s_3}\g ^\mu u_{p_1,s_1}] [\bar u_{p_4,s_4}\g ^\nu u_{p_2,s_2}] \tag{15.43}\end{equation}</div>
+
+<p><span class="partie">B</span> Démontrez la relation </p><div class="equation"><a id="x89-141006r44"></a>\begin{equation} \sum _{s=1,2} (u_{\pv ,s})_\alpha (\bar u_{\pv ,s})_\b = (p_\mu \g ^\mu + m)_{\alpha \b } \tag{15.44}\end{equation}</div>
+
+                                                                                         
+                                                                                         
+<p><span class="partie">C</span> Démontrez que le carré de l’amplitude de diffusion, sommé sur les spins finaux et moyenné sur les spins
+initiaux des particules, est </p><div class="equation"><a id="x89-141007r45"></a>\begin{equation} \L |\Mcal |^2\R = {8\cdot (4\pi \alpha )^2\over (p_1-p_3)^4}\left [ (p_1\cdot p_2)(p_3\cdot p_4) + (p_1\cdot p_4)(p_2\cdot p_3) -m^2(p_1\cdot p_3)-M^2(p_2\cdot p_4)+2m^2 M^2 \right ] \tag{15.45}\end{equation}</div>
+
+<p><span class="partie">D</span> Considérez maintenant le cas où la particule de masse <span class="m">\(M\)</span> est très massive en comparaison de l’énergie de la
+particule de masse <span class="m">\(m\)</span>, mais que cette dernière peut tout de même être relativiste. Plaçons-nous dans le référentiel de
+la cible (particule de masse <span class="m">\(M\)</span> au repos). Dans ce cas, l’énergie transférée à la cible est négligeable,
+comme si elle était fixe. Démontrez que la section différentielle de diffusion a la forme suivante :
+</p><div class="equation"><a id="x89-141008r46"></a>\begin{equation} \del \s \Om = {\alpha ^2 E^2\over 4(\pv ^2)^2 \sin ^4\t /2}\left (1 - \b ^2\sin ^2\t /2 \right ) \tag{15.46}\end{equation}</div>
+
+<p>où <span class="m">\(\beta \)</span> est la vitesse du projectile. Ceci est la formule de Mott. Vous devez pour cela utiliser le résultat suivant pour la
+section différentielle de diffusion dans le repère du laboratoire : </p><div class="equation"><a id="x89-141009r47"></a>\begin{equation} \del \s \Om = {1\over (8\pi )^2}{\pv _f^2 |\Mcal _{fi}|^2\over M |\pv _i|\left ( |\pv _f|(E_i+M) - |\pv _i| E_f\cos \t \right )} \tag{15.47}\end{equation}</div>
+
+<p>où les indices <span class="m">\(i\)</span> et <span class="m">\(f\)</span> font référence à l’état initial et l’état final du projectile (l’électron) et <span class="m">\(M\)</span> est la masse de la cible (le
+muon).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Ce résultat est une conséquence immédiate des règles de Feynman.
+</p><p><span class="partie">B</span> On peut compléter cet exercice de deux manières. La première résulte d’une substitution explicite de
+l’expression des spineurs. Dans la normalisation relativiste, les spineurs <span class="m">\(u_{1,2}\)</span> sont </p><div class="equation"><a id="x89-141010r160"></a>\begin{equation} u_1 = \matrixp {\sqrt {m+E}\matrixp {1\cr 0\cr } \cr \Frac {\sigmav \cdot \pv }{\sqrt {m+E}}\matrixp {1\cr 0\cr }\cr } \mtext {et} u_2 = \matrixp {\sqrt {m+E}\matrixp {0\cr 1\cr } \cr \Frac {\sigmav \cdot \pv }{\sqrt {m+E}}\matrixp {0\cr 1\cr }\cr } \tag{S.160}\end{equation}</div>
+
+<p>et aussi </p><div class="equation"><a id="x89-141011r161"></a>\begin{equation} \bar u_1 = u_1^\dg \g ^0 = \left (\sqrt {m+E}~(1,0)~, -(1,0)\Frac {\sigmav \cdot \pv }{\sqrt {m+E}}\right ) \mtext {et} \bar u_2 = \left (\sqrt {m+E}~(0,1)~, -(0,1)\Frac {\sigmav \cdot \pv }{\sqrt {m+E}}\right ) \tag{S.161}\end{equation}</div>
+
+<p>(on a utilisé l’hermiticité de <span class="m">\(\sigmav \cdot \pv \)</span> et le signe négatif du bloc inférieur de <span class="m">\(\g ^0\)</span> dans la représentation de Dirac). Introduisons
+les projecteurs à deux composantes </p><div class="equation"><a id="x89-141012r162"></a>\begin{equation} P_1 = \matrixp {1\cr 0\cr }(1,0) = \matrixp {1&amp;0\cr 0&amp;0\cr } \mtext {et} P_2 = \matrixp {0\cr 1\cr }(0,1) = \matrixp {0&amp;0\cr 0&amp;1\cr } \tag{S.162}\end{equation}</div>
+
+<p>Le produit tensoriel s’écrit alors, par blocs <span class="m">\(2\times 2\)</span>, </p><div class="equation"><a id="x89-141013r163"></a>\begin{equation} u_s\otimes \bar u_s = \matrixp {(m+E)P_s &amp; -P_s\,\sigmav \cdot \pv \cr \sigmav \cdot \pv \,P_s &amp; -\Frac {(\sigmav \cdot \pv )P_s(\sigmav \cdot \pv )}{m+E}\cr } \qquad (s=1,2) \tag{S.163}\end{equation}</div>
+
+<p>Comme <span class="m">\(P_s\)</span> ne commute pas avec <span class="m">\(\sigmav \cdot \pv \)</span>, les blocs non diagonaux et le bloc inférieur droit ne sont pas simplement
+proportionnels à <span class="m">\(P_s\)</span>. En revanche, la somme sur <span class="m">\(s\)</span> se simplifie, car <span class="m">\(P_1+P_2=1\)</span> : </p><div class="equation"><a id="x89-141014r164"></a>\begin{equation} u_1\otimes \bar u_1 + u_2\otimes \bar u_2 = \matrixp {(m+E) &amp; -\sigmav \cdot \pv \cr \sigmav \cdot \pv &amp; -\Frac {(\sigmav \cdot \pv )^2}{m+E}\cr } \tag{S.164}\end{equation}</div>
+
+<p>Enfin, nous utilisons le fait que </p><div class="equation"><a id="x89-141015r165"></a>\begin{equation} \Frac {(\sigmav \cdot \pv )^2}{m+E} = \Frac {\pv ^2}{m+E} = {E^2-m^2\over m+E} = E-m \tag{S.165}\end{equation}</div>
+
+<p>Donc </p><div class="equation"><a id="x89-141016r166"></a>\begin{equation} u_1\otimes \bar u_1 + u_2\otimes \bar u_2 = \matrixp {m+E &amp; -\sigmav \cdot \pv \cr \sigmav \cdot \pv &amp; m-E\cr } = E\g ^0 - \pv \cdot \gammav + m = p_\mu \g ^\mu + m \tag{S.166}\end{equation}</div>
+
+<p>L’autre façon de démontrer cette identité est d’appliquer les relations d’orthogonalité suivantes :
+</p><div class="equation"><a id="x89-141017r167"></a>\begin{equation} \bar u_{\pv ,s} u_{\pv ,s'} = 2m\delta _{ss'} \qquad \bar v_{\pv ,s} v_{\pv ,s'} = -2m\delta _{ss'} \qquad \bar u_{\pv ,s} v_{\pv ,s'} = \bar v_{\pv ,s} u_{\pv ,s'} = 0 \tag{S.167}\end{equation}</div>
+
+<p>combinées aux relations </p><div class="equation" id="eq-prob-Diracp"><a id="x89-141018r168"></a>\begin{equation} (\pslash -m)u_{\pv ,s} = 0 \mtext {et} (\pslash +m)v_{\pv ,s} = 0 \tag{S.168}\end{equation}</div>
+                                                                                         
+                                                                                         
+
+<p>La première de ces relations n’est que l’équation de Dirac appliquée sur une onde plane d’énergie
+positive. La seconde s’obtient de la première en changeant les signes de l’énergie et de la quantité
+de mouvement, puisque <span class="m">\(v\)</span> décrit des trous et non des particules. Considérons maintenant la matrice
+</p><div class="equation"><a id="x89-141019r169"></a>\begin{equation} A_\pv = \sum _{s=1,2} u_{\pv ,s}\bar u_{\pv ,s} \tag{S.169}\end{equation}</div>
+
+<p>En appliquant cette matrice sur <span class="m">\(u_{\pv ,s}\)</span> et <span class="m">\(v_{\pv ,s}\)</span>, les relations d’orthogonalité nous donnent </p><div class="equation"><a id="x89-141020r170"></a>\begin{equation} A_\pv u_{\pv ,s} = 2m u_{\pv ,s} \mtext {et} A_\pv v_{\pv ,s} = 0 \tag{S.170}\end{equation}</div>
+
+<p>D’un autre côté, les deux relations (<a href="#eq-prob-Diracp">S.168</a>) nous donnent </p><div class="equation"><a id="x89-141021r171"></a>\begin{equation} (\pslash + m)u_{\pv ,s} = 2m u_{\pv ,s} \mtext {et} (\pslash + m)v_{\pv ,s} = 0 \tag{S.171}\end{equation}</div>
+
+<p>On en conclut que <span class="m">\(A_\pv = \pslash + m\)</span>, car l’action des deux matrices est la même sur un ensemble complet de spineurs
+indépendants.
+</p><p><span class="partie">C</span> En se servant des formules de Casimir, on trouve </p><div class="equation">\[ \L |\Mcal |^2\R = \frac 14 \pfrac {e^2}{(p_1-p_3)^2}^2 \Tr \left [ (\pslash _3+M)\g ^\mu (\pslash _1+M) \g ^\rho \right ] \Tr \left [ (\pslash _4+m)\g ^\nu (\pslash _2+m) \g ^\lambda \right ] g_{\mu \nu } g_{\rho \lambda } \]</div>
+<p>Le facteur <span class="m">\(\frac 14\)</span> initial vient de ce qu’on moyenne sur les spins initiaux, alors qu’on somme sur les spins finaux. Avec
+les formules de trace de produits de matrices de Dirac, on voit que </p><div class="equation"><a id="x89-141022r172"></a>\begin{equation} \Tr (\pslash \g ^\mu \qslash \g ^\nu ) = 4(p^\mu q^\nu + p^\nu q^\mu - g^{\mu \nu } p\cdot q) \tag{S.172}\end{equation}</div>
+
+<p>D’autre part, <span class="m">\(\Tr (\g ^\mu \g ^\nu ) = 4g^{\mu \nu }\)</span> et <span class="m">\(\Tr (\g ^\mu \g ^\nu \g ^\lambda ) = 0\)</span>. En appliquant ces formule à l’expression ci-haut, on trouve </p><div class="equation"><a id="x89-141023r173"></a>\begin{align} \L |\Mcal |^2\R &amp;= 4\pfrac {e^2}{(p_1-p_3)^2}^2 \left [ p_3^\mu p_1^\rho + p_1^\mu p_3^\rho - g^{\mu \rho }p_1\cdot p_3 + g^{\mu \rho }M^2\right ] \notag \\ &amp;\qquad \times \left [ p_4^\nu p_2^\lambda + p_2^\nu p_4^\lambda - g^{\nu \lambda }p_4\cdot p_2 + g^{\nu \lambda }m^2\right ] g_{\mu \nu } g_{\rho \lambda } \tag{S.173}\\ &amp;= 4\pfrac {e^2}{(p_1-p_3)^2}^2 \left [ p_3^\mu p_1^\rho + p_1^\mu p_3^\rho - g^{\mu \rho }p_1\cdot p_3 + g^{\mu \rho }M^2\right ] \notag \\ &amp;\qquad \times \left [ p_{4\mu } p_{2\rho } + p_{2\mu } p_{4\rho } - g_{\mu \rho }p_4\cdot p_2 + g_{\mu \rho }m^2\right ] \tag{S.174}\\ &amp;= 4\pfrac {e^2}{(p_1-p_3)^2}^2 \Big [ 2(p_3\cdot p_4)(p_1\cdot p_2) + 2(p_3\cdot p_2)(p_1\cdot p_4) - 4(p_1\cdot p_3)(p_2\cdot p_4) \notag \\ &amp;\qquad + 2M^2(p_2\cdot p_4) + 2m^2(p_1\cdot p_3) + 4 (p_1\cdot p_3)(p_2\cdot p_4) \notag \\ &amp;\qquad + 4 m^2 M^2 - 4M^2 (p_2\cdot p_4) - 4m^2 (p_1\cdot p_3) \Big ] \tag{S.175}\\ &amp;= \frac {8e^4}{(p_1-p_3)^4} \left [ (p_3\cdot p_4)(p_1\cdot p_2) + (p_3\cdot p_2)(p_1\cdot p_4) - M^2(p_2\cdot p_4) - m^2(p_1\cdot p_3)+ 2 m^2 M^2 \right ] \tag{S.176}\end{align}</div>
+
+<p><span class="partie">D</span> On pose, dans ce référentiel, </p><div class="equation"><a id="x89-141024r174"></a>\begin{equation} p_2=(E,|\pv |,0,0) \qquad p_4 = (E,|\pv |\cos \t , |\pv |\sin \t ,0) \qquad p_1 = (M,0,0,0) \qquad p_3 = (M,0,0,0) \tag{S.177}\end{equation}</div>
+
+<p>Ces expressions ne sont cependant valables que dans la limite où <span class="m">\(M\gg m\)</span>; sinon, le recul du muon n’est pas négligeable.
+C’est pour cela que <span class="m">\((p_1-p_3)^2\)</span> n’est pas exactement zéro. D’ailleurs, en utilisant la conservation de l’énergie-impulsion, on
+peut remplacer <span class="m">\((p_1-p_3)\)</span> par <span class="m">\((p_4-p_2)\)</span>. On calcule que </p><div class="equation">\[ (p_2-p_4)^2 = p_2^2+p_4^2 -2p_2\cdot p_4 = 2m^2-2(E^2-|\pv |^2\cos \t )=-2|\pv |^2(1-\cos \t ) = -4|\pv |^2\sin ^2(\t /2) \]</div>
+<p>En outre, on a les produits suivants : </p><div class="equation">\[ p_1\cdot p_2 = p_1\cdot p_4 = p_2\cdot p_3 = p_3\cdot p_4 = EM \qquad p_1\cdot p_3 = M^2 \qquad p_2\cdot p_4 = E^2-|\pv |^2\cos \t \]</div>
+<p>L’expression ci-haut pour la moyenne du carré de l’amplitude est alors </p><div class="equation">\[\begin{aligned} \L |\Mcal |^2\R &amp;= {e^4 M^2\over 2(\pv ^2)^2 \sin ^4\t /2} (E^2 + m^2 + \pv ^2\cos \t ) \\ &amp;= {e^4M^2\over 2(\pv ^2)^2 \sin ^4\t /2}(2E^2 - \pv ^2(1-\cos \t )) \\ &amp;= {e^4M^2 E^2\over (\pv ^2)^2 \sin ^4\t /2}\left (1 - {\pv ^2\over 2E^2}(1-\cos \t )\right ) \end{aligned}\]</div>
+<p>Mais <span class="m">\(\pv ^2/E^2 = \beta ^2\)</span>. Donc </p><div class="equation"><a id="x89-141025r175"></a>\begin{equation} \L |\Mcal |^2\R = {e^4M^2 E^2\over (\pv ^2)^2 \sin ^4\t /2}\left (1 - \b ^2\sin ^2\t /2\right ) \tag{S.178}\end{equation}</div>
+
+<p>Ensuite, la section différentielle de diffusion dans le référentiel du laboratoire est généralement donnée par
+</p><div class="equation"><a id="x89-141026r176"></a>\begin{equation} \del \s \Om = {1\over (8\pi )^2}{\pv _4^2 |\Mcal _{fi}|^2\over M |\pv _2|\left ( |\pv _4|(E_2+M) - |\pv _2| E_4\cos \t \right )} \tag{S.179}\end{equation}</div>
+
+<p>Dans le cas où <span class="m">\(M\)</span> est beaucoup plus grand que les autres énergies en jeu (<span class="m">\(E_2\)</span>, <span class="m">\(E_4\)</span>), ceci se réduit à </p><div class="equation"><a id="x89-141027r177"></a>\begin{equation} \del \s \Om = {1\over (8\pi )^2}{|\pv _4| |\Mcal _{fi}|^2\over M^2 |\pv _2| } \tag{S.180}\end{equation}</div>
+
+<p>Dans ce cas, on a aussi l’égalité <span class="m">\(|\pv _2|=|\pv _4|\)</span> (cible immobile) et enfin </p><div class="equation"><a id="x89-141028r178"></a>\begin{equation} \del \s \Om = {1\over (8\pi )^2}{|\Mcal _{fi}|^2\over M^2} \tag{S.181}\end{equation}</div>
+
+<p>ce qui nous mène à </p><div class="equation"><a id="x89-141029r179"></a>\begin{equation} \left\langle  \del \s \Om \right\rangle  = {1\over (8\pi )^2}{e^4 E^2\over (\pv ^2)^2 \sin ^4\t /2}\left (1 - \b ^2\sin ^2\t /2\right ) = {\alpha ^2 E^2\over 4(\pv ^2)^2 \sin ^4\t /2}\left (1 - \b ^2\sin ^2\t /2\right ) \tag{S.182}\end{equation}</div>
+
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+                                                                                         
+                                                                                         
+<a id="x89-141030r3"></a>
+<a id="x89-141031x3"></a>
+<p><span class="boite-num">Problème 15.3</span> Corrections radiatives à l’effet Compton
+</p>
+</div>
+<p>Dessinez tous les diagrammes contribuant à la diffusion électron-photon (effet Compton) au quatrième ordre de la
+théorie des perturbations.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Il y a 16 diagrammes. 8 sont illustrés ci-dessous. Les 8 autres s’obtiennent en échangeant les deux photons (l’initial
+et le final).
+</p>
+<div class="rangee">
+<img src="figs/ComptonO4.svg" alt="Figure" loading="lazy" style="width:50%;aspect-ratio:300/216">
+
+</div>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x89-141032r4"></a>
+<a id="x89-141033x4"></a>
+<p><span class="boite-num">Problème 15.4</span> Diffusion photon-photon
+</p>
+</div>
+<p>Le diagramme suivant décrit le processus de diffusion photon-photon, par l’intermédiaire de fermions
+virtuels.
+</p>
+<div class="rangee">
+<img src="figs/photon-photon.svg" alt="Figure" loading="lazy" style="width:12.3em;aspect-ratio:143/95">
+
+</div>
+<p><span class="partie">A</span> Dessinez tous les diagrammes inéquivalents qui, comme celui-ci, contribuent à ce processus au même ordre de
+la théorie des perturbations. Indice : il y en a six.
+</p><p><span class="partie">B</span> Écrivez l’expression analytique de ce diagramme, en suivant les règles de Feynman.
+</p><p><span class="partie">C</span> L’intégrale associée à la boucle est-elle convergente?
+</p>
+                                                                                         
+                                                                                         
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Les 5 autres diagrammes sont obtenus de celui présenté dans l’énoncé en permutant toutes les pattes externes,
+sauf la première qui reste fixe. Cela donne un total de <span class="m">\(3! = 6\)</span> diagrammes, incluant le diagramme de l’énoncé. En
+particulier, le diagramme obtenu en renversant le sens des lignes internes est équivalent à celui qui est obtenu en
+échangeant les photons 2 et 3.
+</p>
+<div class="rangee">
+<img src="figs/photon-photon_detail.svg" alt="Figure" loading="lazy" style="width:21.8em;aspect-ratio:228/162">
+
+</div>
+<p><span class="partie">B</span> En suivant les règles de Feynman, on trouve l’expression suivante : </p><div class="equation">\[\begin{aligned} i\Mcal &amp;= \int \frac {\dr ^4p}{(2\pi )^4}\eps _{1\mu }\eps _{2\nu }\eps ^*_{3\rho }\eps ^*_{4\lambda }(-1)(-ie)^4 \gamma ^\mu _{\alpha \delta '}\gamma ^\nu _{\b \alpha '} \gamma ^\rho _{\delta \g '}\gamma ^\la _{\g \b '} \\ &amp;\times ~i^4 \frac 1{p^2-m^2}\frac 1{(p+q_2)^2-m^2}\frac 1{(p+q_2-q_4)^2-m^2}\frac 1{(p-q_1)^2-m^2}\\ &amp;\times (\pslash +m)_{\alpha '\alpha }(\pslash +\qslash _2+m)_{\b '\b } (\pslash +\qslash _2-\qslash _4+m)_{\g '\g }(\pslash -\qslash _1+m)_{\delta '\delta } \end{aligned}\]</div>
+<p>En ordonnant correctement les indices afin de former un produit de matrices, on trouve </p><div class="equation">\[ i\Mcal = -e^4 \int \frac {\dr ^4p}{(2\pi )^4}\frac {\tr \left [(\pslash +m)\epsslash _1 (\pslash -\qslash _1+m)\epsslash ^*_3 (\pslash +\qslash _2-\qslash _4+m)\epsslash ^*_4 (\pslash +\qslash _2+m)\epsslash _2\right ]}{(p^2-m^2)[(p+q_2)^2-m^2][(p+q_2-q_4)^2-m^2][(p-q_1)^2-m^2]} \]</div>
+<p><span class="partie">C</span> La divergence potentielle du diagramme provient de la région où <span class="m">\(p^2 \gg q_i^2\)</span>. Dans cette limite, l’intégrant est
+</p><div class="equation">\[ \frac {\tr \left [\pslash \epsslash _1 \pslash \epsslash ^*_3 \pslash \epsslash ^*_4 \pslash \epsslash _2\right ]}{(p^2)^4} \]</div>
+<p>Le numérateur est d’ordre <span class="m">\(p^4\)</span> et le dénominateur d’ordre <span class="m">\(p^8\)</span> : avec la mesure <span class="m">\(\dr ^4p\)</span>, le degré de divergence superficiel est nul
+et chaque diagramme, pris isolément, est logarithmiquement divergent. Ce n’est cependant pas le cas de
+l’amplitude totale (la somme des six diagrammes), en raison de l’invariance de jauge. L’effet d’une transformation
+de jauge sur le champ <span class="m">\(A_\mu \)</span> est </p><div class="equation">\[ A_\mu \to A_\mu + \d _\mu \xi \]</div>
+<p>Pour une configuration d’onde plane <span class="m">\(A_\mu = \eps _\mu \er ^{-iq\cdot x}\)</span>, la fonction <span class="m">\(\xi \)</span> doit avoir la forme <span class="m">\(\xi = C\er ^{-iq\cdot x}\)</span>, de sorte que la transformation de jauge
+prend la forme </p><div class="equation">\[ \eps _\mu \to \eps _\mu -iC q_\mu \]</div>
+<p>où <span class="m">\(C\)</span> est une constante quelconque. En somme, l’amplitude totale <span class="m">\(\Mcal \)</span> ne doit pas changer lorsqu’on remplace <span class="m">\(\eps _{i\mu }\)</span> par <span class="m">\(\eps _{i\mu } + \la q_{i\mu }\)</span>, où <span class="m">\(q_i\)</span>
+est la quadri-impulsion associée à la polarisation <span class="m">\(\eps _i\)</span>. Il s’ensuit que chaque polarisation ne peut apparaitre dans le
+résultat que par l’intermédiaire du tenseur invariant de jauge <span class="m">\(f_i^{\mu \nu } = q_i^\mu \eps _i^\nu -q_i^\nu \eps _i^\mu \)</span> (l’analogue du tenseur <span class="m">\(F^{\mu \nu }\)</span> pour le photon <span class="m">\(i\)</span>). Comme
+l’amplitude est linéaire dans chacune des quatre polarisations, chaque terme de <span class="m">\(\Mcal \)</span> contient exactement une fois
+chacun des quatre tenseurs <span class="m">\(f_1,\dots ,f_4\)</span>, contractés entre eux ou avec les quadri-impulsions externes, par exemple
+</p><div class="equation">\[ (f_{1,\mu \nu }f_2^{\mu \nu })(f_{3,\rho \lambda }f_4^{\rho \lambda }) \mtext {ou} f_{1,\mu \nu }f_2^{\nu \rho }f_{3,\rho \lambda }f_4^{\lambda \mu } \]</div>
+<p>Un terme comme <span class="m">\(p^2 f_{i,\mu \nu }f_j{}^{\mu \nu }\)</span> ne peut pas apparaitre (il ne contient que deux des quatre polarisations, et <span class="m">\(p\)</span> est de toute façon
+une variable d’intégration), et un terme comme <span class="m">\(\eps _{\mu \nu \rho \la } f_i^{\mu \nu }f_i^{\rho \lambda }\)</span> est nul, car il contient deux fois <span class="m">\(q_i\)</span> antisymétrisé. Chaque terme
+comporte donc au moins quatre puissances des quadri-impulsions externes <span class="m">\(q_i\)</span> en plus des polarisations. Comme <span class="m">\(\Mcal \)</span> est
+sans dimension, ces quatre puissances doivent être compensées par quatre puissances de moins de la
+quadri-impulsion interne : dans l’amplitude totale, la partie de l’intégrant qui contribue effectivement se comporte
+comme <span class="m">\(q^4/p^8\)</span> quand <span class="m">\(p\to \infty \)</span>, c’est-à-dire que le numérateur effectif est d’ordre <span class="m">\(p^0\)</span> au lieu de <span class="m">\(p^4\)</span>. Le degré de divergence
+superficiel passe de <span class="m">\(0\)</span> à <span class="m">\(-4\)</span> et l’intégrale est convergente : les divergences logarithmiques des six diagrammes
+s’annulent dans leur somme (à condition d’utiliser une régularisation qui respecte l’invariance de
+jauge).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x89-141034r5"></a>
+                                                                                         
+                                                                                         
+<a id="x89-141035x5"></a>
+<p><span class="boite-num">Problème 15.5</span> Couplage de Yukawa
+</p>
+</div>
+<p>Nous allons étudier l’interaction des électrons et des positrons, décrits par le champ de Dirac, avec les bosons
+décrits par le champ scalaire. Il s’agit ici d’une version simplifiée de l’électrodynamique quantique (QED) où le
+photon a été remplacé par un boson sans polarisation et sans masse. Le hamiltonien d’interaction <span class="m">\(H_{e\phi }\)</span> entre le champ
+de Dirac et le champ scalaire doit, pour respecter l’invariance de Lorentz, avoir la forme suivante :
+</p><div class="equation"><a id="x89-141036r48"></a>\begin{equation} H_{e\phi } = g\int \dr ^3r\,\psib \psi \phi \tag{15.48}\end{equation}</div>
+
+<p>où <span class="m">\(\psib =\psi ^\dg \g ^0\)</span>.
+</p><p><span class="partie">A</span> Écrivez une expression du hamiltonien d’interaction <span class="m">\(H_{e\phi }\)</span> en fonction des opérateurs de création et
+d’annihilation des électrons (<span class="m">\(c_{\pv ,s}\)</span>), des positrons (<span class="m">\(d_{\pv ,s}\)</span>) et des bosons (<span class="m">\(a_\qv \)</span>). Laissez les spineurs (<span class="m">\(u\)</span>, <span class="m">\(\bar u\)</span>, <span class="m">\(v\)</span>, <span class="m">\(\bar v\)</span>) intacts dans
+l’expression.
+</p><p>Considérons un processus de collision électron-positron au cours duquel l’électron annihile le positron pour
+donner deux bosons. Soit <span class="m">\(\pv _1\)</span> et <span class="m">\(\pv _2\)</span> les quantités de mouvement de l’électron et du positron, respectivement. Les
+quantités de mouvement des deux bosons de l’état final sont notées <span class="m">\(\pv _3\)</span> et <span class="m">\(\pv _4\)</span>.
+</p><p><span class="partie">B</span> Montrez que l’amplitude de diffusion <span class="m">\(M_{fi}\)</span> s’annule au premier ordre de la théorie des perturbations, mais pas au
+deuxième ordre et que quatre états intermédiaires y contribuent. Représentez graphiquement les termes
+correspondants, comme sur la figure <a href="QED-A.html#fig-15.1">15.1</a>.
+</p><p><span class="partie">C</span> Les quatre termes peuvent être groupés deux par deux : les deux derniers étant obtenus des deux premiers
+par un échange des deux bosons dans l’état final, de manière similaire à l’exemple discuté dans les
+notes (chap. 5). Montrez que les deux premiers termes peuvent être combinés de manière à obtenir
+</p><div class="equation"><a id="x89-141037r49"></a>\begin{equation} {g^2\over 2\vol \sqrt {\om _3\om _4}} \bar v_{\pv _2,s_2}{ q\cdot \g +m\over q^2-m^2}u_{\pv _1,s_1} \tag{15.49}\end{equation}</div>
+
+<p>où <span class="m">\( q= p_1- p_3\)</span>. Ici, <span class="m">\( p_i\)</span> désigne le quadrivecteur énergie-impulsion de la particule <span class="m">\(i\)</span>. L’expression <span class="m">\( q\cdot \g \)</span> signifie <span class="m">\(q^0\g ^0-\sum _{i=1}^3 q^i\g ^i\)</span>.
+</p><p>Note : vous devrez utiliser les formules suivantes pour les sommes sur les spins : </p><div class="equation">\[\begin{aligned} \sum _{s=1,2} v_{\kv ,s}^\alpha \bar v_{\kv ,s}^\b &amp;= {1\over 2\eps _\kv }\left ( k\cdot \g - m\right )^{\alpha \b } \Quad (k^0 = \eps _\kv )\\ \sum _{s=1,2} u_{\kv ,s}^\alpha \bar u_{\kv ,s}^\b &amp;= {1\over 2\eps _\kv }\left ( k\cdot \g + m\right )^{\alpha \b } \Quad (k^0 = \eps _\kv ) \end{aligned}\]</div>
+<p>Les deux derniers termes, quant à eux, sont obtenus en remplaçant <span class="m">\( q\)</span> par <span class="m">\(\tilde q= p_1- p_4\)</span>. L’amplitude totale est donc donnée par
+l’expression </p><div class="equation"><a id="x89-141038r50"></a>\begin{equation} \Mcal _{fi} = {g^2\over 2\vol \sqrt {\om _3\om _4}} \bar v_{\pv _2,s_2} A u_{\pv _1,s_1} \mtext {où} A = { q\cdot \g +m\over q^2-m^2} + {\tilde q\cdot \g +m\over \tilde q^2-m^2} \tag{15.50}\end{equation}</div>
+
+<p>Pour calculer la section efficace, nous devons mettre cette amplitude au carré. Si l’électron et le positron ne sont
+pas préparés dans des états précis de spin, il faut sommer le résultat sur les différentes valeurs possibles du spin,
+c’est-à-dire sur <span class="m">\(s_1\)</span> et <span class="m">\(s_2\)</span>.
+</p><p><span class="partie">D</span> Montrez que </p><div class="equation"><a id="x89-141039r51"></a>\begin{equation} \sum _{s_1,s_2}|\Mcal _{fi}|^2 = {g^4\over 16\vol ^2\om _3 \om _4 \eps _1 \eps _2} \tr \left ( ( p_2\cdot \g -m)A( p_1\cdot \g +m)A\right ) \tag{15.51}\end{equation}</div>
+
+<p><span class="partie">E</span> Placez-vous dans le référentiel du centre de masse de l’électron et du positron. Soit <span class="m">\(E\)</span> l’énergie de chacune des
+particules incidentes et sortantes et posons <span class="m">\(\pv _1=p\zh \)</span>, <span class="m">\(\pv _3=E(\cos \t \zh + \sin \t \xh )\)</span>. À l’aide de Mathematica, complétez le calcul et démontrez que la
+section différentielle de diffusion est </p><div class="equation"><a id="x89-141040r52"></a>\begin{equation} \del \s \Om = {g^4\over 2048\pi ^2 m^2}{x\over \sqrt {1+x^2}}{20+x^2-12\cos 2\t -x^2\cos 4\t \over (1+x^2\sin ^2\t )^2} \Quad x = {|\pv _1|\over m} \tag{15.52}\end{equation}</div>
+
+                                                                                         
+                                                                                         
+<p>Indice : définissez les matrices de Dirac dans Mathematica, ainsi que des quadrivecteurs et un tenseur métrique.
+Vous aurez besoin d’une formule démontrée dans les notes pour la section différentielle dans le repère du
+centre de masse, formule qui demande d’utiliser la normalisation relativiste des états. Vous aurez donc
+besoin de multiplier l’amplitude au carré par le facteur approprié pour passer à cette normalisation
+relativiste.
+</p><p><span class="partie">F</span> Illustrez la dépendance angulaire de la section différentielle (c.-à-d. un graphique en fonction de <span class="m">\(\t \)</span> de <span class="m">\(\t =0\)</span> à <span class="m">\(\t =\pi \)</span> pour <span class="m">\(p/m=0,1\)</span>, 1
+et 10). Que remarquez-vous?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> On utilise les développements suivants : </p><div class="equation"><a id="x89-141041r180"></a>\begin{equation} \psi (\rv ) = {1\over \sqrt \vol }\sum _\pv \sum _{s=1,2} \left ( c_{\pv ,s} u_{\pv ,s}\er ^{i\pv \cdot \rv } + d^\dg _{\pv ,s} v_{\pv ,s}\er ^{-i\pv \cdot \rv } \right ) \tag{S.183}\end{equation}</div>
+
+<p>et </p><div class="equation"><a id="x89-141042r181"></a>\begin{equation} \phi (\rv ) = \sum _\qv \frac 1{\sqrt {2\vol \om _\qv }} \left ( a_\qv \er ^{i\qv \cdot \rv } + a^\dg _\qv \er ^{-i\qv \cdot \rv } \right ) \tag{S.184}\end{equation}</div>
+
+<p>et on les substitue dans le hamiltonien </p><div class="equation"><a id="x89-141043r182"></a>\begin{equation} H_{e\phi } = g\int \dr ^3r\,\psib \psi \phi \tag{S.185}\end{equation}</div>
+
+<p>Remarquons d’abord que </p><div class="equation"><a id="x89-141044r183"></a>\begin{equation} \psib (\rv ) = {1\over \sqrt \vol }\sum _\pv \sum _{s=1,2} \left ( c^\dg _{\pv ,s} \bar u_{\pv ,s}\er ^{-i\pv \cdot \rv } + d_{\pv ,s} \bar v_{\pv ,s}\er ^{i\pv \cdot \rv } \right ) \tag{S.186}\end{equation}</div>
+
+<p>La substitution donne, après intégration sur les coordonnées pour faire apparaitre les deltas de Kronecker (qu’on
+peut même faire mentalement) le résultat suivant : </p><div class="equation">\[\begin{aligned} H &amp;= g\sum _{\pv ,\pv ',s,s'}\frac 1{\sqrt {2\vol \om _{\pv -\pv '}}}\Big \{ c^\dg _{\pv ,s}c_{\pv ',s'}\bar u_{\pv ,s}u_{\pv ',s'}(a_{\pv -\pv '}+a^\dg _{\pv '-\pv }) +d_{\pv ,s}d^\dg _{\pv ',s'}\bar v_{\pv ,s}v_{\pv ',s'}(a_{\pv '-\pv }+a^\dg _{\pv -\pv '})\\ &amp;\quad +c^\dg _{\pv ,s}d^\dg _{\pv ',s'}\bar u_{\pv ,s}v_{\pv ',s'}(a_{\pv +\pv '}+a^\dg _{-\pv '-\pv }) +d_{\pv ,s}c_{\pv ',s'}\bar v_{\pv ,s}u_{\pv ',s'}(a_{-\pv -\pv '}+a^\dg _{\pv '+\pv })\Big \} \end{aligned}\]</div>
+<p><span class="partie">B</span> Les termes du hamiltonien d’interaction changent le nombre de bosons par un. Comme l’état final compte deux
+bosons et l’état initial zéro boson, on ne peut passer de <span class="m">\(|i\R \)</span> à <span class="m">\(|f\R \)</span> par une seule application du hamiltonien d’interaction.
+Plus spécifiquement, </p><div class="equation"><a id="x89-141045r184"></a>\begin{equation} |i\R = c^\dg _{\pv _1,s_1}d^\dg _{\pv _2,s_2}|0\R \Quad |f\R = a^\dg _{\pv _3}a^\dg _{\pv _4}|0\R \tag{S.187}\end{equation}</div>
+
+<p>Au deuxième ordre de la théorie des perturbations, l’amplitude a la forme </p><div class="equation"><a id="x89-141046r185"></a>\begin{equation} M_{fi} = \sum _n {\L f|V|n\R \L n|V|i\R \over E_i-E_n} \tag{S.188}\end{equation}</div>
+
+<p>Les états intermédiaires possibles sont illustrés ci-dessous :
+</p>
+<div class="rangee">
+<img src="figs/P-electron-bosonFIG.svg" alt="Figure" loading="lazy" style="width:24.4em;aspect-ratio:318.698/122.129">
+
+</div>
+<p>plus les diagrammes obtenus en échangeant <span class="m">\(\pv _3 \leftrightarrow \pv _4\)</span>. Les états intermédiaires correspondants sont (l’ordre des opérateurs
+est conventionnel) </p><div class="equation">\[\begin{aligned} (i)~~|n\R &amp;= a^\dg _{\pv _3}c^\dg _{\qv ,s}d^\dg _{\pv _2,s_2}|0\R \Quad \qv =\pv _1-\pv _3 \\ (ii)~~|n\R &amp;= a^\dg _{\pv _4}c^\dg _{\pv _1,s_1}d^\dg _{\qv ,s}|0\R \Quad \qv =\pv _2-\pv _4 = -\pv _1+\pv _3 \end{aligned}\]</div>
+<p><span class="partie">C</span> Dans le cas (i), les éléments de matrices sont </p><div class="equation"><a id="x89-141047r186"></a>\begin{equation} \L f|V|n\R = g\frac 1{\sqrt {2\vol \om _4}} \bar v_{\pv _2,s_2}u_{\qv ,s} \L f|d_{\pv _2,s_2}c_{\qv ,s}a^\dg _{\pv _4}|n\R = g\frac 1{\sqrt {2\vol \om _4}} \bar v_{\pv _2,s_2}u_{\qv ,s} \tag{S.189}\end{equation}</div>
+
+<p>et </p><div class="equation"><a id="x89-141048r187"></a>\begin{equation} \L n|V|i\R = g\frac 1{\sqrt {2\vol \om _3}} \bar u_{\qv ,s}u_{\pv _1,s_1} \L n|c^\dg _{\qv ,s}c_{\pv _1,s_1}a^\dg _{\pv _3}|i\R = g\frac 1{\sqrt {2\vol \om _3}} \bar u_{\qv ,s}u_{\pv _1,s_1} \tag{S.190}\end{equation}</div>
+
+                                                                                         
+                                                                                         
+<p>Le dénominateur <span class="m">\(E_i-E_n\)</span> est <span class="m">\(\eps _1-\eps _\qv -\om _3\)</span>. Au total, la contribution de (i) à l’amplitude est </p><div class="equation"><a id="x89-141049r188"></a>\begin{equation} {\L f|V|n\R \L n|V|i\R \over E_i-E_n} = {g^2\over 2\vol }{1\over \sqrt {\om _3\om _4}}\bar v_{\pv _2,s_2}u_{\qv ,s}\bar u_{\qv ,s}u_{\pv _1,s_1}{1\over \eps _1-\om _3-\eps _\qv } \tag{S.191}\end{equation}</div>
+
+<p>Dans le cas (ii), les éléments de matrices sont </p><div class="equation"><a id="x89-141050r189"></a>\begin{equation} \L f|V|n\R = g\frac 1{\sqrt {2\vol \om _3}} \bar v_{\qv ,s}u_{\pv _1,s_1} \L f|d_{\qv ,s}c_{\pv _1,s_1}a^\dg _{\pv _3}|n\R = g\frac 1{\sqrt {2\vol \om _3}} \bar v_{\qv ,s}u_{\pv _1,s_1} \tag{S.192}\end{equation}</div>
+
+<p>et </p><div class="equation"><a id="x89-141051r190"></a>\begin{equation} \L n|V|i\R = g\frac 1{\sqrt {2\vol \om _4}} \bar v_{\pv _2,s_2}v_{\qv ,s} \L n|d_{\pv _2,s_2}d^\dg _{\qv ,s}a^\dg _{\pv _4}|i\R = -g\frac 1{\sqrt {2\vol \om _4}}\bar v_{\pv _2,s_2}v_{\qv ,s} \tag{S.193}\end{equation}</div>
+
+<p>Le signe <span class="m">\((-)\)</span> provient de l’ordre des opérateurs (<span class="m">\(d_{\pv _2,s_2}d^\dg _{\qv ,s}\)</span> au lieu de <span class="m">\(d^\dg _{\qv ,s}d_{\pv _2,s_2}\)</span>) par rapport à l’ordre des mêmes opérateurs dans les
+états initial et intermédiaire. Le dénominateur <span class="m">\(E_i-E_n\)</span> est <span class="m">\(-\eps _1+\om _3-\eps _\qv \)</span>. Au total, la contribution de (ii) à l’amplitude est
+</p><div class="equation"><a id="x89-141052r191"></a>\begin{equation} {\L f|V|n\R \L n|V|i\R \over E_i-E_n} = {g^2\over 2\vol }{1\over \sqrt {\om _3\om _4}}\bar v_{\pv _2,s_2}v_{\qv ,s}\bar v_{\qv ,s}u_{\pv _1,s_1}{1\over \eps _1-\om _3+\eps _\qv } \tag{S.194}\end{equation}</div>
+
+<p>On fait ensuite la somme sur les polarisations de spin des états intermédiaires, à l’aide des formules
+</p><div class="equation">\[\begin{aligned} \sum _{s=1,2} v_{\qv ,s}^\alpha \bar v_{\qv ,s}^\b &amp;= {1\over 2\eps _\qv }\left ( q\cdot \g - m\right )^{\alpha \b } \Quad (q^0 = \eps _\qv )\\ \sum _{s=1,2} u_{\qv ,s}^\alpha \bar u_{\qv ,s}^\b &amp;= {1\over 2\eps _\qv }\left ( q\cdot \g + m\right )^{\alpha \b } \Quad (q^0 = \eps _\qv ) \end{aligned}\]</div>
+<p>et on trouve </p><div class="equation"><a id="x89-141053r192"></a>\begin{equation} (i)~~~M_{fi}= {g^2\over 2\vol }{1\over \sqrt {\om _3\om _4}}\bar v_{\pv _2,s_2}\left (\eps _\qv \g ^0-\qv \cdot \gammav + m\right )u_{\pv _1,s_1}{1\over 2\eps _\qv }{1\over \om -\eps _\qv } \tag{S.195}\end{equation}</div>
+
+<div class="equation"><a id="x89-141054r193"></a>\begin{equation} (ii)~~~M_{fi}= {g^2\over 2\vol }{1\over \sqrt {\om _3\om _4}}\bar v_{\pv _2,s_2}\left (\eps _\qv \g ^0+\qv \cdot \gammav - m\right )u_{\pv _1,s_1}{1\over 2\eps _\qv }{1\over \om +\eps _\qv } \tag{S.196}\end{equation}</div>
+
+<p>où, dans les deux cas on a définit <span class="m">\(\qv =\pv _1-\pv _3\)</span>, de sorte que le quadrivecteur <span class="m">\( q\)</span> est <span class="m">\((\eps _\qv ,\qv )\)</span> pour (i) et <span class="m">\((\eps _\qv ,-\qv )\)</span> pour (ii). On somme ensuite les
+deux contributions (en les mettant au même dénominateur) et on trouve </p><div class="equation"><a id="x89-141055r194"></a>\begin{equation} M_{fi}= {g^2\over 2\vol }{1\over \sqrt {\om _3\om _4}}\bar v_{\pv _2,s_2}\left (\om \g ^0-\qv \cdot \gammav + m\right )u_{\pv _1,s_1}{1\over \om ^2-\eps _\qv ^2} \tag{S.197}\end{equation}</div>
+
+<p>En définissant un quadrivecteur <span class="m">\( q=(\om ,\qv )\)</span> qui n’est plus sur la couche de masse (c’est-à-dire que <span class="m">\( q^2=\om ^2-\qv ^2\ne m^2\)</span>), on exprime ce résultat
+comme suit : </p><div class="equation"><a id="x89-141056r195"></a>\begin{equation} M_{fi}= {g^2\over 2\vol }{1\over \sqrt {\om _3\om _4}}\bar v_{\pv _2,s_2}\left ( q\cdot \g + m\right )u_{\pv _1,s_1}{1\over q^2-m^2} \tag{S.198}\end{equation}</div>
+
+<p>Notez que <span class="m">\(\gammav \)</span> (gras) représente le vecteur des trois matrices <span class="m">\((\g ^1,\g ^2,\g ^3)\)</span>, alors que <span class="m">\(\g \)</span> représente le « quadrivecteur »
+<span class="m">\((\g ^0,\gammav )\)</span>.
+</p><p>On doit ajouter à ce résultat ce qu’on obtient en échangeant <span class="m">\(\pv _3\leftrightarrow \pv _4\)</span>. En fonction des quadrivecteurs, la contribution
+ci-haut correspond à <span class="m">\( q= p_1- p_3\)</span>, alors que la contribution échangée correspond à <span class="m">\(\tilde q= p_1- p_4\)</span>. La somme des deux est donc
+</p><div class="equation"><a id="x89-141057r196"></a>\begin{equation} \Mcal _{fi} = {g^2\over 2\vol \sqrt {\om _3\om _4}} \bar v_{\pv _2,s_2} A u_{\pv _1,s_1} \mtext {où} A = { q\cdot \g +m\over q^2-m^2} + {\tilde q\cdot \g +m\over \tilde q^2-m^2} \tag{S.199}\end{equation}</div>
+
+<p><span class="partie">D</span> C’est l’amplitude au carré qui apparait dans la règle d’or pour la section efficace. On constate que
+</p><div class="equation"><a id="x89-141058r197"></a>\begin{equation} |\Mcal _{fi}|^2 = {g^4\over 4\vol ^2\om _3 \om _4} (\bar v_{\pv _2,s_2} A u_{\pv _1,s_1})^*(\bar v_{\pv _2,s_2} A u_{\pv _1,s_1}) \tag{S.200}\end{equation}</div>
+
+<p>mais </p><div class="equation"><a id="x89-141059r198"></a>\begin{equation} (\bar v_{\pv _2,s_2} A u_{\pv _1,s_1})^* = (v_{\pv _2,s_2}^\dg \g ^0 A u_{\pv _1,s_1})^\dg = u_{\pv _1,s_1}^\dg A^\dg (\g ^0)^\dg v_{\pv _2,s_2} \tag{S.201}\end{equation}</div>
+
+<p>Mais on vérifie que <span class="m">\(\g ^0\)</span> est hermitien, alors <span class="m">\(\g ^{1,2,3}\)</span> sont antihermitiens. Par contre, <span class="m">\(\g ^0\)</span> anticommute avec <span class="m">\(\g ^{1,2,3}\)</span>. Donc <span class="m">\((\g ^i)^\dg (\g ^0)^\dg = -\g ^i\g ^0 = \g ^0\g ^i\)</span>. Comme <span class="m">\(A\)</span> est
+une combinaison linéaire des matrices de Dirac, <span class="m">\(A^\dg (\g ^0)^\dg = \g ^0 A\)</span> et l’expression ci-dessus devient <span class="m">\(\bar u_{\pv _1,s_1} A v_{\pv _2,s_2}\)</span>. L’amplitude au carré est donc
+</p><div class="equation"><a id="x89-141060r199"></a>\begin{equation} |\Mcal _{fi}|^2 = {g^4\over 4\vol ^2\om _3 \om _4} (\bar u_{\pv _1,s_1} A v_{\pv _2,s_2})(\bar v_{\pv _2,s_2} A u_{\pv _1,s_1}) \tag{S.202}\end{equation}</div>
+
+<p>Le produit des deux parenthèses peut aussi s’écrire, en fonction des indices de spineur, </p><div class="equation"><a id="x89-141061r200"></a>\begin{equation} \bar u_{\pv _1,s_1}^\alpha A^{\alpha \b } v^\b _{\pv _2,s_2}\bar v^\g _{\pv _2,s_2} A^{\g \delta } u^\delta _{\pv _1,s_1} \tag{S.203}\end{equation}</div>
+
+<p>En pratique, l’expérience est faite sans spécifier les polarisations de spin de l’électron et du positron. Il faut donc sommer sur ces
+                                                                                         
+                                                                                         
+polarisations (donc sur <span class="m">\(s_1\)</span> et <span class="m">\(s_2\)</span>).<span class="footnote-mark"><a href="#fn2x15" id="fn2x15-bk"><sup class="textsuperscript">2</sup></a></span><a id="x89-141062f2"></a>
+Mais </p><div class="equation"><a id="x89-141064r201"></a>\begin{equation} \sum _{s_1} \bar u_{\pv _1,s_1}^\alpha u^\delta _{\pv _1,s_1} = {1\over 2\eps _1}( p_1\cdot \g +m)^{\delta \alpha }\Quad \sum _{s_2} v^\b _{\pv _2,s_2}\bar v^\g _{\pv _2,s_2} = {1\over 2\eps _2}( p_2\cdot \g -m)^{\beta \g } \tag{S.204}\end{equation}</div>
+
+<p>donc </p><div class="equation">\[\begin{aligned} \sum _{s_1,s_2}|\Mcal _{fi}|^2 &amp;= {g^4\over 16\vol ^2\eps _1\eps _2\om _3 \om _4} ( p_1\cdot \g +m)^{\delta \alpha }A^{\alpha \b } ( p_2\cdot \g -m)^{\beta \g }A^{\g \delta } \\ &amp;= {g^4\over 16\vol ^2\eps _1\eps _2\om _3 \om _4} \sum _\delta \left [( p_1\cdot \g +m)A( p_2\cdot \g -m)A\right ]^{\delta \delta } \\ &amp;= {g^4\over 16\vol ^2\eps _1\eps _2\om _3 \om _4} \tr \left [ ( p_2\cdot \g -m)A( p_1\cdot \g +m)A\right ] \end{aligned}\]</div>
+<p>(la propriété cyclique de la trace a été utilisée).
+</p><p>Notons qu’en passant à la normalisation relativiste des états, comme il a été fait lors du calcul de l’amplitude
+invariante de diffusion électron-électron (chap. 5), on multiplie l’amplitude <span class="m">\(\Mcal _{fi}\)</span> par <span class="m">\(\sqrt {2E}\)</span> pour chaque particule de l’état
+initial ou final et on supprime le facteur de volume. Le facteur correctif est donc <span class="m">\(16\eps _1\eps _2\om _3\om _4\)</span>. On obtient alors
+</p><div class="equation"><a id="x89-141065r202"></a>\begin{equation} \sum _{s_1,s_2}|\Mcal _{fi}|^2 = g^4 \tr \left [ ( p_2\cdot \g -m)A( p_1\cdot \g +m)A\right ] \tag{S.205}\end{equation}</div>
+
+<p><span class="partie">E</span> Un fichier Mathematica accompagne ce solutionnaire. Il montre que la trace ci-dessus est donnée par
+</p><div class="equation"><a id="x89-141066r203"></a>\begin{equation} x^2{20+x^2-12\cos 2\t -x^2\cos 4\t \over (1+x^2\sin ^2\t )^2} \Quad x\equiv {|\pv _1|\over m} \tag{S.206}\end{equation}</div>
+
+<p>La section différentielle de diffusion, elle, est donnée par </p><div class="equation"><a id="x89-141067r204"></a>\begin{equation} \del \s \Om = \hf {1\over (8\pi )^2}{|\pv _3|\over |\pv _1|}{1\over 4E^2} \ffrac 14\sum _{s_1,s_2}|\Mcal _{fi}|^2 \tag{S.207}\end{equation}</div>
+
+<p>où <span class="m">\(E\)</span> est l’énergie de chacune des deux particules incidentes. Le facteur de <span class="m">\(\ffrac 14\)</span> vient de ce qu’on doit faire la moyenne
+sur les polarisations de spin, et non la somme. Le premier facteur de <span class="m">\(\hf \)</span> vient de ce que les particules de l’état final
+sont indiscernables. Notons aussi que, dans le référentiel du centre de masse, <span class="m">\(\eps _1=\eps _2=\om _3=\om _4=E\)</span> et que <span class="m">\(|\pv _3|=E\)</span> alors que <span class="m">\(|\pv _1|=\sqrt {\eps _1^2-m^2}=\sqrt {E^2-m^2} = mx\)</span>. Donc
+</p><div class="equation"><a id="x89-141068r205"></a>\begin{equation} \sum _{s_1,s_2}|\Mcal _{fi}|^2 = g^4 x^2{20+x^2-12\cos 2\t -x^2\cos 4\t \over (1+x^2\sin ^2\t )^2} \tag{S.208}\end{equation}</div>
+
+<p>et </p><div class="equation"><a id="x89-141069r206"></a>\begin{equation} \del \s \Om = {g^4\over 2048\pi ^2}{E\over \sqrt {E^2-m^2}}{x^2\over E^2}{20+x^2-12\cos 2\t -x^2\cos 4\t \over (1+x^2\sin ^2\t )^2} \tag{S.209}\end{equation}</div>
+
+<p>En exprimant <span class="m">\(E\)</span> en fonction de <span class="m">\(x\)</span>, on trouve <span class="m">\(E=m\sqrt {1+x^2}\)</span> et </p><div class="equation"><a id="x89-141070r207"></a>\begin{equation} \del \s \Om = {g^4\over 2048\pi ^2 m^2}{x\over \sqrt {1+x^2}}{20+x^2-12\cos 2\t -x^2\cos 4\t \over (1+x^2\sin ^2\t )^2} \Quad x = {|\pv _1|\over m} \tag{S.210}\end{equation}</div>
+
+<p><span class="partie">F</span> Ce qui suit est un graphique de </p><div class="equation">\[ {x\over \sqrt {1+x^2}}{20+x^2-12\cos 2\t -x^2\cos 4\t \over (1+x^2\sin ^2\t )^2} \]</div>
+<p>Pour <span class="m">\(x=0,1\)</span>, 1 et 10, en fonction de <span class="m">\(\t \)</span> :
+</p>
+<div class="rangee">
+<img src="figs/electron-boson_SOL.svg" alt="Figure" loading="lazy" style="width:100%;aspect-ratio:452.88/113.04">
+
+</div>
+<p>On remarque que : </p>
+     <ul class="itemize1">
+     <li class="itemize">La   section   différentielle   est   symétrique   par   rapport   à   <span class="m">\(\t =\pi /2\)</span>   (invariante   par   <span class="m">\(\t \to \pi -\t \)</span>),   ce   qui   traduit
+     l’indiscernabilité des deux bosons : échanger <span class="m">\(\pv _3\)</span> et <span class="m">\(\pv _4\)</span> revient à remplacer <span class="m">\(\t \)</span> par <span class="m">\(\pi -\t \)</span>, et l’amplitude contient
+     les deux termes <span class="m">\(q\)</span> et <span class="m">\(\tilde q\)</span> de manière symétrique.
+     </li>
+     <li class="itemize">À basse énergie (<span class="m">\(x\ll 1\)</span>), la section différentielle est proportionnelle à <span class="m">\(x\)</span> et s’annule au seuil; sa dépendance
+     angulaire  est  alors  <span class="m">\(20-12\cos 2\t = 8+24\sin ^2\t \)</span>,  maximale  à  <span class="m">\(\t =\pi /2\)</span>.  L’annulation  au  seuil  s’explique  par  la  parité  :  une  paire
+     électron-positron au repos dans l’onde <span class="m">\(s\)</span> a <span class="m">\(J^P=0^-\)</span> ou <span class="m">\(1^-\)</span>, alors que deux bosons scalaires identiques, dans une
+     onde paire, n’ont que des états <span class="m">\(0^+, 2^+,\dots \)</span>; il faut donc une onde <span class="m">\(p\)</span> dans l’état initial, d’où un facteur <span class="m">\(x^2\)</span> dans <span class="m">\(|\Mcal |^2\)</span> (et
+     un facteur <span class="m">\(1/x\)</span> provenant du flux).
+     </li>
+     <li class="itemize">À <span class="m">\(x=1\)</span> la distribution est intermédiaire, avec des maxima vers <span class="m">\(\t \approx 35^\circ \)</span> et <span class="m">\(145^\circ \)</span>.
+     </li>
+     <li class="itemize">À haute énergie (<span class="m">\(x\gg 1\)</span>), la section se concentre vers l’avant et l’arrière (<span class="m">\(\t \approx 0\)</span> et <span class="m">\(\pi \)</span>), dans des pics de largeur <span class="m">\(\sim 1/x\)</span> dont
+     la hauteur tend vers <span class="m">\(8\)</span>, alors qu’elle devient très petite autour de <span class="m">\(\t =\pi /2\)</span> (elle y vaut <span class="m">\(32/x^3\)</span>). Pour <span class="m">\(\t \gg 1/x\)</span>, on retrouve la
+     limite de masse nulle <span class="m">\({g^4\cot ^2\t }/{(256\pi ^2E^2)}\)</span> (voir le problème <a href="#x89-144004x9">15.9</a>), qui diverge en <span class="m">\(\t =0,\pi \)</span> : c’est la masse de l’électron échangé
+     qui limite ces pics.</li></ul>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x89-141071r6"></a>
+<a id="x89-141072x6"></a>
+<p><span class="boite-num">Problème 15.6</span> Couplage de Yukawa (avec règles de Feynman)
+</p>
+</div>
+<p>Refaites le problème <a href="#x89-141035x5">15.5</a>, cette fois à l’aide des règles de Feynman, qui sont formulées dans la normalisation
+relativiste des états. Autrement dit : trouver l’amplitude de diffusion <span class="m">\(\Mcal \)</span> pour l’annihilation d’un électron et d’un
+positron en deux bosons de spin zéro mais de masse nulle.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Les règles de Feynman de la théorie de Yukawa sont celles de la QED (tableau <a href="QED-B.html#facteurs-associes-aux-differents-elements-dun-diagramme-de-feynman">15.1</a>), auxquelles on ajoute le vertex
+de Yukawa, qui porte un facteur <span class="m">\(-ig\)</span> (sans indice d’espace-temps : le produit <span class="m">\(\psib \psi \)</span> fait simplement apparaitre la matrice
+unité entre les indices de Dirac). Une ligne externe de boson scalaire porte un facteur 1, et une ligne interne de
+fermion le propagateur <span class="m">\(i(\qslash +m)/(q^2-m^2)\)</span>.
+</p><p>À l’ordre le plus bas (<span class="m">\(g^2\)</span>), deux diagrammes contribuent à l’annihilation <span class="m">\(e^-(p_1,s_1)+e^+(p_2,s_2)\to \phi (p_3)+\phi (p_4)\)</span> :
+</p>
+<div class="rangee">
+<img src="figs/SOL-electron-boson2.svg" alt="Figure" loading="lazy" style="width:19.5em;aspect-ratio:226/85">
+
+</div>
+<p>Dans le premier, l’électron émet le boson 3, puis le fermion virtuel, de quadri-impulsion <span class="m">\(q=p_1-p_3\)</span>, s’annihile avec le
+positron en émettant le boson 4. Le second s’obtient du premier en échangeant les deux bosons, avec <span class="m">\(\tilde q=p_1-p_4\)</span>. Ces deux
+diagrammes regroupent à eux seuls les quatre termes de la théorie des perturbations ordinaire : chaque
+                                                                                         
+                                                                                         
+propagateur covariant combine les deux ordres temporels des vertex (états intermédiaires (i) et (ii) du
+problème <a href="#x89-141035x5">15.5</a>).
+</p><p>En suivant la ligne de fermion à rebours de la flèche (du positron sortant de la figure vers l’électron entrant), on
+obtient </p><div class="equation"><a id="x89-141073r208"></a>\begin{equation} i\Mcal = (-ig)^2\,\bar v(p_2,s_2)\left [ {i(\qslash +m)\over q^2-m^2} + {i(\tilde \qslash +m)\over \tilde q^2-m^2}\right ] u(p_1,s_1) \tag{S.211}\end{equation}</div>
+
+<p>Les deux diagrammes s’ajoutent avec le même signe, car ils diffèrent par l’échange de deux bosons, et non de deux
+fermions. Donc </p><div class="equation"><a id="x89-141074r209"></a>\begin{equation} \Mcal = -g^2\,\bar v(p_2,s_2) A\, u(p_1,s_1) \mtext {où} A = { \qslash +m\over q^2-m^2} + {\tilde \qslash +m\over \tilde q^2-m^2} \tag{S.212}\end{equation}</div>
+
+<p>avec <span class="m">\(\qslash = q\cdot \g \)</span>. C’est l’expression obtenue au problème <a href="#x89-141035x5">15.5</a>, une fois celle-ci convertie à la normalisation relativiste. En
+effet, les spineurs utilisés dans ce problème sont ceux de la normalisation discrète; ils sont reliés aux spineurs de
+la normalisation relativiste (utilisés ici) par un facteur <span class="m">\((2\eps )^{-1/2}\)</span>, comme le montrent les formules de somme sur les spins.
+L’amplitude du problème <a href="#x89-141035x5">15.5</a> s’écrit donc </p><div class="equation"><a id="x89-141075r210"></a>\begin{equation} \Mcal _{fi} = {g^2\over 2\vol \sqrt {\om _3\om _4}}{1\over 2\sqrt {\eps _1\eps _2}}\,\bar v(p_2,s_2) A\, u(p_1,s_1) = {1\over \vol \sqrt {16\eps _1\eps _2\om _3\om _4}}\,g^2\bar v(p_2,s_2) A\, u(p_1,s_1) \tag{S.213}\end{equation}</div>
+
+<p>Multiplier par <span class="m">\(\sqrt {2E}\)</span> pour chacune des quatre particules et supprimer le facteur de volume redonne bien <span class="m">\(g^2\bar vAu\)</span>, soit <span class="m">\(\Mcal \)</span> au signe
+près. Ce signe global vient d’une différence de convention entre la définition de l’amplitude de transition en
+théorie des perturbations ordinaire et celle de <span class="m">\(\Mcal \)</span> dans les règles de Feynman; il n’a aucune conséquence physique,
+puisque seul <span class="m">\(|\Mcal |^2\)</span> intervient dans la section efficace.
+</p><p>Notons que le calcul est ici beaucoup plus direct : le propagateur covariant fait d’emblée apparaitre le numérateur <span class="m">\(\qslash +m\)</span>
+et le dénominateur <span class="m">\(q^2-m^2\)</span>, alors qu’au problème <a href="#x89-141035x5">15.5</a> il fallait sommer sur les spins des états intermédiaires et combiner
+les deux ordres temporels pour y parvenir.
+</p><p>On en déduit, comme au problème <a href="#x89-141035x5">15.5</a> (en utilisant <span class="m">\(\gamma ^0 A^\dg \gamma ^0 = A\)</span> et les relations de Casimir), </p><div class="equation"><a id="x89-141076r211"></a>\begin{equation} \sum _{s_1,s_2}|\Mcal |^2 = g^4 \tr \left [ (\pslash _2-m)A(\pslash _1+m)A\right ] \tag{S.214}\end{equation}</div>
+
+<p>ce qui mène à la même section différentielle de diffusion.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x89-141077r7"></a>
+<a id="x89-141078x7"></a>
+<p><span class="boite-num">Problème 15.7</span> Théorie de Yukawa-Stückelberg
+</p>
+</div>
+<p>Écrivez une expression possible pour le lagrangien d’interaction <span class="m">\(\Lcal _I\)</span> entre les champs de Dirac représentant les
+neutrons (<span class="m">\(\psi _n\)</span>), les protons (<span class="m">\(\psi _p\)</span>) et les champs scalaires représentant le pion neutre (<span class="m">\(\phi _0\)</span>) et le pion chargé (<span class="m">\(\phi \)</span>).
+N’oubliez pas que <span class="m">\(\phi _0\)</span> est réel, alors que <span class="m">\(\phi \)</span> est complexe. Cette expression doit mener aux diagrammes de
+l’éq. (<a href="QED-F.html#eq-eq-yukawa_diagrams">15.42</a>).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Le lagrangien d’interaction doit être un invariant de Lorentz, réel, et conserver la charge électrique. Le couplage le
+plus simple entre deux champs de Dirac et un champ scalaire est de type Yukawa, <span class="m">\(\psib \psi \phi \)</span> (on a vu que la constante de
+                                                                                         
+                                                                                         
+couplage correspondante est sans unité).
+
+</p>
+<p><span class="paragraphHead" id="pion-neutre"> <a id="x89-142000"></a><strong>Pion neutre.</strong></span>
+Le champ <span class="m">\(\phi _0\)</span> est réel et neutre : il peut être couplé à la densité <span class="m">\(\psib _n\psi _n\)</span> (qui détruit un neutron et en crée un autre) et à <span class="m">\(\psib _p\psi _p\)</span>.
+Ces termes sont réels, puisque <span class="m">\((\psib \psi )^* = \psib \psi \)</span>, et décrivent l’émission ou l’absorption d’un <span class="m">\(\pi ^0\)</span> par un neutron ou un
+proton.
+
+</p>
+<p><span class="paragraphHead" id="pion-charge"> <a id="x89-143000"></a><strong>Pion chargé.</strong></span>
+Le terme <span class="m">\(\psib _p\psi _n\)</span> détruit un neutron et crée un proton (ou détruit un antiproton et crée un antineutron) : il augmente la
+charge électrique d’une unité. Pour conserver la charge, il faut le multiplier par un champ qui diminue la charge
+d’une unité. Si on convient que <span class="m">\(\phi \)</span> détruit un <span class="m">\(\pi ^+\)</span> (et crée un <span class="m">\(\pi ^-\)</span>), c’est le cas de <span class="m">\(\phi \)</span> lui-même : le terme <span class="m">\(\psib _p\psi _n\phi \)</span> décrit par exemple <span class="m">\(n\to p+\pi ^-\)</span> ou
+<span class="m">\(n+\pi ^+\to p\)</span>. Le lagrangien devant être réel, il faut ajouter le conjugué complexe de ce terme, <span class="m">\((\psib _p\psi _n\phi )^* = \psib _n\psi _p\phi ^*\)</span>, qui décrit les processus
+inverses (<span class="m">\(p\to n+\pi ^+\)</span>, etc.).
+
+</p>
+<p><span class="paragraphHead" id="resultat"> <a id="x89-144000"></a><strong>Résultat.</strong></span>
+Une expression possible est donc </p><div class="equation">\begin{equation*} \Lcal _I = g\left (\psib _n\psi _n + \psib _p\psi _p\right )\phi _0 + g\left (\psib _p\psi _n\phi + \psib _n\psi _p\phi ^*\right ) \end{equation*}</div>
+<p>Les différents termes mènent aux vertex de l’éq. (<a href="QED-F.html#eq-eq-yukawa_diagrams">15.42</a>) : un vertex <span class="m">\(NN\pi ^0\)</span> pour chaque nucléon, et des vertex <span class="m">\(pn\pi ^\pm \)</span> où le pion
+chargé emporte la différence de charge entre les deux nucléons. On a pris ici la même constante de couplage <span class="m">\(g\)</span> pour
+tous les termes, ce qui reflète l’indépendance de charge de l’interaction forte. Si on exige l’invariance par rotation
+d’isospin (le doublet <span class="m">\((\psi _p,\psi _n)\)</span> couplé au triplet de pions), on trouve plus précisément un facteur relatif : le
+couplage s’écrit <span class="m">\(g\,\bar N\boldsymbol {\tau }\cdot \boldsymbol {\pi }N\)</span>, ce qui donne <span class="m">\(g(\psib _p\psi _p-\psib _n\psi _n)\phi _0 + \sqrt 2 g(\psib _p\psi _n\phi + \psib _n\psi _p\phi ^*)\)</span>, avec <span class="m">\(\phi = (\pi _1 - i\pi _2)/\sqrt 2\)</span>. Le signe opposé du couplage du <span class="m">\(\pi ^0\)</span> au proton et au neutron reflète
+le fait que le pion est un triplet d’isospin. Ce raffinement dépasse cependant ce qui est demandé
+ici.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x89-144001r8"></a>
+<a id="x89-144002x8"></a>
+<p><span class="boite-num">Problème 15.8</span> Vie moyenne d’une particule scalaire couplée à des fermions
+</p>
+</div>
+<p>Une champ scalaire <span class="m">\(\phi \)</span> de masse <span class="m">\(M\)</span> est couplé à un champ de Dirac <span class="m">\(\psi \)</span> de masse <span class="m">\(m\)</span> via l’interaction de Yukawa <span class="m">\(g\phi \psib \psi \)</span>. On suppose
+que <span class="m">\(M&gt;2m\)</span> de sorte que la particule scalaire peut se désintégrer en une paire fermion-antifermion. Calculez la vie
+                                                                                         
+                                                                                         
+moyenne de la particule scalaire à l’ordre le plus bas de la théorie des perturbations, à l’aide des règles de
+Feynman. Exprimez-la en fonction de <span class="m">\(g\)</span>, <span class="m">\(m\)</span> et <span class="m">\(M\)</span>.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Le diagramme à considérer est le suivant :
+</p>
+<div class="rangee">
+<img src="figs/FR_Yukawa.svg" alt="Figure" loading="lazy" style="width:8.3em;aspect-ratio:102/79">
+
+</div>
+<p>L’amplitude correspondante s’obtient des règles de Feynman : </p><div class="equation">\begin{equation*} i\Mcal = -ig \bar u_\alpha (p_2,s_2)v_\alpha (p_3,s_3) \end{equation*}</div>
+<p>On doit prendre le carré de cette amplitude et appliquer les formules de Casimir (ici <span class="m">\(\Gamma =\bar \Gamma = 1\)</span>) : </p><div class="equation">\begin{align*} \left\langle  |\Mcal |^2\right\rangle  &amp;= g^2 \sum _{s_2,s_3} [\bar u_\alpha (p_2,s_2)v_\alpha (p_3,s_3)][\bar u_\alpha (p_2,s_2)v_\alpha (p_3,s_3)]^* \\ &amp;= g^2 \tr [(\pslash _2+m)(\pslash _3-m)]\\ &amp;= 4g^2 (-m^2 + p_2\cdot p_3) \end{align*}</div>
+<p>Plaçons-nous maintenant dans le référentiel de la particule scalaire. Les deux fermions ont des quantités de
+mouvement opposées et des énergie égales (leurs masses sont égales) : </p><div class="equation">\begin{equation*} p_2 = (E, \pv ) \Quad p_3 = (E, -\pv ) \end{equation*}</div>
+<p>et alors </p><div class="equation">\begin{equation*} \left\langle  |\Mcal |^2\right\rangle  = 4g^2 (-m^2 + E^2 + \pv ^2) = 8g^2 \pv ^2 \end{equation*}</div>
+<p>où <span class="m">\(E\)</span> s’obtient de la conservation de l’énergie : <span class="m">\(M = 2E\)</span>, donc <span class="m">\(\pv ^2 = E^2 - m^2 = (M/2)^2 - m^2\)</span>. D’après la formule (<a href="desintegration-B.html#eq-eq-desintegration">5.21</a>), le taux de désintégration est
+</p><div class="equation">\begin{align*} \Gamma &amp;= |\pv |\frac {\left\langle  |\Mcal |^2\right\rangle  }{8\pi M^2}\\ &amp;= \frac {g^2 |\pv |^3}{\pi M^2} \\ &amp;= \frac {g^2 ((M/2)^2 - m^2)^{3/2}}{\pi M^2} \\ &amp;= \frac M\pi g^2 \left (\frac 14 - (m/M)^2\right )^{3/2} \\ \end{align*}</div>
+<p>et la vie moyenne est <span class="m">\(\tau =1/\Gamma \)</span>. On voit que <span class="m">\(\Gamma \)</span> s’annule si <span class="m">\(M=2m\)</span>, comme attendu. Sinon, si <span class="m">\(M\gg m\)</span>, <span class="m">\(\Gamma \)</span> croit linéairement en fonction de
+<span class="m">\(M\)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x89-144003r9"></a>
+<a id="x89-144004x9"></a>
+<p><span class="boite-num">Problème 15.9</span> Annihilation d’une paire vers des particules scalaires
+</p>
+</div>
+<p>Considérons le processus illustré à la figure <a href="#fig-15.3">15.3</a>, par lequel une paire électron-positron s’annihile en une paire de
+particules décrites par un champ scalaire de masse nulle. Cette situation est une simplification de l’annihilation
+d’une paire électron-positron en une paire de photons. Comme les deux bosons de l’état final sont identiques,
+deux diagrammes contribuent à l’ordre le plus bas : celui de gauche sur la figure et celui de droite, obtenu du
+premier en échangeant les deux bosons (<span class="m">\(p_3\leftrightarrow p_4\)</span>).
+</p><p><span class="partie">A</span> Appliquez les règles de Feynman pour écrire l’amplitude <span class="m">\(\Mcal \)</span>, puis démontrez que la contribution du premier
+diagramme à l’amplitude au carré moyennée sur les spins des fermions initiaux est </p><div class="equation">\begin{equation*} \left\langle  |\Mcal _1|^2\right\rangle  = \frac {g^4}{(q^2-m^2)^2}\left \{ 2 (q\cdot p_2)(q\cdot p_1) - q^2 (p_1\cdot p_2) + m^2\left [ 2p_2\cdot q -q^2 -2p_1\cdot q + p_1\cdot p_2 \right ] - m^4 \right \} \end{equation*}</div>
+<p>où <span class="m">\(q=p_1-p_3\)</span> et <span class="m">\(g\)</span> est la constante de couplage de Yukawa. Comment obtient-on la contribution du deuxième
+diagramme?
+                                                                                         
+                                                                                         
+</p><p><span class="partie">B</span> Calculez l’amplitude au carré complète <span class="m">\(\L |\Mcal |^2\R \)</span>, incluant le terme d’interférence entre les deux diagrammes, dans la
+limite <span class="m">\(m\to 0\)</span>, puis la section différentielle de diffusion dans le référentiel du centre de masse. Indice : dans cette limite,
+l’équation de Dirac (<span class="m">\(\pslash _1 u(p_1)=0\)</span> et <span class="m">\(\bar v(p_2)\pslash _2=0\)</span>) permet de simplifier l’amplitude avant de la mettre au carré. Vous devez
+emprunter la formule générale pour la section différentielle dans le référentiel du centre de masse, soit
+</p><div class="equation"><a id="x89-144005r53"></a>\begin{equation} \del \s \Om = \hf {|\Mcal |^2\over (8\pi )^2}\frac {|\pv _3|}{|\pv _1|}{1\over E_\mathrm {tot}^2} \tag{15.53}\end{equation}</div>
+
+<p>où <span class="m">\(E_\mathrm {tot}\)</span> est l’énergie totale des deux particules incidentes et où le préfacteur <span class="m">\(\hf \)</span> tient compte de l’indiscernabilité des
+particules finales (avec cette convention, la section efficace totale s’obtient en intégrant sur tout l’angle
+solide).
+</p>
+</div>
+<figure class="cote" id="fig-15.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Yukawa2.svg" alt="Figure 15.3 – Prob. 15.9" loading="lazy" style="width:19.2em;aspect-ratio:236/93"><a id="x89-144006r3"></a>
+
+<figcaption><span class="fig-num"> Figure 15.3 – </span><span class="content">Prob. <a href="#x89-144004x9">15.9</a>                                                                        </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> L’application des règles de Feynman mène à l’amplitude suivante : </p><div class="equation">\begin{equation*} i\Mcal _1 = -ig^2 u_\alpha (p_1,s_1)\bar v_\b (p_2,s_2)\frac {(\qslash + m)_{\b \alpha }}{q^2-m^2} \Quad q = p_1-p_3 \end{equation*}</div>
+<p>ou encore </p><div class="equation">\begin{equation*} i\Mcal _1 = -ig^2 \bar v(p_2,s_2)(\qslash + m)u(p_1,s_1) \frac 1{q^2-m^2} \end{equation*}</div>
+<p>pour le premier diagramme. Le deuxième s’obtient en échangeant <span class="m">\(p_3\)</span> et <span class="m">\(p_4\)</span>, donc en remplaçant <span class="m">\(q\)</span> par <span class="m">\(\tilde q = p_1-p_4\)</span>. Les deux
+diagrammes s’additionnent avec le même signe (l’échange porte sur des bosons) : </p><div class="equation">\begin{equation*} \Mcal = \Mcal _1+\Mcal _2 = -g^2 \bar v(p_2,s_2)\left [\frac {\qslash + m}{q^2-m^2} + \frac {\tilde \qslash + m}{\tilde q^2-m^2}\right ]u(p_1,s_1) \end{equation*}</div>
+<p>La moyenne de <span class="m">\(|\Mcal _1|^2\)</span> sur les spins initiaux est </p><div class="equation">\begin{align*} \left\langle  |\Mcal _1|^2\right\rangle  &amp;= \frac 14 g^4 \frac 1{(q^2-m^2)^2}\sum _{s1,s2} \left [\bar v(p_2,s_2)(\qslash + m)u(p_1,s_1)\right ] \left [\bar v(p_2,s_2)(\qslash + m)u(p_1,s_1)\right ]^* \\ &amp;= \frac 14 g^4 \frac 1{(q^2-m^2)^2}\tr \left \{(\qslash + m)(\pslash _2-m)(\qslash + m)(\pslash _1+m) \right \} \end{align*}</div>
+<p>où nous avons utilisé la formule de Casimir. Notons ensuite que </p><div class="equation">\begin{equation*} \tr (\qslash _1 \qslash _2 \qslash _3 \qslash _4) = 4\left [ (q_1\cdot q_2)(q_3\cdot q_4) + (q_1\cdot q_4)(q_3\cdot q_2) - (q_1\cdot q_3)(q_2\cdot q_4) \right ] \end{equation*}</div>
+<p>alors que </p><div class="equation">\begin{equation*} \tr (\qslash _1 \qslash _2) = 4(q_1\cdot q_2) \end{equation*}</div>
+<p>Cela mène au résultat suivant : </p><div class="equation">\begin{equation*} \left\langle  |\Mcal _1|^2\right\rangle  = \frac {g^4}{(q^2-m^2)^2}\left \{ 2 (q\cdot p_2)(q\cdot p_1) - q^2 (p_1\cdot p_2) + m^2\left [ 2p_2\cdot q -q^2 -2p_1\cdot q + p_1\cdot p_2 \right ] - m^4 \right \} \end{equation*}</div>
+<p>La contribution <span class="m">\(\L |\Mcal _2|^2\R \)</span> du deuxième diagramme s’obtient de la même façon, en remplaçant <span class="m">\(q\)</span> par <span class="m">\(\tilde q\)</span>. L’amplitude au carré
+complète contient en plus un terme d’interférence : </p><div class="equation">\begin{equation*} \L |\Mcal |^2\R = \L |\Mcal _1|^2\R + \L |\Mcal _2|^2\R + 2\,\mathrm {Re}\L \Mcal _1\Mcal _2^*\R \end{equation*}</div>
+<p><span class="partie">B</span> Dans la limite <span class="m">\(m\to 0\)</span>, le résultat de la partie précédente devient </p><div class="equation">\begin{equation*} \left\langle  |\Mcal _1|^2\right\rangle  = \frac {g^4}{(q^2)^2}\left \{ 2 (q\cdot p_2)(q\cdot p_1) - q^2 (p_1\cdot p_2) \right \} \end{equation*}</div>
+<p>Dans le repère du centre de masse, les quadrivecteurs pertinents sont les suivants : </p><div class="equation">\begin{equation*} p_1=(E,\pv ) \quad ,\quad p_2=(E,-\pv ) \quad ,\quad p_3=(E,\pv ') \quad ,\quad p_4=(E,-\pv ') \quad ,\quad q = p_1-p_3 = (0,\pv -\pv ') = (0,\qv ) \end{equation*}</div>
+<p>où <span class="m">\(|\pv | = |\pv '| = E\)</span> et <span class="m">\(E\)</span> est l’énergie de chaque particule (donc <span class="m">\(E_\mathrm {tot}=2E\)</span>). Donc </p><div class="equation">\begin{align*} q\cdot p_1 &amp;= -\pv \cdot \qv = -E^2(1-\cos \t ) = -2E^2\sin ^2(\t /2)\\ q\cdot p_2 &amp;= \pv \cdot \qv = E^2(1-\cos \t )= 2E^2\sin ^2(\t /2) \\ p_1\cdot p_2 &amp;= E^2 + \pv ^2 = 2E^2 \\ q^2 &amp;= -\qv ^2 = -(\pv -\pv ')^2 = -2E^2(1-\cos \t ) = -4E^2\sin ^2(\t /2) \\ \end{align*}</div>
+<p>Donc </p><div class="equation">\begin{align*} \left\langle  |\Mcal _1|^2\right\rangle  &amp;= \frac {g^4}{16E^4\sin ^4(\t /2)}\left \{ -8E^4\sin ^4(\t /2) + 8E^4\sin ^2(\t /2) \right \} \\ &amp;= \frac {g^4}{2\sin ^4(\t /2)}\left \{-\sin ^4(\t /2) + \sin ^2(\t /2) \right \} \\ &amp;= \frac {g^4}{2\sin ^2(\t /2)}\left \{-\sin ^2(\t /2) + 1 \right \} \\ &amp;= g^4\frac {\cos ^2(\t /2)}{2\sin ^2(\t /2)} = \frac {g^4}2\cot ^2(\t /2) \end{align*}</div>
+<p>Le deuxième diagramme s’obtient en échangeant <span class="m">\(p_3\)</span> et <span class="m">\(p_4\)</span>, soit <span class="m">\(\pv '\to -\pv '\)</span> ou <span class="m">\(\t \to \pi -\t \)</span> : <span class="m">\(\L |\Mcal _2|^2\R = \frac 12 g^4\tan ^2(\t /2)\)</span>.
+</p><p>Pour obtenir aussi le terme d’interférence, il est plus simple de traiter directement l’amplitude complète. Quand <span class="m">\(m=0\)</span>,
+l’équation de Dirac donne <span class="m">\(\pslash _1 u(p_1)=0\)</span> et <span class="m">\(\bar v(p_2)\pslash _2=0\)</span>. Comme <span class="m">\(\qslash = \pslash _1-\pslash _3\)</span> et <span class="m">\(\tilde \qslash = \pslash _1-\pslash _4\)</span>, on a </p><div class="equation">\begin{equation*} \bar v_2\,\qslash \, u_1 = -\bar v_2\pslash _3 u_1 \Quad \bar v_2\,\tilde \qslash \, u_1 = -\bar v_2\pslash _4 u_1 = -\bar v_2(\pslash _1+\pslash _2-\pslash _3) u_1 = \bar v_2\pslash _3 u_1 \end{equation*}</div>
+<p>où on a utilisé <span class="m">\(p_4=p_1+p_2-p_3\)</span>. L’amplitude complète se réduit donc à </p><div class="equation">\begin{equation*} \Mcal = g^2\,\bar v_2\pslash _3 u_1 \left (\frac 1{q^2}-\frac 1{\tilde q^2}\right ) \end{equation*}</div>
+<p>La moyenne sur les spins se fait encore par la formule de Casimir : </p><div class="equation">\begin{equation*} \frac 14\sum _{s_1,s_2}|\bar v_2\pslash _3 u_1|^2 = \frac 14\tr \left (\pslash _3\pslash _2\pslash _3\pslash _1\right ) = 2(p_1\cdot p_3)(p_2\cdot p_3) - p_3^2(p_1\cdot p_2) = 2(p_1\cdot p_3)(p_2\cdot p_3) \end{equation*}</div>
+<p>Dans le référentiel du centre de masse, <span class="m">\(p_1\cdot p_3 = E^2(1-\cos \t )\)</span>, <span class="m">\(p_2\cdot p_3 = E^2(1+\cos \t )\)</span>, <span class="m">\(q^2 = -2E^2(1-\cos \t )\)</span> et <span class="m">\(\tilde q^2 = -2E^2(1+\cos \t )\)</span>, de sorte que </p><div class="equation">\begin{equation*} \frac 14\sum _{s_1,s_2}|\bar v_2\pslash _3 u_1|^2 = 2E^4\sin ^2\t \Quad \frac 1{q^2}-\frac 1{\tilde q^2} = -\frac 1{2E^2}\left (\frac 1{1-\cos \t }-\frac 1{1+\cos \t }\right ) = -\frac {\cos \t }{E^2\sin ^2\t } \end{equation*}</div>
+<p>et finalement </p><div class="equation">\begin{equation*} \left\langle  |\Mcal |^2\right\rangle  = 2g^4\frac {\cos ^2\t }{\sin ^2\t } = 2g^4\cot ^2\t \end{equation*}</div>
+<p>On vérifie que </p><div class="equation">\begin{equation*} \L |\Mcal _1|^2\R + \L |\Mcal _2|^2\R = \frac 12 g^4\left [\cot ^2(\t /2)+\tan ^2(\t /2)\right ] = g^4\left (\frac 2{\sin ^2\t }-1\right ) = \L |\Mcal |^2\R + g^4 \end{equation*}</div>
+<p>de sorte que le terme d’interférence vaut <span class="m">\(2\,\mathrm {Re}\L \Mcal _1\Mcal _2^*\R = -g^4\)</span> : l’interférence est destructive. En particulier, l’amplitude s’annule à
+<span class="m">\(\t =\pi /2\)</span>.
+</p><p>La section différentielle est donc, avec <span class="m">\(E_\mathrm {tot}=2E\)</span> et <span class="m">\(|\pv _3|=|\pv _1|\)</span>, </p><div class="equation">\begin{equation*} \del \s \Om = \frac 12\frac {2g^4\cot ^2\t }{(8\pi )^2 4E^2} = {g^4\over 256\pi ^2 E^2}\cot ^2\t \end{equation*}</div>
+<p>Elle est symétrique sous <span class="m">\(\t \to \pi -\t \)</span>, comme il se doit pour des bosons identiques. Elle diverge en <span class="m">\(\t =0\)</span> et <span class="m">\(\t =\pi \)</span>, de sorte que la section
+efficace totale est infinie dans la limite <span class="m">\(m\to 0\)</span> : c’est la masse de l’électron échangé qui coupe cette divergence (comparer
+avec le problème <a href="#x89-141035x5">15.5</a>, dont le résultat tend vers celui-ci quand <span class="m">\(|\pv _1|\gg m\)</span>, sauf dans des cônes d’ouverture <span class="m">\(\sim m/E\)</span> autour de <span class="m">\(\t =0\)</span> et
+<span class="m">\(\pi \)</span>).
+</p>
+</details>
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x89-141063xG"></a><span class="note-num"><a href="#fn2x15-bk" id="fn2x15">2.</a></span>En fait, il faut faire la moyenne, donc diviser la somme par 4.</p></aside> 
+                                              </div> 
+<a id="tailtse73.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="QED-F.html">← Théorie de Yukawa-Stückelberg de l’interaction forte</a><a class="apres" href="renormalisation.html">16. Corrections radiatives et renormalisation →</a></nav>
+</main>
+</div>
+</body>
+</html>

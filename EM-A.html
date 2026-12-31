@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13.A Particule chargée dans un champ électromagnétique – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a><ol><li><a aria-current="page" href="EM-A.html"><b>A</b> Particule chargée dans un champ électromagnétique</a></li><li><a href="EM-B.html"><b>B</b> Action du champ électromagnétique et équations de Maxwell</a></li><li><a href="EM-C.html"><b>C</b> Invariance de jauge en mécanique quantique</a></li><li><a href="EM-D.html"><b>D</b> Couplage minimal</a></li><li><a href="EM-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="EM-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="EM.html">13. Le champ électromagnétique</a></p>
+
+<h2 id="particule-chargee-dans-un-champ-electromagnetique"><span class="num">A</span>   <a id="x73-112000A"></a>Particule chargée dans un champ électromagnétique</h2>
+<p>Rappelons les grandes lignes de la description classique de l’interaction entre une particule de charge <span class="m">\(e\)</span> et le champ
+électromagnétique. On sait qu’à l’action <span class="m">\(S_0\)</span> d’une particule libre on doit ajouter une action <span class="m">\(S_1\)</span> décrivant l’interaction
+de cette particule avec le champ électromagnétique, et que cette action prend la forme suivante :
+</p><div class="equation" id="eq-eq-particule_chargee"><a id="x73-112001r1"></a>\begin{equation} S_1 = -e\int A_\mu \dr x^\mu \tag{13.1}\end{equation}</div>
+<p>où <span class="m">\(A_\mu \)</span> est le quadrivecteur du potentiel électromagnétique et l’intégrale est effectuée sur la trajectoire de la particule.
+Comme l’intégrant est la contraction de deux quadrivecteurs, il est forcément invariant de Lorentz. L’action (<a href="#eq-eq-particule_chargee">13.1</a>)
+a aussi la propriété d’<em>invariance de jauge</em>. Si on modifie le potentiel électromagnétique en lui ajoutant le gradient
+d’une fonction quelconque <span class="m">\(\xi \)</span> de l’espace-temps : </p><div class="equation" id="eq-eq-transfo_jauge1"><a id="x73-112002r2"></a>\begin{equation} \boxEq {A_\mu \to A_\mu ' = A_\mu + \d _\mu \xi } \tag{13.2}\end{equation}</div>
+<p>alors la variation de l’action ne change pas. En effet, le changement dans l’action qui résulte d’une transformation
+de jauge est </p><div class="equation"><a id="x73-112003r3"></a>\begin{equation} S_1' = S_1 - e\int \d _\mu \xi \dr x^\mu = S_1 - e\xi (x_f) + e\xi (x_i) \tag{13.3}\end{equation}</div>
+<p>où <span class="m">\(x_i\)</span> et <span class="m">\(x_f\)</span> représentent les extrémités du mouvement. Or, lorsque le principe de moindre action est appliqué, les
+extrémités du mouvement sont supposées fixes. Donc les variations <span class="m">\(\delta S_1\)</span> et <span class="m">\(\delta S'_1\)</span> sont identiques, ainsi que les équations du
+mouvement qui en découlent.
+</p><p>En fonction des composantes temporelles et spatiales <span class="m">\((\Phi ,\Av )\)</span> du potentiel électromagnétique, le lagrangien d’une
+particule devient </p><div class="equation"><a id="x73-112004r4"></a>\begin{equation} L = -m\sqrt {1-v^2} + e\Av \cdot \vv - e\Phi \tag{13.4}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Le moment conjugué à la position <span class="m">\(\rv \)</span> est alors </p><div class="equation"><a id="x73-112005r5"></a>\begin{equation} \pv = \pdel L\vv = \frac {m\vv }{\sqrt {1-\vv ^2}} + e\Av \tag{13.5}\end{equation}</div>
+<p>et le hamiltonien </p><div class="equation"><a id="x73-112006r6"></a>\begin{equation} H = \vv \cdot \pv - L = {m\over \sqrt {1-v^2}} + e\Phi \tag{13.6}\end{equation}</div>
+<p>où il est compris que la vitesse <span class="m">\(\vv \)</span> doit être remplacée par <span class="m">\((\pv -e\Av )/m\g \)</span>, ce qui donne </p><div class="equation" id="eq-eq-hamiltonien_particule_chargee"><a id="x73-112007r7"></a>\begin{equation} H = \sqrt {(\pv -e\Av )^2+m^2} + e\Phi \tag{13.7}\end{equation}</div>
+<p>On montre facilement que l’action (<a href="#eq-eq-particule_chargee">13.1</a>) mène directement à l’équation du mouvement </p><div class="equation"><a id="x73-112008r8"></a>\begin{equation} \del \pv t = e\Ev + e\vv \pvec \Bv \tag{13.8}\end{equation}</div>
+<p>où les champs électrique et magnétique sont reliés de la manière suivante aux potentiels électromagnétiques :
+</p><div class="equation"><a id="x73-112009r9"></a>\begin{equation} \Ev = -\D \Phi - \pdel {\Av }t \Quad \Bv = \rot \Av \tag{13.9}\end{equation}</div>
+<p>Une expression covariante de la même équation du mouvement est </p><div class="equation"><a id="x73-112010r10"></a>\begin{equation} m\ddot x_\mu = e F_{\mu \nu } \dot x^\nu \tag{13.10}\end{equation}</div>
+<p>où on a introduit le <em>tenseur de Faraday </em></p><div class="equation"><a id="x73-112011r11"></a>\begin{equation} F_{\mu \nu } = \d _\mu A_\nu - \d _\nu A_\mu \tag{13.11}\end{equation}</div>
+<p>dont les composantes explicites sont : </p><div class="equation"><a id="x73-112012r12"></a>\begin{equation} F_{\mu \nu } :~ \matrixp {0&amp;E_x&amp;E_y&amp;E_z\\ -E_x&amp;0&amp;-B_z&amp;B_y\\ -E_y&amp;B_z&amp;0&amp;-B_x\\ -E_z&amp;-B_y&amp;B_x&amp;0} \tag{13.12}\end{equation}</div>
+<p>Notons que le tenseur de Faraday est invariant de jauge, comme on le voit facilement en appliquant la
+transformation (<a href="#eq-eq-transfo_jauge1">13.2</a>). C’est d’ailleurs l’expression locale et invariante de jauge la plus simple impliquant le
+potentiel électromagnétique.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse59.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="EM.html">← 13. Le champ électromagnétique</a><a class="apres" href="EM-B.html">Action du champ électromagnétique et équations de Maxwell →</a></nav>
+</main>
+</div>
+</body>
+</html>

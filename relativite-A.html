@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.A Transformation de Lorentz – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a><ol><li><a aria-current="page" href="relativite-A.html"><b>A</b> Transformation de Lorentz</a></li><li><a href="relativite-B.html"><b>B</b> Exemples d’invariants et de quadrivecteurs</a></li><li><a href="relativite-C.html"><b>C</b> Dynamique relativiste</a></li><li><a href="relativite-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="relativite-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="relativite.html">3. Rappels de relativité restreinte</a></p>
+
+<h2 id="transformation-de-lorentz"><span class="num">A</span>   <a id="x15-16000A"></a>Transformation de Lorentz</h2>
+<p>L’espace euclidien tridimensionnel, auquel on ajoute la dimension temporelle, forme ce qu’on appelle
+l’<em>espace-temps</em>. Les points dans l’espace-temps sont appelés <em>évènements</em>. On peut introduire dans
+l’espace-temps une base notée <span class="m">\(\Em _\mu \)</span> (<span class="m">\(\mu =0,1,2,3\)</span>) où le vecteur <span class="m">\(\Em _0\)</span> est un vecteur unitaire dans la direction temporelle. Un
+changement de référentiel est en fait une transformation qui nous amène vers une nouvelle base <span class="m">\(\Em '_\mu \)</span>. Il
+                                                                                         
+                                                                                         
+existe un produit scalaire bien défini sur l’espace-temps, défini alors par le tenseur métrique suivant :
+</p><div class="equation" id="eq-metric"><a id="x15-16001r1"></a>\begin{equation} g_{\mu \nu } = \matrixp {1&amp;0&amp;0&amp;0\cr 0&amp;-1&amp;0&amp;0\cr 0&amp;0&amp;-1&amp;0\cr 0&amp;0&amp;0&amp;-1\cr } \tag{3.1}\end{equation}</div>
+<p>(voir l’annexe <a href="Annexes-C.html#vecteurs-et-tenseurs">27.C</a> pour une revue des vecteurs et tenseurs, ainsi que des indices covariants et contravariants). En
+fonction des coordonnées <span class="m">\((t,x,y,z) = (x^0,x^1,x^2,x^3)\)</span>, qui sont les composantes contravariantes du quadrivecteur position de l’évènement <span class="m">\(\xm =x^\mu \Em _\mu \)</span>,
+la norme de <span class="m">\(\xm \)</span> s’exprime comme </p><div class="equation"><a id="x15-16002r2"></a>\begin{equation} \xm ^2 = (x^0)^2 - (x^1)^2 - (x^2)^2 - (x^3)^2 \tag{3.2}\end{equation}</div>
+<p>et porte le nom d’<em>intervalle </em>(sous-entendu : intervalle entre l’évènement <span class="m">\(\xm \)</span> et l’origine).
+</p>
+<figure class="cote" id="fig-3.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/lorentz.svg" alt="Figure 3.1 – Disposition des axes cartésiens pertinents à la transformation de Lorentz (3.3)" loading="lazy" style="width:19.1em;aspect-ratio:222.909/107.549"><a id="x15-16003r1"></a>
+
+<figcaption><span class="fig-num"> Figure 3.1 – </span><span class="content">Disposition des axes cartésiens pertinents à la transformation de Lorentz (<a href="#eq-Lorentz1">3.3</a>)                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Considérons deux référentiels <span class="m">\(S\)</span> et <span class="m">\(S'\)</span>, dont les axes cartésiens sont parallèles, se déplaçant l’un par
+rapport à l’autre à une vitesse <span class="m">\(v\)</span> le long de l’axe des <span class="m">\(x\)</span> et dont les origines coïncident au temps <span class="m">\(t=0\)</span> (Fig. 
+<a href="#fig-3.1">3.1</a>). Les coordonnées et le temps des deux référentiels sont reliés par la <em>transformation de Lorentz </em>:
+</p><div class="equation" id="eq-Lorentz1"><a id="x15-16004r3"></a>\begin{equation} \begin{aligned} x' &amp;= \g (x -v t) &amp; \Quad y' &amp;= y \\ t' &amp;= \g (t - v x) &amp; z' &amp;= z \end{aligned} \tag{3.3}\end{equation}</div>
+<p>où <span class="m">\(\g = 1/\sqrt {1-v^2}\)</span>. On introduit aussi la <em>rapidité </em><span class="m">\(\eta \)</span> définie par la relation </p><div class="equation"><a id="x15-16005r4"></a>\begin{equation} \tanh \eta = \b \tag{3.4}\end{equation}</div>
+<p>La transformation de Lorentz prend alors la forme </p><div class="equation" id="eq-eq-LorentzRapidity"><a id="x15-16006r5"></a>\begin{equation}\begin{aligned} x' &amp;= x\cosh \eta -t\sinh \eta &amp; \Quad y' &amp;= y \\ t' &amp;= t\cosh \eta - x \sinh \eta &amp; z' &amp;= z \end{aligned}\tag{3.5}\end{equation}</div>
+<p>L’avantage de la rapidité est que (i) la transformation de Lorentz est formellement similaire à une rotation dans
+l’espace, où les fonctions circulaires ont été remplacées par des fonctions hyperboliques et (ii) la composition de
+deux transformations de Lorentz successives dans la même direction se fait par simple addition des
+rapidités.
+</p><p>La transformation de Lorentz (<a href="#eq-Lorentz1">3.3</a>) permet de relier entre elles les composantes décrivant le même évènement
+dans deux référentiels différents. Lors d’une transformation de Lorentz générale, la coordonnée spatio-temporelle <span class="m">\(x^\mu \)</span>
+se transforme comme suit : </p><div class="equation"><a id="x15-16007r6"></a>\begin{equation} x'^\mu = {\Lambda ^\mu }_\nu x^\nu \tag{3.6}\end{equation}</div>
+<p>où <span class="m">\({\Lambda ^\mu }_\nu \)</span> est une matrice de transformation. L’indice de gauche numérote les rangées, l’indice de droite les colonnes et
+les indices répétés sont sommés. Par exemple, pour la transformation (<a href="#eq-Lorentz1">3.3</a>) la matrice de transformation est
+</p><div class="equation" id="eq-LorentzC"><a id="x15-16008r7"></a>\begin{equation} \Lambdac = \matrixp {\g &amp; -v \g &amp; 0 &amp; 0\cr -v \g &amp; \g &amp; 0 &amp; 0\cr 0 &amp; 0 &amp; 1 &amp; 0 \cr 0 &amp; 0 &amp; 0 &amp; 1\cr } =\matrixp {\cosh \eta &amp; -\sinh \eta &amp; 0 &amp; 0\cr -\sinh \eta &amp; \cosh \eta &amp; 0 &amp; 0\cr 0 &amp; 0 &amp; 1 &amp; 0 \cr 0 &amp; 0 &amp; 0 &amp; 1\cr } \tag{3.7}\end{equation}</div>
+<p>mais elle serait différente pour un changement de référentiel accompagné d’une rotation des axes, ou suivant un
+axe quelconque. La matrice <span class="m">\(\Lambdac \)</span> est l’équivalent de la matrice <span class="m">\(\St \)</span> décrite à l’annexe <a href="Annexes-C.html#vecteurs-et-tenseurs">27.C</a>.
+</p><p>La relation (<a href="#eq-Lorentz1">3.3</a>) laisse invariante l’expression de l’<em>intervalle </em>associé à la quadriposition <span class="m">\(\xm \)</span> : </p><div class="equation"><a id="x15-16009r8"></a>\begin{equation} (x^0)^2 - (x^1)^2 - (x^2)^2 - (x^3)^2 = (x'^0)^2 - (x'^1)^2 - (x'^2)^2 - (x'^3)^2 \tag{3.8}\end{equation}</div>
+<p>Une matrice <span class="m">\(\Lambdac \)</span> appartiendra, par définition, au <em>groupe de Lorentz </em>si elle préserve cette forme de l’intervalle. Cela
+revient à dire que les composantes du tenseur métrique (<a href="#eq-metric">3.1</a>) (ou de son inverse <span class="m">\(g^{\mu \nu }\)</span>) doivent être les mêmes dans tous
+les référentiels. Autrement dit, </p><div class="equation"><a id="x15-16010r9"></a>\begin{equation} g^{\mu \nu } = \Lambda ^\mu {}_\alpha \Lambda ^\nu {}_\b g^{\alpha \b } \tag{3.9}\end{equation}</div>
+<p>Cette condition doit être respectée par une matrice <span class="m">\(\Lambdac \)</span> pour qu’elle appartienne au groupe de Lorentz. L’équation
+ci-haut représente 10 conditions indépendantes, car elle est symétrique en <span class="m">\((\mu ,\nu )\)</span>. Comme la matrice <span class="m">\(\Lambdac \)</span> comporte a priori
+16 composantes indépendantes, cela laisse six paramètres libres qui peuvent spécifier un élément du groupe de
+Lorentz. Ces six paramètres correspondent aux trois composantes de la vitesse relative entre deux référentiels,
+ainsi qu’à trois paramètres de rotation entre les axes cartésiens des deux référentiels (trois angles d’Euler, par
+exemple).
+</p><p>Notons que les composantes covariantes se transforment à l’aide de la transposée de la matrice inverse de <span class="m">\(\Lambdac \)</span>, soit
+</p><div class="equation"><a id="x15-16011r10"></a>\begin{equation} A'_\mu = (\Lambda ^{-1})^\nu {}_\mu A_\nu \tag{3.10}\end{equation}</div>
+<p>La matrice inverse de (<a href="#eq-LorentzC">3.7</a>) s’obtient simplement en changeant le signe de <span class="m">\(v\)</span>.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse11.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="relativite.html">← 3. Rappels de relativité restreinte</a><a class="apres" href="relativite-B.html">Exemples d’invariants et de quadrivecteurs →</a></nav>
+</main>
+</div>
+</body>
+</html>

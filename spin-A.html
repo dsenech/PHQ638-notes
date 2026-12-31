@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10.A Rappel sur les rotations – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a><ol><li><a aria-current="page" href="spin-A.html"><b>A</b> Rappel sur les rotations</a></li><li><a href="spin-B.html"><b>B</b> Spineurs</a></li><li><a href="spin-C.html"><b>C</b> Spin et invariance de Lorentz</a></li><li><a href="spin-D.html"><b>D</b> Spineurs droits et gauches : équations de Weyl</a></li><li><a href="spin-E.html"><b>E</b> Hélicité</a></li><li><a href="spin-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="spin-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="spin.html">10. Spin et transformations de Lorentz</a></p>
+
+<h2 id="rappel-sur-les-rotations"><span class="num">A</span>   <a id="x56-81000A"></a>Rappel sur les rotations</h2>
+<p>Considérons une base orthonormée <span class="m">\(\{\ev _1,\ev _2,\ev _3\}\)</span> dans l’espace à trois dimensions. Supposons qu’une deuxième base
+orthonormée, <span class="m">\(\{\ev '_1,\ev '_2,\ev '_3\}\)</span>, soit obtenue de la première en effectuant une rotation d’angle <span class="m">\(\t \)</span> par rapport à un axe <span class="m">\(\nv \)</span>. La relation
+entre les deux bases est alors la suivante : </p><div class="equation"><a id="x56-81001r1"></a>\begin{equation} \ev _i' = \Rcal _{i1}\ev _1 + \Rcal _{i2}\ev _2 + \Rcal _{i3}\ev _3 = \Rcal _{ij}\ev _j \tag{10.1}\end{equation}</div>
+<p>où la matrice <span class="m">\(\Rcal \)</span> est orthogonale : <span class="m">\(\Rcal ^T\Rcal = 1\)</span>. Un vecteur, comme la position <span class="m">\(\rv \)</span>, peut alors être exprimé dans l’une ou l’autre
+base : </p><div class="equation"><a id="x56-81002r2"></a>\begin{equation} \rv = x_i\ev _i = x'_i\ev '_i = x'_i \Rcal _{ij}\ev _j = x'_j \Rcal _{ji}\ev _i \tag{10.2}\end{equation}</div>
+<p>En faisant correspondre les coefficients de <span class="m">\(\ev _i\)</span> de part et d’autre on trouve </p><div class="equation"><a id="x56-81003r3"></a>\begin{equation} x_i = x'_j \Rcal _{ji} \mtext {ou encore, à l'inverse,} x'_i = \Rcal _{ij} x_j \tag{10.3}\end{equation}</div>
+<p>Par définition, une quantité à trois composantes <span class="m">\((A_1,A_2,A_3)\)</span> est un <em>vecteur </em>si, lors d’une rotation des axes, elle se transforme
+                                                                                         
+                                                                                         
+exactement comme les composantes de la position, soit <span class="m">\(A'_i = \Rcal _{ij} A_j\)</span>. Précisons qu’il s’agit ici d’une transformation <em>passive</em>,
+c’est-à-dire que ce sont les axes des coordonnées qui sont en rotation et non pas les quantités physiques
+elles-mêmes. Par contre, on peut également interpréter la même transformation du point de vue <em>actif</em>, c’est-à-dire
+en supposant que le vecteur <span class="m">\(\Av \)</span> change et que la base est inchangée.
+</p><p>Par exemple, une rotation d’angle <span class="m">\(\t \)</span> par rapport à <span class="m">\(\zh \)</span> correspond à la matrice </p><div class="equation" id="eq-rotex1"><a id="x56-81004r4"></a>\begin{equation} \Rcal (\zh ,\t ) = \matrixp {\cos \t &amp; \sin \t &amp; 0 \\ -\sin \t &amp; \cos \t &amp; 0 \\ 0 &amp; 0 &amp; 1} \tag{10.4}\end{equation}</div>
+<p>Les matrices de rotation <span class="m">\(\Rcal (\nv ,\t )\)</span> ont un déterminant égal à l’unité. En effet, la condition <span class="m">\(\Rcal ^T\Rcal = 1\)</span>, lorsqu’on en prend le
+déterminant, donne <span class="m">\((\det \Rcal )^2=1\)</span>. De plus, pour qu’une rotation puisse être obtenue de manière continue à partir
+de la transformation identité (<span class="m">\(\t =0\)</span>), il faut que le déterminant soit 1 et non <span class="m">\(-1\)</span>. L’ensemble des matrices
+orthogonales d’ordre 3 de déterminant unité forme un groupe, noté <span class="m">\(SO(3)\)</span> (pour <em>spécial orthogonal</em>). Ce groupe est
+décrit par trois paramètres réels : deux pour spécifier la direction <span class="m">\(\nv \)</span> et un pour l’angle de rotation
+<span class="m">\(\t \)</span>.
+
+</p>
+<p><span class="paragraphHead" id="rotations-infinitesimales"> <a id="x56-82000"></a><strong>Rotations infinitésimales</strong></span>
+Considérons une matrice de rotation <span class="m">\(\Rcal (\nv ,\delta \t )\)</span> par un angle infinitésimal <span class="m">\(\delta \t \)</span>. Cette matrice doit être très proche de l’identité.
+On peut donc l’écrire, au premier ordre, en <span class="m">\(\delta \t \)</span>, comme </p><div class="equation"><a id="x56-82001r5"></a>\begin{equation} \Rcal (\nv ,\delta \t ) \approx 1 + \delta \t \, S \tag{10.5}\end{equation}</div>
+<p>où <span class="m">\(S\)</span> est une matrice. La condition <span class="m">\(\Rcal ^T\Rcal =1\)</span> devient alors, toujours au premier ordre en <span class="m">\(\delta \t \)</span>, </p><div class="equation"><a id="x56-82002r6"></a>\begin{equation} \left ( 1 + \delta \t \,S^T\right )\left ( 1 + \delta \t \,S\right ) = 1 \implies S^T + S = 0 \tag{10.6}\end{equation}</div>
+<p>Autrement dit, la matrice <span class="m">\(S\)</span> doit être antisymétrique. Comme les matrices réelles antisymétriques sont représentées
+par trois paramètres réels, on voit que la correspondance est exhaustive. En vertu de l’identité <span class="m">\(\tr \ln A = \ln \det A\)</span> pour toute matrice,
+on constate que la condition <span class="m">\(\det \Rcal =1\)</span> est automatiquement respectée, car les composantes diagonales de <span class="m">\(S\)</span> sont nulles et
+donc <span class="m">\(\tr S=0\)</span>. Dans le cas de la matrice (<a href="#eq-rotex1">10.4</a>), un développement de Taylor autour de <span class="m">\(\t =0\)</span> nous montre immédiatement que la
+matrice <span class="m">\(S\)</span> correspondante est </p><div class="equation"><a id="x56-82003r7"></a>\begin{equation} S_3 = \matrixp {0 &amp; 1 &amp; 0 \\ -1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0} \tag{10.7}\end{equation}</div>
+<p>En général, pour une rotation infinitésimale autour de l’axe <span class="m">\(i\)</span>, la matrice <span class="m">\(S_i\)</span> est simplement <span class="m">\(\epsilon _{ijk}\)</span>. Il tombe sous le sens que
+la matrice <span class="m">\(S\)</span> associée à une rotation autour d’un axe <span class="m">\(\nv \)</span> général est <span class="m">\(S=n_iS_i\)</span> : </p><div class="equation"><a id="x56-82004r8"></a>\begin{equation} \Rcal (\nv ,\delta \t ) \approx 1 + \delta \t \, n_iS_i \tag{10.8}\end{equation}</div>
+<p>Une rotation d’angle fini <span class="m">\(\t \)</span> peut alors être obtenue en appliquant <span class="m">\(N\)</span> fois une rotation d’angle <span class="m">\(\t /N\)</span> dans la même direction,
+ce qui donne, dans la limite <span class="m">\(N\to \infty \)</span>, </p><div class="equation"><a id="x56-82005r9"></a>\begin{equation} \Rcal (\nv ,\t ) = \lim _{N\to \infty } \left ( 1 + \frac \t N n_iS_i \right )^N = \er ^{\t n_iS_i} \tag{10.9}\end{equation}</div>
+<p>d’après la définition de l’exponentielle.
+
+</p>
+<p><span class="paragraphHead" id="moment-cinetique-et-rotations"> <a id="x56-83000"></a><strong>Moment cinétique et rotations</strong></span>
+Soit une fonction <span class="m">\(f(\rv )\)</span> des coordonnées. Comment une telle fonction est-elle affectée par une rotation infinitésimale
+<em>active</em>? C’est-à-dire par un changement <span class="m">\((x,y,z)\to (x',y',z')\)</span> infinitésimal de ses arguments? Puisque </p><div class="equation"><a id="x56-83001r10"></a>\begin{equation} x_i' = \Rcal _{ij} x_j \approx \left (\delta _{ij} + \delta \t \,n_k\epsilon _{kij}\right )x_j = x_i + \delta \t \,\epsilon _{kij}n_k x_j~~, \tag{10.10}\end{equation}</div>
+<p>le changement correspondant de la fonction <span class="m">\(f\)</span> est </p><div class="equation"><a id="x56-83002r11"></a>\begin{equation} \delta f = f(x',y',z')-f(x,y,z) = \pdel f{x_i}\delta x_i = \pdel f{x_i}\delta \t \,\epsilon _{kij}n_k x_j = -i\delta \t \, \Lv \cdot \nv f \tag{10.11}\end{equation}</div>
+<p>où nous avons introduit l’opérateur différentiel <span class="m">\(\Lv \)</span> dont les composantes sont </p><div class="equation"><a id="x56-83003r12"></a>\begin{equation} L_k = i\epsilon _{kij}x_j\pdel {}{x_i} = -i\epsilon _{kij}x_i\pdel {}{x_j} = \epsilon _{kij}x_i\hat p_j \tag{10.12}\end{equation}</div>
+<p>où <span class="m">\(\hat p_j\)</span> est l’opérateur de l’impulsion (composante <span class="m">\(j\)</span>). Nous reconnaissons en <span class="m">\(\Lv \)</span> l’opérateur du moment cinétique orbital.
+Lors d’une rotation finie, la fonction <span class="m">\(f\)</span> doit alors se transformer ainsi : </p><div class="equation"><a id="x56-83004r13"></a>\begin{equation} f' = f(\rv ') = \er ^{-i\t \nv \cdot \Lv }\,f(\rv ) \tag{10.13}\end{equation}</div>
+
+<a id="tailtse45.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="spin.html">← 10. Spin et transformations de Lorentz</a><a class="apres" href="spin-B.html">Spineurs →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13.E Problèmes – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a><ol><li><a href="EM-A.html"><b>A</b> Particule chargée dans un champ électromagnétique</a></li><li><a href="EM-B.html"><b>B</b> Action du champ électromagnétique et équations de Maxwell</a></li><li><a href="EM-C.html"><b>C</b> Invariance de jauge en mécanique quantique</a></li><li><a href="EM-D.html"><b>D</b> Couplage minimal</a></li><li><a aria-current="page" href="EM-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="EM-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="EM.html">13. Le champ électromagnétique</a></p>
+
+<h2 id="problemes8"><span class="num">E</span>   <a id="x77-119000E"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x77-119001r1"></a>
+<a id="x77-119002x1"></a>
+<p><span class="boite-num">Problème 13.1</span> Analyse dimensionnelle
+</p>
+</div>
+<p>Quelles sont les dimensions (au sens des unités) du champ de Dirac, du champ électromagnétique <span class="m">\(A_\mu \)</span> et du champ
+scalaire <span class="m">\(\phi \)</span>? Si un champ scalaire est couplé à un champ de Dirac par le lagrangien d’interaction suivant
+</p><div class="equation"><a id="x77-119003r46"></a>\begin{equation} \Lcal _I = g\phi \psi \bar \psi \tag{13.46}\end{equation}</div>
+
+<p>quelle est la dimension de la constante de couplage <span class="m">\(g\)</span>? Partez du fait que l’action est sans unité dans le système
+naturel.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Dans le système naturel (<span class="m">\(\hbar =c=1\)</span>), toutes les grandeurs s’expriment en puissances d’une seule unité, par exemple la masse
+(ou l’énergie) : une longueur et un temps ont la dimension d’une masse inverse. Notons <span class="m">\([X]\)</span> la dimension de <span class="m">\(X\)</span> en
+puissance de masse. Alors <span class="m">\([\dr ^4x] = -4\)</span> et <span class="m">\([\d _\mu ] = 1\)</span>. Comme l’action <span class="m">\(S=\int \dr ^4x\,\Lcal \)</span> est sans unité, la densité lagrangienne a la dimension <span class="m">\([\Lcal ] = 4\)</span>. Il suffit
+donc d’examiner le terme cinétique de chaque champ : </p>
+     <ul class="itemize1">
+     <li class="itemize">Champ scalaire : <span class="m">\(\Lcal = \hf \d _\mu \phi \,\d ^\mu \phi - \hf m^2\phi ^2\)</span>. Donc <span class="m">\(2[\phi ]+2 = 4\)</span>, d’où <span class="m">\([\phi ]=1\)</span>.
+     </li>
+     <li class="itemize">Champ de Dirac : <span class="m">\(\Lcal = i\psib \g ^\mu \d _\mu \psi - m\psib \psi \)</span>. Donc <span class="m">\(2[\psi ]+1 = 4\)</span>, d’où <span class="m">\([\psi ]=\frac 32\)</span>.
+     </li>
+     <li class="itemize">Champ électromagnétique : <span class="m">\(\Lcal = -\frac 14F_{\mu \nu }F^{\mu \nu }\)</span>, avec <span class="m">\(F_{\mu \nu } = \d _\mu A_\nu - \d _\nu A_\mu \)</span>. Donc <span class="m">\(2([A]+1) = 4\)</span>, d’où <span class="m">\([A_\mu ]=1\)</span>. On aboutit à la même conclusion en exigeant que
+                                                                                         
+                                                                                         
+     la dérivée covariante <span class="m">\(\d _\mu + ieA_\mu \)</span> soit homogène, la charge <span class="m">\(e\)</span> étant sans unité (<span class="m">\(\alpha = e^2/4\pi \approx 1/137\)</span>).</li></ul>
+<p>Les termes de masse sont cohérents avec ces résultats : <span class="m">\([m^2\phi ^2] = 2+2 = 4\)</span> et <span class="m">\([m\psib \psi ] = 1+3 = 4\)</span>. En unités de longueur, <span class="m">\(\phi \)</span> et <span class="m">\(A_\mu \)</span> se comportent comme
+l’inverse d’une longueur, et <span class="m">\(\psi \)</span> comme une longueur à la puissance <span class="m">\(-3/2\)</span>, ce qui est cohérent avec l’interprétation de <span class="m">\(\psi ^\dg \psi \)</span>
+comme une densité (par unité de volume).
+</p><p>Pour le couplage de Yukawa <span class="m">\(\Lcal _I = g\phi \psi \psib \)</span>, </p><div class="equation">\begin{equation*} [g] + [\phi ] + 2[\psi ] = [g] + 1 + 3 = 4 \quad \implies \quad [g] = 0 \end{equation*}</div>
+<p>La constante de couplage <span class="m">\(g\)</span> est sans unité, comme la charge électrique. C’est une propriété importante : les théories
+dont les constantes de couplage sont sans dimension (ou de dimension positive) sont renormalisables, alors qu’une
+constante de couplage de dimension négative, comme la constante de Fermi (<span class="m">\([G_F]=-2\)</span>), signale une théorie non
+renormalisable.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x77-119004r2"></a>
+<a id="x77-119005x2"></a>
+<p><span class="boite-num">Problème 13.2</span> Équation de Pauli
+</p>
+</div>
+<p>Le but de cet exercice est de démontrer que la limite non relativiste de l’équation de Dirac en présence d’un
+champ électromagnétique est l’équation de Pauli : </p><div class="equation"><a id="x77-119006r47"></a>\begin{equation} i\dot \Psi = {1\over 2m}(\Pv -e\Av )^2\Psi -{e\over 2m}\Bv \cdot \sigmav \Psi +e\Phi \Psi \tag{13.47}\end{equation}</div>
+
+<p>où <span class="m">\(\Psi \)</span> est un spineur à deux composantes, <span class="m">\(\Phi \)</span> est le potentiel électrique et <span class="m">\(\Av \)</span> le potentiel vecteur.
+</p><p>Dans la représentation de Dirac, les deux premières composantes du spineur de Dirac <span class="m">\(\psi \)</span> sont plus importantes que
+les deux dernières, pour les solutions à énergie positive. Supposons en outre que l’énergie de la solution est très
+proche de <span class="m">\(m\)</span> (limite non relativiste). Il est alors sage de définir les spineurs à deux composantes « lents » <span class="m">\(\Psi \)</span> et <span class="m">\(X\)</span> ainsi :
+</p><div class="equation"><a id="x77-119007r48"></a>\begin{equation} \psi = \er ^{-imt}\matrixp {\Psi \cr X\cr } \tag{13.48}\end{equation}</div>
+
+<p>et de supposer que <span class="m">\(X\ll \Psi \)</span>.
+</p><p><span class="partie">A</span> Montrez que l’équation de Dirac en présence d’un champ électromagnétique quelconque <span class="m">\(A_\mu = (\Phi ,-\Av )\)</span> s’exprime ainsi en
+fonction de <span class="m">\(\Psi \)</span> et <span class="m">\(X\)</span> : </p><div class="equation"><a id="x77-119008r49"></a>\begin{equation}\begin{array}{rl} i\dot \Psi &amp;= \piv \cdot \sigmav X + e \Phi \Psi \\ i\dot X &amp;= \piv \cdot \sigmav \Psi + e\Phi X -2mX \end{array}\tag{13.49}\end{equation}</div>
+
+<p>où on a défini la quantité de mouvement <span class="m">\(\piv =\pv -e\Av \)</span>.
+</p><p><span class="partie">B</span> Dans la limite non relativiste, supposez que <span class="m">\(mX\)</span> est le terme le plus important qui implique <span class="m">\(X\)</span> dans la deuxième
+équation et, par élimination, démontrez l’équation de Pauli pour <span class="m">\(\Psi \)</span>. Accessoirement, vous devez démontrer que
+</p><div class="equation"><a id="x77-119009r50"></a>\begin{equation} (\piv \cdot \sigmav )^2 = \piv ^2 -e\Bv \cdot \sigmav \tag{13.50}\end{equation}</div>
+
+<p>en vous rappelant que <span class="m">\(\Pv \)</span> est un opérateur différentiel qui agit aussi sur les composantes de <span class="m">\(\Av \)</span>, lorsque <span class="m">\(\piv \)</span> est élevé
+au carré. Vous devrez utiliser la formule du produit des matrices de Pauli : <span class="m">\(\s _a\s _b = \delta _{ab} + i\eps _{abc}\s _c\)</span> et la relation entre <span class="m">\(\Av \)</span> et
+<span class="m">\(\Bv \)</span>.
+</p>
+                                                                                         
+                                                                                         
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> En présence d’un champ électromagnétique, l’équation de Dirac est </p><div class="equation"><a id="x77-119010r129"></a>\begin{equation} \big [(i\d _\mu -eA_\mu )\g ^\mu - m\big ]\psi = 0 \tag{S.129}\end{equation}</div>
+
+<p>ou encore </p><div class="equation"><a id="x77-119011r130"></a>\begin{equation} \left [i\g ^0\d _t - e\Phi \g ^0 -\piv \cdot \gammav - m\right ]\psi = 0 \tag{S.130}\end{equation}</div>
+
+<p>En fonction des champs lents : </p><div class="equation"><a id="x77-119012r131"></a>\begin{equation} \left [i\g ^0\d _t - e\Phi \g ^0 -\piv \cdot \gammav -m\right ]\er ^{-imt}\matrixp {\Psi \cr X\cr } = 0 \mtext {ou} \er ^{-imt}\matrixp { i\d _t - e\Phi &amp; -\piv \cdot \sigmav \cr \piv \cdot \sigmav &amp; -i\d _t + e\Phi -2m\cr }\matrixp {\Psi \cr X\cr } = 0 \tag{S.131}\end{equation}</div>
+
+<p>ou enfin, sous la forme de deux équations séparées : </p><div class="equation">\[\begin{aligned} i\dot \Psi &amp;= \piv \cdot \sigmav X + e \Phi \Psi \\ i\dot X &amp;= \piv \cdot \sigmav \Psi + e\Phi X -2mX \end{aligned}\]</div>
+<p><span class="partie">B</span> Jusqu’ici, nous n’avons fait aucune approximation. Supposons maintenant que <span class="m">\(m\)</span> est plus grand que toutes les
+autres échelles d’énergie, de sorte que <span class="m">\(2mX \gg e\Phi X\)</span> et <span class="m">\(2mX \gg i\dot X\)</span> (le champ <span class="m">\(X\)</span> évolue lentement, car la masse a été soustraite de l’énergie).
+Il reste </p><div class="equation"><a id="x77-119013r132"></a>\begin{equation} X \approx {\piv \cdot \sigmav \over 2m}\Psi \tag{S.132}\end{equation}</div>
+
+<p>et ensuite, par substitution dans la première équation, </p><div class="equation"><a id="x77-119014r133"></a>\begin{equation} i\dot \Psi = {1\over 2m}(\piv \cdot \sigmav )^2 \Psi + e \Phi \Psi \tag{S.133}\end{equation}</div>
+
+<p>On calcule ensuite que </p><div class="equation">\[\begin{aligned} (\piv \cdot \sigmav )^2 &amp;= \s _i\s _j\pi _i\pi _j \\ &amp;= (\delta _{ij}+i\eps _{ijk}\s _k)\pi _i\pi _j\\ &amp;= \piv ^2 -e\eps _{ijk}\s _k(\hat \d _iA^j+A^i\hat \d _j)\\ &amp;= \piv ^2 -e\eps _{ijk}\s _k(\hat \d _iA^j-A^j\hat \d _i)\\ &amp;= \piv ^2 -e\eps _{ijk}\s _k(\d _iA^j)\\ &amp;= \piv ^2 -eB_k\s _k \end{aligned}\]</div>
+<p>Notez que, dans la troisième et la quatrième de ces équations, la dérivée <span class="m">\(\hat \d _i\)</span> est un opérateur (d’où le
+signe <span class="m">\(\hat {~}\)</span>) alors que dans la cinquième elle n’agit que sur <span class="m">\(A^j\)</span>. Comme <span class="m">\(\piv ^2 = (\Pv -e\Av )^2\)</span>, on retrouve l’<em>équation de Pauli </em>:
+</p><div class="equation"><a id="x77-119015r134"></a>\begin{equation} i\dot \Psi = {1\over 2m}(\Pv -e\Av )^2\Psi -{e\over 2m}\Bv \cdot \sigmav \Psi +e\Phi \Psi \tag{S.134}\end{equation}</div>
+
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse63.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="EM-D.html">← Couplage minimal</a><a class="apres" href="photons.html">14. Photons →</a></nav>
+</main>
+</div>
+</body>
+</html>

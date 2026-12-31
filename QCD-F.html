@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17.F Propriétés de la QCD – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a><ol><li><a href="QCD-A.html"><b>A</b> Symétrie de couleur</a></li><li><a href="QCD-B.html"><b>B</b> Théorie de Yang-Mills</a></li><li><a href="QCD-C.html"><b>C</b> Champ de jauge et générateurs</a></li><li><a href="QCD-D.html"><b>D</b> Le tenseur de Faraday</a></li><li><a href="QCD-E.html"><b>E</b> Le lagrangien de la QCD</a></li><li><a aria-current="page" href="QCD-F.html"><b>F</b> Propriétés de la QCD</a></li><li><a href="QCD-G.html"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="QCD-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="QCD.html">17. La chromodynamique quantique</a></p>
+
+<h2 id="proprietes-de-la-qcd"><span class="num">F</span>   <a id="x100-164000F"></a>Propriétés de la QCD</h2>
+<p>Terminons ce chapitre avec quelques remarques sur la QCD et les théories de jauge en général.
+</p><p>Une propriété de la QCD, commune à toutes les théories de jauge, est la renormalisabilité. Une théorie quantique
+des champs, pour être utile et bien définie, doit être renormalisable (voir la discussion de la p. <span class="renvoi-page"><a href="renormalisation-C.html#interpretation-de-la-renormalisation">16.C</a></span>). Il se trouve
+que toutes les théories de jauge sont renormalisables. Cette propriété est reliée au caractère adimensionné de la
+constante de couplage <span class="m">\(g\)</span> : comme la constante de couplage électromagnétique <span class="m">\(e\)</span>, c’est une quantité sans unités. On
+peut ainsi définir <span class="m">\(\alpha _s = g^2/4\pi \)</span>, l’équivalent en QCD de la constante de structure fine. Cependant, <span class="m">\(\alpha _s\)</span> est beaucoup
+plus grand que <span class="m">\(\alpha \)</span> et sa dépendance en énergie est beaucoup plus prononcée à basse énergie (voir
+ci-dessous).
+</p>
+<figure class="dessous" id="fig-17.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/QCD2.svg" alt="Figure 17.2 – Diagrammes contribuant à la polarisation de couleur du vide en QCD. Celui de gauche représente l’émission de paires virtuelles quark-antiquark et les deux autres l’émission de gluons virtuels. Les deux contributions (\(q\bar q\) et gluons) ont des signes opposés." loading="lazy" style="width:32.7em;aspect-ratio:471/80"><a id="x100-164001r2"></a>
+
+<figcaption><span class="fig-num"> Figure 17.2 – </span><span class="content">Diagrammes contribuant à la polarisation de couleur du vide en QCD. Celui de gauche représente l’émission de paires
+ virtuelles quark-antiquark et les deux autres l’émission de gluons virtuels. Les deux contributions (<span class="m">\(q\bar q\) </span>et gluons) ont des signes opposés. </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<p><span class="paragraphHead" id="liberte-asymptotique"> <a id="x100-165000"></a><strong>Liberté asymptotique</strong></span>
+L’un des effets de cette procédure de renormalisation est que la constante de couplage <span class="m">\(g\)</span> n’est pas vraiment une
+constante. Elle dépend faiblement d’une échelle d’énergie <span class="m">\(q\)</span>, échelle d’énergie caractéristique des phénomènes
+étudiés. Il se trouve que la constante <span class="m">\(\alpha _s=g^2/4\pi \)</span> se comporte comme suit en fonction de l’échelle d’énergie <span class="m">\(q\)</span> :
+</p><div class="equation" id="eq-eq-running"><a id="x100-165001r46"></a>\begin{equation} \frac 1{\alpha _s(q^2)} = \frac 1{\alpha _s(q^2_0)} + \frac {33-2N_q}{12\pi }\ln \frac {q^2}{q^2_0} \tag{17.46}\end{equation}</div>
+<p>où <span class="m">\(N_q\)</span> est le nombre de saveurs de quarks (soit 6 dans le modèle standard). Ce résultat est obtenu par la théorie des
+perturbations (diagrammes de Feynman à une boucle) et n’est valable que si <span class="m">\(\alpha _s\)</span> est petit, mais indique que la
+constante de couplage tend vers zéro aux très grandes énergies. Cette propriété porte le nom de <em>liberté
+asymptotique</em>. Les diagrammes de Feynman qui mènent à cette formule sont illustrés à la figure <a href="#fig-17.2">17.2</a>. Le « 33 »
+provient de la contribution des boucles de gluons, alors que le <span class="m">\(-2N_q\)</span> provient des boucles de quarks et possède un signe
+opposé (les règles de Feynman imposent un facteur <span class="m">\(-1\)</span> aux boucles de fermions). Si les gluons n’interagissaient pas
+entre eux, le coefficient du logarithme serait négatif, ce qui entrainerait que la constante de couplage augmente
+logarithmiquement avec l’énergie. C’est effectivement ce qui se produit en électrodynamique (QED). Comme le
+nombre de familles de quarks est <span class="m">\(N_q=6\)</span>, le préfacteur <span class="m">\(33-2N_q\)</span> est positif et cela mène à la liberté asymptotique. L’une
+des conséquences de la liberté asymptotique est que lors de processus impliquant un très grand
+transfert de quantité de mouvement, comme dans les expériences de diffusion inélastique profonde, la
+constante de couplage effective est petite et les quarks se comportent comme des particules quasi
+libres.
+</p><p>Selon l’expression (<a href="#eq-eq-running">17.46</a>), il existe une échelle d’énergie <span class="m">\(\Lambda \)</span> à laquelle la constante de couplage devient infinie. On
+peut alors écrire, de manière équivalente, pour <span class="m">\(q^2&gt;\Lambda ^2\)</span>, </p><div class="equation"><a id="x100-165002r47"></a>\begin{equation} \alpha _s = {12\pi \over (33-2N_q)\ln (q^2/\Lambda ^2)} \tag{17.47}\end{equation}</div>
+<p>On estime <span class="m">\(\Lambda \)</span> à \(217(24)\) \(\mathrm {MeV}\) (la précision n’est pas énorme).
+</p>
+<figure class="cote" id="fig-17.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/QCD_phases.svg" alt="Figure 17.3 – Diagramme de phase supposé de la matière hadronique, en fonction du potentiel chimique \(\mu \) (relié à la densité) et de la température. Voir M.G. Alford et al., Rev. Mod. Phys. 80, 1455 (2008)." loading="lazy" style="width:21.8em;aspect-ratio:233.812/196.238"><a id="x100-165003r3"></a>
+
+<figcaption><span class="fig-num"> Figure 17.3 – </span><span class="content">Diagramme de phase supposé de la matière hadronique, en fonction du potentiel chimique <span class="m">\(\mu \) </span>(relié à la densité) et de la
+ température. Voir M.G. Alford et al., Rev. Mod. Phys. <strong>80</strong>, 1455 (2008).                                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Une façon de présenter la liberté asymptotique est de parler d’effet anti-écran (voir la discussion de l’effet
+d’écrantage en page <span class="renvoi-page"><a href="renormalisation-B.html#fig-16.2">16.B</a></span>). En QCD, la polarisation de couleur du vide par émission de paires virtuelles
+quark-antiquark agit dans le même sens qu’en électrodynamique, et donc contre la liberté asymptotique. Par
+contre, une polarisation de couleur dans le sens opposé (donc un anti-écrantage) est causée par les gluons (les
+deux diagrammes du bas de la figure <a href="#fig-17.2">17.2</a>), et la contribution des gluons domine. Au total, l’effet anti-écran domine
+et il y a liberté asymptotique.
+</p>
+<figure class="cote" id="fig-17.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/QCD_masses.svg" alt="Figure 17.4 – Masses relatives des hadrons légers calculées à l’aide de la QCD sur réseau. Les points rouges sont les prédictions de la QCD, les points bleus sont des observations, pour certaines particules, qui servent de base aux prédictions pour d’autres particules. La masse du proton et du neutron (\(N\)) est prédite à \(2\,\mathrm {\%}\) près (la différence de masse entre les deux particules n’est pas résolue dans ce calcul). Données tirées de Dürr et al., Science, 322 1224 (2008)." loading="lazy" style="width:24.6em;aspect-ratio:330.38/214.71"><a id="x100-165004r4"></a>
+
+<figcaption><span class="fig-num"> Figure 17.4 – </span><span class="content">Masses relatives des hadrons légers calculées à l’aide de la QCD sur réseau. Les points rouges sont les prédictions de la
+ QCD, les points bleus sont des observations, pour certaines particules, qui servent de base aux prédictions pour d’autres particules. La
+ masse du proton et du neutron (<span class="m">\(N\)</span>) est prédite à <span class="m">\(2\,\mathrm {\%}\) </span>près (la différence de masse entre les deux particules n’est pas résolue dans ce calcul).
+ Données tirées de Dürr <em>et al.</em>, Science, <strong>322 </strong>1224 (2008).                                                    </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<p><span class="paragraphHead" id="qcd-sur-reseau"> <a id="x100-166000"></a><strong>QCD sur réseau</strong></span>
+La contrepartie de la liberté asymptotique est l’augmentation présumée de <span class="m">\(g^2\)</span> quand l’échelle d’énergie diminue. On
+peut présumer que, en deçà d’une certaine échelle d’énergie <span class="m">\(\Lambda \)</span>, la théorie des perturbations perd toute son utilité et
+qu’il est vain de penser en termes de diagrammes de Feynman. D’autres approches théoriques, dites <em>non
+perturbatives</em>, sont requises. De telles méthodes, en particulier numériques, sont un sujet de recherche
+très actif en physique théorique des particules. L’une de ces approches, appelée <em>QCD sur réseau</em>
+(angl. <em>lattice QCD</em>), consiste à résoudre les équations de la QCD sur un maillage fini de points dans
+l’espace temps (le réseau). Le formalisme de <em>l’intégrale de chemins </em>de la mécanique quantique est
+utilisé en conjonction avec la méthode d’échantillonnage Monte-Carlo. Cette méthode requiert une
+quantité importante de ressources informatiques et elle fait face à de nombreux défis techniques.
+Cependant, elle a connu des succès importants depuis quelques années. En particulier, les masses
+relatives des hadrons légers ont pu être calculées <em>ab initio </em>avec une précision de l’ordre de <span class="m">\(2\,\mathrm {\%}\)</span>. Voir la
+figure <a href="#fig-17.4">17.4</a>.
+
+</p>
+<p><span class="paragraphHead" id="confinement-de-la-couleur1"> <a id="x100-167000"></a><strong>Confinement de la couleur</strong></span>
+Le revers de la médaille de la liberté asymptotique est le <em>confinement </em>de la couleur : on s’attend à ce que
+l’interaction forte, dans son régime non perturbatif, interdise les états de basse énergie qui ne sont pas neutres en
+couleur. En particulier, le gluon n’est pas neutre en couleur : il est affecté par une transformation de couleur,
+comme on peut le constater par la forme de la transformation de jauge du champ <span class="m">\(A_\mu ^a\)</span> (éq. (<a href="QCD-B.html#eq-eq-jaugeA">17.22</a>)), qui est non triviale
+même quand la matrice <span class="m">\(U\)</span> est constante. Donc, le gluon, en tant que particule, ne peut exister à l’état
+libre.
+
+</p>
+<p><span class="paragraphHead" id="boules-de-glu"> <a id="x100-168000"></a><strong>Boules de glu</strong></span>
+Par contre, il est théoriquement possible que des états composés de deux ou trois gluons puissent exister. Ces
+particules composites, appelées «boules de glu» (angl. <em>glueballs</em>), auraient des masses s’échelonnant de \(1\mathord {,}4\) \(\mathrm {GeV}\) à \(5\) \(\mathrm {GeV}\) selon
+les prédictions de la QCD sur réseau. Par contre, elles seraient instables, se désintégrant très rapidement vers des
+mésons légers comme des pions. Ceci rend leur détection difficile, de sorte qu’à ce jour aucune confirmation solide
+de leur existence n’a été rapportée.
+
+</p>
+<p><span class="paragraphHead" id="diagramme-de-phase-de-la-qcd"> <a id="x100-169000"></a><strong>Diagramme de phase de la QCD</strong></span>
+Les propriétés présumées de la QCD, provenant d’un éventail de méthodes théoriques, sont résumées dans le
+<em>diagramme de phase </em>illustré sur la figure <a href="#fig-17.3">17.3</a>. Ce diagramme distingue différentes phases de la matière
+                                                                                         
+                                                                                         
+hadronique en fonction du potentiel chimique <span class="m">\(\mu \)</span> et de la température <span class="m">\(T\)</span>. Le potentiel chimique est une fonction
+monotone de la densité. Un parallèle existe entre une partie de ce diagramme de phase et celui d’une substance
+pure, comme l’eau par exemple : il comporte des changements de phase du premier ordre (comme le passage d’un
+liquide à un gaz) qui se terminent par des points critiques. La phase située en haut du diagramme est un plasma de
+quarks et gluons; c’est la phase à haute température qui prévalait dans les premières microsecondes de l’Univers
+et qui est reproduite de manière furtive dans les collisions d’ions lourds : les quarks et gluons se déplacent quasi
+librement, c’est-à-dire que la couleur n’est pas confinée. Dans le coin inférieur gauche du diagramme se
+trouve un gaz formé de « molécules » : les hadrons (baryons et mésons). La couleur est <em>confinée </em>dans
+cette phase : seuls les états neutres de couleurs peuvent exister. En augmentant la densité, toujours à
+basse température, on transite vers un liquide, soit la matière nucléaire elle-même (un ensemble de
+baryons). Les noyaux réels sont en quelque sorte des gouttelettes de cette phase, mais l’intérieur d’une
+étoile à neutrons constitue un très grand volume de cette phase. Éventuellement, en poussant la
+densité encore plus loin (peut-être comme au cœur des étoiles à neutrons), on atteint un régime où les
+interactions sont effectivement plus faibles et où on peut appliquer certaines méthodes de la physique de la
+matière condensée; ces méthodes prédisent l’apparition d’une phase supraconductrice de couleur
+(CFL) où des paires de Cooper de quarks se forment et condensent. Cette phase n’a assurément pas
+encore donné signe de vie, mais son existence est une conséquence pratiquement inévitable de la
+théorie.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Le modèle des quarks laissait deux énigmes : toutes les combinaisons prévues ne sont pas observées,
+     et le <span class="m">\(\Delta ^{++}\)</span>, fait de trois quarks <span class="m">\(u\)</span> dans un état totalement symétrique, viole le principe de Pauli. La solution,
+     proposée en 1964, est que chaque saveur existe en trois <em>couleurs </em>– symétrie exacte, contrairement
+     à l’isospin ou à la saveur. L’état de couleur (<a href="QCD-A.html#eq-eq-3quarks">17.2</a>), complètement antisymétrique, sauve alors le
+     principe de Pauli.
+     </li><li>L’expérience confirme ce facteur trois. Le rapport <span class="m">\(R\)</span> des sections efficaces <span class="m">\(e^+e^-\to \)</span> hadrons et <span class="m">\(e^+e^-\to \mu ^+\mu ^-\)</span> devrait valoir
+     <span class="m">\(\sum _aQ_a^2\)</span> (<a href="QCD-A.html#eq-eq-sumq2">17.5</a>),  croissant  par  paliers  à  chaque  nouveau  seuil  de  saveur;  les  données  (fig. <a href="QCD-A.html#fig-17.1">17.1</a>)  n’y  sont
+     conformes qu’après multiplication par trois. Un second argument, théorique celui-là, est la neutralité
+     électrique de l’univers : les trois couleurs rendent la somme des charges d’une famille de quarks
+     égale à <span class="m">\(+1\)</span>, ce qui compense exactement celle de l’électron.
+     </li><li>L’état (<a href="QCD-A.html#eq-eq-3quarks">17.2</a>) est en outre invariant sous une rotation unitaire de couleur, puisque <span class="m">\(\eps _{ijk}U_{il}U_{jm}U_{kn}=\eps _{lmn}\det U\)</span> et que <span class="m">\(\det U=1\)</span> dans <span class="m">\(SU(3)\)</span>. Un
+     état quark-antiquark (<a href="QCD-A.html#eq-eq-2quarks">17.11</a>) l’est également, l’antiquark se transformant par la matrice conjuguée.
+     On montre que ce sont là les seuls états « blancs » : aucun avec deux, quatre ou cinq quarks.
+     </li><li>Postuler  que  seuls  les  états  neutres  sont  observables  explique  alors  l’absence  des  combinaisons
+     manquantes.  Mais  l’origine  de  ce  principe  doit  être  <em>dynamique  </em>:  ce  sera  la  <em>chromodynamique
+     quantique</em>, bâtie en 1973 sur la symétrie de jauge <span class="m">\(SU(3)_c\)</span> selon l’idée de <span class="nom">Yang </span>et <span class="nom">Mills </span>(1954).
+     </li><li>Le lagrangien de Dirac est invariant sous une rotation de couleur <em>globale</em>, mais non locale. Il faut
+     à nouveau une dérivée covariante <span class="m">\(\Dcal _\mu =\d _\mu +igA_\mu \)</span>, dont l’exigence de covariance impose au <em>champ de jauge </em>la loi
+     de transformation (<a href="QCD-B.html#eq-eq-jaugeA">17.22</a>) – non abélienne, avec un terme inhomogène. Le couplage minimal donne
+     alors le lagrangien des quarks (<a href="QCD-B.html#eq-LagQuarks">17.23</a>).
+     </li><li>Ce champ de jauge est une matrice hermitienne, combinaison linéaire des générateurs de <span class="m">\(SU(3)\)</span> : <span class="m">\(A_\mu =A^a_\mu T_a\)</span> (§<a href="QCD-C.html#champ-de-jauge-et-generateurs">17.C</a>).
+     Le terme de couplage définit le vertex de la QCD, où le <em>gluon </em>est représenté par une ligne en ressort.
+     Le  gluon  porte  lui-même  de  la  couleur,  en  combinaisons  de  couleur  et  d’anticouleur  :  des  neuf
+     combinaisons possibles, huit sont indépendantes, ce que traduisent les huit matrices <span class="m">\(T_a\)</span>.
+     </li><li>Le  tenseur  de  Faraday  ordinaire  n’est  pas  invariant  de  jauge  dans  le  cas  non  abélien;  il  faut  y
+     substituer  les  dérivées  covariantes,  ce  qui  ajoute  le  terme  <span class="m">\(ig[A_\mu ,A_\nu ]\)</span>.  Le  tenseur  ainsi  construit  n’est  pas
+     invariant non plus, mais se transforme simplement, en <span class="m">\(UF_{\mu \nu }U^\dg \)</span>; ses composantes s’écrivent <span class="m">\(F^a_{\mu \nu }=\d _\mu A^a_\nu -\d _\nu A^a_\mu -gf_{bca}A^b_\mu A^c_\nu \)</span>.
+     </li><li>Le lagrangien invariant s’obtient en prenant la trace, en vertu de sa propriété cyclique, ce qui redonne
+     la forme familière (<a href="QCD-E.html#eq-lagQCD1">17.43</a>). À couplage nul, la théorie n’est que huit copies de l’électromagnétisme,
+     avec huit bosons sans masse : les gluons. Mais à couplage non nul apparaissent des termes cubiques
+     et quartiques (<a href="QCD-E.html#eq-lagQCD2">17.44</a>) – les gluons interagissent entre eux –, si bien que la QCD est déjà une théorie
+     insoluble  en  l’absence  même  de  quarks.  Comme  en  électromagnétisme,  un  terme  de  masse  <span class="m">\(\tr (A_\mu A^\mu )\)</span>  est
+     interdit par l’invariance de jauge : les gluons sont sans masse.
+     </li><li>Toutes  les  théories  de  jauge  sont  renormalisables,  propriété  liée  au  caractère  adimensionné  de
+     la constante de couplage. Mais l’analogue <span class="m">\(\alpha _s=g^2/4\pi \)</span> de la constante de structure fine varie beaucoup plus
+     fortement (<a href="#eq-eq-running">17.46</a>) : le coefficient <span class="m">\(33-2N_q\)</span> est positif, les boucles de gluons l’emportant sur les boucles de
+     quarks, dont le signe est opposé. La constante de couplage tend donc vers zéro à haute énergie –
+     c’est la <em>liberté asymptotique </em>(fig. <a href="#fig-17.2">17.2</a>), exactement l’inverse de ce qui se passe en QED. On la lit
+     comme un effet d’<em>anti-écran </em>: la polarisation de couleur due aux gluons domine celle, écrantante,
+     des paires de quarks.
+     </li><li>Le revers de cette propriété est qu’à basse énergie, en deçà d’une échelle <span class="m">\(\La \approx {217\,\mathrm{MeV}}\)</span>, la théorie des perturbations
+     perd  tout  sens  et  il  faut  des  méthodes  <em>non  perturbatives  </em>–  notamment  la  <em>QCD  sur  réseau</em>,  qui
+     reproduit aujourd’hui les masses des hadrons légers à <span class="m">\(2\,\mathrm {\%}\)</span> près (fig. <a href="#fig-17.4">17.4</a>). C’est aussi là qu’intervient le
+     <em>confinement </em>: le gluon lui-même n’étant pas neutre en couleur, il ne peut exister à l’état libre. Des
+     <em>boules de glu </em>à deux ou trois gluons restent possibles, mais leur désintégration rapide en mésons
+     légers en rend la détection difficile, et aucune n’a été confirmée.
+     </li><li>Le <em>diagramme de phase </em>de la matière hadronique (fig. <a href="#fig-17.3">17.3</a>) résume ces propriétés en fonction de la
+     température et du potentiel chimique. À haute température règne le plasma de quarks et de gluons,
+     celui des premières microsecondes de l’Univers, brièvement recréé dans les collisions d’ions lourds.
+     À basse température se succèdent un gaz de hadrons, puis la matière nucléaire liquide – dont les
+     noyaux sont des gouttelettes et l’intérieur d’une étoile à neutrons un vaste volume –, et enfin, aux
+     densités extrêmes, une phase supraconductrice de couleur, jamais observée mais quasi inévitable en
+     théorie.</li></ol>
+</div>
+
+
+<a id="tailtse82.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="QCD-E.html">← Le lagrangien de la QCD</a><a class="apres" href="QCD-G.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

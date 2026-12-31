@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17.E Le lagrangien de la QCD – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a><ol><li><a href="QCD-A.html"><b>A</b> Symétrie de couleur</a></li><li><a href="QCD-B.html"><b>B</b> Théorie de Yang-Mills</a></li><li><a href="QCD-C.html"><b>C</b> Champ de jauge et générateurs</a></li><li><a href="QCD-D.html"><b>D</b> Le tenseur de Faraday</a></li><li><a aria-current="page" href="QCD-E.html"><b>E</b> Le lagrangien de la QCD</a></li><li><a href="QCD-F.html"><b>F</b> Propriétés de la QCD</a></li><li><a href="QCD-G.html"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="QCD-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="QCD.html">17. La chromodynamique quantique</a></p>
+
+<h2 id="le-lagrangien-de-la-qcd"><span class="num">E</span>   <a id="x99-163000E"></a>Le lagrangien de la QCD</h2>
+<p>Le lagrangien du champ électromagnétique est </p><div class="equation"><a id="x99-163001r38"></a>\begin{equation} \Lcal _{\rm EM} = -{1\over 4}F_{\mu \nu } F^{\mu \nu } \tag{17.38}\end{equation}</div>
+<p>Cette forme doit être adaptée au cas non abélien, car en soi elle n’est pas invariante de jauge (en
+fait, ce n’est pas un scalaire, mais une matrice dans ce cas). La solution consiste à prendre la trace :
+</p><div class="equation"><a id="x99-163002r39"></a>\begin{equation} \Lcal _{\rm QCD} = -\frac 12\tr (F_{\mu \nu } F^{\mu \nu }) \tag{17.39}\end{equation}</div>
+<p>Ce lagrangien est bel et bien invariant de jauge, car </p><div class="equation"><a id="x99-163003r40"></a>\begin{equation} \Lcal '_{\rm QCD} = -\frac 12\tr (F'_{\mu \nu } F'^{\mu \nu }) = -\frac 12\tr (U^\dg F_{\mu \nu } UU^\dg F^{\mu \nu }U) = -\frac 12\tr (F_{\mu \nu } F^{\mu \nu }) \tag{17.40}\end{equation}</div>
+<p>en raison de la propriété cyclique de la trace d’un produit de matrices : <span class="m">\(\tr (ABC) = \tr (BCA) = \tr (CAB)\)</span>.
+</p><p>En fonction des composantes de couleur <span class="m">\(F^a_{\mu \nu }\)</span> du tenseur de Faraday, le lagrangien s’exprime ainsi : </p><div class="equation"><a id="x99-163004r41"></a>\begin{equation} \Lcal _{\rm QCD} = -\frac 12 F^a_{\mu \nu } F^{b\mu \nu } \tr (T_a T_b) \tag{17.41}\end{equation}</div>
+<p>La convention habituelle sur la normalisation des générateurs est de les choisir tels que </p><div class="equation"><a id="x99-163005r42"></a>\begin{equation} \tr (T_a T_b) = \hff \delta _{ab} \tag{17.42}\end{equation}</div>
+<p>On trouve alors </p><div class="equation" id="eq-lagQCD1"><a id="x99-163006r43"></a>\begin{equation} \Lcal _{\rm QCD} = -{1\over 4} F^a_{\mu \nu } F^{a\mu \nu }  \tag{17.43}\end{equation}</div>
+<p>Dans la limite où la constante de couplage <span class="m">\(g\)</span> tend vers zéro, <span class="m">\(F^a_{\mu \nu }\)</span> devient simplement équivalent au tenseur de Faraday
+électromagnétique, et alors on se trouve en présence d’une théorie équivalente à <span class="m">\(N\)</span> copies de l’électromagnétisme, <span class="m">\(N\)</span>
+étant le nombre de générateurs (8 pour la QCD). Ainsi, <span class="m">\(N\)</span> bosons, similaires au photon, apparaissent dans la théorie.
+En QCD, ces bosons sont appelés <em>gluons</em>, et ils transmettent l’interaction forte de la même manière que les
+photons transmettent l’interaction électromagnétique. Par exemple, les quarks pourraient diffuser l’un sur l’autre
+par l’échange d’un gluon virtuel, etc.
+</p><p>Si <span class="m">\(g\)</span> est non nul, cependant, les choses sont plus complexes. Le lagrangien comporte des termes cubiques et des
+termes quartiques en <span class="m">\(A\)</span>, comme le montre l’expression explicite suivante : </p><div class="equation" id="eq-lagQCD2"><a id="x99-163007r44"></a>\begin{equation} \Lcal _{\rm QCD} = -{1\over 4} \left (\d _\mu A^a_\nu - \d _\nu A_\mu ^a -g f_{bca} A_\mu ^b A_\nu ^c \right ) \left (\d ^\mu A^{a\nu } - \d ^\nu A^{a\mu } -g f_{dea} A^{d\mu } A^{e\nu } \right )  \tag{17.44}\end{equation}</div>
+<p>Les termes cubiques en <span class="m">\(A\)</span> sont d’ordre <span class="m">\(g\)</span>, et le terme quartique d’ordre <span class="m">\(g^2\)</span>. Ce lagrangien, ou le hamiltonien
+correspondant, est impossible à résoudre. Autrement dit, les états propres de cette théorie ne sont pas connus, et
+en tout cas ne correspondent pas à des bosons libres, comme dans le cas du champ électromagnétique. Bref, même
+en l’absence de quarks, la QCD est une théorie complexe. Si <span class="m">\(g\)</span> était petit, alors on pourrait utiliser la théorie des
+perturbations (les diagrammes de Feynman) pour décrire les effets de termes cubiques et quartiques. Des vertex
+comme ceux illustrés ci-dessous seraient des ingrédients des diagrammes de Feynman de la QCD.
+</p><div class="equation"><a id="x99-163008r45"></a>\begin{equation} \style{background:url('figs/QCD1.svg') center/contain no-repeat}{\Space{16.4em}{3.98em}{3.48em}} \tag{17.45}\end{equation}</div>
+<p>Le lagrangien complet de la QCD comporte l’expression ci-haut (<a href="#eq-lagQCD2">17.44</a>), plus les termes décrivant les quarks et leur
+interaction avec les gluons, soit l’expression (<a href="QCD-B.html#eq-LagQuarks">17.23</a>).
+</p><p>Notons enfin que le lagrangien de la QCD ne peut pas contenir de terme en <span class="m">\(\tr (A_\mu A^\mu ) = \hff A_\mu ^a A^{a\mu }\)</span>, car celui-ci ne serait pas invariant de
+jauge, comme on peut facilement s’en rendre compte en appliquant la transformation (<a href="QCD-B.html#eq-eq-jaugeA">17.22</a>). Conséquemment, les
+gluons n’ont pas de masse. Par contre, comme ils interagissent entre eux, ils pourraient en principe former
+des complexes (boules de glu) qui, eux, auraient une masse, même si leurs constituants n’en ont
+pas.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse81.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="QCD-D.html">← Le tenseur de Faraday</a><a class="apres" href="QCD-F.html">Propriétés de la QCD →</a></nav>
+</main>
+</div>
+</body>
+</html>

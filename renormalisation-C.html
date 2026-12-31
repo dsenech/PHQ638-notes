@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>16.C Interprétation de la renormalisation – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a><ol><li><a href="renormalisation-A.html"><b>A</b> Corrections d’ordre supérieur</a></li><li><a href="renormalisation-B.html"><b>B</b> Constante de couplage variable</a></li><li><a aria-current="page" href="renormalisation-C.html"><b>C</b> Interprétation de la renormalisation</a></li></ol><p class="vue"><a href="renormalisation-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="renormalisation.html">16. Corrections radiatives et renormalisation</a></p>
+
+<h2 id="interpretation-de-la-renormalisation"><span class="num">C</span>   <a id="x93-150000C"></a>Interprétation de la renormalisation</h2>
+<p>La procédure de renormalisation suggérée à la fin des années 1940, bien qu’elle permette des calculs précis et non
+équivoques, a longtemps suscité la méfiance, en raison de son caractère mathématique peu rigoureux. Elle revient,
+selon plusieurs à l’époque, à soustraire des quantités infinies l’une de l’autre, ou encore à effectuer
+un développement perturbatif en puissances d’une quantité infinie. Depuis les années 1980, notre
+interprétation de la renormalisation est beaucoup plus concrète et pose moins de problèmes, en
+partie suite aux travaux de Kenneth <span class="nom">Wilson </span>dans les années 1970 sur le groupe de renormalisation. Il
+est maintenant généralement accepté que la théorie des champs n’est pas une théorie ultime, mais
+plutôt une théorie effective, applicable à des échelles de longueur beaucoup plus grandes qu’une
+certaine échelle fondamentale, notée <span class="m">\(\La ^{-1}\)</span> (telle la longueur de Planck, par exemple). Les prédictions
+d’une théorie des champs dépendent donc de ses paramètres (par exemple la masse de l’électron et la
+constante de structure fine <span class="m">\(\alpha \)</span>), ainsi que de cette échelle <span class="m">\(\La \)</span>. Cependant, les prédictions de cette théorie
+ne doivent pas dépendre de <span class="m">\(\La \)</span>, si <span class="m">\(\La \)</span> est très grand par rapport aux échelles d’énergie étudiées. En fait,
+il existe une faible dépendance (dite logarithmique, car elle fait intervenir <span class="m">\(\log \La \)</span>) des prédictions sur <span class="m">\(\La \)</span>.
+Cette dépendance peut être absorbée comme une dépendance des paramètres de la théorie sur <span class="m">\(\La \)</span>.
+Ainsi, la constante de structure fine deviendrait une fonction légèrement dépendante de <span class="m">\(\La \)</span> : <span class="m">\(\alpha (\La )\)</span>. Une
+théorie dont les paramètres dépendent faiblement de <span class="m">\(\La \)</span> et sont en nombre fini est dite <em>renormalisable</em>.
+L’électrodynamique quantique, et plus généralement les théories de jauge, sont renormalisables. De telles
+théories ont en principe un réel pouvoir de prédiction. Il est cependant facile de concevoir des termes
+qu’on pourrait ajouter au lagrangien d’une théorie des champs, qui ne sont pas renormalisables,
+c’est-à-dire qui diminuent rapidement – en loi de puissance au lieu de logarithmiquement – quand <span class="m">\(\La \)</span>
+augmente. Ces termes sont absents du modèle standard, non par exigence <em>a priori</em>, comme on le pensait
+autrefois, mais bien parce qu’en réalité l’échelle <span class="m">\(\La \)</span> est très grande, de sorte que si ces termes avaient
+une valeur « normale » pour des phénomènes se déroulant à des échelles d’énergie de l’ordre de <span class="m">\(\La \)</span>,
+ils sont complètement négligeables aux échelles d’énergie accessibles aux accélérateurs actuels.
+Une théorie des champs contenant de tels termes à notre échelle n’aurait pas beaucoup de sens, car
+cela supposerait que les termes correspondants du hamiltonien fondamental défini à l’échelle <span class="m">\(\La \)</span> sont
+incommensurablement plus grands que ceux qui donnent naissance aux termes renormalisables. Il faudrait
+aussi que de tels termes soient en nombre infini, ce qui enlèverait tout pouvoir de prédiction à la
+théorie.
+</p><p>Par contre, un terme comme la masse de l’électron dépend aussi fortement de l’échelle <span class="m">\(\La \)</span>, mais dans l’autre sens : il
+est pratiquement proportionnel à <span class="m">\(\La \)</span>. En fait, tout repose sur la dimension (au sens des unités) de chaque paramètre.
+Les paramètres du lagrangien ayant les unités d’une puissance positive de la masse sont en nombre fini
+(habituellement, seule la masse elle-même est dans ce cas) et ne posent pas de problème en raison
+de ce nombre fini. Les paramètres ayant les unités d’une puissance négative de la masse sont en
+nombre potentiellement infini et sont justement <em>non renormalisables</em>. Enfin, les paramètres ayant une
+                                                                                         
+                                                                                         
+dimension nulle (ou sans unité, telle la constante de structure fine <span class="m">\(\alpha \)</span>) ne sont sujets qu’à des variations
+logarithmiques en fonction de <span class="m">\(\La \)</span>. Plus précisément, un paramètre <span class="m">\(\lambda \)</span> ayant les unités d’une masse à la puissance <span class="m">\(h\)</span>,
+devrait avoir l’expression suivante dans une théorie ultime : <span class="m">\(\lambda (\La ) = \lambda _0 \La ^h\)</span>, où <span class="m">\(\lambda _0\)</span> est une constante sans unité, ou
+dépendant logarithmiquement de <span class="m">\(\La \)</span>. Si <span class="m">\(h&lt;0\)</span> et que <span class="m">\(\La \)</span> est énorme en comparaison des échelles d’énergie étudiées
+– par exemple en comparaison de l’énergie des projectiles dans un processus de collision dans le
+repère du centre de masse – alors il faut que <span class="m">\(\lambda \)</span> soit très petit, trop petit pour avoir des conséquences
+observables.
+</p><p>Comment détermine-t-on les dimensions des différents termes? En se basant sur le fait que l’action
+est sans unité. Donc la densité lagrangienne a les unités <span class="m">\(L^{-4}\)</span> (en quatre dimensions d’espace-temps). Il
+s’ensuit que le champ de Dirac a les unités <span class="m">\([\psi ] = L^{-3/2} = M^{3/2}\)</span>. Par exemple, un terme d’interaction formé de quatre
+spineurs de Dirac (ne correspondant pas nécessairement à quatre espèces de particules identiques) :
+</p><div class="equation"><a id="x93-150001r13"></a>\begin{equation} \lambda \psib _1\psi _2\psib _3\psi _4 \tag{16.13}\end{equation}</div>
+<p>est tel que la constante <span class="m">\(\lambda \)</span> a les unités <span class="m">\(L^2 = M^{-2}\)</span>. Un tel terme est non renormalisable. S’il est présent dans une théorie (comme
+la théorie de Fermi des interactions faibles), c’est qu’il est à la fois faible (c’est le cas) et qu’il provient d’une
+théorie plus fondamentale à une échelle d’énergie grande, mais accessible (c’est aussi le cas : la théorie
+électrofaible du modèle standard, caractérisée par une échelle d’énergie de l’ordre de \(100\) \(\mathrm {GeV}\), soit la masse des <span class="m">\(W^{\pm }\)</span> et du
+<span class="m">\(Z_0\)</span>).
+</p><p>Ainsi, il n’y a pas de différence de philosophie fondamentale entre une théorie des champs décrivant les particules
+élémentaires et une théorie des champs décrivant le comportement aux grandes longueurs d’onde des électrons
+dans un solide cristallin. Dans ce cas, il est bien connu que la théorie repose sur une théorie plus fondamentale
+faisant intervenir le réseau cristallin et des quantités discrètes dans cette théorie sont remplacées par des
+quantités continues dans la théorie des champs (approximation du continuum). Par exemple, un terme impliquant
+une différence entre deux sites du cristal serait remplacé par un développement de Taylor, dont seul le premier
+terme non trivial (la première dérivée, par exemple) serait conservé. Les termes impliquant les dérivées secondes
+seraient alors « non renormalisables » et laissés de côté, à moins qu’on s’intéresse à des échelles de longueur
+qui ne sont pas trop éloignées de l’échelle fondamentale <span class="m">\(\La \)</span> (dans ce cas, le pas de réseau inverse du
+cristal).
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Les diagrammes de l’ordre le plus bas ont la topologie d’un arbre et se calculent sans difficulté de
+     principe. Dès l’ordre suivant apparaissent des boucles (fig. <a href="QED-C.html#fig-15.2">15.2</a>), et avec elles une quadri-impulsion
+     libre que la conservation aux vertex ne fixe pas : l’intégrale correspondante est souvent divergente.
+     </li><li>Ces divergences sont <em>ultraviolettes </em>: elles proviennent du traitement continu de l’espace-temps, qui
+     autorise des vecteurs d’onde arbitrairement grands. On les rend finies par une <em>régularisation</em>, qui
+     introduit une coupure <span class="m">\(\La \)</span>. Le <em>degré superficiel de divergence  </em><span class="m">\(\zeta _{\rm sup.}=4-\frac 32F-B\)</span> ne dépend que du nombre et du type
+     de  pattes  externes;  en  QED  l’invariance  de  jauge  le  réduit  parfois.  Seuls  trois  sous-diagrammes
+     divergent : la polarisation du vide, l’énergie propre de l’électron et la correction de vertex.
+                                                                                         
+                                                                                         
+     </li><li>La <em>renormalisation</em>, élaborée à la fin des années 1940 par Bethe, Feynman, Schwinger et Tomonaga
+     – et avant eux par <span class="nom">Stückelberg</span>, sans écho –, absorbe ces quantités formellement infinies mais
+     inobservables dans une redéfinition de la charge, des masses et de la normalisation des champs. Elle
+     donne un sens aux ordres supérieurs, dont les contributions portent le nom de <em>corrections radiatives</em>.
+     </li><li>Le <em>déplacement de Lamb </em>en fut le stimulant initial : les niveaux <span class="m">\(2S_{1/2}\)</span> et <span class="m">\(2P_{1/2}\)</span>, dégénérés selon l’équation de
+     Dirac (<a href="EM-D.html#eq-eq-hydrogene_Dirac">13.44</a>), sont séparés d’environ \(1000\) \(\mathrm {MHz}\), ce que Bethe expliqua dès 1947 par les corrections radiatives.
+     </li><li>Le moment magnétique anormal de l’électron en est l’exemple le plus spectaculaire. L’équation de
+     Dirac prédit <span class="m">\(g=2\)</span> – déjà un de ses succès –, et tout l’écart provient des corrections radiatives : <span class="m">\(g/2=1+\alpha /2\pi \)</span> au premier
+     calcul de Schwinger (1948), poursuivi jusqu’à l’ordre 10, où les 12 672 diagrammes sont engendrés
+     et intégrés numériquement. L’accord avec la mesure, de l’ordre de <span class="m">\(10^{-12}\)</span>, est souvent cité comme le plus
+     précis de toute la science – l’erreur dominante venant de la valeur même de <span class="m">\(\alpha \)</span>, qu’on peut dès lors
+     redéfinir à partir de cet accord.
+     </li><li>Les corrections radiatives remplacent le vertex <span class="m">\(-ie\g ^\mu \)</span> par une <em>fonction de vertex </em><span class="m">\(\Gamma ^\mu (p,p')\)</span>, décomposable sur deux
+     <em>facteurs de forme </em><span class="m">\(F_1(q^2)\)</span> et <span class="m">\(F_2(q^2)\)</span>; le moment magnétique est proportionnel à <span class="m">\(F_2(0)\)</span>. L’interaction effective dépend
+     donc de l’échelle <span class="m">\(q^2\)</span>, d’où une charge effective <span class="m">\(e(q^2)\)</span> – mais définissable seulement par rapport à un point
+     de référence, jamais dans l’absolu.
+     </li><li>La  constante  de  structure  fine  n’est  ainsi  pas  constante  :  <span class="m">\(\alpha (q^2)\)</span>  croit  lentement,  logarithmiquement,
+     avec  l’énergie.  On  le  comprend  par  l’<em>écrantage  </em>(fig. <a href="renormalisation-B.html#fig-16.2">16.2</a>)  :  le  vide  est  polarisable,  les  paires
+     électron-positron virtuelles masquant partiellement toute charge, si bien que celle-ci parait plus
+     grande à mesure qu’on l’approche, c’est-à-dire à mesure que l’énergie du sondage augmente.
+     </li><li>Depuis  les  travaux  de  <span class="nom">Wilson</span>,  la  renormalisation  n’est  plus  une  soustraction  d’infinis  mais
+     l’expression d’un fait physique (p. <span class="renvoi-page"><a href="#interpretation-de-la-renormalisation">16.C</a></span>) : une théorie des champs est <em>effective</em>, valable bien en deçà
+     d’une échelle fondamentale <span class="m">\(\La \)</span>. Ses prédictions ne doivent pas dépendre de <span class="m">\(\La \)</span>, sinon logarithmiquement,
+     et cette dépendance résiduelle est absorbée dans ses paramètres. Une théorie dont un nombre fini de
+     paramètres dépendent ainsi faiblement de <span class="m">\(\La \)</span> est dite <em>renormalisable </em>; c’est le cas de l’électrodynamique
+     quantique et, plus généralement, des théories de jauge.
+     </li><li>Tout tient à la dimension des paramètres, l’action étant sans unité. Un paramètre de dimension <span class="m">\(M^h\)</span>
+     vaut <span class="m">\(\lambda _0\La ^h\)</span> : ceux de dimension positive sont en nombre fini, ceux de dimension nulle ne varient que
+     logarithmiquement, et ceux de dimension négative – en nombre potentiellement infini – sont <em>non
+     renormalisables</em>. Leur absence du modèle standard ne résulte donc pas d’une exigence <em>a priori </em>: elle
+     traduit simplement le fait que <span class="m">\(\La \)</span> est immense. Un terme à quatre spineurs, de dimension <span class="m">\(M^{-2}\)</span>, en est
+     l’exemple type; s’il apparait – comme dans la théorie de Fermi –, c’est qu’il est faible et qu’il dérive
+     d’une théorie plus fondamentale à haute énergie, ici la théorie électrofaible à <span class="m">\(\sim {100\,\mathrm{GeV}}\)</span>.
+     </li><li>Il n’y a donc aucune différence de principe entre la théorie des champs des particules élémentaires et
+     celle qui décrit les électrons d’un cristal aux grandes longueurs d’onde : dans les deux cas, une théorie
+     discrète plus fondamentale est remplacée par un continuum, et les termes « non renormalisables »
+     sont ceux qu’on néglige dans le développement de Taylor – à moins de sonder des échelles voisines
+     de l’échelle fondamentale.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse76.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="renormalisation-B.html">← Constante de couplage variable</a><a class="apres" href="QCD.html">17. La chromodynamique quantique →</a></nav>
+</main>
+</div>
+</body>
+</html>

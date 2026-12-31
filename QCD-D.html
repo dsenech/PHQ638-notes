@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17.D Le tenseur de Faraday – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a><ol><li><a href="QCD-A.html"><b>A</b> Symétrie de couleur</a></li><li><a href="QCD-B.html"><b>B</b> Théorie de Yang-Mills</a></li><li><a href="QCD-C.html"><b>C</b> Champ de jauge et générateurs</a></li><li><a aria-current="page" href="QCD-D.html"><b>D</b> Le tenseur de Faraday</a></li><li><a href="QCD-E.html"><b>E</b> Le lagrangien de la QCD</a></li><li><a href="QCD-F.html"><b>F</b> Propriétés de la QCD</a></li><li><a href="QCD-G.html"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="QCD-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="QCD.html">17. La chromodynamique quantique</a></p>
+
+<h2 id="le-tenseur-de-faraday"><span class="num">D</span>   <a id="x98-162000D"></a>Le tenseur de Faraday</h2>
+<p>Une fois la symétrie de jauge accomplie pour le champ de Dirac et le champ de jauge <span class="m">\(A_\mu \)</span>, il faut construire une
+théorie dynamique du champ <span class="m">\(A_\mu \)</span> lui-même, modelée sur la théorie électromagnétique. Plus précisément, il faut
+construire une densité lagrangienne pour <span class="m">\(A_\mu \)</span>, en suivant autant que possible le modèle électromagnétique et en
+s’assurant que cette densité lagrangienne soit également invariante de jauge.
+</p><p>La première étape consiste à construire le tenseur de Faraday </p><div class="equation"><a id="x98-162001r30"></a>\begin{equation} F_{\mu \nu } = \d _\mu A_\nu - \d _\nu A_\mu \tag{17.30}\end{equation}</div>
+<p>Malheureusement, cette expression n’est pas invariante de jauge dans le cas non abélien. La solution est de
+remplacer les dérivées ordinaires par des dérivées covariantes : </p><div class="equation"><a id="x98-162002r31"></a>\begin{equation}\begin{aligned} F_{\mu \nu } &amp;= \Dcal _\mu A_\nu - \Dcal _\nu A_\mu \\ &amp;= \d _\mu A_\nu - \d _\nu A_\mu + ig[A_\mu ,A_\nu ] \end{aligned}\tag{17.31}\end{equation}</div>
+<p>Voyons comment cette expression se comporte lors d’une transformation de jauge : </p><div class="equation"><a id="x98-162003r32"></a>\begin{equation} F_{\mu \nu } \to F'_{\mu \nu } = \Dcal '_\mu A'_\nu - \Dcal '_\nu A'_\mu \tag{17.32}\end{equation}</div>
+<p>Calculons d’abord </p><div class="equation"><a id="x98-162004r33"></a>\begin{align} \Dcal '_\mu A'_\nu &amp;= \left (\d _\mu + igUA_\mu U^\dg -\d _\mu U U^\dg \right ) \left ( UA_\nu U^\dg +{i\over g} \d _\nu U U^\dg \right ) \notag \\ &amp;= \d _\mu UA_\nu U^\dg + U\d _\mu A_\nu U^\dg + UA_\nu \d _\mu U^\dg + {i\over g}\d _\mu \d _\nu U U^\dg \notag \\ &amp;\qquad +{i\over g}\d _\nu U \d _\mu U^\dg + ig UA_\mu A_\nu U^\dg + UA_\mu \d _\nu U^\dg -\d _\mu U A_\nu U^\dg + {i\over g} \d _\mu U\d _\nu U^\dg \tag{17.33}\end{align}</div>
+<p>où nous avons utilisé à deux reprises le fait que <span class="m">\(U^\dg \d _\mu U = \d _\mu (U^\dg U) - \d _\mu U^\dg U = - \d _\mu U^\dg U\)</span>. Notons que les premier et huitième termes se compensent
+mutuellement. D’autre part, comme nous devons soustraire de cette expression une expression équivalente où
+les indices <span class="m">\(\mu \)</span> et <span class="m">\(\nu \)</span> sont échangés, nous pouvons éliminer de cette expression tous les termes qui sont
+symétriques lors de l’échange <span class="m">\(\mu \leftrightarrow \nu \)</span>. Or, le troisième terme se combine avec le septième pour former une
+expression symétrique en <span class="m">\((\mu ,\nu )\)</span>. La même chose est vraie des cinquième et neuvième termes. Enfin, le
+quatrième terme est manifestement symétrique de lui-même. Il reste les deuxième et sixième termes :
+</p><div class="equation"><a id="x98-162005r34"></a>\begin{equation} U\d _\mu A_\nu U^\dg +ig UA_\mu A_\nu U^\dg \tag{17.34}\end{equation}</div>
+<p>En échangeant <span class="m">\(\mu \leftrightarrow \nu \)</span> et en soustrayant, on trouve </p><div class="equation"><a id="x98-162006r35"></a>\begin{equation} F'_{\mu \nu } = U(\d _\mu A_\nu -\d _\nu A_\mu )U^\dg +ig U[A_\mu , A_\nu ]U^\dg = UF_{\mu \nu }U^\dg \tag{17.35}\end{equation}</div>
+<p>Donc le tenseur de Faraday <span class="m">\(F_{\mu \nu }\)</span> n’est pas invariant de jauge, mais se transforme de manière simple.
+</p><p>En fonction des générateurs <span class="m">\(T_a\)</span>, le tenseur de Faraday s’écrit </p><div class="equation"><a id="x98-162007r36"></a>\begin{equation} F_{\mu \nu } = (\d _\mu A^a_\nu - \d _\nu A_\mu ^a)T_a + ig A_\mu ^b A_\nu ^c[T_b,T_c] \tag{17.36}\end{equation}</div>
+<p>Comme <span class="m">\([T_b,T_c]=if_{bca}T_a\)</span>, on peut écrire </p><div class="equation"><a id="x98-162008r37"></a>\begin{equation} F_{\mu \nu } = F_{\mu \nu }^a T_a \mtext {où} \boxEq {F_{\mu \nu }^a = \d _\mu A^a_\nu - \d _\nu A_\mu ^a - g f_{bca} A_\mu ^b A_\nu ^c } \tag{17.37}\end{equation}</div>
+
+<a id="tailtse80.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="QCD-C.html">← Champ de jauge et générateurs</a><a class="apres" href="QCD-E.html">Le lagrangien de la QCD →</a></nav>
+</main>
+</div>
+</body>
+</html>

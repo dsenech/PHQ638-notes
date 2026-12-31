@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5.E Annexe : distribution de Poisson – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a><ol><li><a href="desintegration-A.html"><b>A</b> Règle d’or de Fermi</a></li><li><a href="desintegration-B.html"><b>B</b> Forme générale du taux de désintégration</a><ol><li><a href="desintegration-B.html#exemple-desintegration-a-deux-corps"><b>1</b> Exemple : Désintégration à deux corps</a></li></ol></li><li><a href="desintegration-C.html"><b>C</b> Loi exponentielle de désintégration</a></li><li><a href="desintegration-D.html"><b>D</b> Relation d’incertitude temps-énergie</a></li><li><a aria-current="page" href="desintegration-E.html"><b>E</b> Annexe : distribution de Poisson</a></li><li><a href="desintegration-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="desintegration-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="desintegration.html">5. Processus de désintégration</a></p>
+
+<h2 id="annexe-distribution-de-poisson"><span class="num">E</span>   <a id="x28-38000E"></a>Annexe : distribution de Poisson</h2>
+<p>Nous allons montrer dans cette annexe que si une désintégration se produit en moyenne <span class="m">\(\lambda \)</span> fois dans un intervalle
+de temps donné, alors la probabilité qu’elle se produise <span class="m">\(k\)</span> fois dans cet intervalle est donnée par la distribution de
+Poisson </p><div class="equation" id="eq-eq-PoissonDist"><a id="x28-38001r39"></a>\begin{equation} P(k) = \frac {\lambda ^k\er ^{-\lambda }}{k!} \tag{5.39}\end{equation}</div>
+<p>En outre, nous allons montrer que la variance du nombre <span class="m">\(k\)</span> de désintégrations dans ce même intervalle de temps est
+<span class="m">\(\sigma _k^2 = \lambda \)</span>.
+</p><p>Commençons par diviser l’intervalle de temps en <span class="m">\(n\)</span> sous-intervalles égaux, où <span class="m">\(n\)</span> est suffisamment grand
+pour qu’on puisse négliger la possibilité que deux désintégrations se produisent à l’intérieur d’un
+même sous-intervalle. La probabilité qu’une désintégration se produise dans un sous-intervalle est
+alors <span class="m">\(\lambda /n\)</span>, et la probabilité que <span class="m">\(k\)</span> désintégrations se produisent dans l’intervalle total est donné par la
+distribution binomiale, puisque les différentes désintégrations sont des évènements indépendants :
+</p><div class="equation"><a id="x28-38002r40"></a>\begin{equation} B(n,k) = \frac {n!}{k!(n-k)!}\pfrac \lambda n^k\left (1-\frac \lambda n\right )^{n-k} \tag{5.40}\end{equation}</div>
+<p>Cette probabilité est le nombre de combinaisons possibles de <span class="m">\(k\)</span> sous-intervalles avec désintégration parmi <span class="m">\(n\)</span>
+sous-intervalles possibles, fois la probabilité que ces <span class="m">\(k\)</span> sous-intervalles contiennent une désintégration et que les <span class="m">\(n-k\)</span>
+autres n’en contiennent pas.
+</p><p>Il faut ensuite prendre la limite <span class="m">\(n\to \infty \)</span>, pour respecter la condition essentielle qu’un même sous-intervalle ne puisse
+contenir plus qu’une désintégration. Or, dans cette limite, </p><div class="equation"><a id="x28-38003r41"></a>\begin{equation} \frac {n!}{k!(n-k)!} = \frac {n(n-1)(n-2)\cdots (n-k+1)}{k!} \to \frac {n^k}{k!} \tag{5.41}\end{equation}</div>
+<p>alors que </p><div class="equation"><a id="x28-38004r42"></a>\begin{equation} \left (1-\frac \lambda n\right )^{n-k} = \left (1-\frac \lambda n\right )^n \left (1-\frac \lambda n\right )^{-k} \to \er ^{-\lambda }\cdot 1 \tag{5.42}\end{equation}</div>
+<p>Donc au total </p><div class="equation"><a id="x28-38005r43"></a>\begin{equation} \lim _{n\to \infty } B(n,k) = \lim _{n\to \infty } \frac {n^k}{k!} \pfrac \lambda n^k \er ^{-\lambda } = \frac {\lambda ^k\er ^{-\lambda }}{k!} \tag{5.43}\end{equation}</div>
+<p>et nous obtenons bel et bien la distribution de Poisson (<a href="#eq-eq-PoissonDist">5.39</a>).
+</p><p>Calculons maintenant les premiers moments de cette distribution. Pour ce faire, considérons la fonction
+génératrice des moments : </p><div class="equation"><a id="x28-38006r44"></a>\begin{equation} M(t) \define \sum _{k=0}^\infty \er ^{tk}P(k) = \sum _{k=0}^\infty \er ^{tk}\frac {\lambda ^k\er ^{-\lambda }}{k!} = \sum _{k=0}^\infty \frac {(\er ^t\lambda )^k\er ^{-\lambda }}{k!} = \er ^{-\lambda }\er ^{\er ^t\lambda } = \er ^{\lambda (\er ^t-1)} \tag{5.44}\end{equation}</div>
+<p>D’après la définition de cette fonction génératrice, la normalisation de la distribution est <span class="m">\(M(0)\)</span>, sa moyenne est <span class="m">\(M'(0)\)</span> et la
+moyenne du carré de <span class="m">\(k\)</span> est <span class="m">\(M''(0)\)</span>, etc. Or, on vérifie que </p><div class="equation"><a id="x28-38007r45"></a>\begin{equation} M(0) = 1 \Quad M'(t) = \lambda \er ^t\er ^{\lambda (\er ^t-1)} \Quad M''(t) = \left (\lambda \er ^t + [\lambda \er ^t]^2 \right )\er ^{\lambda (\er ^t-1)} \tag{5.45}\end{equation}</div>
+<p>et donc <span class="m">\(\L k\R = M'(0) = \lambda \)</span>, alors que la variance est </p><div class="equation"><a id="x28-38008r46"></a>\begin{equation} \sigma _k^2 = M''(0) - [M'(0)]^2 = (\lambda +\lambda ^2) - \lambda ^2 = \lambda \tag{5.46}\end{equation}</div>
+<p>l’écart-type de la distribution de Poisson est donc <span class="m">\(\sqrt \lambda \)</span>.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Les désintégrations et les collisions (<a href="desintegration.html#eq-fig-processus">5.1</a>) font passer le système d’un état initial <span class="m">\(|i\R \)</span> à un état final <span class="m">\(|f\R \)</span>. On
+     sépare le hamiltonien en <span class="m">\(H=H_0+V\)</span> : les particules libres sont les états propres de <span class="m">\(H_0\)</span>, et c’est l’<em>interaction </em><span class="m">\(V\)</span> qui
+     les transforme. Une particule instable est donc une particule dont l’état est propre de <span class="m">\(H_0\)</span> mais non de <span class="m">\(H\)</span>
+     – exactement comme un état excité de l’atome d’hydrogène, instable dès qu’on inclut son couplage
+     au champ électromagnétique.
+     </li><li>Si <span class="m">\(V\)</span> est petit devant <span class="m">\(H_0\)</span> – condition sans laquelle la notion même de particule perdrait son sens –, la
+     théorie des perturbations dépendantes du temps donne la <em>règle d’or de Fermi</em> (<a href="desintegration-A.html#eq-regledor">5.2</a>), où l’amplitude <span class="m">\(M_{fi}=\L f|V|i\R \)</span>
+     au premier ordre s’enrichit aux ordres suivants de sommes sur des états intermédiaires (<a href="desintegration-A.html#eq-eq-MfiPT">5.4</a>).
+     </li><li>Pour une désintégration en <span class="m">\(N-1\)</span> produits, les états finaux forment un continuum et il faut intégrer sur
+     l’espace des phases. La conservation de l’impulsion factorise l’amplitude selon (<a href="desintegration-B.html#eq-eq-Mcalfi">5.6</a>), ce qui définit <span class="m">\(\Mcal _{fi}\)</span>;
+     c’est la normalisation discrète qui est la plus sûre pour compter les états et pour élever au carré un
+     delta de Kronecker (<a href="desintegration-B.html#eq-eq-Mcalfi2">5.7</a>). Les deux fonctions delta se combinent alors en un unique <span class="m">\(\delta ^4\)</span> (<a href="desintegration-B.html#eq-eq-dGammaND">5.9</a>).
+     </li><li>Le  passage  à  la  normalisation  continue  introduit  un  facteur  <span class="m">\(\vol ^{-N/2}\)</span>  par  amplitude (<a href="desintegration-B.html#eq-eq-Mcalfi3">5.10</a>),  qui  élimine
+     exactement les facteurs de volume (<a href="desintegration-B.html#eq-eq-desint1">5.11</a>). Le passage à la normalisation relativiste (<a href="desintegration-B.html#eq-eq-NCvsNR">5.13</a>) donne enfin
+     la forme définitive (<a href="desintegration-B.html#eq-regledorrel1">5.14</a>), où l’amplitude est un invariant de Lorentz.
+     </li><li>Appliquée à une désintégration à deux corps dans le référentiel de la particule instable, cette formule
+     se réduit au résultat remarquablement simple (<a href="desintegration-B.html#eq-eq-desintegration">5.21</a>), où <span class="m">\(|\pv _2|\)</span> est l’impulsion commune des deux produits.
+     Sa généralité tient à ce qu’on n’a jamais eu besoin de connaitre la forme détaillée de <span class="m">\(\Mcal _{fi}\)</span>.
+     </li><li>Un taux de transition constant mène à la loi exponentielle <span class="m">\(N(t)=N(0)\er ^{-\Gamma t}\)</span>, d’où la vie moyenne <span class="m">\(\tau =1/\Gamma \)</span> et la demi-vie
+     <span class="m">\(t_{1/2}=\tau \ln 2\)</span>. Cette loi est statistique – les fluctuations obéissent à la loi de Poisson –, elle suppose l’absence
+     de régénération, et elle est liée à l’existence d’un continuum d’états finaux : un état final unique
+     donnerait des oscillations de Rabi. Les taux des différents modes de désintégration s’additionnent.
+     </li><li>L’instabilité  entraine  une  incertitude  sur  l’énergie.  La  <em>fonction  spectrale  </em><span class="m">\(A(E)\)</span>,  partie  imaginaire  de
+     la  résolvante  <span class="m">\(G(z)\)</span>,  s’obtient  par  transformée  de  Fourier  de  la  fonction  d’autocorrélation.  Pour  une
+     décroissance exponentielle, elle est une lorentzienne centrée sur <span class="m">\(E_0\)</span> dont la largeur à mi-hauteur est
+     précisément <span class="m">\(\Gamma \)</span> : mesurer cette <em>largeur intrinsèque </em>est un moyen courant de mesurer une vie moyenne,
+     pourvu que la résolution de l’appareil – la largeur extrinsèque, plutôt gaussienne – le permette.
+     </li><li>En annexe <a href="#annexe-distribution-de-poisson">5.E</a> : si une désintégration se produit en moyenne <span class="m">\(\lambda \)</span> fois par intervalle, la distribution
+     binomiale du nombre d’occurrences tend, dans la limite de sous-intervalles infiniment courts, vers
+     la distribution de Poisson (<a href="#eq-eq-PoissonDist">5.39</a>). La fonction génératrice <span class="m">\(M(t)=\er ^{\lambda (\er ^t-1)}\)</span> en donne les moments : la moyenne et la
+     variance valent toutes deux <span class="m">\(\lambda \)</span>, et l’écart-type <span class="m">\(\sqrt \lambda \)</span>.</li></ol>
+</div>
+
+
+<a id="tailtse22.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="desintegration-D.html">← Relation d’incertitude temps-énergie</a><a class="apres" href="desintegration-F.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

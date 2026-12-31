@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9.B Diffusion entre particules : exemple – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a><ol><li><a href="interactions-A.html"><b>A</b> Hamiltonien d’interaction</a></li><li><a aria-current="page" href="interactions-B.html"><b>B</b> Diffusion entre particules : exemple</a></li><li><a href="interactions-C.html"><b>C</b> Calcul de la section efficace</a></li><li><a href="interactions-D.html"><b>D</b> Règles de Feynman</a></li><li><a href="interactions-E.html"><b>E</b> Potentiel de Yukawa</a></li><li><a href="interactions-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="interactions-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="interactions.html">9. Interactions et diagrammes de Feynman</a></p>
+
+<h2 id="diffusion-entre-particules-exemple"><span class="num">B</span>   <a id="x50-73000B"></a>Diffusion entre particules : exemple</h2>
+<p>Le terme d’interaction (<a href="interactions-A.html#eq-eq-scalaire_interaction">9.7</a>) fait que les particules définies en tant qu’états propres du hamiltonien (<a href="quantification-B.html#eq-eq-scalaire_hamiltonien">8.34</a>) ne sont
+plus des états propres du hamiltonien complet. En pratique, cela signifie, par exemple, qu’un état
+propre du hamiltonien non perturbé comportant deux particules développera, en fonction du temps,
+une composante le long d’autres états propres, certains comportant deux particules, d’autres même
+plus.
+</p><p>La théorie des perturbations nous permet de calculer une probabilité de transition par unité de temps d’un état
+initial <span class="m">\(|i\R \)</span> vers un état final <span class="m">\(|f\R \)</span>, tous deux états propres du hamiltonien non perturbé (<a href="quantification-B.html#eq-eq-scalaire_hamiltonien">8.34</a>). En particulier, nous pouvons
+ainsi calculer une section différentielle de diffusion. Rappelons la règle d’or de Fermi, qui donne le taux de
+transition d’un état initial <span class="m">\(|i\R \)</span> vers un état final <span class="m">\(|f\R \)</span> : </p><div class="equation"><a id="x50-73001r8"></a>\begin{equation} \Gamma _{i\to f} = 2\pi |M|^2 \delta (E_f-E_i) \tag{9.8}\end{equation}</div>
+<p>où l’amplitude <span class="m">\(M\)</span> est, aux deux ordres les plus bas de la théorie des perturbations, </p><div class="equation" id="eq-regledor2"><a id="x50-73002r9"></a>\begin{equation} M = \L f|H_1|i\R + \sum _n {\L f|H_1|n\R \L n|H_1|i\R \over E_i-E_n} + \cdots \tag{9.9}\end{equation}</div>
+<p>où le deuxième terme est une somme sur les états propres <span class="m">\(|n\R \)</span> du hamiltonien non perturbé, qualifiés d’<em>états virtuels</em>,
+dont les énergies sont <span class="m">\(E_n\)</span>. Le deuxième terme doit être considéré si le premier s’annule.
+</p>
+<figure class="cote" id="fig-9.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/diag_scalaire.svg" alt="Figure 9.1 – Diagrammes représentant différents états intermédiaires dans l’éq. (9.9)." loading="lazy" style="width:26.0em;aspect-ratio:318.698/272.129"><a id="x50-73003r1"></a>
+
+<figcaption><span class="fig-num"> Figure 9.1 – </span><span class="content">Diagrammes représentant différents états intermédiaires dans l’éq. (<a href="#eq-regledor2">9.9</a>).                                </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Considérons maintenant l’exemple suivant. Deux particules, d’impulsions <span class="m">\(\pv _1\)</span> et <span class="m">\(\pv _2\)</span>, entrent en collision en vertu de
+l’interaction (<a href="interactions-A.html#eq-eq-scalaire_interaction">9.7</a>), pour donner dans l’état final deux particules d’impulsions <span class="m">\(\pv _3\)</span> et <span class="m">\(\pv _4\)</span>. Comme l’énergie et la quantité
+de mouvement sont conservées lors de ce processus, on a </p><div class="equation"><a id="x50-73004r10"></a>\begin{equation} \om _1+\om _2 = \om _3 + \om _4 \mtext {et} \pv _1+\pv _2 = \pv _3 + \pv _4 \tag{9.10}\end{equation}</div>
+<p>Les états initial et final sont </p><div class="equation"><a id="x50-73005r11"></a>\begin{equation} |i\R = a^\dg _1a^\dg _2|0\R \Quad |f\R = a^\dg _3a^\dg _4|0\R \tag{9.11}\end{equation}</div>
+<p>où nous employons la notation abrégée <span class="m">\(a_3 = a_{\pv _3}\)</span>, <span class="m">\(a_{1-3}=a_{\pv _1-\pv _3}\)</span>, etc.
+</p><p>Le hamiltonien d’interaction (<a href="interactions-A.html#eq-eq-scalaire_interaction">9.7</a>) ne permet pas de passer directement de l’état initial à l’état final, c’est-à-dire
+que <span class="m">\(\L f|H_1|i\R = 0\)</span>. Cela est dû au fait que <span class="m">\(H_1\)</span> doit nécessairement changer le nombre de particules, par <span class="m">\(\pm 1\)</span> ou <span class="m">\(\pm 3\)</span>. Donc l’amplitude de
+diffusion <span class="m">\(M\)</span> est nulle au premier ordre de la théorie des perturbations et on doit considérer les termes du deuxième
+ordre.
+</p><p>Les états intermédiaires possibles contiennent forcément une particule ou trois particules. L’interaction conserve
+cependant la quantité de mouvement, ce qui fait que les états intermédiaires doivent avoir la même quantité de
+mouvement que les états initial ou final. Nous ne sommes intéressés que par les états intermédiaires <span class="m">\(|n\R \)</span> tels que <span class="m">\(\L f|H_1|n\R \L n|H_1|i\R \)</span> est
+non nul. Il n’existe que six possibilités, modulo certaines permutations des termes d’interaction. Quatre de ces
+possibilités sont représentées sur la figure <a href="#fig-9.1">9.1</a> par des diagrammes illustrant chaque état intermédiaire impliqué.
+Les deux autres sont obtenues en échangeant <span class="m">\(\pv _3\)</span> et <span class="m">\(\pv _4\)</span> dans les cas (A) et (B). Dans ces diagrammes, les particules
+initiales apparaissent en bas et les particules finales en haut, et les particules se «propagent» du bas vers le haut,
+en suivant les traits dessinés. Il ne s’agit pas strictement d’une propagation dans le temps, mais plutôt d’une
+succession d’apparitions des différents états, de la droite vers la gauche, dans le deuxième terme de
+(<a href="#eq-regledor2">9.9</a>).
+</p><p>Expliquons, en commençant par le premier diagramme (cas (A) sur la figure). Les trois états (initial, intermédiaire
+et final) sont représentés successivement de bas en haut. Un sommet (ou vertex) du diagramme correspond à
+l’action du hamiltonien d’interaction <span class="m">\(H_1\)</span>, qui nous fait passer successivement de l’état <span class="m">\(|i\R \)</span> à l’état <span class="m">\(|n\R = a_3^\dg a_2^\dg a_{1-3}^\dg |0\R \)</span>, à l’état <span class="m">\(|f\R \)</span>. Le premier
+vertex représente l’action du terme <span class="m">\(a^\dg _3 a^\dg _{1-3}a_{1}\)</span> de <span class="m">\(H_1\)</span>, ainsi que des termes obtenus des 5 autres permutations des
+mêmes facteurs, qui détruisent la particule d’impulsion <span class="m">\(\pv _1\)</span> et la remplacent par une particule d’impulsion
+<span class="m">\(\pv _3\)</span>, en créant une particule intermédiaire d’impulsion <span class="m">\(\qv =\pv _1-\pv _3\)</span>. On associe à ce vertex l’élément de matrice
+</p><div class="equation"><a id="x50-73006r12"></a>\begin{equation} \L n|H_1|i\R =g\frac 1{\sqrt {8\vol \om _1\om _3\om _{1-3}}} \tag{9.12}\end{equation}</div>
+<p>Les 6 permutations de ce terme ont compensé le facteur <span class="m">\(\frac 16\)</span> qui multiplie la constante de couplage <span class="m">\(g\)</span> dans <span class="m">\(H_1\)</span>. Le
+deuxième vertex représente l’action de <span class="m">\(a^\dg _4 a_{1-3} a_2\)</span> dans <span class="m">\(H_1\)</span> (et de ses permutations), qui détruisent la particule d’impulsion <span class="m">\(\pv _2\)</span> et
+la remplacent par une particule d’impulsion <span class="m">\(\pv _4\)</span>, tout en annihilant la particule intermédiaire. On associe à ce vertex
+l’élément de matrice </p><div class="equation"><a id="x50-73007r13"></a>\begin{equation} \L f|H_1|n\R =g\frac 1{\sqrt {8\vol \om _2\om _4\om _{1-3}}} \tag{9.13}\end{equation}</div>
+<p>le dénominateur figurant dans l’amplitude (<a href="#eq-regledor2">9.9</a>) est </p><div class="equation"><a id="x50-73008r14"></a>\begin{equation} E_i-E_n = (\om _1+\om _2)-(\om _2+\om _3 + \om _{1-3}) = \om _1-\om _3-\om _{1-3} \tag{9.14}\end{equation}</div>
+<p>Au total, ce diagramme a la valeur numérique suivante : </p><div class="equation"><a id="x50-73009r15"></a>\begin{equation} M^{(A)} = \frac {g^2}{8\vol \sqrt {\om _1\om _2\om _3\om _4}}~\frac 1{\om _{1-3}}~\frac 1{\om _1-\om _3-\om _{1-3}} \tag{9.15}\end{equation}</div>
+<p>Pour calculer la contribution du diagramme (B), il suffit d’échanger <span class="m">\(1\leftrightarrow 2\)</span> et <span class="m">\(3\leftrightarrow 4\)</span>, tout en gardant à l’esprit que <span class="m">\(\om _1-\om _3 = \om _4-\om _2\)</span>, <span class="m">\(\pv _1-\pv _3 = \pv _4-\pv _2\)</span> et que <span class="m">\(\om _{3-1} = \om _{1-3}\)</span>. On
+obtient alors </p><div class="equation"><a id="x50-73010r16"></a>\begin{equation} M^{(B)} = \frac {g^2}{8\vol \sqrt {\om _1\om _2\om _3\om _4}}~\frac 1{\om _{1-3}}~\frac 1{\om _3-\om _1-\om _{1-3}} \tag{9.16}\end{equation}</div>
+<p>En combinant ces deux amplitudes, on obtient </p><div class="equation"><a id="x50-73011r17"></a>\begin{equation} M^{(A+B)} = \frac {g^2}{4\vol \sqrt {\om _1\om _2\om _3\om _4}}~\frac 1{(\om _1-\om _3)^2-\om _{1-3}^2} = \frac {g^2}{4\vol \sqrt {\om _1\om _2\om _3\om _4}}~\frac 1{(p_1-p_3)^2-m^2} \tag{9.17}\end{equation}</div>
+<p>où <span class="m">\(p_1\)</span> et <span class="m">\(p_3\)</span> désignent les quadrivecteurs énergie-impulsion des particules correspondantes. La dernière égalité
+provient du fait que <span class="m">\(\om _{1-3}^2 = (\pv _1-\pv _3)^2+m^2\)</span>.
+</p><p>On montre sans peine que les diagrammes (C) et (D) valent respectivement </p><div class="equation"><a id="x50-73012r18"></a>\begin{equation}\begin{aligned} M^{(C)} &amp;= \frac {g^2}{8\vol \sqrt {\om _1\om _2\om _3\om _4}}~\frac 1{\om _{1+2}}~\frac 1{\om _1+\om _2-\om _{1+2}} \\ M^{(D)} &amp;= \frac {g^2}{8\vol \sqrt {\om _1\om _2\om _3\om _4}}~\frac 1{\om _{1+2}}~\frac 1{-\om _1-\om _2-\om _{1+2}} \end{aligned} \tag{9.18}\end{equation}</div>
+<p>et que leur somme vaut </p><div class="equation"><a id="x50-73013r19"></a>\begin{equation} M^{(C+D)} = \frac {g^2}{4\vol \sqrt {\om _1\om _2\om _3\om _4}}~\frac 1{(p_1+p_2)^2-m^2} \tag{9.19}\end{equation}</div>
+<figure class="cote" id="fig-9.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/diag_scalaire_feynman.svg" alt="Figure 9.2 – Diagrammes de Feynman associés aux contributions \(\Mcal ^{(A+B)}\) et \(\Mcal ^{(C+D)}\)." loading="lazy" style="width:26.2em;aspect-ratio:303.075/121.969"><a id="x50-73014r2"></a>
+
+<figcaption><span class="fig-num"> Figure 9.2 – </span><span class="content">Diagrammes de Feynman associés aux contributions <span class="m">\(\Mcal ^{(A+B)}\) </span>et <span class="m">\(\Mcal ^{(C+D)}\)</span>.                                           </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Notons tout de suite que ces amplitudes ont été calculées en utilisant une normalisation discrète des états. Dans la
+normalisation continue, le facteur de volume va disparaitre en raison de la relation (<a href="desintegration-B.html#eq-eq-Mcalfi3">5.10</a>) où <span class="m">\(N=4\)</span> et où l’amplitude de
+transition <span class="m">\(\Mcal \)</span> est utilisée. Dans la normalisation relativiste, on devrait en plus multiplier par le facteur de
+normalisation <span class="m">\(\sqrt {2\om _i}\)</span> pour chaque particule <span class="m">\(i\)</span> figurant dans l’état initial ou final. On obtiendrait alors les combinaisons
+suivantes, qui sont invariantes de Lorentz : </p><div class="equation" id="eq-eq-scalaire_feynman"><a id="x50-73015r20"></a>\begin{equation} \begin{aligned} \Mcal ^{(A+B)} = \Mcal ^{(i)} &amp;= \frac {g^2}{(p_1-p_3)^2-m^2} \\ \Mcal ^{(C+D)} = \Mcal ^{(ii)} &amp;= \frac {g^2}{(p_1+p_2)^2-m^2} \end{aligned} \tag{9.20}\end{equation}</div>
+<p>Ces combinaisons sont représentées graphiquement par les deux diagrammes de la figure <a href="#fig-9.2">9.2</a>, dits <em>diagrammes de
+Feynman</em>. Ceux-ci interviennent dans une forme légèrement différente de la théorie des perturbations (la <em>théorie
+covariante des perturbations</em>) qui ne distingue pas entre les deux états intermédiaires A et B (ou C et D). Elle fait
+plutôt intervenir des <em>particules virtuelles </em>qui sont émises et absorbées par les particules réelles présentes dans les
+états final et initial. Les particules virtuelles sont représentées par les lignes internes dans les diagrammes de la
+figure <a href="#fig-9.2">9.2</a> et possèdent les quadri-impulsions <span class="m">\(q=p_1-p_3\)</span> et <span class="m">\(q=p_1+p_2\)</span> dans les diagrammes (i) et (ii) respectivement. La
+quadri-impulsion d’une particule virtuelle est déterminée par la conservation de la quadri-impulsion à chacun des
+vertex du diagramme, et cette conservation garantit la conservation globale de la quadri-impulsion entre l’état
+initial et l’état final. Cependant, la particule virtuelle n’est pas sur la <em>couche de masse</em>, c’est-à-dire que
+<span class="m">\(q^2\ne m^2\)</span>.
+</p><p>La notion de <em>couche de masse </em>désigne l’hypersurface, dans l’espace des énergies-impulsions, définie par
+l’équation <span class="m">\(p^2=p_0^2-\pv ^2=m^2\)</span>. Cette hypersurface a l’apparence d’un hyperboloïde. Un quadrivecteur qui ne tombe pas sur
+cette hypersurface ne peut pas représenter la quadri-impulsion d’une particule observable. Dans
+le cas qui nous occupe, <span class="m">\(p_1\)</span> et <span class="m">\(p_3\)</span> appartiennent à des particules réelles et ces quadrivecteurs sont sur la
+couche de masse : <span class="m">\(p_1^2=m^2\)</span> et <span class="m">\(p_3^2=m^2\)</span>; par contre, la différence <span class="m">\(p_1-p_3\)</span> ne peut pas l’être : en se plaçant dans le référentiel du
+centre de masse du processus (<span class="m">\(\pv _1+\pv _2=0\)</span>), on sait que les énergies <span class="m">\(E_1\)</span> et <span class="m">\(E_3\)</span> sont les mêmes et donc que <span class="m">\(p_1-p_3 = (0,\pv _1-\pv _3)\)</span> et donc
+que <span class="m">\((p_1-p_3)^2 = -(\pv _1-\pv _3)^2 &lt; 0\)</span>. Cela signifie que le quadrivecteur <span class="m">\(p_1-p_3\)</span> est de genre «espace», alors que le quadrivecteur d’une
+particule massive (<span class="m">\(m&gt;0\)</span>) est de genre «temps». Comme <span class="m">\((p_1-p_3)^2\)</span> est un invariant, l’argument ne dépend pas du
+référentiel utilisé pour faire le calcul. De même, la combinaison <span class="m">\(p_1+p_2\)</span> n’est pas sur la couche de masse
+non plus : dans le référentiel du centre de masse, cette quantité vaut <span class="m">\((2E, 0)\)</span> et donc <span class="m">\((p_1+p_2)^2 = 4E^2 = 4(\pv ^2+m^2)\)</span>, où <span class="m">\(\pv \)</span> est la quantité de
+mouvement de l’une des deux particules initiales dans ce référentiel. Ceci est toujours plus grand que
+<span class="m">\(m^2\)</span>.
+</p><p>Résumons l’interprétation physique des calculs que nous venons de faire. Dans le cas parfaitement harmonique (<span class="m">\(g=0\)</span>),
+les états propres du système défini par le lagrangien (<a href="quantification-A.html#eq-eq-lagrangien_scalaire">8.3</a>) sont des particules de masse <span class="m">\(m\)</span>, respectant la relation de
+dispersion <span class="m">\(p_\mu p^\mu = m^2\)</span>. Si <span class="m">\(g\ne 0\)</span>, le lagrangien contient en outre un terme cubique (<span class="m">\(g\phi ^3\)</span>) qui rend les équations de Lagrange
+correspondantes non linéaires. Ce terme cause une interaction entre les particules, qui ne sont plus désormais des
+états propres exacts. Si <span class="m">\(g\)</span> n’est pas trop grand, on peut calculer l’effet de cette interaction en théorie des
+perturbations. Cette dernière peut être formulée en fonction de l’échange de «particules virtuelles» entre
+particules réelles. Les particules virtuelles sont bien sûr indétectables et ne sont pas sur la couche de masse. Cette
+interprétation s’applique à toutes les interactions fondamentales, mais est tributaire de la théorie des
+perturbations; elle perd son sens si l’interaction est trop forte pour que la théorie des perturbations soit
+applicable.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse40.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="interactions-A.html">← Hamiltonien d’interaction</a><a class="apres" href="interactions-C.html">Calcul de la section efficace →</a></nav>
+</main>
+</div>
+</body>
+</html>

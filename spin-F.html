@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10.F Problèmes – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a><ol><li><a href="spin-A.html"><b>A</b> Rappel sur les rotations</a></li><li><a href="spin-B.html"><b>B</b> Spineurs</a></li><li><a href="spin-C.html"><b>C</b> Spin et invariance de Lorentz</a></li><li><a href="spin-D.html"><b>D</b> Spineurs droits et gauches : équations de Weyl</a></li><li><a href="spin-E.html"><b>E</b> Hélicité</a></li><li><a aria-current="page" href="spin-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="spin-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="spin.html">10. Spin et transformations de Lorentz</a></p>
+
+<h2 id="problemes6"><span class="num">F</span>   <a id="x61-95000F"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x61-95001r1"></a>
+<a id="x61-95002x1"></a>
+<p><span class="boite-num">Problème 10.1</span> Matrice P associée à une transformation de Lorentz quelconque
+</p>
+</div>
+<p>Sachant que la matrice <span class="m">\(SU(2)\)</span> de rotation est <span class="m">\(R(\nv ,\t ) = \cos \t /2 + i \nv \cdot \sigmav \sin \t /2\)</span> et que la matrice associée à un transformation de Lorentz dans la direction <span class="m">\(z\)</span>
+est <span class="m">\(P(\zh ,\eta ) = \cosh \eta /2 - \sigma _z\sinh \eta /2\)</span>, obtenez la matrice plus générale <span class="m">\(P(\vh ,\eta )\)</span> pour une vitesse arbitraire dans le plan <span class="m">\(yz\)</span>. Indice : Il faut effectuer une
+rotation par rapport à l’axe des <span class="m">\(x\)</span>, ensuite une transformation de Lorentz le long de <span class="m">\(z\)</span>, et ensuite la rotation
+inverse.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>On doit calculer <span class="m">\(R(\xh ,-\theta )P(\zh ,\eta )R(\xh ,\theta )\)</span>, où </p><div class="equation">\begin{align*} R(\xh ,-\theta )P(\zh ,\eta )R(\xh ,\theta ) &amp;= R(\xh ,-\theta )\left (\cosh \frac \eta 2 - \sigma _z\sinh \frac \eta 2\right ) R(\xh ,\theta ) \\ &amp;= \cosh \frac \eta 2 - \sinh \frac \eta 2 \left (\cos \frac \t 2 - i \sigma _x \sin \frac \t 2\right ) \sigma _z \left (\cos \frac \t 2 + i \sigma _x \sin \frac \t 2\right ) \\ &amp;= \cosh \frac \eta 2 - \sinh \frac \eta 2 \left [ \sigma _z\left (\cos ^2\frac \t 2-\sin ^2\frac \t 2\right ) -i [\sigma _x,\sigma _z] \sin \frac \t 2 \cos \frac \t 2 \right ] \\ &amp;= \cosh \frac \eta 2 - \sinh \frac \eta 2 \left ( \sigma _z\cos \t -\sigma _y \sin \t \right ) \\ &amp;= \cosh \frac \eta 2 - \sinh \frac \eta 2 \vh \cdot \sigmav \\ \end{align*}</div>
+<p>où <span class="m">\(\vh = \cos \t \zh - \sin \t \yh \)</span>.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse50.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="spin-E.html">← Hélicité</a><a class="apres" href="Dirac.html">11. Le champ de Dirac →</a></nav>
+</main>
+</div>
+</body>
+</html>

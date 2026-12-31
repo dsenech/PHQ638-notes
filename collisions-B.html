@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6.B Diffusion par un potentiel – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a><ol><li><a href="collisions-A.html"><b>A</b> Notion de section efficace</a></li><li><a aria-current="page" href="collisions-B.html"><b>B</b> Diffusion par un potentiel</a></li><li><a href="collisions-C.html"><b>C</b> Forme relativiste générale de la section efficace</a></li><li><a href="collisions-D.html"><b>D</b> Résonances et masse invariante</a></li><li><a href="collisions-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="collisions-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="collisions.html">6. Collisions et section efficace</a></p>
+
+<h2 id="diffusion-par-un-potentiel"><span class="num">B</span>   <a id="x32-43000B"></a>Diffusion par un potentiel</h2>
+<p>Considérons le problème d’un projectile non relativiste de masse <span class="m">\(m\)</span> qui entre en collision avec une cible qu’on
+suppose fixe. L’état initial du projectile est une onde plane d’impulsion <span class="m">\(\pv _1\)</span>, et son état final, après la collision, est une
+onde plane d’impulsion <span class="m">\(\pv _2\)</span>. Une quantité de mouvement <span class="m">\(\qv =\pv _2-\pv _1\)</span> a été transférée à la cible, mais nous allons
+négliger l’énergie cinétique associée, comme si la cible était infiniment massive. Il s’agit en somme
+d’un problème à un corps. Nous supposerons que l’état de la cible ne change pas, de sorte que la
+collision est élastique et que l’effet de la cible peut être décrit par un potentiel diffuseur <span class="m">\(V(\rv )\)</span>, qu’on traitera
+comme une perturbation ajoutée au hamiltonien décrivant des particules libres. Nous traiterons ce
+problème dans le régime non relativiste, en utilisant la théorie des perturbations, via la règle d’or de
+Fermi (<a href="desintegration-A.html#eq-regledor">5.2</a>).
+
+</p>
+<p><span class="paragraphHead" id="somme-sur-les-etats-finaux"> <a id="x32-44000"></a><strong>Somme sur les états finaux</strong></span>
+Comme il est impossible en pratique de résoudre un état quantique de vecteur d’onde donné, il nous faut sommer
+cette probabilité de transition sur un ensemble d’états finaux. Cette somme peut se faire en intégrant sur <span class="m">\(\pv _2\)</span>, en
+utilisant la mesure d’intégration appropriée pour compter les états dans la normalisation utilisée. Utilisons ici la
+normalisation discrète des états (ND) décrite au chapitre <a href="espace_des_phases.html#etats-et-espace-des-phases">4</a>. On suppose alors que le système étudié est contenu
+dans un grand domaine périodique de volume <span class="m">\(\vol \)</span>. Les vecteurs d’onde possibles dans un tel domaine périodique sont
+discrets, et une somme sur ces vecteurs d’onde peut être remplacée par une intégrale de la manière suivante :
+</p><div class="equation"><a id="x32-44001r6"></a>\begin{equation} \sum _\pv \longrightarrow \vol \int \mes {p}{} \tag{6.6}\end{equation}</div>
+<p>Le taux de transition pour un ensemble quasi continu de vecteurs d’onde <span class="m">\(\pv _2\)</span> est donc </p><div class="equation"><a id="x32-44002r7"></a>\begin{equation} \Gamma = 2\pi \vol \int \mes {p_2}{} |M_{fi}|^2 \delta (E_1-E_2) \tag{6.7}\end{equation}</div>
+<p>Cette expression est alors la probabilité par unité de temps que la particule transite vers un état final contenu dans
+le domaine d’intégration sur <span class="m">\(\pv _2\)</span>. En pratique, la fonction delta va sélectionner, dans ce domaine d’intégration, les
+états qui ont la même énergie que la particule incidente. Transformons la mesure d’intégration afin de faire
+apparaitre une différentielle d’angle solide, en passant en coordonnées polaires : <span class="m">\(\dr ^3p_2 = \dr \Om \,p_2^2\dr p_2\)</span> où <span class="m">\(\dr \Om = \sin \t \,\dr \t \,\dr \p =|\dr \cos \t |\,\dr \p \)</span>. La probabilité de transition
+par unité de temps vers un ensemble d’états d’impulsions comprises dans le domaine d’intégration est donc
+</p><div class="equation"><a id="x32-44003r8"></a>\begin{equation} \Gamma = \frac 1{(2\pi )^2}\vol \int |M_{fi}|^2 p_2^2\,\dr p_2\,\dr \Om \,\delta (E_1-E_2) \tag{6.8}\end{equation}</div>
+<p>Par unité d’angle solide, ce taux de transition est simplement </p><div class="equation"><a id="x32-44004r9"></a>\begin{equation} \del \Gamma \Om = \frac 1{(2\pi )^2}\vol \int |M_{fi}|^2 p_2^2\,\dr p_2\,\delta (E_1-E_2) \tag{6.9}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>où l’intégrale ne porte maintenant que sur le module <span class="m">\(p_2\)</span>. Comme <span class="m">\(E_2 = p_2^2/2m\)</span>, on peut intégrer sur l’énergie au lieu de <span class="m">\(p_2\)</span>, sachant
+que <span class="m">\(\dr E_2 = p_2 \dr p_2/m\)</span>. Ceci permet d’éliminer la fonction delta : </p><div class="equation"><a id="x32-44005r10"></a>\begin{equation} \del \Gamma \Om = \frac \vol {(2\pi )^2}|M_{fi}|^2 p m \tag{6.10}\end{equation}</div>
+<p>où maintenant <span class="m">\(p=|\pv _1|=|\pv _2|\)</span>.
+</p><p>Cette quantité en soi n’est pas directement reliée à l’expérience, car en pratique on n’envoie pas un projectile à la
+fois, mais un faisceau de projectiles. On doit plutôt calculer la section différentielle de diffusion, obtenue en
+divisant ce taux de probabilité par le flux <span class="m">\(\Phi \)</span> de particules, égal à la densité de courant de projectiles, soit la
+vitesse <span class="m">\(v\)</span> multipliée par la densité <span class="m">\(\rho \)</span>. Si on utilise des états normalisés, il y a un seul projectile dans le
+domaine et la densité est <span class="m">\(\rho =1/\vol \)</span>. La vitesse est égale à <span class="m">\(p/m\)</span>, donc <span class="m">\(\Phi =p/m\vol \)</span>. La section différentielle de diffusion est alors
+</p><div class="equation"><a id="x32-44006r11"></a>\begin{equation} \del \s \Om = {1\over \Phi }\del \Gamma \Om = \pfrac {m}{2\pi }^2 \vol ^2 |M_{fi}|^2 \tag{6.11}\end{equation}</div>
+<p><span class="paragraphHead" id="amplitude-de-diffusion"> <a id="x32-45000"></a><strong>Amplitude de diffusion</strong></span>
+Au premier ordre en théorie des perturbations, l’amplitude de diffusion est donnée par </p><div class="equation"><a id="x32-45001r12"></a>\begin{align} M_{fi} = \L \pv _2|V|\pv _1\R &amp;= \int \dr ^3r\, \L \pv _2|\rv \R V(\rv ) \L \rv |\pv _1\R \notag \\ &amp;= \frac 1\vol \int \dr ^3r\, \er ^{-i(\pv _2-\pv _1)\cdot \rv }\;V(\rv ) \notag \\ &amp;= \frac 1\vol \tilde V(\pv _2-\pv _1) \tag{6.12}\end{align}</div>
+<p>où <span class="m">\(\tilde V(\qv )\)</span> désigne la transformée de Fourier du potentiel <span class="m">\(V(\rv )\)</span>, évaluée au vecteur d’onde <span class="m">\(\qv =\pv _2-\pv _1\)</span>, l’impulsion donnée au projectile
+par la cible. On trouve donc la section différentielle suivante : </p><div class="equation"><a id="x32-45002r13"></a>\begin{equation} \del \s \Om = \pfrac {m}{2\pi }^2 |\tilde V(\qv )|^2 \qquad (\qv = \pv _2-\pv _1) \tag{6.13}\end{equation}</div>
+<p>Notons que les facteurs de volume ont disparu (<span class="m">\(\vol M_{fi}\)</span> est indépendant du volume).
+</p><p>Étudions le cas particulier de la collision entre une particule chargée (masse <span class="m">\(m\)</span>, charge <span class="m">\(e_1\)</span>) et une cible massive (masse <span class="m">\(M\gg m\)</span>,
+charge <span class="m">\(e_2\)</span>), sous l’effet de la seule force électrique entre les deux particules. Le potentiel associé est
+</p><div class="equation" id="eq-eq-potentiel_Coulomb"><a id="x32-45003r14"></a>\begin{equation} V(\rv ) = {e_1 e_2\over 4\pi r} \tag{6.14}\end{equation}</div>
+<p>Le problème, mathématiquement parlant, est de calculer la transformée de Fourier de ce potentiel.
+</p><p>On peut deviner la forme de <span class="m">\(\tilde V(\qv )\)</span> sans faire de calcul. Comme <span class="m">\(V(\rv )\)</span> ne dépend pas de la direction de <span class="m">\(\rv \)</span>, sa transformée de
+Fourier ne peut pas dépendre de la direction de <span class="m">\(\qv \)</span> et donc ne doit dépendre que de <span class="m">\(|\qv |\)</span>. D’autre part, les unités de <span class="m">\(\tilde V(\qv )\)</span> sont,
+d’après sa définition, celles d’une surface (<span class="m">\([L]^2\)</span>). Comme la transformation de Fourier est une opération linéaire, on
+obtient nécessairement la forme suivante : </p><div class="equation" id="eq-eq-TdeF_coulomb"><a id="x32-45004r15"></a>\begin{equation} \tilde V(\qv ) = \cst \frac {e_1e_2}{q^2} \tag{6.15}\end{equation}</div>
+<p>où <span class="m">\(\cst \)</span> est une constante purement numérique. Nous allons montrer que cette constante est l’unité, de deux manières
+différentes.
+</p><p>Commençons par la manière courte. Nous savons que la fonction <span class="m">\(\phi (r) = 1/4\pi r\)</span> obéit à l’équation de Poisson :
+</p><div class="equation"><a id="x32-45005r16"></a>\begin{equation} \lap \phi = -\delta (\rv ) \tag{6.16}\end{equation}</div>
+<p>En prenant la transformée de Fourier des deux membres de cette équation, on trouve </p><div class="equation"><a id="x32-45006r17"></a>\begin{equation} -\qv ^2 \tilde \phi (\qv ) = -1 \mtext {et donc} \tilde \phi (\qv ) = \frac 1{\qv ^2}~. \tag{6.17}\end{equation}</div>
+<p>En effet, en calculant la transformée inverse, </p><div class="equation"><a id="x32-45007r18"></a>\begin{equation} \lap \phi = \lap \int \mes {q}{} \er ^{i\qv \cdot \rv } \tilde \phi (\qv ) = -\int \mes {q}{}\er ^{i\qv \cdot \rv } \qv ^2\tilde \phi (\qv ) \tag{6.18}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>et donc la transformée de Fourier de <span class="m">\(\lap \phi \)</span> est <span class="m">\(-\qv ^2\tilde \phi (\qv )\)</span>; d’autre part, la transformée de Fourier d’une fonction delta est l’unité. Il
+suffit alors de multiplier ce résultat par <span class="m">\(e_1e_2\)</span> pour démontrer (<a href="#eq-eq-TdeF_coulomb">6.15</a>) avec <span class="m">\(\cst =1\)</span>.
+</p><p>La manière longue consiste à calculer explicitement la transformée de Fourier. On procède comme suit, en
+coordonnées sphériques : </p><div class="equation"><a id="x32-45008r19"></a>\begin{align} \tilde V(\qv ) &amp;= \frac {e_1e_2}{4\pi } \int r^2\dr r\,\sin \t \,\dr \t \,\dr \p \,{1\over r}\er ^{-iqr\cos \t } \notag \\ &amp;= \frac {e_1e_2}{2} \int _0^\infty \dr r~r^2 \int _{-1}^1 \dr z~ {\er ^{-iqzr}\over r} \qquad (z=\cos \t ) \notag \\ &amp;= {e_1e_2\over q} \int _0^\infty \dr r~\sin qr \tag{6.19}\end{align}</div>
+<p>Malheureusement, cette dernière intégrale est mal définie. Ce problème est lié au fait que le potentiel de Coulomb
+a un rayon d’action infini et que sa section efficace est, strictement parlant, infinie.
+
+</p>
+<p><span class="paragraphHead" id="potentiel-de-yukawa"> <a id="x32-46000"></a><strong>Potentiel de Yukawa</strong></span>
+Pour remédier à cette situation, modifions le potentiel de Coulomb pour lui donner un rayon d’action fini (ce
+qu’on appelle le potentiel de Yukawa) : </p><div class="equation"><a id="x32-46001r20"></a>\begin{equation} {e_1e_2\over 4\pi r} \to e_1e_2{\er ^{-\mu r}\over 4\pi r} \tag{6.20}\end{equation}</div>
+<p>Ici <span class="m">\(\mu ^{-1}\)</span> est une longueur caractéristique (on fera tendre <span class="m">\(\mu \)</span> vers 0 à la fin du calcul). Sa transformée de Fourier est alors
+</p><div class="equation"><a id="x32-46002r21"></a>\begin{align} \tilde V(\qv ) &amp;= {e_1e_2\over q} \int _0^\infty \dr r~\er ^{-\mu r}\sin qr \notag \\ &amp;= {e_1e_2\over q} \int _0^\infty \dr r~\frac 1{2i}\er ^{-\mu r}\left (\er ^{iqr}-\er ^{-iqr}\right ) \notag \\ &amp;= {e_1e_2\over q}\frac 1{2i}\left ( \frac 1{\mu -iq} - \frac 1{\mu +iq} \right ) \notag \\ &amp;= {e_1e_2\over q^2 + \mu ^2} \tag{6.21}\end{align}</div>
+<p>On peut ensuite prendre la limite <span class="m">\(\mu \to 0\)</span> pour trouver </p><div class="equation"><a id="x32-46003r22"></a>\begin{equation} \tilde V(\qv ) = {e_1e_2\over q^2} \tag{6.22}\end{equation}</div>
+<p><span class="paragraphHead" id="expression-de-la-section-differentielle"> <a id="x32-47000"></a><strong>Expression de la section différentielle</strong></span>
+La section différentielle résultant de ce calcul est donc </p><div class="equation"><a id="x32-47001r23"></a>\begin{equation} \del \s \Om = \pfrac {2me_1e_2}{4\pi q^2}^2 \tag{6.23}\end{equation}</div>
+<p>En posant <span class="m">\(\pv _1 = p \zh \)</span> et <span class="m">\(\pv _2 = p\rh \)</span> (coordonnées sphériques), on calcule que </p><div class="equation"><a id="x32-47002r24"></a>\begin{equation} q^2 = (\pv _2-\pv _1)^2 = p^2(\rh -\zh )^2 = p^2(2 - 2\cos \t ) = 4 p^2 \sin ^2\t /2 \tag{6.24}\end{equation}</div>
+<p>On peut donc écrire </p><div class="equation"><a id="x32-47003r25"></a>\begin{equation} \del \s \Om = \pfrac {m e_1 e_2 }{8\pi p^2}^2 {\rm cosec}^4{\t \over 2} \tag{6.25}\end{equation}</div>
+<p>En fonction de l’énergie cinétique non relativiste <span class="m">\(T=p^2/2m\)</span>, on retrouve bien la formule de Rutherford : </p><div class="equation" id="eq-eq-Rutherford"><a id="x32-47004r26"></a>\begin{equation} \del \s \Om = \pfrac {e_1e_2}{4\pi }^2\frac 1{16 T^2} {\rm cosec}^4{\t \over 2} \tag{6.26}\end{equation}</div>
+<p>On constate que la section efficace <span class="m">\(\s \)</span> est infinie : </p><div class="equation"><a id="x32-47005r27"></a>\begin{equation} \s = \pfrac {e_1e_2}{16\pi T}^2\int \dr \p \,\sin \t \,\dr \t ~ {\rm cosec}^4{\t \over 2} \to \infty \tag{6.27}\end{equation}</div>
+<p>en raison du comportement en <span class="m">\(\t ^{-3}\)</span> de l’intégrant au voisinage de <span class="m">\(\t =0\)</span>. Ceci est encore dû au rayon d’action infini du
+potentiel de Coulomb. En pratique, le potentiel de Coulomb est écranté par d’autres charges et son
+rayon d’action efficace est fini, ce qui élimine ce problème. Par exemple, lors de la diffusion d’une
+particule <span class="m">\(\alpha \)</span> par un atome d’or, la charge électronique entourant le noyau rend l’atome effectivement
+neutre sur une distance d’environ <span class="m">\(10^{-10}\)</span>m, ce qui élimine le caractère non intégrable de la singularité à
+<span class="m">\(\t =0\)</span>.
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse25.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="collisions-A.html">← Notion de section efficace</a><a class="apres" href="collisions-C.html">Forme relativiste générale de la section efficace →</a></nav>
+</main>
+</div>
+</body>
+</html>

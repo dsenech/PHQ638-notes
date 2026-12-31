@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7. Le champ scalaire – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a><ol><li><a href="#un-modele-simple-en-dimension-1"><b>A</b> Un modèle simple en dimension 1</a></li><li><a href="#limite-continue"><b>B</b> Limite continue</a></li><li><a href="#equation-de-kleingordon"><b>C</b> Équation de Klein-Gordon</a></li><li><a href="#invariance-de-lorentz-de-la-theorie-du-champ-scalaire"><b>D</b> Invariance de Lorentz de la théorie du champ scalaire</a></li><li><a href="#problemes3"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="champ_scalaire.html">Une page par section</a></p></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<h1><a id="le-champ-scalaire"></a><a id="x36-510007"></a><span class="num">7</span> Le champ scalaire</h1>
+
+
+
+<p>La théorie quantique des champs est l’outil de base du modèle standard. Les trois prochains chapitres se veulent
+une introduction à cet outil, via la théorie du champ scalaire, décrivant des bosons de spin 0, et celle du champ de
+Schrödinger, décrivant des fermions non relativistes. Malgré leur relative simplicité, ces théories permettent
+d’introduire tous les concepts de base, y compris les diagrammes de Feynman. Cependant, il faut garder
+à l’esprit que les particules élémentaires du tableau de la page <span class="renvoi-page"><a href="survol-A.html#fig-2.1">2.A</a></span> sont décrites par des théories
+légèrement différentes : le champ de Dirac (voir chapitre <a href="Dirac.html#le-champ-de-dirac">11</a>) pour les fermions, et les champs de
+jauge pour les bosons (voir les chapitres <a href="photons.html#photons">14</a> et <a href="QCD.html#la-chromodynamique-quantique">17</a>). Seul le champ de Higgs est décrit par un champ
+scalaire.
+
+</p>
+
+
+
+
+
+                                                                                         
+                                                                                         
+<div class="footnotes"></div> 
+<a id="tailtch7.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="un-modele-simple-en-dimension-1"><span class="num">A</span>   <a id="x37-52000A"></a>Un modèle simple en dimension 1</h2></summary>
+
+
+<p>Comme prélude à l’étude des champs quantiques, nous allons étudier un modèle simple décrivant les vibrations
+d’un cristal en dimension 1. Ce modèle simple servira de base microscopique à la théorie du champ scalaire.
+L’objectif n’est pas du tout de décrire de manière réaliste les phonons existant dans les solides, qui
+sont caractérisés par plusieurs bandes et polarisations, mais uniquement d’illustrer comment des
+excitations, ou particules, peuvent émerger d’un modèle comportant un nombre quasi infini de degrés de
+liberté.
+</p><p>Considérons une chaine de <span class="m">\(N\)</span> billes (ou «atomes») de masse <span class="m">\(\mu \)</span> distribuées le long d’une droite en dimension 1
+(Fig. <a href="#fig-7.1">7.1</a>). Ces billes sont reliées par des ressorts de fréquence caractéristique <span class="m">\(\Om \)</span> à des points d’ancrage
+régulièrement espacés, formant un réseau unidimensionnel de pas <span class="m">\(a\)</span>. En plus, les billes sont reliées à leurs voisines
+immédiates par d’autres ressorts, de fréquence caractéristique <span class="m">\(\Gamma \)</span>. À l’équilibre, les billes demeurent sur leurs points
+                                                                                         
+                                                                                         
+d’ancrage. Mais un déplacement quelconque par rapport à cet équilibre cause l’apparition d’ondes longitudinales
+se propageant le long de cette chaine. Si <span class="m">\(u_r\)</span> désigne le déplacement de la bille n<span class="m">\(^{\rm \underline o}\)</span> <span class="m">\(r\)</span> par rapport à sa position
+d’équilibre, alors le lagrangien de ce système est </p><div class="equation" id="eq-eq-phonons1"><a id="x37-52001r1"></a>\begin{equation} L = \hf \mu \sum _{r=1}^N \left \{ \dot u_r^2 - \Om ^2 u_r^2 - \Gamma ^2(u_r-u_{r+1})^2 \right \} \tag{7.1}\end{equation}</div>
+<p>Nous pouvons supposer, pour simplifier, que ce système possède des conditions aux limites périodiques,
+c’est-à-dire que <span class="m">\(u_{N+1}\equiv u_1\)</span>. La longueur du système est <span class="m">\(\ell =Na\)</span>.
+</p>
+<figure class="dessous" id="fig-7.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/phonons.svg" alt="Figure 7.1 – Chaine unidimensionnelle d’oscillateurs couplés." loading="lazy" style="width:29.2em;aspect-ratio:338.895/48.533"><a id="x37-52002r1"></a>
+
+<figcaption><span class="fig-num"> Figure 7.1 – </span><span class="content">Chaine unidimensionnelle d’oscillateurs couplés.                                                </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Les équations de Lagrange associées sont les suivantes : </p><div class="equation" id="eq-eq-phonons2"><a id="x37-52003r2"></a>\begin{equation} \del {}t\pdel L{\dot u_r}-\pdel L{u_r} = 0 = \ddot u_r + \Om ^2 u_r + \Gamma ^2(2u_r-u_{r+1}-u_{r-1}) \tag{7.2}\end{equation}</div>
+<p>Il ne faut pas oublier, en dérivant ces équations, que le terme impliquant <span class="m">\(u_s\)</span> dans le dernier terme du lagrangien (<a href="#eq-eq-phonons1">7.1</a>)
+apparait dans deux des termes de la somme : <span class="m">\(r=s\)</span> et <span class="m">\(r=s-1\)</span>. Ces équations forment un système d’équations
+linéaires couplées. Cherchons-en une solution ayant la forme d’une onde progressive, c’est-à-dire
+</p><div class="equation"><a id="x37-52004r3"></a>\begin{equation} u_r = A \er ^{i(qr-\om t)} \tag{7.3}\end{equation}</div>
+<p>Comme la variable <span class="m">\(u_r\)</span> est réelle, il est sous-entendu ici que nous prenons la partie réelle de cette expression et que
+l’amplitude <span class="m">\(A\)</span> peut être complexe. Le paramètre <span class="m">\(q\)</span> ne peut prendre que des valeurs comprises dans l’ensemble <span class="m">\(2\pi \ZZ /N\)</span>, en
+raison de la condition de périodicité. De plus, deux valeurs de <span class="m">\(q\)</span> séparées de <span class="m">\(2\pi \)</span> sont entièrement équivalentes. Il n’y a
+donc que <span class="m">\(N\)</span> valeurs physiquement distinctes de <span class="m">\(q\)</span> : </p><div class="equation"><a id="x37-52005r4"></a>\begin{equation} q = \frac {2\pi j}N \Quad j=0,1,\dots ,N-1 \tag{7.4}\end{equation}</div>
+<p>ou tout autre ensemble de <span class="m">\(N\)</span> entiers <span class="m">\(j\)</span> décalés de <span class="m">\(N\)</span> par rapport à celui-ci. En substituant cette forme dans l’équation
+(<a href="#eq-eq-phonons2">7.2</a>), on trouve la condition </p><div class="equation"><a id="x37-52006r5"></a>\begin{equation} -\om ^2 + \Om ^2 + \Gamma ^2\left [ 2 - \er ^{iq} - \er ^{-iq} \right ] = 0 \tag{7.5}\end{equation}</div>
+<p>La fréquence de l’onde est donc donnée par l’expression suivante : </p><div class="equation" id="eq-eq-om_q"><a id="x37-52007r6"></a>\begin{equation} \om _q = \sqrt {\Om ^2+2\Gamma ^2(1-\cos q)} = \sqrt {\Om ^2+4\Gamma ^2\sin ^2(q/2)} \tag{7.6}\end{equation}</div>
+<p>Cette dernière relation constitue la <em>relation de dispersion</em>, soit la relation entre la fréquence et le nombre d’onde
+d’une onde progressive.
+</p><p>Comme l’équation (<a href="#eq-eq-phonons2">7.2</a>) est linéaire, sa solution générale est une combinaison linéaire des solutions particulières
+trouvées ci-dessus, pour toutes les valeurs distinctes de <span class="m">\(q\)</span> : </p><div class="equation" id="eq-eq-u_r-t-"><a id="x37-52008r7"></a>\begin{equation} u_r(t) = \frac 1{\sqrt {N}} \sum _q \ut _q \er ^{i(qr-\om _q t)} \tag{7.7}\end{equation}</div>
+<p>où <span class="m">\(\ut _q\)</span> est une amplitude qui doit être déterminée d’après les conditions initiales du problème. Le facteur <span class="m">\(1/\sqrt {N}\)</span> a été
+introduit par convention, afin de fixer la normalisation de chacune des solutions indépendantes qui sont
+combinées. Cette solution générale est une superposition de modes de fréquences définies <span class="m">\(\om _q\)</span>. Du point de vue
+classique, le problème est dès lors résolu.
+</p><p>Les ondes qui se propagent ainsi sont des <em>modes collectifs </em>et ont, en mécanique quantique, un caractère
+corpusculaire autant qu’ondulatoire. Autrement dit, l’énergie contenue dans ces vibrations est quantifiée en
+multiples entiers de <span class="m">\(\hbar \om _q\)</span>, et chaque quantum d’oscillation se comporte comme une particule. En physique du solide,
+les quanta de vibration du réseau cristallin sont appelés <em>phonons</em>, et c’est ainsi que nous pourrions appeler les
+particules qui émergent du modèle simple (<a href="#eq-eq-phonons1">7.1</a>), même si à proprement parler on ne peut pas parler de phonons ici
+en raison du terme en <span class="m">\(\Om ^2\)</span> qui n’existe pas sur un véritable réseau cristallin. Mais ces phonons ne sont
+pas les billes d’origine qui, elles, sont liées et ne peuvent se propager; ce sont plutôt des particules
+<em>émergentes</em>.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse29.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="limite-continue"><span class="num">B</span>   <a id="x38-53000B"></a>Limite continue</h2></summary>
+
+
+<p>Supposons que le pas de réseau <span class="m">\(a\)</span> soit très petit par rapport à nos moyens d’observation, de sorte qu’on puisse
+traiter approximativement le système de billes comme un continuum. Nous allons remplacer la variable <span class="m">\(u_r\)</span> par une
+fonction <span class="m">\(u(x)\)</span>, où <span class="m">\(x\)</span> est une variable continue dans l’intervalle <span class="m">\([0,L]\)</span> qui prend les valeurs <span class="m">\(x=ra\)</span> dans le cas discret (<span class="m">\(Na=\ell \)</span> et <span class="m">\(r=1,2,\dots ,N\)</span>). La
+différence finie <span class="m">\(u_{r+1}-u_r\)</span> sera alors remplacée par une dérivée : <span class="m">\(a\d _x u\)</span>. Le lagrangien (<a href="#eq-eq-phonons1">7.1</a>) peut alors être remplacé par
+l’expression suivante : </p><div class="equation"><a id="x38-53001r8"></a>\begin{equation} L = \hf \mu \integral {0}{\ell }{x}\frac 1a \left [ \dot u^2 - \Om ^2 u^2 - \Gamma ^2 a^2(\d _x u)^2 \right ] \tag{7.8}\end{equation}</div>
+<p>Il est alors pratique de définir un champ <span class="m">\(\phi (x) = u(x)\sqrt {\mu /a}\)</span>, de sorte que </p><div class="equation" id="eq-eq-phonons3"><a id="x38-53002r9"></a>\begin{equation} L = \hf \integral {0}{\ell }{x} \left [ \phid ^2 - \Om ^2\phi ^2 - c^2 (\d _x\phi )^2 \right ] \tag{7.9}\end{equation}</div>
+<p>où nous avons également introduit la vitesse caractéristique <span class="m">\(c = \Gamma a\)</span>. On définit habituellement une densité lagrangienne <span class="m">\(\Lcal \)</span>
+telle que </p><div class="equation"><a id="x38-53003r10"></a>\begin{equation} L = \int \dr x\;\Lcal \Quad \Lcal = \frac 12\left ( \phid ^2 - \Om ^2\phi ^2 - c^2 (\d _x\phi )^2 \right ) \tag{7.10}\end{equation}</div>
+<p><span class="paragraphHead" id="equation-de-lagrange"> <a id="x38-54000"></a><strong>Équation de Lagrange</strong></span>
+On peut également appliquer la limite continue directement aux équations de Lagrange (<a href="#eq-eq-phonons2">7.2</a>) : </p><div class="equation"><a id="x38-54001r11"></a>\begin{equation} \pdel {^2u}{t^2} + \Om ^2 u - a^2\Gamma ^2 \pdel {^2u}{x^2} = 0 \tag{7.11}\end{equation}</div>
+<p>où nous avons utilisé la représentation discrète de la dérivée seconde (à l’ordre le plus bas en <span class="m">\(a\)</span>) :
+</p><div class="equation"><a id="x38-54002r12"></a>\begin{equation} \pdel {^2u}{x^2} \approx \frac {u_{r+1}+u_{r-1}-2u_r}{a^2} \tag{7.12}\end{equation}</div>
+<p>En fonction du champ <span class="m">\(\phi \)</span>, l’équation de Lagrange demeure la même : </p><div class="equation"><a id="x38-54003r13"></a>\begin{equation} \pdel {^2\phi }{t^2} + \Om ^2 \phi - c^2 \pdel {^2\phi }{x^2} = 0 \tag{7.13}\end{equation}</div>
+<figure class="dessous" id="fig-7.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/dispersion_phonons.svg" alt="Figure 7.2 – À droite : relation de dispersion (7.6). À gauche : élargissement de la partie basse énergie; les droites correspondent à la dispersion linéaire de particules sans masse." loading="lazy" style="width:36.2em;aspect-ratio:444.4/192.4"><a id="x38-54004r2"></a>
+
+<figcaption><span class="fig-num"> Figure 7.2 – </span><span class="content">À droite : relation de dispersion (<a href="#eq-eq-om_q">7.6</a>). À gauche : élargissement de la partie basse énergie; les droites correspondent à la
+ dispersion linéaire de particules sans masse.                                                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<p><span class="paragraphHead" id="relation-de-dispersion"> <a id="x38-55000"></a><strong>Relation de dispersion</strong></span>
+Prenons maintenant la limite continue de la relation de dispersion (<a href="#eq-eq-om_q">7.6</a>). Nous devons pour cela supposer que le
+nombre d’onde <span class="m">\(q\)</span> est très petit par rapport à <span class="m">\(\pi \)</span>. On trouve alors </p><div class="equation"><a id="x38-55001r14"></a>\begin{equation} \om _q = \sqrt {\Om ^2+4\Gamma ^2\sin ^2(q/2)} \approx \sqrt {\Om ^2+\Gamma ^2 q^2} = \sqrt {m^2c^4 + c^2p^2} \qquad p\define \frac qa~~,~~m\define \frac \Om {c^2} \tag{7.14}\end{equation}</div>
+<p>On a introduit ici un véritable vecteur d’onde <span class="m">\(p\)</span> et la masse <span class="m">\(m\)</span>, ayant les unités voulues. L’approximation du
+continuum revient à demander que <span class="m">\(p\)</span> soit petit en comparaison de <span class="m">\(a^{-1}\)</span>, le pas de réseau inverse. On trouve en tout cas
+l’expression relativiste de l’énergie <span class="m">\(E(p)\)</span> d’une particule d’impulsion <span class="m">\(p\)</span> et de masse <span class="m">\(m\)</span>. La relation de dispersion du système
+discret, et sa limite de faible vecteur d’onde sont illustrées à la figure <a href="#fig-7.2">7.2</a>. Les ondes qui se propagent dans ce
+modèle peuvent donc être assimilées à des particules de masse <span class="m">\(m\)</span>. Cette interprétation sera clarifiée plus
+bas.
+
+</p>
+<p><span class="paragraphHead" id="hamiltonien"> <a id="x38-56000"></a><strong>Hamiltonien</strong></span>
+Dans le système discret d’origine, la relation entre le lagrangien et le hamiltonien est la suivante :
+</p><div class="equation"><a id="x38-56001r15"></a>\begin{equation} H = \sum _r p_r\dot u_r - L \mtext {où} p_r = \pdel L{\dot u_r} \tag{7.15}\end{equation}</div>
+<p>Comment ce passage est-il réalisé dans la limite continue? Dans le cas quasi continu, mais encore discret, on
+pourrait généralement écrire </p><div class="equation"><a id="x38-56002r16"></a>\begin{equation} L = \sum _r a\Lcal (\phi (x_r),\phid (x_r)) \tag{7.16}\end{equation}</div>
+<p>où les différentes valeurs <span class="m">\(x_r=ra\)</span> de la coordonnée spatiale sont espacées régulièrement. Le moment conjugué à la
+variable <span class="m">\(\phi (x_r)\)</span> est alors </p><div class="equation"><a id="x38-56003r17"></a>\begin{equation} \pdel L{\phid (x_r)} = a \pi (x_r) \mtext {où} \pi (x) \define \pdel \Lcal {\phid (x)} \tag{7.17}\end{equation}</div>
+<p>et le crochet de Poisson associé est </p><div class="equation"><a id="x38-56004r18"></a>\begin{equation} [\phi (x_r),\pi (x_s)]_P = \frac 1a\delta _{rs} \tag{7.18}\end{equation}</div>
+<p>Dans la limite continue, l’expression <span class="m">\(\delta _{rs}/a\)</span> devient équivalente à une fonction delta de
+Dirac :<span class="footnote-mark"><a href="#fn1x7" id="fn1x7-bk"><sup class="textsuperscript">1</sup></a></span><a id="x38-56005f1"></a>
+</p><div class="equation"><a id="x38-56009r21"></a>\begin{equation} \frac 1a \delta _{rs} \rightarrow \delta (x_r-x_s) \tag{7.21}\end{equation}</div>
+<p>Donc, le crochet de Poisson prend la forme suivante pour un système continu : </p><div class="equation"><a id="x38-56010r22"></a>\begin{equation} [\phi (x),\pi (x')]_P = \delta (x-x') \tag{7.22}\end{equation}</div>
+<p>Le hamiltonien prend alors la forme suivante : </p><div class="equation"><a id="x38-56011r23"></a>\begin{equation} H = \sum _r a\pi (x_r)\phid (x_r) - L = \int \dr x\Big [ \pi (x)\phid (x) - \Lcal \Big ] \tag{7.23}\end{equation}</div>
+<p>On peut donc le représenter comme l’intégrale d’une densité hamiltonienne <span class="m">\(\Hcal \)</span> : </p><div class="equation" id="eq-eq-densi_hamil"><a id="x38-56012r24"></a>\begin{equation} H = \int \dr x\,\Hcal \mtext {où} \boxEq {\Hcal = \pi (x)\phid (x) - \Lcal } \tag{7.24}\end{equation}</div>
+<p><span class="paragraphHead" id="generalisation-a-trois-dimensions"> <a id="x38-57000"></a><strong>Généralisation à trois dimensions</strong></span>
+Le modèle ci-dessus peut se généraliser à trois dimensions d’espace en supposant que le champ <span class="m">\(\phi \)</span> dépend
+maintenant de la position <span class="m">\(\rv \)</span> et que le lagrangien associé prend la forme suivante : </p><div class="equation" id="eq-eq-action_scalaire1"><a id="x38-57001r25"></a>\begin{equation} L = \hf \int \dr ^3r \left \{ \phid ^2 - \Om ^2\phi ^2 - c^2 (\grad \phi )^2 \right \} \tag{7.25}\end{equation}</div>
+<p>L’équation de Lagrange devient alors </p><div class="equation" id="eq-eq-Klein-Gordon0"><a id="x38-57002r26"></a>\begin{equation} \pdel {^2\phi }{t^2} + \Om ^2 \phi - c^2 \lap \phi = 0 \tag{7.26}\end{equation}</div>
+<p>Notons que dans cette généralisation à trois dimensions, on perd quelque peu l’interprétation originale : le champ <span class="m">\(\phi \)</span>
+peut toujours être interprété comme une mise à l’échelle du déplacement des billes, mais dans une direction
+seulement. Un modèle de vibrations plus réaliste permettrait aux billes de se déplacer dans toutes les directions, ce
+qui n’est pas le cas ici. Gardons à l’esprit que le modèle des billes n’est utile ici que pour motiver l’apparition de
+modes collectifs de vibration.
+</p><p>En trois dimensions, le passage vers le hamiltonien se fait de la manière suivante : </p><div class="equation"><a id="x38-57003r27"></a>\begin{equation} H = \int \dr ^3x\;\Hcal \Quad \boxEq {\Hcal = \pi (\rv )\phid (\rv ) - \Lcal } \mtext {où} \boxEq {\pi (\rv ) = \pdel \Lcal {\phid (\rv )}} \tag{7.27}\end{equation}</div>
+<p>De plus, on a le crochet de Poisson suivant : </p><div class="equation"><a id="x38-57004r28"></a>\begin{equation} \boxEq {[\phi (\rv ), \pi (\rv ')]_P = \delta (\rv -\rv ')} \tag{7.28}\end{equation}</div>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x38-56006x"></a><span class="note-num"><a href="#fn1x7-bk" id="fn1x7">1.</a></span>On le voit facilement en constatant que </p><div class="equation"><a id="x38-56007r19"></a>\begin{equation} \sum _s a \left (\frac 1a \delta _{rs}\right ) f(x_s) = f(x_r) \tag{7.19}\end{equation}</div>
+
+<p>   et que cette expression prend également la forme suivante dans la limite continue : </p><div class="equation"><a id="x38-56008r20"></a>\begin{equation} \int \dr x_s\, \delta (x_r-x'_s) f(x'_s) = f(x_r) \tag{7.20}\end{equation}</div>
+
+   </aside> 
+                                                                                      </div> 
+<a id="tailtse30.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="equation-de-kleingordon"><span class="num">C</span>   <a id="x39-58000C"></a>Équation de Klein-Gordon</h2></summary>
+
+
+<p>L’équation (<a href="#eq-eq-Klein-Gordon0">7.26</a>) est une modification de l’équation d’onde habituelle et porte le nom d’équation de <em>Klein-Gordon</em>.
+Elle a été proposée la première fois dans le contexte de la recherche d’une équation d’onde relativiste pour les
+ondes de matière (voir ci-dessous). On peut récrire cette équation de la manière suivante, en définissant le
+paramètre <span class="m">\(m=\Om /c^2\)</span> : </p><div class="equation" id="eq-eq-Klein-Gordon2"><a id="x39-58001r29"></a>\begin{equation} \frac 1{c^2}\pdel {^2\phi }{t^2} + m^2c^2 \phi - \lap \phi = 0 \Quad m \define \frac \Om {c^2} \tag{7.29}\end{equation}</div>
+<p>Une propriété remarquable de cette équation est qu’elle respecte l’invariance de Lorentz, si la vitesse
+caractéristique <span class="m">\(c\)</span> coïncide avec la vitesse limite (vitesse de la lumière). En effet, l’équation prend la forme suivante
+dans le langage des quadrivecteurs (on pose maintenant <span class="m">\(c=1\)</span>) : </p><div class="equation" id="eq-eq-Klein-Gordon1"><a id="x39-58002r30"></a>\begin{equation} \boxEq {\d _\mu \d ^\mu \phi + m^2 \phi = 0} \tag{7.30}\end{equation}</div>
+<p>En supposant que cette équation admette des solutions de type onde plane, qui ont la forme <span class="m">\(\phi = \phi _0\er ^{-ip_\mu x^\mu }\)</span> (<span class="m">\(\phi _0\)</span> étant une
+constante), on trouve, en substituant dans l’équation, la condition suivante sur le quadrivecteur d’onde (ou
+quadri-impulsion) : </p><div class="equation"><a id="x39-58003r31"></a>\begin{equation} (-p_\mu p^\mu + m^2)\phi _0 = 0 \mtext {ou encore} p^2 = E^2 - \pv ^2 = m^2 \tag{7.31}\end{equation}</div>
+<p>Autrement dit, l’énergie-impulsion <span class="m">\(p^\mu \)</span> de l’onde obéit à la relation de dispersion de particules relativistes de masse <span class="m">\(m\)</span>
+(d’où la notation choisie pour <span class="m">\(m\)</span>). La masse <span class="m">\(m\)</span> n’a bien sûr rien à voir avec la masse <span class="m">\(\mu \)</span> des billes du modèle
+d’origine. Elle est essentiellement reliée à la fréquence caractéristique du ressort qui maintient les billes
+autour de leur point d’ancrage. Autrement dit : dans le cas où toutes les billes sont déplacées en phase
+et d’une même distance par rapport à leur position d’équilibre, <span class="m">\(\Om \)</span> est la fréquence d’oscillation du
+système, et un quantum de cette oscillation aurait une énergie <span class="m">\(\hbar \Om \)</span>. Ce quantum est associé à une particule
+au repos dont l’énergie de masse est <span class="m">\(mc^2 = \hbar \Om \)</span> (nous allons dorénavant poser <span class="m">\(\hbar =1\)</span>, comme dans le reste de ce
+recueil).
+</p><p>Nous avons obtenu ici un résultat profond : nous sommes partis d’un système discret (le réseau de billes),
+qui ne possède pas d’invariance de Lorentz. En effet, les billes constituent une sorte d’«éther», de
+milieu de propagation, et leur référentiel au repos est privilégié. En prenant la limite continue, nous
+avons obtenu une théorie effective qui, elle, possède l’invariance de Lorentz. Autrement dit, l’une des
+symétries les plus fondamentales de la physique apparait comme un aspect émergent, approximatif,
+d’une théorie discrète plus fondamentale définie à une échelle de longueur trop petite pour être
+accessible. Il ne faut bien sûr pas conclure de cet exercice que l’univers est vraiment fait de billes
+                                                                                         
+                                                                                         
+microscopiques! Mais il faut garder à l’esprit qu’une théorie impliquant des champs continus n’est
+vraisemblablement qu’une approximation d’une théorie encore plus fondamentale, qui nous échappe pour le
+moment.
+
+</p>
+<p><span class="paragraphHead" id="motivation-originale-pour-lequation-de-kleingordon"> <a id="x39-59000"></a><strong>Motivation originale pour l’équation de Klein-Gordon</strong></span>
+L’équation de Klein-Gordon fut proposée en 1926 pour décrire les ondes de matière relativistes par plusieurs physiciens en 1926,
+notamment Klein<span class="footnote-mark"><a href="#fn2x7" id="fn2x7-bk"><sup class="textsuperscript">2</sup></a></span><a id="x39-59001f2"></a>
+et Gordon<span class="footnote-mark"><a href="#fn3x7" id="fn3x7-bk"><sup class="textsuperscript">3</sup></a></span><a id="x39-59003f3"></a>
+L’équation de Schrödinger habituelle pour les particules libres </p><div class="equation"><a id="x39-59005r32"></a>\begin{equation} i\pdel \psi t = -\frac 1{2m}\D ^2\psi \tag{7.32}\end{equation}</div>
+<p>n’est pas compatible avec la théorie de la relativité restreinte. Elle décrit des particules dont l’énergie et la
+quantité de mouvement sont reliées par <span class="m">\(E = \pv ^2/2m\)</span>. Cela se constate immédiatement par la correspondance entre énergie,
+quantité de mouvement et les opérateurs différentiels, soit </p><div class="equation"><a id="x39-59006r33"></a>\begin{equation} E \to i\pdel {}t \Quad \pv \to -i\D \mtext {ou encore} p_\mu \to i\d _\mu \tag{7.33}\end{equation}</div>
+<p>En suivant de près les idées originales de Louis de Broglie et en appliquant la relation relativiste entre énergie et
+quantité de mouvement, soit <span class="m">\(p_\mu p^\mu = m^2\)</span>, à la correspondance ci-dessus, on obtient bel et bien l’équation de
+Klein-Gordon (<a href="#eq-eq-Klein-Gordon1">7.30</a>). Cette équation est très semblable à l’équation d’onde ordinaire, sauf pour un terme
+supplémentaire impliquant la masse. Cependant, l’équation de Klein-Gordon ne peut pas correctement décrire
+les électrons relativistes. Non seulement ne contient-elle pas le spin, mais en la couplant on champ
+électromagnétique, on ne trouve pas la forme correcte de la structure fine du spectre de l’atome
+d’hydrogène.<span class="footnote-mark"><a href="#fn4x7" id="fn4x7-bk"><sup class="textsuperscript">4</sup></a></span><a id="x39-59007f4"></a>
+
+</p>
+<p><span class="paragraphHead" id="absence-de-courant-de-probabilite"> <a id="x39-60000"></a><strong>Absence de courant de probabilité</strong></span>
+Un paradoxe posé par l’équation de Klein-Gordon est que, étant du deuxième ordre dans le temps, l’énergie de la
+particule peut être à la fois négative ou positive : <span class="m">\(E = \pm \sqrt {\pv ^2+m^2}\)</span>. On ne savait pas, à l’époque, comment interpréter ces solutions
+à énergie négative. Reliée à cela est l’impossibilité d’interpréter le module carré de <span class="m">\(\psi \)</span> comme une densité de
+probabilité. En effet, si <span class="m">\(\psi \)</span> obéit à l’équation de Schrödinger, on peut définir une densité positive <span class="m">\(\rho =|\psi |^2\)</span> et une densité de
+courant <span class="m">\(\Jv = -(i/2m)(\psi ^*\D \psi -\D \psi ^*\psi )\)</span> qui respectent l’équation de continuité : </p><div class="equation"><a id="x39-60001r34"></a>\begin{equation} \pdel \rho t + \diver \Jv = 0 \tag{7.34}\end{equation}</div>
+<p>En effet, en substituant les définitions de <span class="m">\(\rho \)</span> et <span class="m">\(\Jv \)</span> dans cette dernière équation, on trouve </p><div class="equation"><a id="x39-60002r35"></a>\begin{equation}\begin{aligned} \pdel \rho t + \diver \Jv &amp;= \psid ^*\psi + \psi ^*\psid -\frac i{2m} \psi ^*\D ^2\psi + \frac i{2m} \D ^2\psi ^*\psi \\ &amp;= \big [\psid - i\frac 1{2m}\D ^2\psi \big ]^*\psi + \psi ^*\big [\psid - i\frac 1{2m}\D ^2\psi \big ] = 0 \end{aligned}\tag{7.35}\end{equation}</div>
+<p>où l’annulation provient de l’équation de Schrödinger. Dans le cas de l’équation de Klein-Gordon, l’invariance
+relativiste de l’équation nous permet de définir une densité et un courant qui forment un quadrivecteur :
+</p><div class="equation"><a id="x39-60003r36"></a>\begin{equation} J^\mu = (\rho ,\Jv ) = i\left ( \psi ^*\d ^\mu \psi - \d ^\mu \psi ^*\psi \right ) \tag{7.36}\end{equation}</div>
+<p>(le facteur <span class="m">\(i\)</span> est nécessaire afin que la densité de courant soit réelle). L’équation de continuité est alors valable en
+vertu de l’équation de Klein-Gordon : </p><div class="equation"><a id="x39-60004r37"></a>\begin{equation}\begin{aligned} \d _\mu J^\mu &amp;= i\d _\mu (\psi ^*\d ^\mu \psi - \d ^\mu \psi ^*\psi ) \\ &amp;= i\left ( \psi ^*\d _\mu \d ^\mu \psi - \d _\mu \d ^\mu \psi ^*\psi \right )\\ &amp;= i\left (-m^2\psi ^*\psi + m^2\psi ^*\psi \right ) = 0 \end{aligned}\tag{7.37}\end{equation}</div>
+<p>La densité <span class="m">\(\rho \)</span> est donc </p><div class="equation"><a id="x39-60005r38"></a>\begin{equation} \rho = i\left ( \psi ^*\psid - \psid ^*\psi \right ) \tag{7.38}\end{equation}</div>
+<p>mais cette quantité n’est pas définie positive et ne peut donc pas être interprétée comme une densité de
+probabilité.
+</p><p>En fait, la raison fondamentale pour laquelle cette équation ne peut s’appliquer aux électrons est un peu plus
+subtile : cette équation, pour être fondamentale, ne peut décrire que des bosons de spin zéro. La description
+relativiste des particules de spin <span class="m">\(1/2\)</span> est plutôt fournie par l’équation de Dirac.
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x39-59002x"></a><span class="note-num"><a href="#fn2x7-bk" id="fn2x7">2.</a></span>O. Klein, <em>Z. f. Phys. </em><strong>37</strong>, 895 (1926).</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x39-59004x"></a><span class="note-num"><a href="#fn3x7-bk" id="fn3x7">3.</a></span>W. Gordon, <em>Z. f. Phys. </em><strong>40</strong>, 117 (1926).</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x39-59008x"></a><span class="note-num"><a href="#fn4x7-bk" id="fn4x7">4.</a></span>Dans un note non publiée de 1925, Schrödinger lui-même proposa l’équation de Klein-Gordon mais jugea qu’elle ne pouvait décrire des
+électrons, car la solution à cette équation dans un potentiel coulombien ne pouvait pas reproduire correctement la structure fine de l’atome
+d’hydrogène, ni le spin de l’électron par ailleurs.</p></aside> 
+                                                        </div> 
+<a id="tailtse31.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="invariance-de-lorentz-de-la-theorie-du-champ-scalaire"><span class="num">D</span>   <a id="x40-61000D"></a>Invariance de Lorentz de la théorie du champ scalaire</h2></summary>
+
+
+<p>Retournons à l’action (<a href="#eq-eq-action_scalaire1">7.25</a>), cette fois en adoptant un langage covariant en dimension 3+1 et en posant <span class="m">\(c=1\)</span> :
+</p><div class="equation" id="eq-eq-action_scalaire2"><a id="x40-61001r39"></a>\begin{equation} S = \hf \int \dr ^4 x \left (\d _\mu \phi \d ^\mu \phi - m^2\phi ^2 \right ) \tag{7.39}\end{equation}</div>
+<p>On constate que cette expression est invariante lors des transformations de Lorentz, pourvu que le champ <span class="m">\(\phi \)</span>
+lui-même soit un invariant. Que veut-on dire par cette dernière condition? Le fait que le champ <span class="m">\(\phi \)</span> soit un invariant
+de Lorentz signifie que <span class="m">\(\phi (x)\)</span>, considéré comme fonction de l’espace-temps, se transforme comme suit lorsqu’on
+procède à une transformation de Lorentz <span class="m">\(x^\mu \to x'{}^\mu = \Lambda ^\mu {}_\nu x^\nu \)</span> : </p><div class="equation">\[ \phi (x) \to \phi '(x') = \phi (x) \]</div>
+<p>Autrement dit, à un évènement de l’espace-temps défini par la quadriposition <span class="m">\(x\)</span> dans le référentiel <span class="m">\(S\)</span>, le champ <span class="m">\(\phi \)</span>
+prend une valeur scalaire précise, qui ne dépend que de cet évènement et non pas du référentiel utilisé pour le
+repérer dans l’espace-temps. En passant à un autre référentiel <span class="m">\(S'\)</span>, la valeur <span class="m">\(\phi '\)</span> du champ au même évènement est la
+même que dans <span class="m">\(S\)</span>, c’est-à-dire que <span class="m">\(\phi '=\phi \)</span>.
+</p><p>Le champ <span class="m">\(\phi \)</span> étant un invariant de Lorentz, il est alors clair que <span class="m">\(\d _\mu \phi \)</span> est un quadrivecteur covariant et que les différents
+termes de l’action (<a href="#eq-eq-action_scalaire2">7.39</a>) sont invariants de Lorentz, incluant la mesure d’intégration <span class="m">\(\dr ^4x\)</span> sur l’espace-temps. Donc
+l’action <span class="m">\(S\)</span> elle-même est un invariant de Lorentz. Comme les équations classiques du mouvement sont
+obtenues de la variation de l’action <span class="m">\(S\)</span>, l’invariance de <span class="m">\(S\)</span> entraine nécessairement que les équations du
+mouvement ont la même forme dans tous les référentiels. C’est le cas de l’équation de Klein-Gordon
+(<a href="#eq-eq-Klein-Gordon1">7.30</a>).
+
+</p>
+<p><span class="paragraphHead" id="application-covariante-du-principe-variationnel"> <a id="x40-62000"></a><strong>Application covariante du principe variationnel</strong></span>
+Voyons comment l’équation de Klein-Gordon, dans sa forme covariante (<a href="#eq-eq-Klein-Gordon1">7.30</a>), dérive du principe variationnel. Il
+n’y a rien de nouveau ici, sauf dans la notation. En appliquant une variation <span class="m">\(\delta \phi \)</span> du champ, la variation de l’action est,
+au premier ordre en <span class="m">\(\delta \phi \)</span>, </p><div class="equation"><a id="x40-62001r40"></a>\begin{equation} \delta S = \int \dr ^4x\, \left ( \d _\mu \phi \d ^\mu \delta \phi - m^2\phi \delta \phi \right ) \tag{7.40}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>En intégrant par parties le premier terme, on trouve </p><div class="equation"><a id="x40-62002r41"></a>\begin{equation} \delta S = \int \dr ^4x\, \left ( -\d ^\mu \d _\mu \phi - m^2\phi \right )\delta \phi + \int \dr ^4x\, \d _\mu \left (\d ^\mu \phi \delta \phi \right ) \tag{7.41}\end{equation}</div>
+<p>Le deuxième terme est l’intégrale sur l’espace-temps d’une quadridivergence. Le théorème de la divergence en
+dimension 4 s’applique et cette intégrale peut être ramenée à une intégrale sur une hypersurface dans
+l’espace-temps : </p><div class="equation"><a id="x40-62003r42"></a>\begin{equation} \int \dr ^4x\, \d _\mu \left (\d ^\mu \phi \delta \phi \right ) = \oint \dr a_\mu \left (\d ^\mu \phi \delta \phi \right ) \tag{7.42}\end{equation}</div>
+<p>Cette dernière intégrale pourrait prendre la forme d’une intégrale sur tout l’espace aux temps extrêmes <span class="m">\(t_1\)</span> et <span class="m">\(t_2\)</span>
+(comme ci-haut), plus une intégrale sur tous les temps, évaluée à la frontière spatiale du domaine considéré, à
+moins qu’on utilise des conditions aux limites périodiques qui font que le domaine spatial n’a pas de frontières.
+Dans tous les cas, on suppose que la variation <span class="m">\(\delta \phi \)</span> s’annule sur la frontière : cette condition fait partie du principe
+variationnel lui-même, qui est «local» dans l’espace-temps, en dépit des apparences. On peut par exemple
+supposer que le domaine d’intégration dans l’espace-temps est infini dans toutes les directions et
+que la variation <span class="m">\(\delta \phi \)</span> s’annule suffisamment rapidement à l’infini pour que le terme de surface puisse
+toujours être ignoré. Pour que la variation <span class="m">\(\delta S\)</span> s’annule, quelle que soit la variation <span class="m">\(\delta \phi \)</span>, il faut donc que
+l’expression entre parenthèses dans le premier terme soit nulle, ce qui mène précisément à l’équation de
+Klein-Gordon.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Une chaine de billes ancrées par des ressorts de fréquence <span class="m">\(\Om \)</span> et couplées entre elles par des ressorts de
+     fréquence <span class="m">\(\Gamma \)</span> (fig. <a href="#fig-7.1">7.1</a>) a pour lagrangien (<a href="#eq-eq-phonons1">7.1</a>) et pour équations du mouvement (<a href="#eq-eq-phonons2">7.2</a>). Les conditions
+     périodiques n’autorisent que <span class="m">\(N\)</span> valeurs distinctes de <span class="m">\(q\)</span>, et les ondes progressives obéissent à la relation
+     de dispersion (<a href="#eq-eq-om_q">7.6</a>). La solution générale (<a href="#eq-eq-u_r-t-">7.7</a>) superpose ces modes : du point de vue classique, le
+     problème est entièrement résolu.
+     </li><li>Quantiquement, l’énergie de ces <em>modes collectifs </em>est quantifiée en multiples de <span class="m">\(\hbar \om _q\)</span>, chaque quantum se
+     comportant comme une particule. Ces particules ne sont pas les billes – qui, liées, ne se propagent
+     pas – mais des objets <em>émergents</em>.
+     </li><li>Dans la limite continue, le lagrangien devient (<a href="#eq-eq-phonons3">7.9</a>) pour le champ rééchelonné <span class="m">\(\phi =u\sqrt {\mu /a}\)</span>, avec la vitesse
+     caractéristique  <span class="m">\(c=\Gamma a\)</span>;  il  s’écrit  comme  l’intégrale  d’une  densité  lagrangienne  <span class="m">\(\Lcal \)</span>.  Le  moment  conjugué
+     devient  <span class="m">\(\pi (x)=\d \Lcal /\d \phid \)</span>,  le  crochet  de  Poisson  devient  <span class="m">\([\phi (x),\pi (x')]_P=\delta (x-x')\)</span>,  et  le  hamiltonien  l’intégrale  de  la  densité (<a href="#eq-eq-densi_hamil">7.24</a>).  La
+     généralisation à trois dimensions donne l’action (<a href="#eq-eq-action_scalaire1">7.25</a>).
+     </li><li>Aux petits <span class="m">\(q\)</span>, la relation de dispersion devient <span class="m">\(\om =\sqrt {m^2c^4+c^2p^2}\)</span> avec <span class="m">\(p=q/a\)</span> et <span class="m">\(m=\Om /c^2\)</span> (fig. <a href="#fig-7.2">7.2</a>) : c’est exactement la relation relativiste
+     entre énergie et impulsion. Les ondes du modèle se comportent donc comme des particules de masse
+     <span class="m">\(m\)</span> – masse qui n’a rien à voir avec celle des billes, mais provient de la fréquence d’ancrage <span class="m">\(\Om \)</span>.
+     </li><li>L’équation                 du                 mouvement (<a href="#eq-eq-Klein-Gordon0">7.26</a>)                 est                 l’équation                 de
+     <em>Klein-Gordon</em>, qui prend la forme covariante (<a href="#eq-eq-Klein-Gordon1">7.30</a>) lorsque <span class="m">\(c\)</span> est la vitesse limite. Ses solutions d’onde
+     plane imposent <span class="m">\(p_\mu p^\mu =m^2\)</span>. Le résultat est profond : partis d’un réseau discret qui, lui, privilégie un référentiel
+     – un « éther » –, nous obtenons dans la limite continue une théorie effective invariante de Lorentz.
+     Une symétrie fondamentale peut donc être émergente, ce qui invite à voir toute théorie des champs
+     continus comme l’approximation d’une théorie plus fondamentale.
+     </li><li>Historiquement,  l’équation  fut  proposée  en  1926  en  appliquant  la  correspondance  <span class="m">\(p_\mu \to i\d _\mu \)</span>  à  la  relation
+     relativiste <span class="m">\(p_\mu p^\mu =m^2\)</span>, l’équation de Schrödinger n’étant compatible qu’avec <span class="m">\(E=\pv ^2/2m\)</span>. Elle ne peut cependant décrire
+     l’électron : elle ignore le spin et ne reproduit pas la structure fine de l’atome d’hydrogène.
+     </li><li>Étant  du  second  ordre  en  temps,  elle  admet  des  énergies  des  deux  signes,  et  la  densité  <span class="m">\(\rho =i(\psi ^*\psid -\psid ^*\psi )\)</span>  du
+     quadricourant conservé n’est pas définie positive : elle ne peut donc s’interpréter comme une densité
+     de probabilité. La raison profonde est que cette équation ne peut décrire que des bosons de spin nul;
+     le spin <span class="m">\(\hf \)</span> relève de l’équation de Dirac.
+     </li><li>L’action covariante (<a href="#eq-eq-action_scalaire2">7.39</a>) est invariante de Lorentz pourvu que <span class="m">\(\phi \)</span> soit un <em>scalaire</em>, c’est-à-dire que <span class="m">\(\phi '(x')=\phi (x)\)</span> :
+     la valeur du champ en un évènement ne dépend pas du référentiel qui repère cet évènement. Alors
+     <span class="m">\(\d _\mu \phi \)</span> est un quadrivecteur, la mesure <span class="m">\(\dr ^4x\)</span> est invariante, et l’invariance de <span class="m">\(S\)</span> garantit que les équations du
+     mouvement ont la même forme dans tous les référentiels.
+     </li><li>Le principe variationnel appliqué à (<a href="#eq-eq-action_scalaire2">7.39</a>) redonne l’équation de Klein-Gordon : l’intégration par
+     parties  fait  apparaitre  une  quadridivergence,  ramenée  par  le  théorème  de  la  divergence  à  une
+     intégrale sur une hypersurface, que l’annulation de <span class="m">\(\delta \phi \)</span> sur la frontière élimine – condition qui fait
+     partie intégrante du principe variationnel.</li></ol>
+</div>
+
+
+<a id="tailtse32.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes3"><span class="num">E</span>   <a id="x41-63000E"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x41-63001r1"></a>
+<a id="x41-63002x1"></a>
+<p><span class="boite-num">Problème 7.1</span> Équation de Proca
+</p>
+</div>
+<p>Considérons une théorie dans laquelle figure un champ vectoriel <span class="m">\(A_\mu \)</span>, avec la densité lagrangienne suivante :
+</p><div class="equation"><a id="x41-63003r43"></a>\begin{equation} \Lcal = -\frac 14 F_{\mu \nu }F^{\mu \nu } + \hff m^2 A_\mu A^\mu \mtext {où} F_{\mu \nu }\define \d _\mu A_\nu -\d _\nu A_\mu \tag{7.43}\end{equation}</div>
+
+<p><span class="partie">A</span> Montrez que le principe de moindre action appliqué à ce lagrangien entraine l’équation différentielle suivante,
+dite <em>équation de Proca </em>: </p><div class="equation"><a id="x41-63004r44"></a>\begin{equation} \d _\mu (\d ^\mu A^\nu - \d ^\nu A^\mu ) + m^2 A^\nu = 0 \tag{7.44}\end{equation}</div>
+
+<p><span class="partie">B</span> En supposant une solution de type onde plane : <span class="m">\(A^\nu = \epsilon ^\nu \er ^{-ik_\mu x^\mu }\)</span>, où le quadrivecteur <span class="m">\(\epsilon ^\nu \)</span> est constant, montrez que le paramètre <span class="m">\(m\)</span> a
+l’interprétation de la masse.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La variation de l’action s’exprime comme suit en fonction de la variation <span class="m">\(\delta A^\nu \)</span> : </p><div class="equation"><a id="x41-63005r84"></a>\begin{equation}\begin{aligned} \delta S &amp;= \int \dr ^4 x\,\left \{ -\frac 12 F_{\mu \nu }(\d ^\mu \delta A^\nu -\d ^\nu \delta A^\mu ) + m^2 A_\nu \delta A^\nu \right \}\\ &amp;= \int \dr ^4 x\,\left \{ -F_{\mu \nu }\d ^\mu \delta A^\nu + m^2 A_\nu \delta A^\nu \right \} \end{aligned}\tag{S.84}\end{equation}</div>
+
+<p>La deuxième ligne s’obtient en vertu de l’antisymétrie de <span class="m">\(F_{\mu \nu }\)</span>. En intégrant par parties le premier terme, on trouve, en
+ignorant le terme de surface, </p><div class="equation"><a id="x41-63006r85"></a>\begin{equation}\begin{aligned} \delta S &amp;= \int \dr ^4 x\,\left \{ \d ^\mu F_{\mu \nu } \delta A^\nu + m^2 A_\nu \delta A^\nu \right \} \\ &amp;= \int \dr ^4 x\,\left \{ \d ^\mu F_{\mu \nu } + m^2 A_\nu \right \} \delta A^\nu \end{aligned} \tag{S.85}\end{equation}</div>
+
+<p>et l’annulation de <span class="m">\(\delta S\)</span> pour une variation <span class="m">\(\delta A^\nu \)</span> arbitraire entraine l’équation de Proca : </p><div class="equation"><a id="x41-63007r86"></a>\begin{equation} \d ^\mu F_{\mu \nu } + m^2 A_\nu = \d ^\mu (\d _\mu A_\nu -\d _\nu A_\mu ) + m^2 A_\nu = 0 \tag{S.86}\end{equation}</div>
+
+<p>ce qui s’écrit aussi comme dans l’énoncé si on élève l’indice <span class="m">\(\nu \)</span>.
+</p><p><span class="partie">B</span> En posant une solution de la forme <span class="m">\(A^\nu = \epsilon ^\nu \er ^{-ik_\mu x^\mu }\)</span>, l’équation de Proca devient </p><div class="equation" id="eq-eqsol-proca2"><a id="x41-63008r87"></a>\begin{equation} -k_\mu (k^\mu \epsilon ^\nu - k^\nu \epsilon ^\mu ) + m^2 \epsilon ^\nu = 0 \tag{S.87}\end{equation}</div>
+
+<p>qu’on peut aussi écrire ainsi : </p><div class="equation">\[ \left [ k_\mu k^\nu - (k_\rho k^\rho - m^2) \delta ^\nu _\mu \right ] \epsilon ^\mu = 0 \]</div>
+                                                                                         
+                                                                                         
+<p>ou encore, dans le détail, en posant <span class="m">\(k^\mu =(E,k_x,k_y,k_z)\)</span>, </p><div class="equation"><a id="x41-63009r88"></a>\begin{equation} \matrixp {k_x^2+k_y^2+k_z^2+m^2 &amp; -E k_x &amp; -E k_y &amp; -E k_z \\ E k_x &amp; k_y^2+k_z^2+m^2-E^2 &amp; -k_x k_y &amp; -k_x k_z \\ E k_y &amp; -k_x k_y &amp; k_x^2+k_z^2+m^2-E^2 &amp; -k_y k_z \\ E k_z &amp; -k_xk_z &amp; -k_y k_z &amp; k_x^2+k_y^2+m^2-E^2 } \matrixp {\epsilon ^0\\ \epsilon ^1\\ \epsilon ^2\\ \epsilon ^3} = 0 \tag{S.88}\end{equation}</div>
+
+<p>Cette équation n’a de solution non triviale que si le déterminant de la matrice est nul. On calcule que ce
+déterminant est </p><div class="equation"><a id="x41-63010r89"></a>\begin{equation} -m^2 (k^2-m^2)^3 = -m^2(E^2-\kv ^2-m^2)^3 \tag{S.89}\end{equation}</div>
+
+<p>Donc les solutions à l’équation de Proca respectent la relation de dispersion <span class="m">\(E^2 = \kv ^2 + m^2\)</span> et <span class="m">\(m\)</span> représente bel et bien la masse des
+particules associées.
+</p><p>Une autre façon de procéder, plus courte, est la suivante : on multiplie l’éq. (<a href="#eq-eqsol-proca2">S.87</a>) par <span class="m">\(k_\nu \)</span> (en contractant) :
+</p><div class="equation">\[ -k_\mu k^\mu k_\nu \epsilon ^\nu + k^\nu k_\nu k_\mu \epsilon ^\mu + m^2 k_\nu \epsilon ^\nu = m^2 k_\nu \epsilon ^\nu = 0 \]</div>
+<p>En substituant <span class="m">\(k_\nu \epsilon ^\nu = 0\)</span> dans l’équation ci-haut, on obtient directement </p><div class="equation">\[ -k_\mu k^\mu \epsilon ^\nu + m^2 \epsilon ^\nu = (-k_\mu k^\mu + m^2) \epsilon ^\nu = 0 \]</div>
+<p>Donc <span class="m">\(k_\mu k^\mu = m^2\)</span>.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse33.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="collisions-complet.html">← 6. Collisions et section efficace</a><a class="apres" href="quantification-complet.html">8. Quantification du champ scalaire →</a></nav>
+</main>
+</div>
+</body>
+</html>

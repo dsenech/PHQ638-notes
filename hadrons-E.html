@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>20.E Problèmes – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a><ol><li><a href="hadrons-A.html"><b>A</b> Étrangeté</a></li><li><a href="hadrons-B.html"><b>B</b> SU(3)</a></li><li><a href="hadrons-C.html"><b>C</b> Produits tensoriels de SU(3)</a></li><li><a href="hadrons-D.html"><b>D</b> Symétrie de saveur des quarks</a></li><li><a aria-current="page" href="hadrons-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="hadrons-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="hadrons.html">20. SU(3) et organisation des hadrons</a></p>
+
+<h2 id="problemes13"><span class="num">E</span>   <a id="x117-226000E"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x117-226001r1"></a>
+<a id="x117-226002x1"></a>
+<p><span class="boite-num">Problème 20.1</span> Oscillateur 3D et symétrie SU(3)
+</p>
+</div>
+<p>Considérez le problème d’un oscillateur harmonique en trois dimensions, avec la même constante de ressort dans
+les trois directions. Les niveaux d’énergie de ce système sont <span class="m">\(E_{nmr} = \om (n+m+r)+E_0\)</span> où <span class="m">\(\om \)</span> est la fréquence caractéristique de l’oscillateur, <span class="m">\(E_0\)</span>
+est l’énergie du fondamental, et les entiers <span class="m">\((n,m,r)\)</span> sont les nombres quantiques entiers associés à chacune des directions
+de l’espace.
+</p><p><span class="partie">A</span> Quels sont les quatre premiers niveaux d’énergie de ce système, avec leur dégénérescence? Ces
+dégénérescences peuvent-elles être expliquées uniquement par l’invariance par rotation (c’est-à-dire par des
+multiplets de moment cinétique orbital <span class="m">\(l\)</span> entier), ou existe-t-il une dégénérescence accidentelle?
+</p><p><span class="partie">B</span> Montrez que ce système possède une symétrie SU(3). Cela est facile à voir lorsque le hamiltonien est exprimé en
+fonction des opérateurs d’échelle.
+</p><p><span class="partie">C</span> Dans cette optique, expliquez la dégénérescence des niveaux en fonction de représentations irréductibles de
+SU(3).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Le hamiltonien de l’oscillateur isotrope est </p><div class="equation"><a id="x117-226003r224"></a>\begin{equation} H = \om (a_1^\dg a_1 + a_2^\dg a_2 + a_3^\dg a_3) \tag{S.231}\end{equation}</div>
+
+<p>et les états propres de cet hamiltonien peuvent être décrits par trois entiers <span class="m">\((n_1,n_2,n_3)\)</span>, qui sont les valeurs propres des
+opérateurs de nombres <span class="m">\(a^\dg _i a_i\)</span> (<span class="m">\(i=1,2,3\)</span>).
+</p><p>Les quatre premiers niveaux d’énergie et les états correspondants sont </p><div class="equation"><a id="x117-226004r225"></a>\begin{equation} \begin{array}{ll} E = 0 \Quad &amp;(0,0,0) \\ E = \om &amp; (1,0,0)~~(0,1,0)~~(0,0,1)\\ E = 2\om &amp; (1,1,0)~~(1,0,1)~~(0,1,1)~~(2,0,0)~~(0,2,0)~~(0,0,2) \\ E = 3\om &amp; (3,0,0)~~(0,3,0)~~(0,0,3)~~(2,1,0)~~(1,2,0)~~(2,0,1)~~(1,0,2)~~(0,2,1)~~(0,1,2)~~(1,1,1)\end{array} \tag{S.232}\end{equation}</div>
+
+<p>Les dégénérescences de ces niveaux sont donc 1, 3, 6 et 10. Pour comprendre un peu mieux ces états, on peut les
+représenter comme des points <span class="m">\((n_1,n_2,n_3)\)</span> sur une grille cartésienne, où <span class="m">\(n_i\geq 0\)</span>. Rappelons que l’équation d’un plan dans
+l’espace <span class="m">\(\mathbb {R}^3\)</span> est donnée par <span class="m">\(ax+by+cz=d\)</span>, où le vecteur <span class="m">\((a,b,c)\)</span> est orthogonal au plan. L’énergie étant donnée par <span class="m">\(\om (n_1+n_2+n_3) \equiv \om n\)</span>, les points
+                                                                                         
+                                                                                         
+contenus dans un plan orthogonal à la diagonale <span class="m">\((1,1,1)\)</span> ont tous la même énergie. Ce plan, coupé par les plans
+<span class="m">\(n_i=0\)</span>, forme un ensemble triangulaire équilatéral dont le côté comporte <span class="m">\(n+1\)</span> points, et qui contient donc <span class="m">\(\hf (n+1)(n+2)\)</span>
+états.
+</p><p>Si ces dégénérescences pouvaient être expliquées uniquement par la symétrie de rotation, chaque
+niveau d’énergie serait (sauf accident) constitué d’un seul multiplet de moment cinétique orbital <span class="m">\(\ell \)</span>, de
+dimension <span class="m">\(2\ell +1\)</span>. Or ce n’est pas le cas : les états du niveau <span class="m">\(E=n\om \)</span> sont obtenus en appliquant sur le fondamental des
+polynômes homogènes de degré <span class="m">\(n\)</span> dans les <span class="m">\(a^\dg _i\)</span>, lesquels se décomposent en multiplets <span class="m">\(\ell =n, n-2, n-4,\dots \)</span> Ainsi, le niveau <span class="m">\(E=2\om \)</span> est
+constitué d’un multiplet <span class="m">\(\ell =2\)</span> (5 états) et d’un singulet <span class="m">\(\ell =0\)</span>, alors que le niveau <span class="m">\(E=3\om \)</span> est constitué d’un multiplet <span class="m">\(\ell =3\)</span>
+(7 états) et d’un triplet <span class="m">\(\ell =1\)</span>. Un même niveau contient donc plusieurs valeurs de <span class="m">\(\ell \)</span>, ce que l’invariance
+par rotation n’impose nullement : il y a ici une dégénérescence accidentelle, signe d’une symétrie
+supplémentaire.
+</p><p><span class="partie">B</span> Le hamiltonien est invariant lorsqu’on procède à la transformation suivante : </p><div class="equation"><a id="x117-226005r226"></a>\begin{equation} a_i \to a'_i = \sum _j U_{ij}a_j \tag{S.233}\end{equation}</div>
+
+<p>où <span class="m">\(U\)</span> est une matrice unitaire <span class="m">\(3\times 3\)</span>. Cela se voit en définissant un vecteur <span class="m">\(a = (a_1,a_2,a_3)\)</span> et en écrivant <span class="m">\(H\)</span> comme </p><div class="equation"><a id="x117-226006r227"></a>\begin{equation} H = \om a^\dg a \implies H' = \om (Ua)^\dg Ua = \om a^\dg U^\dg U a = \om a^\dg a = H \tag{S.234}\end{equation}</div>
+
+<p>D’autre part, les relations de commutation de l’oscillateur harmonique <span class="m">\([a_i,a_j^\dg ]=\delta _{ij}\)</span> et <span class="m">\([a_i,a_j] = 0\)</span> sont aussi invariantes lors de cette
+transformation, car par exemple </p><div class="equation"><a id="x117-226007r228"></a>\begin{equation} [a'_i,a'^\dg _j] = U_{in}U_{jm}^*[a_n,a^\dg _m] = U_{in}U_{jm}^*\delta _{mn} = U_{in}U_{jn}^* = U_{in}(U^\dg )_{nj} = \delta _{ij} \tag{S.235}\end{equation}</div>
+
+<p>Donc le hamiltonien transformé <span class="m">\(H'\)</span> est identique au hamiltonien d’origine, et les opérateurs transformés <span class="m">\(a'_i\)</span> ont les
+mêmes propriétés.
+</p><p>Notons que cette symétrie SU(3) est plus grande que la symétrie de rotation SO(3) (équivalente, elle,
+à SU(2)). Une rotation dans l’espace du vecteur position <span class="m">\(a=(a_1,a_2,a_3)\)</span> ne couvre pas toutes les transformations
+possibles, car les coefficients de la matrice de rotation sont réels, alors que la matrice <span class="m">\(U\)</span> a des composantes
+complexes.
+</p><p>Notons que l’invariance est en fait U(3) et non SU(3), car nulle part avons-nous besoin de ce que le déterminant de <span class="m">\(U\)</span>
+soit l’unité. la différence entre SU(3) et U(3) tient à une multiplication par une phase <span class="m">\(\er ^{i\t }\)</span>, la même pour les trois
+composantes. Ce groupe comporte trois sous-groupes U(1) distincts, associés à la multiplication par une phase de
+chacun des trois opérateurs <span class="m">\(a_i\)</span>. Le générateur de chacune de ces transformations n’est autre que l’opérateur <span class="m">\(n_i = a_i^\dg a_i\)</span>. Le
+générateur associé à la transformation de phase commune est alors la somme <span class="m">\(n=n_1+n_2+n_3\)</span>, soit proportionnel à l’énergie. Les
+générateurs <span class="m">\(T_3\)</span> et <span class="m">\(T_8\)</span> de SU(3) sont d’autres combinaisons linéaires des <span class="m">\(n_i\)</span> contenues dans le plan orthogonal à <span class="m">\((1,1,1)\)</span>, soit en
+fait </p><div class="equation">\[ T_8 \propto (-1,-1,2) \mtext {et} T_3 \propto (1,-1,0) \]</div>
+<p><span class="partie">C</span> Selon le lemme de Schur, les états propres de <span class="m">\(H\)</span> appartiennent à des représentations irréductibles de SU(3),
+c’est-à-dire que les niveaux d’énergie doivent correspondre à des représentations irréductibles de SU(3). Or,
+les représentations dites <em>triangulaires </em>de SU(3) sont de dimension <span class="m">\(\hf m(m+1)\)</span>, soit 1, 3, 6, 10, 15, 21, etc. On
+constate que les dégénérescences des niveaux coïncident avec les dimensions de ces représentations
+(<span class="m">\(m=n+1\)</span>).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x117-226008r2"></a>
+<a id="x117-226009x2"></a>
+<p><span class="boite-num">Problème 20.2</span> Produits tensoriels de SU(3)
+                                                                                         
+                                                                                         
+</p>
+</div>
+<p><span class="partie">A</span> Montrez que le produit tensoriel correspondant à la représentation réductible d’un ensemble de trois quarks est
+</p><div class="equation"><a id="x117-226010r18"></a>\begin{equation} \rep 3\otimes \rep 3\otimes \rep 3 = \rep 1 ~\oplus ~ \rep 8 ~\oplus ~ \rep 8 ~\oplus ~ \rep {10} \tag{20.18}\end{equation}</div>
+
+<p><span class="partie">B</span> Montrez par la même technique qu’un état neutre de couleur à quatre quarks est impossible.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span>
+</p><p>La technique graphique utilisée est simple, et difficile à reproduire sur ce solutionnaire. Il suffit cependant de faire
+les produits tensoriels un à la fois et de n’utiliser la technique graphique que pour démontrer les produits
+tensoriels simples </p><div class="equation">\[\begin{aligned} \rep 3 \otimes \rep 3 &amp;= \rep 3^c ~\oplus ~ \rep 6 \\ \rep 3 \otimes \rep 3^c &amp;= \rep 8 ~\oplus ~ \rep 1 \\ \rep 3 \otimes \rep 6 &amp;= \rep 8 ~\oplus ~ \rep {10} \\ \rep 3^c \otimes \rep 6 &amp;= \rep 3 ~\oplus ~ \rep {15} \\ \rep 3 \otimes \rep 8 &amp;= \rep 3 ~\oplus ~ \rep 6^c ~\oplus ~ \rep {15} \\ \rep 3\otimes \rep {10} &amp;= \rep {15} ~\oplus ~ \rep {15}' \end{aligned}\]</div>
+<p>Ensuite, on calcule que </p><div class="equation">\[\begin{aligned} \rep 3 \otimes \rep 3 \otimes \rep 3 &amp;= \rep 3 \otimes (\rep 3^c ~\oplus ~ \rep 6) \\ &amp;= (\rep 3\otimes \rep 3^c ) ~\oplus ~ (\rep 3\otimes \rep 6) \\ &amp;= (\rep 8 ~\oplus ~ \rep 1) ~\oplus ~ (\rep 8 ~\oplus ~ \rep {10}) \\ &amp;= \rep 1 ~\oplus ~ \rep 8 ~\oplus ~ \rep 8 ~\oplus ~ \rep {10} \end{aligned}\]</div>
+<p><span class="partie">B</span> Ajouter un facteur tensoriel supplémentaire produit : </p><div class="equation">\[\begin{aligned} \rep 3 \otimes \rep 3 \otimes \rep 3 \otimes \rep 3 &amp;= \rep 3 \otimes \left \{\rep 1 ~\oplus ~ \rep 8 ~\oplus ~ \rep 8 ~\oplus ~ \rep {10}\right \}\\ &amp;= \rep 3~\oplus ~ 2(\rep 3 ~\oplus ~ \rep 6^c ~\oplus ~ \rep {15}) ~\oplus ~ (\rep {15} ~\oplus ~ \rep {15}') \end{aligned}\]</div>
+<p>Comme cette somme directe ne contient pas de singulet, il est impossible de former un état neutre de couleur en
+assemblant quatre quarks.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse96.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="hadrons-D.html">← Symétrie de saveur des quarks</a><a class="apres" href="faible.html">21. L’interaction faible →</a></nav>
+</main>
+</div>
+</body>
+</html>

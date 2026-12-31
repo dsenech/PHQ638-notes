@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5. Processus de désintégration – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a aria-current="page" href="desintegration.html"><b>5</b> Processus de désintégration</a><ol><li><a href="desintegration-A.html"><b>A</b> Règle d’or de Fermi</a></li><li><a href="desintegration-B.html"><b>B</b> Forme générale du taux de désintégration</a><ol><li><a href="desintegration-B.html#exemple-desintegration-a-deux-corps"><b>1</b> Exemple : Désintégration à deux corps</a></li></ol></li><li><a href="desintegration-C.html"><b>C</b> Loi exponentielle de désintégration</a></li><li><a href="desintegration-D.html"><b>D</b> Relation d’incertitude temps-énergie</a></li><li><a href="desintegration-E.html"><b>E</b> Annexe : distribution de Poisson</a></li><li><a href="desintegration-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="desintegration-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<h1><a id="processus-de-desintegration"></a><a id="x23-320005"></a><span class="num">5</span> Processus de désintégration</h1><p>Notre connaissance empirique des particules élémentaires provient d’expériences impliquant des collisions et/ou
+des désintégrations d’objets instables. Ces processus respectent toutes les lois de conservation élémentaires de
+l’énergie et de la quantité de mouvement et se produisent généralement à des énergies assez élevées pour qu’une
+description relativiste des processus en cause soit nécessaire.
+</p><p>Les processus de désintégration et de collision (ou diffusion) sont illustrés schématiquement ci-dessous :
+</p><div class="equation" id="eq-fig-processus"><a id="x23-32001r1"></a>\begin{equation}  \style{background:url('figs/processus.svg') center/contain no-repeat}{\Space{27.3em}{3.43em}{2.93em}} \tag{5.1}\end{equation}</div>
+<p>Les particules (ou objets) en jeu sont numérotées de 1 à <span class="m">\(N\)</span>, et le temps s’écoule de gauche à droite. Une
+désintégration implique au moins trois objets : la particule instable (1) et au moins deux produits de
+désintégration (numérotés de 2 à <span class="m">\(N\)</span>). On parle d’une désintégration à deux corps, à trois corps, etc., selon le nombre
+de produits. Une collision implique au moins quatre objets : deux réactants (1 et 2) et au moins deux produits
+(numérotés de 3 à <span class="m">\(N\)</span>).
+</p><p>Ces processus sont un passage d’un état quantique initial <span class="m">\(|i\R \)</span> vers un état quantique final <span class="m">\(|f\R \)</span> différent. On suppose que
+les particules en cause, à l’état libre, sont décrites par un certain hamiltonien <span class="m">\(H_0\)</span> décrivant des particules libres. Si <span class="m">\(H_0\)</span>
+était le hamiltonien total du système, alors les particules seraient stables et aucune interaction (ou collision) ne
+serait possible. Les processus de désintégration et de collision sont donc attribuables à un hamiltonien
+supplémentaire, noté <span class="m">\(V\)</span> et qualifié d’<em>interaction</em>, qui pousse les particules à se transformer : on décompose donc le
+hamiltonien total ainsi : <span class="m">\(H=H_0+V\)</span>.
+</p><p>Par exemple, si une particule se désintègre, c’est que son état de particule n’est pas un état propre du
+hamiltonien total <span class="m">\(H\)</span>, mais de <span class="m">\(H_0\)</span> seulement. Ainsi, un état excité de l’atome d’hydrogène est un état propre du
+hamiltonien de l’atome d’hydrogène lui-même, mais n’est pas un état propre du hamiltonien complet qui
+comprend l’interaction entre l’atome et le champ électromagnétique. C’est donc pour cela que les états
+excités sont instables, et qu’ils se « désintègrent » en un atome d’hydrogène à l’état fondamental et un
+photon.
+
+</p>
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+<div class="footnotes"></div> 
+<a id="tailtch5.html"></a><div class="plan"><ol><li><a href="desintegration-A.html"><b>A</b> Règle d’or de Fermi</a></li><li><a href="desintegration-B.html"><b>B</b> Forme générale du taux de désintégration</a><ol><li><a href="desintegration-B.html#exemple-desintegration-a-deux-corps"><b>1</b> Exemple : Désintégration à deux corps</a></li></ol></li><li><a href="desintegration-C.html"><b>C</b> Loi exponentielle de désintégration</a></li><li><a href="desintegration-D.html"><b>D</b> Relation d’incertitude temps-énergie</a></li><li><a href="desintegration-E.html"><b>E</b> Annexe : distribution de Poisson</a></li><li><a href="desintegration-F.html"><b>F</b> Problèmes</a></li></ol></div>
+<nav class="pages"><a class="avant" href="espace_des_phases-C.html">← Normalisation relativiste des états</a><a class="apres" href="desintegration-A.html">Règle d’or de Fermi →</a></nav>
+</main>
+</div>
+</body>
+</html>

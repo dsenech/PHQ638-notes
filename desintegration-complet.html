@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5. Processus de désintégration – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a><ol><li><a href="#regle-dor-de-fermi"><b>A</b> Règle d’or de Fermi</a></li><li><a href="#forme-generale-du-taux-de-desintegration"><b>B</b> Forme générale du taux de désintégration</a><ol><li><a href="#exemple-desintegration-a-deux-corps"><b>1</b> Exemple : Désintégration à deux corps</a></li></ol></li><li><a href="#loi-exponentielle-de-desintegration"><b>C</b> Loi exponentielle de désintégration</a></li><li><a href="#relation-dincertitude-tempsenergie"><b>D</b> Relation d’incertitude temps-énergie</a></li><li><a href="#annexe-distribution-de-poisson"><b>E</b> Annexe : distribution de Poisson</a></li><li><a href="#problemes1"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="desintegration.html">Une page par section</a></p></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<h1><a id="processus-de-desintegration"></a><a id="x23-320005"></a><span class="num">5</span> Processus de désintégration</h1>
+
+
+
+<p>Notre connaissance empirique des particules élémentaires provient d’expériences impliquant des collisions et/ou
+des désintégrations d’objets instables. Ces processus respectent toutes les lois de conservation élémentaires de
+l’énergie et de la quantité de mouvement et se produisent généralement à des énergies assez élevées pour qu’une
+description relativiste des processus en cause soit nécessaire.
+</p><p>Les processus de désintégration et de collision (ou diffusion) sont illustrés schématiquement ci-dessous :
+</p><div class="equation" id="eq-fig-processus"><a id="x23-32001r1"></a>\begin{equation}  \style{background:url('figs/processus.svg') center/contain no-repeat}{\Space{27.3em}{3.43em}{2.93em}} \tag{5.1}\end{equation}</div>
+<p>Les particules (ou objets) en jeu sont numérotées de 1 à <span class="m">\(N\)</span>, et le temps s’écoule de gauche à droite. Une
+désintégration implique au moins trois objets : la particule instable (1) et au moins deux produits de
+désintégration (numérotés de 2 à <span class="m">\(N\)</span>). On parle d’une désintégration à deux corps, à trois corps, etc., selon le nombre
+de produits. Une collision implique au moins quatre objets : deux réactants (1 et 2) et au moins deux produits
+(numérotés de 3 à <span class="m">\(N\)</span>).
+</p><p>Ces processus sont un passage d’un état quantique initial <span class="m">\(|i\R \)</span> vers un état quantique final <span class="m">\(|f\R \)</span> différent. On suppose que
+les particules en cause, à l’état libre, sont décrites par un certain hamiltonien <span class="m">\(H_0\)</span> décrivant des particules libres. Si <span class="m">\(H_0\)</span>
+était le hamiltonien total du système, alors les particules seraient stables et aucune interaction (ou collision) ne
+serait possible. Les processus de désintégration et de collision sont donc attribuables à un hamiltonien
+supplémentaire, noté <span class="m">\(V\)</span> et qualifié d’<em>interaction</em>, qui pousse les particules à se transformer : on décompose donc le
+hamiltonien total ainsi : <span class="m">\(H=H_0+V\)</span>.
+</p><p>Par exemple, si une particule se désintègre, c’est que son état de particule n’est pas un état propre du
+hamiltonien total <span class="m">\(H\)</span>, mais de <span class="m">\(H_0\)</span> seulement. Ainsi, un état excité de l’atome d’hydrogène est un état propre du
+hamiltonien de l’atome d’hydrogène lui-même, mais n’est pas un état propre du hamiltonien complet qui
+comprend l’interaction entre l’atome et le champ électromagnétique. C’est donc pour cela que les états
+excités sont instables, et qu’ils se « désintègrent » en un atome d’hydrogène à l’état fondamental et un
+photon.
+
+</p>
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+<div class="footnotes"></div> 
+<a id="tailtch5.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="regle-dor-de-fermi"><span class="num">A</span>   <a id="x24-33000A"></a>Règle d’or de Fermi</h2></summary>
+
+
+<p>Si, dans un certain sens, le terme d’interaction <span class="m">\(V\)</span> est « petit » devant <span class="m">\(H_0\)</span>, alors il ne se manifeste que par des processus,
+comme la désintégration et les collisions, qui se produisent suffisamment rarement pour que les particules isolées
+soient concevables. Autrement, les états de particules libres seraient si éloignés des véritables états propres du
+hamiltonien, que la notion même de particule n’aurait pas beaucoup de sens. Il est alors raisonnable de traiter <span class="m">\(V\)</span>
+comme une perturbation, d’autant plus que la résolution du hamiltonien complet est impossible. On
+applique alors la théorie des perturbations dépendantes du temps, via la fameuse règle d’or de Fermi :
+</p><div class="equation" id="eq-regledor"><a id="x24-33001r2"></a>\begin{equation} \Gamma _{i\to f} = 2\pi |M_{fi}|^2 \delta (E_f-E_i) \tag{5.2}\end{equation}</div>
+<p>où <span class="m">\(\Gamma _{i\to f}\)</span> est la probabilité par unité de temps (ou taux de transition) pour que l’état initial <span class="m">\(|i\R \)</span> se transmute en état final <span class="m">\(|f\R \)</span>.
+L’énergie étant conservée, la fonction delta <span class="m">\(\delta (E_i-E_f)\)</span> nous assure que les énergies des deux états sont les
+mêmes. Enfin, <span class="m">\(M_{fi}\)</span> est l’amplitude de transition entre les états initial et final, donnée au premier ordre
+de la théorie des perturbations par l’élément de matrice de la perturbation <span class="m">\(V\)</span> entre ces deux états :
+</p><div class="equation"><a id="x24-33002r3"></a>\begin{equation} M_{fi} = \L f|V|i\R \tag{5.3}\end{equation}</div>
+<p>Il s’agit bien sûr d’une approximation, au premier ordre en <span class="m">\(V\)</span>. Aux ordres suivants, l’amplitude comporte en plus
+une sommation sur des états intermédiaires : </p><div class="equation" id="eq-eq-MfiPT"><a id="x24-33003r4"></a>\begin{equation} M_{fi} = \L f|V|i\R + \sum _n {\L f|V|n\R \L n|V|i\R \over E_i-E_n+i0^+} + \sum _{n,m} {\L f|V|n\R \L n|V|m\R \L m|V|i\R \over (E_i-E_n+i0^+)(E_i-E_m+i0^+)} + \cdots \tag{5.4}\end{equation}</div>
+<p>Le deuxième terme est une somme sur les états propres <span class="m">\(|n\R \)</span> du hamiltonien non perturbé <span class="m">\(H_0\)</span>, dont les énergies sont <span class="m">\(E_n\)</span>. Le
+troisième terme comporte deux sommations sur des états intermédiaires, et ainsi de suite. La partie imaginaire
+infinitésimale au dénominateur sert parfois à résoudre des ambiguïtés analytiques lors de la sommation
+sur les états intermédiaires. Le deuxième terme doit être considéré si le premier s’annule, ou afin
+d’améliorer la précision du calcul (nous allons nous limiter au premier terme dans ce qui suit, mais le
+deuxième ordre interviendra dans un chapitre ultérieur, lors de l’introduction des diagrammes de
+Feynman).
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse18.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="forme-generale-du-taux-de-desintegration"><span class="num">B</span>   <a id="x25-34000B"></a>Forme générale du taux de désintégration</h2></summary>
+
+
+<p>Lors d’une désintégration, il existe un très grand nombre (en pratique, un continuum) d’états finaux
+possibles. Ces états ont la même énergie que l’état initial, mais sont caractérisés par des impulsions
+différentes des particules émises. La quantité pertinente est la probabilité totale par unité de temps pour
+qu’une transition se produise vers l’un des états finaux appartenant à un ensemble expérimentalement
+identifiable.
+</p><p>Considérons un processus dans lequel une particule de masse <span class="m">\(m_1\)</span> se désintègre en <span class="m">\(N-1\)</span> particules, de masses <span class="m">\(m_i\)</span> (<span class="m">\(i=2,\dots ,N\)</span>). Les
+énergies des états initial et final sont <span class="m">\(E_i = E_1\)</span> et <span class="m">\(E_f=E_2+\cdots +E_N\)</span>, respectivement. Le taux de transition de l’état initial vers un ensemble
+d’états finaux compris dans un élément d’espace des phases <span class="m">\(\dr ^3 p_2\,\dr ^3 p_3\cdots \dr ^3 p_N\)</span> est (nous adoptons la limite continue, mais pas la
+normalisation continue, des états d’impulsions) </p><div class="equation"><a id="x25-34001r5"></a>\begin{equation} \dr \Gamma = 2\pi \vol ^{N-1}|M_{fi}|^2 \mes {p_2}{}\cdots \mes {p_N}{} \delta (E_1-E_2-\cdots -E_N) \tag{5.5}\end{equation}</div>
+<p>Le facteur <span class="m">\(\vol ^{N-1}\)</span> vient de la mesure d’intégration sur les <span class="m">\(N-1\)</span> impulsions de l’état final, dans la limite continue. Dans cette
+expression, l’amplitude <span class="m">\(M_{fi}\)</span> doit être calculée dans la normalisation discrète. En général, le hamiltonien
+d’interaction <span class="m">\(V\)</span> conserve la quantité de mouvement totale, de sorte que l’amplitude de transition n’est
+non nulle que si les impulsions respectent la condition <span class="m">\(\pv _1=\pv _2+\pv _3+\cdots +\pv _N\)</span>. On peut donc écrire l’amplitude comme
+</p><div class="equation" id="eq-eq-Mcalfi"><a id="x25-34002r6"></a>\begin{equation} M_{fi} = \Mcal _{fi}\vol \delta _{\pv _1-\pv _2-\cdots -\pv _N} \tag{5.6}\end{equation}</div>
+<p>dans la normalisation discrète ND, éq. (<a href="espace_des_phases-A.html#eq-ND">4.8</a>). En fait, cette relation définit <span class="m">\(\Mcal _{fi}\)</span>, qu’on appelle aussi <em>amplitude de
+transition</em>. Au carré, cette relation est simplement </p><div class="equation" id="eq-eq-Mcalfi2"><a id="x25-34003r7"></a>\begin{equation} |M_{fi}|^2 = |\Mcal _{fi}|^2 \vol ^2\delta _{\pv _1-\pv _2-\cdots -\pv _N} \tag{5.7}\end{equation}</div>
+<p>car le carré du delta de Kronecker est encore un delta de Kronecker. Notons ici que la normalisation discrète des
+états (ND) est la plus sûre quand vient le temps de compter les états ou de calculer le carré d’un delta
+de Kronecker. En transformant le delta de Kronecker en fonction delta de Dirac, on trouve plutôt
+</p><div class="equation"><a id="x25-34004r8"></a>\begin{equation} |M_{fi}|^2 = |\Mcal _{fi}|^2 \vol (2\pi )^3\delta ^3(\pv _1-\pv _2-\cdots -\pv _N) \tag{5.8}\end{equation}</div>
+<p>On peut donc récrire le taux différentiel de désintégration ainsi : </p><div class="equation" id="eq-eq-dGammaND"><a id="x25-34005r9"></a>\begin{align} \dr \Gamma &amp;= 2\pi \vol ^N|\Mcal _{fi}|^2 \mes {p_2}{}\cdots \mes {p_N}{} \delta (E_1-E_2-\cdots -E_N) (2\pi )^3\delta ^3(\pv _1-\pv _2-\cdots -\pv _N) \notag \\ &amp;= \vol ^N|\Mcal _{fi}|^2 \mes {p_2}{}\cdots \mes {p_N}{} (2\pi )^4\delta ^4(p_1-p_2-\cdots -p_N) \Quad \mtext {(ND)} \tag{5.9}\end{align}</div>
+<p>où on a combiné les deux fonctions delta en une seule fonction delta dans l’espace-temps réciproque, avec un
+facteur combiné <span class="m">\((2\pi )^4\)</span>, et où <span class="m">\(p_i\)</span> dénote le quadrivecteur <span class="m">\((E_i,\pv _i)\)</span>.
+</p><p>Passons maintenant à la normalisation continue. L’amplitude <span class="m">\(M_{fi}\)</span> se transforme ainsi, d’une normalisation à l’autre :
+</p><div class="equation" id="eq-eq-Mcalfi3"><a id="x25-34006r10"></a>\begin{equation} M_{fi}^{\rm \scriptscriptstyle (ND)} = \vol ^{-N/2} M_{fi}^{\rm \scriptscriptstyle (NC)} \tag{5.10}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>car chaque impulsion figurant dans l’état original ou dans l’état final va contribuer un facteur de normalisation <span class="m">\(\vol ^{-1/2}\)</span>
+quand on passe de ND à NC (voir à cet effet l’éq. (<a href="espace_des_phases-B.html#eq-eq-ND2NC">4.15</a>)). En mettant au carré, on trouve donc un facteur <span class="m">\(\vol ^{-N}\)</span> qu’on
+doit inclure dans l’expression (<a href="#eq-eq-dGammaND">5.9</a>) pour obtenir une expression où les facteurs de volume ont disparu :
+</p><div class="equation" id="eq-eq-desint1"><a id="x25-34007r11"></a>\begin{equation} \dr \Gamma = |\Mcal _{fi}|^2 \mes {p_2}{}\cdots \mes {p_N}{} (2\pi )^4\delta ^4(p_1-p_2-\cdots -p_N)~~. \qquad \mtext {(NC)} \tag{5.11}\end{equation}</div>
+<p>Pour convertir cette expression en fonction de la normalisation relativiste (<a href="espace_des_phases-C.html#eq-NR">4.22</a>), on doit simplement effectuer le
+remplacement </p><div class="equation"><a id="x25-34008r12"></a>\begin{equation} |\pv _1\R _{\rm \scriptscriptstyle NC} = \frac 1{\sqrt {2E_1}}|\pv _1\R _{\rm \scriptscriptstyle NR} \tag{5.12}\end{equation}</div>
+<p>dans l’amplitude de transition, ce qui donne </p><div class="equation" id="eq-eq-NCvsNR"><a id="x25-34009r13"></a>\begin{equation} \Mcal _{fi}^{\rm \scriptscriptstyle (NC)} = \frac 1{\sqrt {2^NE_1 E_2\cdots E_N}} \Mcal _{fi}^{\rm \scriptscriptstyle (NR)} \tag{5.13}\end{equation}</div>
+<p>On obtient donc le résultat suivant (nous laissons tomber l’étiquette (NR) de l’amplitude) : </p><div class="equation" id="eq-regledorrel1"><a id="x25-34010r14"></a>\begin{equation} \boxEq {\dr \Gamma = |\Mcal _{fi}|^2 {1\over 2E_1} \mes {p_2}{2E_2}\mes {p_3}{2E_3}\cdots \mes {p_N}{2E_N} (2\pi )^4\delta ^4(p_1-p_2-p_3-\cdots p_N)}  \tag{5.14}\end{equation}</div>
+<p>L’amplitude est dans cette normalisation une quantité invariante de Lorentz, qui a les dimensions (unités) de
+l’énergie dans le cas d’une désintégration à deux corps (<span class="m">\(N=3\)</span>).
+
+</p>
+<details class="sous-section" open><summary><h4 id="exemple-desintegration-a-deux-corps"><span class="num">1</span>   <a id="x25-350001"></a>Exemple : Désintégration à deux corps</h4></summary>
+<p>Appliquons le résultat général (<a href="#eq-regledorrel1">5.14</a>) au cas d’une désintégration à deux corps. La formule est, dans ce cas,
+</p><div class="equation"><a id="x25-35001r15"></a>\begin{equation} \dr \Gamma = |\Mcal _{fi}|^2 {1\over 2E_1} \mes {p_2}{2E_2}\mes {p_3}{2E_3} (2\pi )^4\delta ^4(p_1-p_2-p_3) \tag{5.15}\end{equation}</div>
+<p>où <span class="m">\(E_2=\sqrt {\pv _2^2+m_2^2}\)</span> et <span class="m">\(E_3=\sqrt {\pv _3^2+m_3^2}\)</span>. Plaçons-nous dans le référentiel de la particule instable, de sorte que <span class="m">\(E_1=m_1\)</span> et <span class="m">\(\pv _1=0\)</span>. Le taux de désintégration total
+est obtenu en intégrant sur les états finaux possibles : </p><div class="equation"><a id="x25-35002r16"></a>\begin{equation} \Gamma = \int \mes {p_2}{2E_2}\mes {p_3}{2E_3} {|\Mcal _{fi}|^2 \over 2E_1} (2\pi )^4\delta ^4(p_1-p_2-p_3) \tag{5.16}\end{equation}</div>
+<p>Utilisons la fonction delta pour intégrer sur <span class="m">\(\pv _3\)</span> : </p><div class="equation"><a id="x25-35003r17"></a>\begin{equation} \Gamma = \int \mes {p_2}{} {|\Mcal _{fi}|^2\over 8m_1} {(2\pi )\delta \left (m_1-\sqrt {p^2+m_2^2}-\sqrt {p^2+m_3^2}\right )\over \sqrt {p^2+m_2^2}\sqrt {p^2+m_3^2}} \tag{5.17}\end{equation}</div>
+<p>où on a utilisé le fait que <span class="m">\(\pv _3^2=\pv _2^2\)</span> et où on pose simplement <span class="m">\(p=|\pv _2|\)</span>. Il est clair, par symétrie, que l’amplitude ne peut pas
+dépendre de la direction de <span class="m">\(\pv _2\)</span>. On peut donc intégrer sur les angles et on trouve </p><div class="equation"><a id="x25-35004r18"></a>\begin{equation} \Gamma = \int p^2\dr p {|\Mcal _{fi}|^2\over 8\pi m_1} {\delta \left (m_1-\sqrt {p^2+m_2^2}-\sqrt {p^2+m_3^2}\right )\over \sqrt {p^2+m_2^2}\sqrt {p^2+m_3^2}} \tag{5.18}\end{equation}</div>
+<p>La dernière intégrale se fait facilement si on procède au changement de variable suivant : on pose
+</p><div class="equation" id="eq-Edelta"><a id="x25-35005r19"></a>\begin{equation} E = \sqrt {p^2+m_2^2}+\sqrt {p^2+m_3^2}  \tag{5.19}\end{equation}</div>
+<p>alors </p><div class="equation"><a id="x25-35006r20"></a>\begin{equation} \del Ep = {p\over \sqrt {p^2+m_2^2}} + {p\over \sqrt {p^2+m_3^2}} = {Ep\over \sqrt {p^2+m_2^2}\sqrt {p^2+m_3^2}} \tag{5.20}\end{equation}</div>
+<p>On trouve ensuite </p><div class="equation" id="eq-eq-desintegration"><a id="x25-35007r21"></a>\begin{equation} \Gamma = \int _{m_2+m_3}^\infty \dr E\,p {|\Mcal _{fi}|^2\over 8\pi m_1 E} \delta (m_1-E) \quad \boxEq {= |\pv _2|{|\Mcal _{fi}|^2\over 8\pi m_1^2}} \tag{5.21}\end{equation}</div>
+<p>pourvu que les impulsions des deux produits permettent à leur énergie totale <span class="m">\(E\)</span> d’être égale à <span class="m">\(m\)</span>, c’est-à-dire que la
+                                                                                         
+                                                                                         
+désintégration soit énergétiquement possible. Dans cette formule <span class="m">\(|\pv _2|\)</span> est la quantité de mouvement de l’un ou l’autre
+des produits de la désintégration, dans le référentiel de la particule instable. Ce résultat est très simple et pourtant
+très général, car nous n’avons pas besoin de connaitre la forme détaillée de l’amplitude <span class="m">\(\Mcal _{fi}\)</span> pour le
+démontrer.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse19.html"></a>  
+ 
+</details></details>
+<details class="section" open><summary><h2 id="loi-exponentielle-de-desintegration"><span class="num">C</span>   <a id="x26-36000C"></a>Loi exponentielle de désintégration</h2></summary>
+
+
+<p>Le processus de désintégration est caractérisé principalement par le taux de désintégration <span class="m">\(\Gamma \)</span>. Une
+probabilité constante de transition par unité de temps mène directement à une loi exponentielle de
+désintégration : si <span class="m">\(N(t)\)</span> représente la population de particules se désintégrant à un instant <span class="m">\(t\)</span>, alors le nombre de
+désintégrations ayant lieu entre les temps <span class="m">\(t\)</span> et <span class="m">\(t+\dr t\)</span> est <span class="m">\(N(t)\Gamma \dr t\)</span>. Donc on trouve l’équation différentielle suivante :
+</p><div class="equation"><a id="x26-36001r22"></a>\begin{equation} N(t+\dr t) = N(t) - \Gamma N \dr t \implies \del N t = -\Gamma N \tag{5.22}\end{equation}</div>
+<p>dont la solution est la loi exponentielle </p><div class="equation"><a id="x26-36002r23"></a>\begin{equation} N(t) = N(0) \er ^{-\Gamma t} \tag{5.23}\end{equation}</div>
+<p>où <span class="m">\(N(0)\)</span> est le nombre de particules au temps <span class="m">\(t=0\)</span>.
+</p><p>Quelques définitions :
+     </p><dl class="description"><dt class="description"><a id="x26-36003xC"></a>
+<strong>vie moyenne</strong> </dt><dd class="description">
+     <p><span class="m">\(\tau =1/\Gamma \)</span>. Durée moyenne de la vie d’une particule.
+     </p></dd><dt class="description"><a id="x26-36004xC"></a>
+<strong>Demi-vie </strong>ou <strong>période</strong> </dt><dd class="description">
+     <p><span class="m">\(t_{1/2} = \tau \ln 2\)</span>, temps au bout duquel la moitié de la population initiale s’est désintégrée.</p></dd></dl>
+<p>Remarques :
+     </p><ol><li>La loi exponentielle est statistique. Il s’agit de probabilités. Lorsque la population de particules n’est
+     pas très grande, les fluctuations peuvent être importantes. Ces fluctuations sont gouvernées par la
+     loi de Poisson (voir l’annexe <a href="#annexe-distribution-de-poisson">5.E</a>).
+     </li><li>L’<em>activité  </em><span class="m">\(I\)</span>  (ou  intensité)  d’une  source  radioactive  est  définie  simplement  comme  le  nombre  de
+     désintégrations par unité de temps. Dans le cas d’un échantillon ne contenant qu’une espèce de
+     particule instable, <span class="m">\(I=\Gamma N=-\dr N/\dr t\)</span>. L’activité se mesure fondamentalement en secondes inverses : un <em>Becquerel </em>(Bq)
+     est l’activité d’une source qui produit une désintégration par seconde. Un <em>Curie </em>(Ci) est l’activité
+     d’un gramme de radium pur, soit <span class="m">\({3{,}7\times 10^{10}\,\mathrm {Bq}}\)</span>.
+     </li><li>La loi exponentielle suppose qu’aucun processus de régénération n’existe. En général, un noyau instable est
+     lui-même le fruit de la désintégration d’un autre noyau. Les équations de population d’espèces sont dans ce
+     cas plus complexes, mais impliquent toujours des fonctions exponentielles. Par exemple, si un noyau 1 se
+     désintègre en un noyau 2 avec un taux <span class="m">\(\Gamma _1\)</span>, et que le noyau 2 se désintègre en autre chose avec un taux <span class="m">\(\Gamma _2\)</span>, les
+                                                                                         
+                                                                                         
+     populations <span class="m">\(N_1\)</span> et <span class="m">\(N_2\)</span> des deux espèces seraient régies par les équations différentielles suivantes :
+     <div class="equation"><a id="x26-36008r24"></a>\begin{equation}\begin{aligned} \del {N_1}t &amp;= -\Gamma _1 N_1 \\ \del {N_2}t &amp;= -\Gamma _2 N_2 -\del {N_1}t = -\Gamma _2 N_2 +\Gamma _1 N_1 \end{aligned}\tag{5.24}\end{equation}</div>
+
+     <p>et des modèles plus complexes sont possibles.
+     </p></li><li>La loi exponentielle est étroitement liée à l’existence du continuum d’états finaux <span class="m">\(|f\R \)</span>. S’il n’y avait qu’un seul
+     état final de même énergie que l’état initial, il n’y aurait pas décroissance exponentielle de l’état initial, mais
+     plutôt oscillation entre les deux états (les oscillations de Rabi). La notion subtile de <em>décohérence </em>intervient
+     également.
+     </li><li>Une particule ou noyau instable peut avoir plusieurs modes de désintégration, c’est-à-dire plusieurs types
+     de produits. Dans ce cas, chaque mode est caractérisé par son propre taux de désintégration. Par exemple, si
+     deux modes sont possibles, deux taux (<span class="m">\(\Gamma _1\)</span> et <span class="m">\(\Gamma _2\)</span>) existent et le taux total de désintégration en est la somme : <span class="m">\(\Gamma =\Gamma _1+\Gamma _2\)</span>.
+     Dans un intervalle de temps donné, le rapport des nombres <span class="m">\(N_1\)</span> et <span class="m">\(N_2\)</span> de désintégrations des deux types et
+     <span class="m">\(N_1/N_2 = \Gamma _1/\Gamma _2\)</span>.</li></ol>
+                                                                                         
+                                                                                         
+
+<a id="tailtse20.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="relation-dincertitude-tempsenergie"><span class="num">D</span>   <a id="x27-37000D"></a>Relation d’incertitude temps-énergie</h2></summary>
+
+
+<p>Une particule instable, par définition, n’est pas dans un état propre de l’énergie. Une mesure de l’énergie de cette
+particule sera donc entachée d’une incertitude. Nous allons montrer dans cette section que cette incertitude <span class="m">\(\Delta E\)</span> est
+reliée au temps de vie <span class="m">\(\tau \)</span> par la relation </p><div class="equation"><a id="x27-37001r25"></a>\begin{equation} \tau \;\Delta E \sim 1 \tag{5.25}\end{equation}</div>
+<p>Commençons par remarquer que si un état quantique <span class="m">\(|\psi \R \)</span> est instable, c’est que sa projection sur sa valeur initiale
+décroit exponentiellement. Autrement dit, </p><div class="equation"><a id="x27-37002r26"></a>\begin{equation} \L \psi (0)|\psi (t)\R = \er ^{-iE_0t}\er ^{-\Gamma t/2} \tag{5.26}\end{equation}</div>
+<p>où <span class="m">\(E_0\)</span> est l’énergie approximative de l’état et <span class="m">\(\Gamma \)</span> le taux de désintégration. En effet, la probabilité de trouver le système
+au temps <span class="m">\(t\)</span> dans le même état où il était au temps <span class="m">\(t=0\)</span> est </p><div class="equation"><a id="x27-37003r27"></a>\begin{equation} |\L \psi (0)|\psi (t)\R |^2 = \er ^{-\Gamma t} \tag{5.27}\end{equation}</div>
+<p>ce qui correspond bien à la notion de vie moyenne <span class="m">\(\tau =\Gamma ^{-1}\)</span>.
+</p><p>Introduisons ici le concept de <em>fonction spectrale </em><span class="m">\(A(E)\)</span> associée à l’état <span class="m">\(|\psi \R \)</span>. Si on désigne par <span class="m">\(|n\R \)</span> les véritables états
+stationnaires du système physique étudié (donc les états propres du hamiltonien complet), la fonction spectrale <span class="m">\(A(E)\)</span>
+est la probabilité qu’une mesure de l’énergie dans l’état <span class="m">\(|\psi \R \)</span> donne <span class="m">\(E\)</span> : </p><div class="equation"><a id="x27-37004r28"></a>\begin{equation} A(E) = \L \psi |\delta (E-H)|\psi \R = \sum _n \delta (E-E_n)|\L \psi |n\R |^2 \tag{5.28}\end{equation}</div>
+<p>La fonction spectrale est reliée à la <em>résolvante </em><span class="m">\(G(z)\)</span>, définie comme suit : </p><div class="equation"><a id="x27-37005r29"></a>\begin{equation} G(z) = \L \psi |{1\over z-H}|\psi \R \tag{5.29}\end{equation}</div>
+<p>où <span class="m">\(z\)</span> est une variable complexe. En effet, on montre sans peine que </p><div class="equation"><a id="x27-37006r30"></a>\begin{equation} A(E) = -{1\over \pi }\lim _{\eta \to 0^+}\IM G(E+i\eta ) \tag{5.30}\end{equation}</div>
+<p>Il suffit pour cela d’exprimer la résolvante en fonction de la base des états <span class="m">\(|n\R \)</span> : </p><div class="equation"><a id="x27-37007r31"></a>\begin{equation} G(z) = \sum _n |\L \psi |n\R |^2 {1\over z-E_n} \tag{5.31}\end{equation}</div>
+<p>et de constater que </p><div class="equation"><a id="x27-37008r32"></a>\begin{equation} -{1\over \pi }\IM {1\over E-E_n+i\eta } = {1\over \pi }{\eta \over (E-E_n)^2+\eta ^2} \tag{5.32}\end{equation}</div>
+<p>Or, la fonction </p><div class="equation"><a id="x27-37009r33"></a>\begin{equation} {1\over \pi }{\eta \over x^2+\eta ^2} \tag{5.33}\end{equation}</div>
+<p>tend vers la fonction <span class="m">\(\delta (x)\)</span> quand <span class="m">\(\eta \to 0^+\)</span>. Donc, dans cette limite, on retrouve bien la fonction spectrale.
+</p><p>D’autre part, si on calcule la <em>fonction d’autocorrélation </em></p><div class="equation"><a id="x27-37010r34"></a>\begin{equation} S(E) = \int _0^\infty \dr t\;\er ^{iEt-\eta t} \L \psi (0)|\psi (t)\R \qquad (\eta \to 0^+) \tag{5.34}\end{equation}</div>
+<p>on trouve </p><div class="equation"><a id="x27-37011r35"></a>\begin{equation} S(E) = \sum _n {i\over E-E_n+i\eta }|\L \psi |n\R |^2 = i G(E+i\eta ) \tag{5.35}\end{equation}</div>
+<p>Donc on peut retrouver la fonction spectrale <span class="m">\(A(E)\)</span> en calculant <span class="m">\(S(E)\)</span>. Pour un état en décroissance exponentielle, on a
+justement </p><div class="equation"><a id="x27-37012r36"></a>\begin{equation} S(E) = \int _0^\infty \dr t\; \er ^{-iE_0t-\Gamma t/2}\er ^{iEt-\eta t} = {i\over E-E_0+i\Gamma /2} \tag{5.36}\end{equation}</div>
+<p>Notons que nous avons pu prendre la limite <span class="m">\(\eta \to 0\)</span> dès à présent, car <span class="m">\(\Gamma \)</span> joue le même rôle que <span class="m">\(\eta \)</span> dans l’intégration, et donc
+le facteur de convergence <span class="m">\(\er ^{-\eta t}\)</span> n’est plus nécessaire. Ceci correspond à une résolvante </p><div class="equation"><a id="x27-37013r37"></a>\begin{equation} G(z) = {1\over z-E_0+i\Gamma /2} \tag{5.37}\end{equation}</div>
+<p>et donc à une fonction spectrale </p><div class="equation"><a id="x27-37014r38"></a>\begin{equation} A(E) = {1\over 2\pi }{\Gamma \over (E-E_0)^2+(\Gamma /2)^2} \style{background:url('figs/lorentzienne.svg') center/contain no-repeat}{\Space{19.6em}{6.78em}{6.28em}} \tag{5.38}\end{equation}</div>
+<p>On constate que <span class="m">\(\Gamma \)</span> est la largeur à mi-hauteur de la lorentzienne : <span class="m">\(A(E_0+\Gamma /2)=\hf A(E_0)\)</span>.
+</p><p>Résumons : si on effectue une mesure de l’énergie du système, on ne trouvera pas toujours l’énergie
+approximative <span class="m">\(E_0\)</span>, mais plutôt une distribution de probabilité de l’énergie donnée par une courbe lorentzienne dont
+la largeur à mi-hauteur est le taux de désintégration <span class="m">\(\Gamma \)</span> de l’objet considéré. Il arrive souvent que la vie moyenne
+d’une particule instable soit mesurée de cette manière, en accumulant des statistiques sur des mesures de son
+énergie. En pratique, il y a aussi une erreur expérimentale (liée à la précision des instruments) sur
+l’énergie : on parle alors de <em>largeur extrinsèque</em>, s’appliquant généralement à une forme gaussienne. Par
+contre, si la résolution de l’instrument est suffisante, on peut avoir accès à la <em>largeur intrinsèque
+</em><span class="m">\(\Gamma \)</span>.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse21.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="annexe-distribution-de-poisson"><span class="num">E</span>   <a id="x28-38000E"></a>Annexe : distribution de Poisson</h2></summary>
+
+
+<p>Nous allons montrer dans cette annexe que si une désintégration se produit en moyenne <span class="m">\(\lambda \)</span> fois dans un intervalle
+de temps donné, alors la probabilité qu’elle se produise <span class="m">\(k\)</span> fois dans cet intervalle est donnée par la distribution de
+Poisson </p><div class="equation" id="eq-eq-PoissonDist"><a id="x28-38001r39"></a>\begin{equation} P(k) = \frac {\lambda ^k\er ^{-\lambda }}{k!} \tag{5.39}\end{equation}</div>
+<p>En outre, nous allons montrer que la variance du nombre <span class="m">\(k\)</span> de désintégrations dans ce même intervalle de temps est
+<span class="m">\(\sigma _k^2 = \lambda \)</span>.
+</p><p>Commençons par diviser l’intervalle de temps en <span class="m">\(n\)</span> sous-intervalles égaux, où <span class="m">\(n\)</span> est suffisamment grand
+pour qu’on puisse négliger la possibilité que deux désintégrations se produisent à l’intérieur d’un
+même sous-intervalle. La probabilité qu’une désintégration se produise dans un sous-intervalle est
+alors <span class="m">\(\lambda /n\)</span>, et la probabilité que <span class="m">\(k\)</span> désintégrations se produisent dans l’intervalle total est donné par la
+distribution binomiale, puisque les différentes désintégrations sont des évènements indépendants :
+</p><div class="equation"><a id="x28-38002r40"></a>\begin{equation} B(n,k) = \frac {n!}{k!(n-k)!}\pfrac \lambda n^k\left (1-\frac \lambda n\right )^{n-k} \tag{5.40}\end{equation}</div>
+<p>Cette probabilité est le nombre de combinaisons possibles de <span class="m">\(k\)</span> sous-intervalles avec désintégration parmi <span class="m">\(n\)</span>
+sous-intervalles possibles, fois la probabilité que ces <span class="m">\(k\)</span> sous-intervalles contiennent une désintégration et que les <span class="m">\(n-k\)</span>
+autres n’en contiennent pas.
+</p><p>Il faut ensuite prendre la limite <span class="m">\(n\to \infty \)</span>, pour respecter la condition essentielle qu’un même sous-intervalle ne puisse
+contenir plus qu’une désintégration. Or, dans cette limite, </p><div class="equation"><a id="x28-38003r41"></a>\begin{equation} \frac {n!}{k!(n-k)!} = \frac {n(n-1)(n-2)\cdots (n-k+1)}{k!} \to \frac {n^k}{k!} \tag{5.41}\end{equation}</div>
+<p>alors que </p><div class="equation"><a id="x28-38004r42"></a>\begin{equation} \left (1-\frac \lambda n\right )^{n-k} = \left (1-\frac \lambda n\right )^n \left (1-\frac \lambda n\right )^{-k} \to \er ^{-\lambda }\cdot 1 \tag{5.42}\end{equation}</div>
+<p>Donc au total </p><div class="equation"><a id="x28-38005r43"></a>\begin{equation} \lim _{n\to \infty } B(n,k) = \lim _{n\to \infty } \frac {n^k}{k!} \pfrac \lambda n^k \er ^{-\lambda } = \frac {\lambda ^k\er ^{-\lambda }}{k!} \tag{5.43}\end{equation}</div>
+<p>et nous obtenons bel et bien la distribution de Poisson (<a href="#eq-eq-PoissonDist">5.39</a>).
+</p><p>Calculons maintenant les premiers moments de cette distribution. Pour ce faire, considérons la fonction
+génératrice des moments : </p><div class="equation"><a id="x28-38006r44"></a>\begin{equation} M(t) \define \sum _{k=0}^\infty \er ^{tk}P(k) = \sum _{k=0}^\infty \er ^{tk}\frac {\lambda ^k\er ^{-\lambda }}{k!} = \sum _{k=0}^\infty \frac {(\er ^t\lambda )^k\er ^{-\lambda }}{k!} = \er ^{-\lambda }\er ^{\er ^t\lambda } = \er ^{\lambda (\er ^t-1)} \tag{5.44}\end{equation}</div>
+<p>D’après la définition de cette fonction génératrice, la normalisation de la distribution est <span class="m">\(M(0)\)</span>, sa moyenne est <span class="m">\(M'(0)\)</span> et la
+moyenne du carré de <span class="m">\(k\)</span> est <span class="m">\(M''(0)\)</span>, etc. Or, on vérifie que </p><div class="equation"><a id="x28-38007r45"></a>\begin{equation} M(0) = 1 \Quad M'(t) = \lambda \er ^t\er ^{\lambda (\er ^t-1)} \Quad M''(t) = \left (\lambda \er ^t + [\lambda \er ^t]^2 \right )\er ^{\lambda (\er ^t-1)} \tag{5.45}\end{equation}</div>
+<p>et donc <span class="m">\(\L k\R = M'(0) = \lambda \)</span>, alors que la variance est </p><div class="equation"><a id="x28-38008r46"></a>\begin{equation} \sigma _k^2 = M''(0) - [M'(0)]^2 = (\lambda +\lambda ^2) - \lambda ^2 = \lambda \tag{5.46}\end{equation}</div>
+<p>l’écart-type de la distribution de Poisson est donc <span class="m">\(\sqrt \lambda \)</span>.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Les désintégrations et les collisions (<a href="#eq-fig-processus">5.1</a>) font passer le système d’un état initial <span class="m">\(|i\R \)</span> à un état final <span class="m">\(|f\R \)</span>. On
+     sépare le hamiltonien en <span class="m">\(H=H_0+V\)</span> : les particules libres sont les états propres de <span class="m">\(H_0\)</span>, et c’est l’<em>interaction </em><span class="m">\(V\)</span> qui
+     les transforme. Une particule instable est donc une particule dont l’état est propre de <span class="m">\(H_0\)</span> mais non de <span class="m">\(H\)</span>
+     – exactement comme un état excité de l’atome d’hydrogène, instable dès qu’on inclut son couplage
+     au champ électromagnétique.
+     </li><li>Si <span class="m">\(V\)</span> est petit devant <span class="m">\(H_0\)</span> – condition sans laquelle la notion même de particule perdrait son sens –, la
+     théorie des perturbations dépendantes du temps donne la <em>règle d’or de Fermi</em> (<a href="#eq-regledor">5.2</a>), où l’amplitude <span class="m">\(M_{fi}=\L f|V|i\R \)</span>
+     au premier ordre s’enrichit aux ordres suivants de sommes sur des états intermédiaires (<a href="#eq-eq-MfiPT">5.4</a>).
+     </li><li>Pour une désintégration en <span class="m">\(N-1\)</span> produits, les états finaux forment un continuum et il faut intégrer sur
+     l’espace des phases. La conservation de l’impulsion factorise l’amplitude selon (<a href="#eq-eq-Mcalfi">5.6</a>), ce qui définit <span class="m">\(\Mcal _{fi}\)</span>;
+     c’est la normalisation discrète qui est la plus sûre pour compter les états et pour élever au carré un
+     delta de Kronecker (<a href="#eq-eq-Mcalfi2">5.7</a>). Les deux fonctions delta se combinent alors en un unique <span class="m">\(\delta ^4\)</span> (<a href="#eq-eq-dGammaND">5.9</a>).
+     </li><li>Le  passage  à  la  normalisation  continue  introduit  un  facteur  <span class="m">\(\vol ^{-N/2}\)</span>  par  amplitude (<a href="#eq-eq-Mcalfi3">5.10</a>),  qui  élimine
+     exactement les facteurs de volume (<a href="#eq-eq-desint1">5.11</a>). Le passage à la normalisation relativiste (<a href="#eq-eq-NCvsNR">5.13</a>) donne enfin
+     la forme définitive (<a href="#eq-regledorrel1">5.14</a>), où l’amplitude est un invariant de Lorentz.
+     </li><li>Appliquée à une désintégration à deux corps dans le référentiel de la particule instable, cette formule
+     se réduit au résultat remarquablement simple (<a href="#eq-eq-desintegration">5.21</a>), où <span class="m">\(|\pv _2|\)</span> est l’impulsion commune des deux produits.
+     Sa généralité tient à ce qu’on n’a jamais eu besoin de connaitre la forme détaillée de <span class="m">\(\Mcal _{fi}\)</span>.
+     </li><li>Un taux de transition constant mène à la loi exponentielle <span class="m">\(N(t)=N(0)\er ^{-\Gamma t}\)</span>, d’où la vie moyenne <span class="m">\(\tau =1/\Gamma \)</span> et la demi-vie
+     <span class="m">\(t_{1/2}=\tau \ln 2\)</span>. Cette loi est statistique – les fluctuations obéissent à la loi de Poisson –, elle suppose l’absence
+     de régénération, et elle est liée à l’existence d’un continuum d’états finaux : un état final unique
+     donnerait des oscillations de Rabi. Les taux des différents modes de désintégration s’additionnent.
+     </li><li>L’instabilité  entraine  une  incertitude  sur  l’énergie.  La  <em>fonction  spectrale  </em><span class="m">\(A(E)\)</span>,  partie  imaginaire  de
+     la  résolvante  <span class="m">\(G(z)\)</span>,  s’obtient  par  transformée  de  Fourier  de  la  fonction  d’autocorrélation.  Pour  une
+     décroissance exponentielle, elle est une lorentzienne centrée sur <span class="m">\(E_0\)</span> dont la largeur à mi-hauteur est
+     précisément <span class="m">\(\Gamma \)</span> : mesurer cette <em>largeur intrinsèque </em>est un moyen courant de mesurer une vie moyenne,
+     pourvu que la résolution de l’appareil – la largeur extrinsèque, plutôt gaussienne – le permette.
+     </li><li>En annexe <a href="#annexe-distribution-de-poisson">5.E</a> : si une désintégration se produit en moyenne <span class="m">\(\lambda \)</span> fois par intervalle, la distribution
+     binomiale du nombre d’occurrences tend, dans la limite de sous-intervalles infiniment courts, vers
+     la distribution de Poisson (<a href="#eq-eq-PoissonDist">5.39</a>). La fonction génératrice <span class="m">\(M(t)=\er ^{\lambda (\er ^t-1)}\)</span> en donne les moments : la moyenne et la
+     variance valent toutes deux <span class="m">\(\lambda \)</span>, et l’écart-type <span class="m">\(\sqrt \lambda \)</span>.</li></ol>
+</div>
+
+
+<a id="tailtse22.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes1"><span class="num">F</span>   <a id="x29-39000F"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x29-39001r1"></a>
+<a id="x29-39002x1"></a>
+<p><span class="boite-num">Problème 5.1</span> Droites de Kurie
+</p>
+</div>
+<p>Dans ce problème nous allons étudier la cinématique de l’émission <span class="m">\(\b \)</span> par un noyau. On considère un noyau instable
+(masse <span class="m">\(M\)</span>) qui se désintègre en émettant un électron (masse <span class="m">\(m_e\)</span>), un neutrino (masse <span class="m">\(m_\nu \)</span> qu’on suppose non nulle dans les
+calculs) et un noyau de masse <span class="m">\(M'\)</span>. Les masses des noyaux sont très grandes par rapport à <span class="m">\(m_e\)</span> ou <span class="m">\(m_\nu \)</span>. Une énergie <span class="m">\(E\)</span> est
+libérée par la désintégration, c’est-à-dire que </p><div class="equation"><a id="x29-39003r47"></a>\begin{equation} E = (M-M') \tag{5.47}\end{equation}</div>
+
+<p>Cette énergie sert à créer l’électron, le neutrino et à donner de l’énergie cinétique aux trois produits
+(électron, neutrino et noyau). On suppose que <span class="m">\(E\ll M\)</span> et que les noyaux, en tout temps, demeurent non
+relativistes.
+</p><p>Une théorie de l’émission <span class="m">\(\b \)</span> a été proposée en 1934 par
+E. Fermi.<span class="footnote-mark"><a href="#fn1x5" id="fn1x5-bk"><sup class="textsuperscript">1</sup></a></span><a id="x29-39004f1"></a>
+Une modification de cette théorie fut ensuite proposée par Feynman et Gell-Mann dans les années
+1950. Le cadre de cette théorie permet de calculer l’amplitude invariante suivante pour le processus :
+</p><div class="equation"><a id="x29-39006r48"></a>\begin{equation} |\Mcal |^2 = \mathcal {G}^2 (p_1\cdot p_2)(p_3\cdot p_4) \tag{5.48}\end{equation}</div>
+
+<p>où <span class="m">\(p_i\)</span> est la quadri-impulsion de la particule <span class="m">\(i\)</span>, <span class="m">\(m_i\)</span> sa masse, et <span class="m">\(\mathcal {G}\)</span> est une constante ayant les unités d’une surface. les
+particules 1 et 3 représentent les deux noyaux (avant et après la désintégration) alors que les particules 2 et 4 sont
+l’électron et le neutrino.
+</p><p><span class="partie">A</span> Expliquer pourquoi on peut négliger l’énergie cinétique du noyau produit, par rapport à celle
+donnée au neutrino et à l’électron. Autrement dit, l’électron et le neutrino se partagent l’énergie
+<span class="m">\(E\)</span>.
+</p><p><span class="partie">B</span> Pour une énergie libérée <span class="m">\(E\)</span> fixe, quel est l’intervalle de valeurs possibles pour l’énergie de l’électron?
+</p><p><span class="partie">C</span> La quantité de mouvement de l’électron émis n’est pas fixe, mais on peut définir un taux d’émission par
+intervalle de quantité de mouvement de l’électron. Montrez que le taux d’émission par unité de quantité de
+mouvement de l’électron est </p><div class="equation"><a id="x29-39007r49"></a>\begin{equation} \del \Gamma {|\pv _e|} = {\mathcal {G}^2\over 32\pi ^3} \pv _e^2 (E-E_e) \sqrt {(E-E_e)^2-m_\nu ^2} \tag{5.49}\end{equation}</div>
+
+                                                                                         
+                                                                                         
+<p>Vous devez pour cela faire l’approximation que les masses des noyaux (<span class="m">\(M\)</span> et <span class="m">\(M'\)</span>) sont beaucoup plus grandes que
+l’énergie libérée.
+</p><p><span class="partie">D</span> Il découle de la partie précédente qu’un graphique de <span class="m">\(\sqrt {\dr \Gamma /\dr |\pv _e|}/|\pv _e|\)</span> en fonction de <span class="m">\(E_e\)</span> est une droite (dite <em>droite de
+Kurie</em><span class="footnote-mark"><a href="#fn2x5" id="fn2x5-bk"><sup class="textsuperscript">2</sup></a></span><a id="x29-39008f2"></a>)
+si la masse du neutrino est nulle. Faites un tel graphique (par exemple, à l’aide de Mathematica) pour les
+paramètres suivants : E = 1,1 <span class="m">\(m_e\)</span> et <span class="m">\(m_\nu /m_e=\)</span> 0, 0,01 et 0,05. Ne vous préoccupez pas du préfacteur <span class="m">\(\mathcal {G}^2/32\pi ^3\)</span>. L’analyse
+des droites de Kurie obtenues expérimentalement a permis d’obtenir une limite supérieure de \(2\mathord {,}2\) \(\mathrm {eV}\) à la
+masse des neutrinos. L’expérience KATRIN, en Allemagne, qui procède à une mesure très précise
+de la fin du spectre de désintégration du tritium, a depuis abaissé cette limite à \(0\mathord {,}45\) \(\mathrm {eV}\) (à <span class="m">\(90\,\mathrm {\%}\)</span> de niveau de
+confiance).<span class="footnote-mark"><a href="#fn3x5" id="fn3x5-bk"><sup class="textsuperscript">3</sup></a></span><a id="x29-39010f3"></a>
+</p>
+</div>
+<p>–
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> L’énergie donnée au noyau est nécessairement petite en comparaison de son énergie de repos <span class="m">\(M'\)</span>, car par
+hypothèse <span class="m">\(E\ll M\)</span>. Donc le noyau est en régime non relativiste. Dans ce cas, son énergie cinétique est <span class="m">\(p^2/2M'\)</span>. Considérons le
+cas extrême où le neutrino a une quantité de mouvement nulle (et donc une énergie minimale <span class="m">\(m_\nu \)</span>). Dans ce cas, la
+quantité de mouvement du noyau est égale en grandeur à celle de l’électron, et l’énergie cinétique totale est
+</p><div class="equation"><a id="x29-39012r23"></a>\begin{equation} T = \frac {p^2}{2M'} + \sqrt {p^2+m_e^2} -m_e \ll M' \tag{S.23}\end{equation}</div>
+
+<p>Posons <span class="m">\(x=p/M'\)</span>. L’inégalité ci-dessus peut se récrire ainsi, après l’avoir divisé par <span class="m">\(p\)</span> : </p><div class="equation"><a id="x29-39013r24"></a>\begin{equation} \frac x2 + \sqrt {1+\pfrac {m_e}{p}^2} - \frac {m_e}p \ll \frac 1x \tag{S.24}\end{equation}</div>
+
+<p><span class="m">\(x\)</span> doit être très petit, sinon le membre de droite ne serait pas beaucoup plus grand que le membre de gauche.
+Considérons premièrement le régime non relativiste pour l’électron; dans ce cas, l’énergie cinétique de
+l’électron est simplement <span class="m">\(p^2/2m_e\)</span>, ce qui est beaucoup plus grand que celle du noyau en raison du rapport
+des masses <span class="m">\(M'/m_e\)</span> qui est très élevé. À l’opposé, si l’électron est très relativiste, son énergie cinétique est
+</p><div class="equation"><a id="x29-39014r25"></a>\begin{equation} \sqrt {p^2+m^2}-m \approx p \tag{S.25}\end{equation}</div>
+
+<p>et alors le rapport des énergies cinétiques entre le noyau et l’électron est <span class="m">\(p/2M' = x/2\)</span>, qui est également petit. Donc l’énergie
+cinétique du noyau est négligeable en comparaison de celle de l’électron, dans le régime non relativiste comme
+dans le régime ultrarelativiste.
+</p><p><span class="partie">B</span> L’énergie cinétique de l’électron peut être nulle dans le cas limite : le neutrino a alors une énergie <span class="m">\(E-m_e\)</span> (la
+conservation de la quantité de mouvement étant assurée par le recul du noyau). Dans l’autre extrême, la quantité
+de mouvement du neutrino peut être nulle, et l’énergie de l’électron est alors <span class="m">\(E-m_\nu \)</span>. L’énergie de l’électron varie donc
+dans l’intervalle <span class="m">\([m_e,E-m_\nu ]\)</span>, et son énergie cinétique dans l’intervalle <span class="m">\([0,E-m_\nu -m_e]\)</span>.
+</p><p><span class="partie">C</span> Comme les deux noyaux sont non relativistes, posons <span class="m">\(p_1=(M,0)\)</span> et <span class="m">\(p_3=(M',\pv ')\)</span>, alors que <span class="m">\(p_2=(E_e,\pv _e)\)</span> (électron) et <span class="m">\(p_4=(E_\nu ,\pv _\nu )\)</span> (neutrino). L’amplitude carrée
+donnée en énoncé se simplifie alors en </p><div class="equation"><a id="x29-39015r26"></a>\begin{equation} |\Mcal _{fi}|^2 = \mathcal {G}^2 M E_e(M' E_\nu - \pv '\cdot \pv _\nu ) \tag{S.26}\end{equation}</div>
+
+<p>Estimons la valeur maximum que <span class="m">\(\pv '\cdot \pv _\nu \)</span> peut prendre. En valeur absolue, le produit scalaire est maximum quand les
+deux vecteurs sont parallèles ou antiparallèles et de grandeurs maximales. Cela se produit quand la quantité de
+mouvement de l’électron est nulle (cas limite) et alors <span class="m">\(\pv '=-\pv _\nu \)</span> et ensuite <span class="m">\(- \pv '\cdot \pv _\nu \to \pv _\nu ^2\)</span>. Pour une énergie <span class="m">\(E\)</span> donnée, cette quantité est
+                                                                                         
+                                                                                         
+maximale quand la masse du neutrino est nulle et serait alors égale à <span class="m">\(E_\nu ^2 = E^2\)</span>. Dans ce cas extrême, l’amplitude serait
+</p><div class="equation"><a id="x29-39016r27"></a>\begin{equation} |\Mcal _{fi}|^2 \to \mathcal {G}^2 M E_e(M' E + E^2) \tag{S.27}\end{equation}</div>
+
+<p>et on voit alors que le deuxième terme de la parenthèse serait négligeable devant le premier (<span class="m">\(M'\gg E\)</span>). Donc nous allons
+laisser tomber le deuxième terme et ne considérer que le premier : </p><div class="equation"><a id="x29-39017r28"></a>\begin{equation} |\Mcal _{fi}|^2 \to \mathcal {G}^2 MM' E_e E_\nu \tag{S.28}\end{equation}</div>
+
+<p>Le taux d’émission est donné par la règle d’or de Fermi, sommée sur les états finaux, telle que donnée par
+</p><div class="equation"><a id="x29-39018r29"></a>\begin{equation} \dr \Gamma = |\Mcal _{fi}|^2 {1\over 2M} \mes {p_e}{2E_e}\mes {p_3}{2M'}\mes {p_\nu }{2E_\nu } (2\pi )^4\delta ^4(p_1-p_e-p_3-p_\nu ) \tag{S.29}\end{equation}</div>
+
+<p>On se sert de la fonction delta en impulsion pour éliminer l’intégrale sur <span class="m">\(\pv _3\)</span> : </p><div class="equation"><a id="x29-39019r30"></a>\begin{equation} \dr \Gamma = |\Mcal _{fi}|^2 {1\over 4MM'} \mes {p_e}{2E_e}\mes {p_\nu }{2E_\nu } (2\pi )\delta (M-M'-E_e-E_\nu ) \tag{S.30}\end{equation}</div>
+
+<p>On intègre ensuite sur les directions de <span class="m">\(\pv _e\)</span> et <span class="m">\(\pv _\nu \)</span> (l’amplitude est indépendante des directions) : </p><div class="equation"><a id="x29-39020r31"></a>\begin{equation} \dr \Gamma = |\Mcal _{fi}|^2 {\pv _e^2 \pv _\nu ^2\over 16MM' E_e E_\nu } {(4\pi )^2\over (2\pi )^5}\dr |\pv _e| \dr |\pv _\nu | \delta (M-M'-E_e-E_\nu ) \tag{S.31}\end{equation}</div>
+
+<p>On procède ensuite au changement de variable <span class="m">\(|\pv _\nu | \to E_\nu \)</span>. Comme <span class="m">\(E_\nu ^2 = \pv _\nu ^2+m_\nu ^2\)</span>, la différentielle donne <span class="m">\(2E_\nu \dr E_\nu = 2|\pv _\nu | \dr |\pv _\nu |\)</span> et donc </p><div class="equation"><a id="x29-39021r32"></a>\begin{equation} \dr \Gamma = |\Mcal _{fi}|^2 {\pv _e^2 |\pv _\nu |\over 32\pi ^3 MM' E_e} \dr |\pv _e| \dr E_\nu \delta (M-M'-E_e-E_\nu ) \tag{S.32}\end{equation}</div>
+
+<p>Ceci permet d’intégrer sur <span class="m">\(E_\nu \)</span> et d’éliminer ainsi la dernière fonction delta restante. On peut donc écrire
+</p><div class="equation">\[\begin{aligned} \del \Gamma {|\pv _e|} &amp;= |\Mcal _{fi}|^2 {\pv _e^2 |\pv _\nu |\over 32\pi ^3 MM' E_e} \\ &amp;= \mathcal {G}^2 {\pv _e^2 |\pv _\nu |\over 32\pi ^3} E_\nu \end{aligned}\]</div>
+<p>Mais on peut exprimer tout en fonction de <span class="m">\(E_e\)</span> et de l’énergie libérée <span class="m">\(E\)</span> : <span class="m">\(E_\nu = E-E_e\)</span> et <span class="m">\(|\pv _\nu | = \sqrt {(E-E_e)^2-m_\nu ^2}\)</span>. Donc </p><div class="equation"><a id="x29-39022r33"></a>\begin{equation} \del \Gamma {|\pv _e|} = {\mathcal {G}^2\over 32\pi ^3} \pv _e^2 (E-E_e)\sqrt {(E-E_e)^2-m_\nu ^2} \tag{S.33}\end{equation}</div>
+
+<p><span class="partie">D</span> Voici le graphique en question (l’énergie de l’électron est définie en rapport avec sa masse) :
+</p>
+<div class="rangee">
+<img src="figs/P-KurieFIG.svg" alt="Figure" loading="lazy" style="width:32.7em;aspect-ratio:339.84/198">
+
+</div>
+<p>Remarquons que <span class="m">\(E_e\)</span> varie dans l’intervalle <span class="m">\([m_e,E-m_\nu ]\)</span>.
+</p><p><strong>Remarque : </strong>Le traitement fait dans cet exercice néglige un facteur important en pratique : le fait
+que l’énergie de l’électron détecté n’est pas la même que lorsque l’électron est émis dans le noyau.
+Comme le noyau est positif, l’électron perdra de l’énergie cinétique en s’en éloignant. Ce facteur cause
+une déformation de la droite de Kurie en une courbe, mais il est relativement simple de corriger les
+données expérimentales à l’aide d’un facteur de Coulomb approprié pour retrouver les droites de
+Kurie.
+</p>
+</details>
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x29-39005x1"></a><span class="note-num"><a href="#fn1x5-bk" id="fn1x5">1.</a></span>E. Fermi, Zeitschrift für Physik, <strong>88</strong>, 161 (1934). Une traduction anglaise est disponible : American Journal of Physics <strong>36</strong>, 1150
+(1968).</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x29-39009x2"></a><span class="note-num"><a href="#fn2x5-bk" id="fn2x5">2.</a></span>Oui, c’est un ‘K’. Rien à voir avec Curie.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x29-39011x3"></a><span class="note-num"><a href="#fn3x5-bk" id="fn3x5">3.</a></span>M. Aker <em>et al. </em>(collaboration KATRIN), <a href="https://www.science.org/doi/10.1126/science.adq9592">Science <strong>388</strong>, 180 (2025)</a>.</p></aside> 
+                                            </div> 
+<a id="tailtse23.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="espace_des_phases-complet.html">← 4. États et espace des phases</a><a class="apres" href="collisions-complet.html">6. Collisions et section efficace →</a></nav>
+</main>
+</div>
+</body>
+</html>

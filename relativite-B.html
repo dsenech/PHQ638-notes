@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.B Exemples d’invariants et de quadrivecteurs – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a><ol><li><a href="relativite-A.html"><b>A</b> Transformation de Lorentz</a></li><li><a aria-current="page" href="relativite-B.html"><b>B</b> Exemples d’invariants et de quadrivecteurs</a></li><li><a href="relativite-C.html"><b>C</b> Dynamique relativiste</a></li><li><a href="relativite-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="relativite-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="relativite.html">3. Rappels de relativité restreinte</a></p>
+
+<h2 id="exemples-dinvariants-et-de-quadrivecteurs"><span class="num">B</span>   <a id="x16-17000B"></a>Exemples d’invariants et de quadrivecteurs</h2>
+
+<p><span class="paragraphHead" id="quadrigradient"> <a id="x16-18000"></a><strong>Quadrigradient</strong></span>
+Examinons maintenant comment se transforme l’opérateur gradient augmenté de la dérivée par rapport au temps,
+noté </p><div class="equation"><a id="x16-18001r11"></a>\begin{equation} \d _\mu ~=~ {\d \over \d x^\mu } ~=~\left ( {\d \over \d t}, \D \right ) \tag{3.11}\end{equation}</div>
+<p>Sachant que <span class="m">\(x^\nu = (\Lambda ^{-1})^\nu {}_\mu x'^\mu \)</span> (transformation inverse), on voit que </p><div class="equation"><a id="x16-18002r12"></a>\begin{equation} \d '_\mu = {\d x^\nu \over \d x'^\mu }{\d \over \d x^\nu } = (\Lambda ^{-1})^\nu {}_\mu \d _\nu \tag{3.12}\end{equation}</div>
+<p>et donc que le quadrigradient se transforme comme les composantes covariantes d’un quadrivecteur, ce qui justifie
+la notation utilisée.
+
+</p>
+<p><span class="paragraphHead" id="temps-propre"> <a id="x16-19000"></a><strong>Temps propre</strong></span>
+Le <em>temps propre </em><span class="m">\(\tau \)</span> d’un objet en mouvement est simplement le temps tel qu’il s’écoule dans le référentiel de l’objet.
+Dans le référentiel inertiel <span class="m">\(S'\)</span> qui se déplace avec l’objet à un instant donné, la différentielle de temps propre
+coïncide avec <span class="m">\(dt'\)</span>. Cependant, l’objet peut en général être accéléré de sorte que le référentiel <span class="m">\(S'\)</span> n’est pas le même à
+tous les instants. Quel que soit le référentiel dans lequel on observe l’objet, la différentielle de temps propre peut
+toujours être exprimée comme suit : </p><div class="equation"><a id="x16-19001r13"></a>\begin{equation} \dr \tau = \sqrt {\dr x^\mu \dr x_\mu } = \dr t\sqrt {1-v^2} = {\dr t\over \g } \tag{3.13}\end{equation}</div>
+<p>où <span class="m">\(v\)</span> est la vitesse de l’objet, qui peut dépendre du temps. En effet, dans le référentiel <span class="m">\(S'\)</span>, <span class="m">\(\dr x^\mu \dr x_\mu = \dr \tau ^2\)</span> et de plus l’expression
+ci-haut est invariante, puisque <span class="m">\(\dr x^\mu \dr x_\mu \)</span> est un invariant. Pour obtenir le temps propre total écoulé sur la trajectoire de
+l’objet, on intègre <span class="m">\(\dr \tau \)</span> : </p><div class="equation"><a id="x16-19002r14"></a>\begin{equation} \tau =\int \dr \tau =\int {\dr t\over \g }= \int \dr t~\sqrt {1-v^2} \tag{3.14}\end{equation}</div>
+<p><span class="paragraphHead" id="quadrivitesse"> <a id="x16-20000"></a><strong>Quadrivitesse</strong></span>
+Considérons un objet se déplaçant à une vitesse instantanée <span class="m">\(\vv \)</span>. On définit sa <em>quadrivitesse </em><span class="m">\(u^\mu \)</span> comme
+                                                                                         
+                                                                                         
+</p><div class="equation"><a id="x16-20001r15"></a>\begin{equation} u^\mu = \del {x^\mu }\tau \tag{3.15}\end{equation}</div>
+<p>La différentielle <span class="m">\(\dr \tau \)</span> est invariante, alors que <span class="m">\(\dr x^\mu \)</span> se transforme comme les coordonnées; donc <span class="m">\(u^\mu \)</span> est un quadrivecteur. En
+fonction de la vitesse <span class="m">\(\vv \)</span>, les composantes explicites sont </p><div class="equation" id="eq-quadriVit"><a id="x16-20002r16"></a>\begin{equation} u^\mu :~(\g ,\g \vv )  \tag{3.16}\end{equation}</div>
+<p>Par contraction on obtient l’invariant <span class="m">\(u^\mu u_\mu = 1\)</span>. Le temps propre écoulé le long d’une trajectoire peut alors s’écrire comme
+</p><div class="equation"><a id="x16-20003r17"></a>\begin{equation} \tau =\int \dr \tau = \int u_\mu \dr x^\mu \tag{3.17}\end{equation}</div>
+<p><span class="paragraphHead" id="quadriacceleration"> <a id="x16-21000"></a><strong>Quadriaccélération</strong></span>
+On définit aussi la quadriaccélération </p><div class="equation"><a id="x16-21001r18"></a>\begin{equation} a^\mu = \del {u^\mu }\tau = \g \del {u^\mu }t \tag{3.18}\end{equation}</div>
+<p>L’expression explicite (<a href="#eq-quadriVit">3.16</a>) de la quadrivitesse donne </p><div class="equation"><a id="x16-21002r19"></a>\begin{equation} a^\mu = \left ({(\vv \cdot \av )\over (1-\vv ^2)^2}, {\av \over 1-\vv ^2} + {(\vv \cdot \av )\vv \over (1-\vv ^2)^2}\right ) \tag{3.19}\end{equation}</div>
+<p>À partir de ce quadrivecteur, on peut construire certains invariants. Par exemple, </p><div class="equation"><a id="x16-21003r20"></a>\begin{equation} u_\mu a^\mu = u_\mu \del {u^\mu }\tau = \hf \del {}\tau (u_\mu u^\mu ) = 0 \tag{3.20}\end{equation}</div>
+<p>En utilisant les expressions explicites pour <span class="m">\(u^\mu \)</span> et <span class="m">\(a^\mu \)</span> en fonction des composantes temporelles et spatiales, la condition <span class="m">\(u_\mu a^\mu =0\)</span>
+ressort de manière triviale. Un autre invariant à considérer est <span class="m">\(a^\mu a_\mu \)</span>. On calcule que </p><div class="equation" id="eq-quadriA"><a id="x16-21004r21"></a>\begin{equation} a^\mu a_\mu = -\g ^4\left (\av ^2 + \g ^2(\vv \cdot \av )^2\right )  \tag{3.21}\end{equation}</div>
+<p>Cette quantité est la même dans tous les référentiels, même si les valeurs de <span class="m">\(\vv \)</span> et de <span class="m">\(\av \)</span> dépendent du
+référentiel.
+
+</p>
+<p><span class="paragraphHead" id="quadricourant"> <a id="x16-22000"></a><strong>Quadricourant</strong></span>
+Un autre quadrivecteur est formé par la densité de courant et la densité de charge : </p><div class="equation"><a id="x16-22001r22"></a>\begin{equation} J^\mu :~(\rho ,\Jv ) \tag{3.22}\end{equation}</div>
+<p>Pour s’en convaincre, il suffit d’écrire l’équation de continuité comme </p><div class="equation"><a id="x16-22002r23"></a>\begin{equation} \diver \Jv + \pdel {\rho }{t} = \d _\mu J^\mu = 0 \tag{3.23}\end{equation}</div>
+<p>Comme la conservation de la charge doit être valide dans tous les référentiels et que <span class="m">\(\d _\mu \)</span> est un quadrivecteur, le
+quadricourant <span class="m">\(J^\mu \)</span> en est forcément un lui aussi. Une autre façon de se convaincre que <span class="m">\(J^\mu \)</span> est un quadrivecteur est de
+considérer l’expression de la densité de courant associée à un ensemble de charges ponctuelles en mouvement :
+</p><div class="equation"><a id="x16-22003r24"></a>\begin{equation} \Jv (\rv ) = \sum _i q^{(i)} \vv ^{(i)}\delta (\rv -\rv ^{(i)}) \tag{3.24}\end{equation}</div>
+<p>Ici <span class="m">\(q^{(i)}\)</span>, <span class="m">\(\rv ^{(i)}\)</span> et <span class="m">\(\vv ^{(i)}\)</span> sont respectivement la charge, la position et la vitesse de la <span class="m">\(i^e\)</span> particule. La fonction delta dans la formule
+ci-haut n’est pas un invariant de Lorentz, puisqu’elle est définie par la relation </p><div class="equation"><a id="x16-22004r25"></a>\begin{equation} \int \dr ^3 r^{(i)}~\delta (\rv -\rv ^{(i)}) = 1 \tag{3.25}\end{equation}</div>
+<p>valide dans tous les référentiels et que <span class="m">\(\dr ^3 r\)</span> n’est pas invariant. Cependant, <span class="m">\(\g ^{(i)} \dr ^3 r^{(i)}\)</span> est un invariant, où <span class="m">\(\g ^{(i)}= 1/\sqrt {1-(v^{(i)})^2}\)</span>. La
+                                                                                         
+                                                                                         
+fonction <span class="m">\((1/\g ^{(i)})\delta (\rv -\rv ^{(i)})\)</span> est donc aussi un invariant. Écrivons donc la densité de courant et la densité de charge comme
+</p><div class="equation"><a id="x16-22005r26"></a>\begin{align} \Jv (\rv ) &amp;= \sum _i q^{(i)} \g ^{(i)}\vv ^{(i)} \big [\delta (\rv -\rv ^{(i)})/\g ^{(i)}\big ] \tag{3.26}\\ \rho (\rv ) &amp;= \sum _i q^{(i)} \g ^{(i)} \big [\delta (\rv -\rv ^{(i)})/\g ^{(i)}\big ] \tag{3.27}\end{align}</div>
+<p>En fonction de la quadrivitesse de chaque particule, on a </p><div class="equation" id="eq-eq-4courant"><a id="x16-22006r27"></a>\begin{equation} J^\mu = \sum _i ~q^{(i)} u^{(i)\mu }\big [\delta (\rv -\rv ^{(i)})/\g ^{(i)}\big ] \tag{3.28}\end{equation}</div>
+<p>Comme <span class="m">\(q^{(i)}\)</span> et la fonction delta modifiée sont des invariants, on conclut que <span class="m">\(J^\mu \)</span> est bel et bien un quadrivecteur.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse12.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="relativite-A.html">← Transformation de Lorentz</a><a class="apres" href="relativite-C.html">Dynamique relativiste →</a></nav>
+</main>
+</div>
+</body>
+</html>

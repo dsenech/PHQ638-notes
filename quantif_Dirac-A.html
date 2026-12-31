@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12.A Hamiltonien et relations de commutation – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a><ol><li><a aria-current="page" href="quantif_Dirac-A.html"><b>A</b> Hamiltonien et relations de commutation</a></li><li><a href="quantif_Dirac-B.html"><b>B</b> Fermions et anticommutateurs</a></li><li><a href="quantif_Dirac-C.html"><b>C</b> Hamiltonien de Dirac</a></li><li><a href="quantif_Dirac-D.html"><b>D</b> Antiparticules</a></li></ol><p class="vue"><a href="quantif_Dirac-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="quantif_Dirac.html">12. Quantification du champ de Dirac</a></p>
+
+<h2 id="hamiltonien-et-relations-de-commutation"><span class="num">A</span>   <a id="x68-105000A"></a>Hamiltonien et relations de commutation</h2>
+<p>Appliquons au champ de Dirac la définition générale (<a href="champ_scalaire-B.html#eq-eq-densi_hamil">7.24</a>) du hamiltonien d’un champ : </p><div class="equation" id="eq-eq-Dirac_Ham0"><a id="x68-105001r1"></a>\begin{equation} \Hcal = \sum _\alpha \pi _\alpha \psid _\alpha - \Lcal \mtext {où} \pi _\alpha = \pdel {\Lcal }{\psid _\alpha } \tag{12.1}\end{equation}</div>
+<p>D’après l’expression (<a href="Dirac-A.html#eq-eq-lagrangien-Dirac">11.7</a>) du lagrangien, on trouve </p><div class="equation"><a id="x68-105002r2"></a>\begin{equation} \pi _\alpha = i(\psib \g ^0)_\alpha = i\psi _\alpha ^* \Quad \pi _\alpha ^* = -i\psi _\alpha \tag{12.2}\end{equation}</div>
+<p>Les règles de quantification canonique mènent alors aux relations de commutation suivantes : </p><div class="equation"><a id="x68-105003r3"></a>\begin{equation} [\psi _\alpha (\rv ),\pi _\b (\rv ')] = i\delta _{\alpha \b }\delta (\rv -\rv ') \Quad [\psi _\alpha (\rv ),\pi _\b ^\dg (\rv ')] = 0 \tag{12.3}\end{equation}</div>
+<p>car les variables dynamiques conjuguées complexes sont considérées indépendantes. Notons que la variable
+conjuguée complexe devient, après quantification, l’opérateur conjugué hermitien. Cela revient à écrire
+</p><div class="equation" id="eq-eq-psi_comm0"><a id="x68-105004r4"></a>\begin{equation} [\psi _\alpha (\rv ),\psi _\b ^\dg (\rv ')] = \delta _{\alpha \b }\delta (\rv -\rv ') \Quad [\psi _\alpha (\rv ),\psi _\b (\rv ')] = 0 \tag{12.4}\end{equation}</div>
+<p>Afin de définir l’équivalent pour le champ de Dirac des opérateurs de création et d’annihilation du
+champ scalaire, décomposons le champ de Dirac sur une base de solutions à l’équation de Dirac :
+</p><div class="equation" id="eq-eq-Dirac_mode1"><a id="x68-105005r5"></a>\begin{equation} \psi (\rv ) = \frac 1{\sqrt \vol }\sum _{\pv }\sum _{s=1}^4 c_{\pv ,s} u_{\pv ,s} \er ^{i\pv \cdot \rv } \tag{12.5}\end{equation}</div>
+<p>Cette série peut être considérée comme une définition de nouveaux opérateurs <span class="m">\(c_{\pv ,s}\)</span>. Il est plus pratique d’avoir la
+relation inverse de (<a href="#eq-eq-Dirac_mode1">12.5</a>), ce qui est simple, étant donné que les solutions figurant dans le développement (<a href="#eq-eq-Dirac_mode1">12.5</a>)
+sont orthonormées : </p><div class="equation"><a id="x68-105006r6"></a>\begin{align} c_{\pv ,s} &amp;= \frac 1{\sqrt \vol }\int \dr ^3r\; u^*_{\pv ,s,\alpha }\psi _\alpha (\rv ) \er ^{-i\pv \cdot \rv } \tag{12.6}\\ c^\dg _{\pv ,s} &amp;= \frac 1{\sqrt \vol }\int \dr ^3r\; u_{\pv ,s,\alpha }\psi ^\dg _\alpha (\rv ) \er ^{i\pv \cdot \rv } \tag{12.7}\end{align}</div>
+<p>On peut alors calculer le commutateur suivant : </p><div class="equation"><a id="x68-105007r7"></a>\begin{equation} [c_{\pv ,s}^\dgf ,c^\dg _{\pv ',s'}] = \frac 1{\vol }\int \dr ^3r\; \dr ^3r'\; u^*_{\pv ,s,\alpha } u_{\pv ',s',\b } \er ^{i(\pv '\cdot \rv '-\pv \cdot \rv )} [\psi _\alpha (\rv ),\psi ^\dg _\b (\rv ')] \tag{12.8}\end{equation}</div>
+<p>Les relations de commutation (<a href="#eq-eq-psi_comm0">12.4</a>) nous permettent de simplifier l’expression ci-dessus : </p><div class="equation"><a id="x68-105008r8"></a>\begin{equation} [c_{\pv ,s}^\dgf ,c^\dg _{\pv ',s'}] = \frac 1{\vol }\int \dr ^3r\; u^*_{\pv ,s,\alpha } u_{\pv ',s',\b }\delta _{\alpha \b } \er ^{i\rv \cdot (\pv '-\pv )} \tag{12.9}\end{equation}</div>
+<p>En utilisant les relations d’orthogonalité (<a href="Dirac-C.html#eq-eq-psi_ortho">11.36</a>) et en calculant l’intégrale, on trouve </p><div class="equation" id="eq-eq-psi_comm1"><a id="x68-105009r9"></a>\begin{equation} [c_{\pv ,s}^\dgf ,c^\dg _{\pv ',s'}] = \delta _{\pv ,\pv '} \delta _{ss'} \tag{12.10}\end{equation}</div>
+<p>De même, on déduit, plus facilement, que </p><div class="equation" id="eq-eq-psi_comm2"><a id="x68-105010r10"></a>\begin{equation} [c_{\pv ,s}^\dgf ,c_{\pv ',s'}] = 0 \tag{12.11}\end{equation}</div>
+<p>Ainsi, les règles de quantification canonique mènent à des relations de commutation pour <span class="m">\(c_{\pv ,s}\)</span> et <span class="m">\(c^\dg _{\pv ,s}\)</span> qui sont les
+mêmes que pour les opérateurs de création et d’annihilation du champ scalaire. On pourrait donc,
+logiquement, appliquer les mêmes raisonnements que précédemment et définir les états propres
+</p><div class="equation" id="eq-eq-psi_etats"><a id="x68-105011r11"></a>\begin{equation} |0\R \mtext [2]{,} c^\dg _{\pv ,s}|0\R \mtext [2]{,} c^\dg _{\pv ,s}c^\dg _{\pv ',s'}|0\R \mtext [2]{,~etc.} \tag{12.12}\end{equation}</div>
+
+<a id="tailtse55.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="quantif_Dirac.html">← 12. Quantification du champ de Dirac</a><a class="apres" href="quantif_Dirac-B.html">Fermions et anticommutateurs →</a></nav>
+</main>
+</div>
+</body>
+</html>

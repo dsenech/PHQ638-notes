@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13.B Action du champ électromagnétique et équations de Maxwell – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a><ol><li><a href="EM-A.html"><b>A</b> Particule chargée dans un champ électromagnétique</a></li><li><a aria-current="page" href="EM-B.html"><b>B</b> Action du champ électromagnétique et équations de Maxwell</a></li><li><a href="EM-C.html"><b>C</b> Invariance de jauge en mécanique quantique</a></li><li><a href="EM-D.html"><b>D</b> Couplage minimal</a></li><li><a href="EM-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="EM-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="EM.html">13. Le champ électromagnétique</a></p>
+
+<h2 id="action-du-champ-electromagnetique-et-equations-de-maxwell"><span class="num">B</span>   <a id="x74-113000B"></a>Action du champ électromagnétique et équations de Maxwell</h2>
+<p>Les équations de Maxwell, qui gouvernent le champ électromagnétique, peuvent aussi être dérivées du principe
+de la moindre action. L’action du champ électromagnétique doit s’exprimer en fonction du potentiel <span class="m">\(A_\mu \)</span> et de ses
+dérivées : </p><div class="equation"><a id="x74-113001r13"></a>\begin{equation} S = \int \dr ^4x~\Lcal (A_\mu ,\d _\nu A_\mu ) \tag{13.13}\end{equation}</div>
+<p>Cette action doit contenir deux termes : l’un décrivant la dynamique propre du champ et l’autre décrivant
+l’interaction du champ avec la matière chargée.
+
+</p>
+<p><span class="paragraphHead" id="densite-de-courant"> <a id="x74-114000"></a><strong>Densité de courant</strong></span>
+Ce deuxième terme nous est déjà connu : il s’agit de l’action (<a href="EM-A.html#eq-eq-particule_chargee">13.1</a>) ci-haut. Considérons, pour plus de généralité,
+un gaz de particules chargées, soit <span class="m">\(N\)</span> particules de coordonnées d’espace-temps <span class="m">\(x_\alpha \)</span> et de charges <span class="m">\(e_\alpha \)</span> (<span class="m">\(\alpha =1,2,\dots ,N\)</span>). Chaque
+particule suit une ligne d’univers <span class="m">\(x_\alpha ^\mu (t)\)</span> qui peut s’exprimer en fonction du temps <span class="m">\(t\)</span> d’un référentiel donné.
+L’interaction de ces particules avec le champ électromagnétique est décrite par l’action suivante :
+</p><div class="equation" id="eq-eq-Sem1"><a id="x74-114001r14"></a>\begin{equation} S_1 = -\sum _\alpha e_\alpha \int A_\mu (x_\alpha )\dr x_\alpha ^\mu \tag{13.14}\end{equation}</div>
+<p>Nous allons récrire cette expression comme </p><div class="equation" id="eq-eq-Sem2"><a id="x74-114002r15"></a>\begin{equation} S_1 = -\int \dr ^4x\; J^\mu (x)A_\mu (x) \tag{13.15}\end{equation}</div>
+<p>où </p><div class="equation"><a id="x74-114003r16"></a>\begin{equation} J^\mu (x) = \sum _\alpha e_\alpha \int \dr x_\alpha ^\mu \;\delta ^4(x-x_\alpha ) = \sum _\alpha e_\alpha \int \dr t' \del {x_\alpha ^\mu }{t'} \delta ^4(x-x_\alpha (t')) \tag{13.16}\end{equation}</div>
+<p>où <span class="m">\(x_\alpha (t')\)</span> est considéré comme une fonction du temps <span class="m">\(t' = x_\alpha ^0\)</span>, qu’on note ainsi pour le distinguer temporairement du temps <span class="m">\(t\)</span>
+qui figure dans la coordonnée d’espace-temps <span class="m">\(x\)</span>. La substitution de cette expression dans l’action (<a href="#eq-eq-Sem2">13.15</a>) nous
+redonne trivialement (<a href="#eq-eq-Sem1">13.14</a>). Par contre, si on intègre sur le temps <span class="m">\(t'\)</span>, ce qui se fait immédiatement en raison de la
+partie temporelle de la fonction delta <span class="m">\(\delta ^4(x-x_\alpha (t'))\)</span>, on trouve </p><div class="equation"><a id="x74-114004r17"></a>\begin{equation} J^\mu (x) = \sum _\alpha e_\alpha \del {x_\alpha ^\mu }{t} \delta ^3(\rv -\rv _\alpha (t)) \tag{13.17}\end{equation}</div>
+<p>La composante <span class="m">\(\mu =0\)</span> de cette équation se réduit à </p><div class="equation"><a id="x74-114005r18"></a>\begin{equation} J^0(x) = \sum _\alpha e_\alpha \delta ^3(\rv -\rv _\alpha (t)) = \rho (x) \tag{13.18}\end{equation}</div>
+<p>ce qui constitue bel et bien la densité de charge électrique <span class="m">\(\rho (x)\)</span> associée à ce gaz de particules, et la partie spatiale
+prend la forme </p><div class="equation"><a id="x74-114006r19"></a>\begin{equation} \Jv (x) = \sum _\alpha e_\alpha \vv _\alpha (t) \delta ^3(\rv -\rv _\alpha (t))~, \tag{13.19}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>ce qui est bien la forme attendue de la densité de courant électrique.
+
+</p>
+<p><span class="paragraphHead" id="action-du-champ-electromagnetique-libre"> <a id="x74-115000"></a><strong>Action du champ électromagnétique libre</strong></span>
+Il reste à trouver <span class="m">\(S_0\)</span>, l’action propre du champ, ou la densité lagrangienne correspondante <span class="m">\(\Lcal _0\)</span>. Sachant que les
+équations de Maxwell sont linéaires, il faut que <span class="m">\(\Lcal _0\)</span> soit au plus quadratique en fonction des champs. Il faut
+également que <span class="m">\(\Lcal _0\)</span> soit (i) invariant de Lorentz et (ii) invariant de jauge. La seule possibilité est la suivante :
+</p><div class="equation"><a id="x74-115001r20"></a>\begin{equation} \Lcal _0 = -\frac 1{4} F^{\mu \nu }F_{\mu \nu } = -\frac 1{2}F^{\mu \nu }\d _\mu A_\nu \tag{13.20}\end{equation}</div>
+<p>où <span class="m">\(F_{\mu \nu }\)</span> est le tenseur de Faraday. Le facteur de <span class="m">\(-1/4\)</span> a été ajouté dans le but de retrouver les équations de Maxwell
+dans leur normalisation habituelle par rapport au courant. La densité lagrangienne totale est donc
+</p><div class="equation"><a id="x74-115002r21"></a>\begin{equation} \Lcal = -J^\mu A_\mu -\frac 1{2}F^{\mu \nu }\d _\mu A_\nu \tag{13.21}\end{equation}</div>
+<p>Notons que l’action d’interaction (<a href="#eq-eq-Sem2">13.15</a>) est invariante de jauge, à un terme de surface près. En effet, lors d’une
+transformation de jauge (<a href="EM-A.html#eq-eq-transfo_jauge1">13.2</a>), elle se transforme ainsi : </p><div class="equation"><a id="x74-115003r22"></a>\begin{equation} S'_1 = -\int \dr ^4x\; J^\mu (x)(A_\mu (x) + \d _\mu \xi ) \tag{13.22}\end{equation}</div>
+<p>Le deuxième terme, suite à une intégration par parties, se ramène à </p><div class="equation"><a id="x74-115004r23"></a>\begin{equation} \int \dr ^4x\; \d _\mu J^\mu (x) \xi ~~. \tag{13.23}\end{equation}</div>
+<p>Mais la conservation de la charge électrique impose l’équation de continuité <span class="m">\(\d _\mu J^\mu (x)=0\)</span>, ce qui entraine que
+<span class="m">\(S'_1 = S_1\)</span>.
+</p><p>Notons en plus qu’un terme comme <span class="m">\(A_\mu A^\mu \)</span>, quoiqu’invariant de Lorentz, n’est pas invariant de jauge et est donc
+interdit dans l’action du champ électromagnétique. En effet, suite à une transformation de jauge,
+</p><div class="equation"><a id="x74-115005r24"></a>\begin{equation} A'_\mu A^{\prime \mu } = A_\mu A^\mu + 2A_\mu \d ^\mu \xi + \d _\mu \xi \d ^\mu \xi \tag{13.24}\end{equation}</div>
+<p>et les termes supplémentaires (les deux derniers termes à droite) ne forment pas une dérivée totale.
+<a id="x74-115005rdoc"></a>
+</p><p>Utilisons maintenant le principe de la moindre action pour obtenir les équations du mouvement. Il faut pour cela
+ajouter une variation <span class="m">\(\delta A_\mu \)</span> au quadrivecteur du potentiel et s’assurer que la variation correspondante de l’action est
+nulle au premier ordre. Notons que </p><div class="equation"><a id="x74-115006r25"></a>\begin{equation} \delta (F^{\mu \nu }F_{\mu \nu }) = 2F^{\mu \nu }\delta F_{\mu \nu } = 4F^{\mu \nu }\d _\mu \delta A_\nu \tag{13.25}\end{equation}</div>
+<p>Donc la variation de l’action est </p><div class="equation"><a id="x74-115007r26"></a>\begin{equation} \delta S = \int \dr ^4x~\left \{ -J^\nu \delta A_\nu -F^{\mu \nu }\d _\mu \delta A_\nu \right \} \tag{13.26}\end{equation}</div>
+<p>Le deuxième terme peut être intégré par parties, de la manière suivante : considérant que </p><div class="equation"><a id="x74-115008r27"></a>\begin{equation} F^{\mu \nu }\d _\mu \delta A_\nu = \d _\mu (F^{\mu \nu }\delta A_\nu ) - \d _\mu F^{\mu \nu } \delta A_\nu ~, \tag{13.27}\end{equation}</div>
+<p>le premier terme est une dérivée totale (dans ce cas-ci, une quadridivergence), qui ne contribue pas à la variation
+de l’action. Il reste donc </p><div class="equation"><a id="x74-115009r28"></a>\begin{equation} \delta S = \int \dr ^4x~\left \{ -J^\nu +\d _\mu F^{\mu \nu }\right \} \delta A_\nu \tag{13.28}\end{equation}</div>
+<p>Si cette variation s’annule pour n’importe quelle variation <span class="m">\(\delta A_\nu \)</span>, il faut que le tenseur électromagnétique satisfasse à
+l’équation suivante : </p><div class="equation"><a id="x74-115010r29"></a>\begin{equation} \boxEq {\d _\mu F^{\mu \nu } = J^\nu } \tag{13.29}\end{equation}</div>
+<p>Cette équation constitue une partie des équations de Maxwell : la loi de Gauss et la loi d’Ampère. En
+fonction des composantes électriques et magnétiques du tenseur de Faraday, elle s’exprime ainsi :
+</p><div class="equation"><a id="x74-115011r30"></a>\begin{equation} \diver \Ev = \rho \Quad \rot \Bv - \pdel \Ev t = \Jv \tag{13.30}\end{equation}</div>
+<p>L’autre partie provient de la définition même de <span class="m">\(F_{\mu \nu }\)</span> en fonction de <span class="m">\(A_\mu \)</span> : </p><div class="equation"><a id="x74-115012r31"></a>\begin{equation} \boxEq {\eps _{\mu \nu \la \rho }\d ^\nu F^{\la \rho } = 0} \tag{13.31}\end{equation}</div>
+<p>ce qui s’exprime également comme suit : </p><div class="equation"><a id="x74-115013r32"></a>\begin{equation} \diver \Bv = 0 \Quad \rot \Ev + \pdel \Bv t = 0 \tag{13.32}\end{equation}</div>
+<p>On reconnait la loi qui représente l’absence de charge magnétique ainsi que la loi de Faraday.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse60.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="EM-A.html">← Particule chargée dans un champ électromagnétique</a><a class="apres" href="EM-C.html">Invariance de jauge en mécanique quantique →</a></nav>
+</main>
+</div>
+</body>
+</html>

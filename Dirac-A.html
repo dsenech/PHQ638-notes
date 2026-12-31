@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11.A L’équation de Dirac – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a><ol><li><a aria-current="page" href="Dirac-A.html"><b>A</b> L’équation de Dirac</a></li><li><a href="Dirac-B.html"><b>B</b> Propriétés des matrices de Dirac</a></li><li><a href="Dirac-C.html"><b>C</b> Ondes planes</a></li><li><a href="Dirac-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="Dirac-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="Dirac.html">11. Le champ de Dirac</a></p>
+
+<h2 id="lequation-de-dirac"><span class="num">A</span>   <a id="x63-97000A"></a>L’équation de Dirac</h2>
+<p>Un champ de spineur <span class="m">\(\psi _R\)</span> ou <span class="m">\(\psi _L\)</span> ne peut décrire, en soi, que des particules de spin <span class="m">\(\hf \)</span> sans masse comme les neutrinos. Pour
+décrire une particule massive comme l’électron, nous devons combiner des spineurs droit et gauche. Nous
+devons écrire une densité lagrangienne invariante de Lorentz impliquant à la fois <span class="m">\(\psi _R\)</span> et <span class="m">\(\psi _L\)</span>, à l’aide des
+termes figurant dans (<a href="spin-D.html#eq-LagDirac1">10.59</a>). Si nous demandons en plus que la théorie soit invariante par inversion de
+l’espace (transformation de parité), il faut aussi que la densité lagrangienne reste la même lorsqu’on
+intervertit <span class="m">\(\psi _L\)</span> et <span class="m">\(\psi _R\)</span>. En effet, une inversion de l’espace change la polarisation droite en polarisation gauche
+et vice-versa. Une autre façon de le voir est que l’inversion de l’espace change le signe du vecteur
+vitesse (ou quantité de mouvement) mais préserve l’orientation du vecteur moment cinétique, de
+sorte que l’hélicité <span class="m">\(h=\sv \cdot \ph \)</span> change de signe. La seule possibilité simple pour la densité lagrangienne est
+</p><div class="equation" id="eq-LagDirac2"><a id="x63-97001r1"></a>\begin{equation} \Lcal _D = i\psi _L^\dg \tilde \s ^\mu \d _\mu \psi _L + i\psi _R^\dg \s ^\mu \d _\mu \psi _R - m(\psi ^\dg _L\psi _R + \psi ^\dg _R\psi _L)  \tag{11.1}\end{equation}</div>
+<p>Nous verrons que le paramètre <span class="m">\(m\)</span> correspond à la masse des particules.
+</p><p>Plutôt que de travailler avec des spineurs droit et gauche séparés, on les combine généralement en un seul spineur
+à quatre composantes, dit <em>spineur de Dirac </em>: </p><div class="equation"><a id="x63-97002r2"></a>\begin{equation} \psi = \matrixp {\psi _L\\\psi _R} \tag{11.2}\end{equation}</div>
+<p>On peut alors écrire la densité lagrangienne ainsi : </p><div class="equation"><a id="x63-97003r3"></a>\begin{equation} \Lcal = i\psi ^\dg \matrixp {\tilde \s ^\mu &amp; 0 \\ 0 &amp; \s ^\mu }\d _\mu \psi - m \psi ^\dg \matrixp {0&amp;\idmatrix \\ \idmatrix &amp;0}\psi \tag{11.3}\end{equation}</div>
+<p>On définit en outre les matrices <span class="m">\(4\times 4\)</span> suivantes : </p><div class="equation" id="eq-DiracMat1"><a id="x63-97004r4"></a>\begin{equation} \g ^0 = \matrixp {0&amp;\idmatrix \\ \idmatrix &amp;0} \Quad \g ^k = \matrixp {0&amp;\s _k\\ -\s _k&amp;0} \qquad (k=1,2,3)  \tag{11.4}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>ce qui équivaut à </p><div class="equation"><a id="x63-97005r5"></a>\begin{equation} \g ^\mu = \g ^0 \matrixp {\tilde \s ^\mu &amp; 0 \\ 0 &amp; \s ^\mu } \qquad (\mu =0,1,2,3) \tag{11.5}\end{equation}</div>
+<p>On les appelle <em>matrices de Dirac</em>. Enfin, on définit le <em>spineur conjugué </em><span class="m">\(\psib \)</span> comme </p><div class="equation"><a id="x63-97006r6"></a>\begin{equation} \psib = \psi ^\dg \g ^0 \tag{11.6}\end{equation}</div>
+<p>La densité lagrangienne peut alors s’écrire de la manière suivante : </p><div class="equation" id="eq-eq-lagrangien-Dirac"><a id="x63-97007r7"></a>\begin{equation} \boxEq {\Lcal _D = i\psib \g ^\mu \d _\mu \psi - m\psib \psi } \tag{11.7}\end{equation}</div>
+<p>L’avantage de définir le spineur conjugué <span class="m">\(\psib \)</span> est que la combinaison <span class="m">\(\psib \psi \)</span> est un invariant de Lorentz, alors que la
+combinaison <span class="m">\(\psib \g ^\mu \psi \)</span> est un quadrivecteur : </p><div class="equation"><a id="x63-97008r8"></a>\begin{equation} \psib \psi = \psi ^\dg \g ^0\psi = \matrixp {\psi ^\dg _L &amp; \psi ^\dg _R}\matrixp {0&amp;\idmatrix \\ \idmatrix &amp;0}\matrixp {\psi _L \\ \psi _R} = \psi ^\dg _L\psi _R+\psi _R^\dg \psi _L \tag{11.8}\end{equation}</div>
+<div class="equation"><a id="x63-97009r9"></a>\begin{equation} \psib \g ^\mu \psi = \psi ^\dg \g ^0\g ^\mu \psi = \matrixp {\psi ^\dg _L &amp; \psi ^\dg _R}\matrixp {\tilde \s ^\mu &amp; 0 \\ 0 &amp; \s ^\mu }\matrixp {\psi _L \\ \psi _R} = \psi ^\dg _L\tilde \s ^\mu \psi _L+\psi _R^\dg \s ^\mu \psi _R \tag{11.9}\end{equation}</div>
+<p>Une fois la forme de la densité lagrangienne établie, nous pouvons appliquer le principe de la moindre action et
+trouver les équations de Lagrange correspondantes. Lors d’une variation <span class="m">\(\delta \psi \)</span> du spineur de Dirac, le spineur conjugué
+varie comme <span class="m">\(\delta \psib = \delta \psi ^\dg \g ^0\)</span>. La variation de l’action de Dirac qui s’ensuit est </p><div class="equation"><a id="x63-97010r10"></a>\begin{equation}\begin{aligned} \delta S[\psi ] &amp;= \int \dr ^4x\Big \{ \delta \psib \left (i\g ^\mu \d _\mu \psi - m\psi \right ) + \left (i\psib \g ^\mu \d _\mu \delta \psi - m\psib \delta \psi \right )\Big \}\\ &amp;= \int \dr ^4x\Big \{ \delta \psib \left (i\g ^\mu \d _\mu \psi - m\psi \right ) + \left (-i\d _\mu \psib \g ^\mu - m\psib \right )\delta \psi \Big \} \end{aligned}\tag{11.10}\end{equation}</div>
+<p>où on a intégré par parties dans la dernière parenthèse. Comme le champ <span class="m">\(\psi \)</span> est complexe, on peut
+considérer que ses parties réelle et imaginaire varient de manière indépendante, ce qui se traduit par des
+variations <span class="m">\(\delta \psi \)</span> et <span class="m">\(\delta \psib \)</span> indépendantes. Le principe de la moindre action se traduit donc par les équations séparées
+</p><div class="equation" id="eq-eq-DiracEq"><a id="x63-97011r11"></a>\begin{equation} \boxEq {i\g ^\mu \d _\mu \psi - m\psi = 0} \mtext {et} \boxEq {-i\d _\mu \psib \g ^\mu - m\psib = 0} \tag{11.11}\end{equation}</div>
+<p>On montre que ces équations sont en fait équivalentes, la deuxième étant la conjuguée de la première. Il faut pour
+cela utiliser la propriété </p><div class="equation"><a id="x63-97012r12"></a>\begin{equation} (\g ^\mu )^\dg = \g ^0\g ^\mu \g ^0 \tag{11.12}\end{equation}</div>
+<p>qu’on démontre trivialement à partir de la définition de <span class="m">\(\g ^\mu \)</span>. La première des équations (<a href="#eq-eq-DiracEq">11.11</a>) est la célèbre <em>équation
+de Dirac</em>.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse51.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="Dirac.html">← 11. Le champ de Dirac</a><a class="apres" href="Dirac-B.html">Propriétés des matrices de Dirac →</a></nav>
+</main>
+</div>
+</body>
+</html>

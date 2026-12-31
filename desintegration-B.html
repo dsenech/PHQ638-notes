@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5.B Forme générale du taux de désintégration – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a><ol><li><a href="desintegration-A.html"><b>A</b> Règle d’or de Fermi</a></li><li><a aria-current="page" href="desintegration-B.html"><b>B</b> Forme générale du taux de désintégration</a><ol><li><a href="desintegration-B.html#exemple-desintegration-a-deux-corps"><b>1</b> Exemple : Désintégration à deux corps</a></li></ol></li><li><a href="desintegration-C.html"><b>C</b> Loi exponentielle de désintégration</a></li><li><a href="desintegration-D.html"><b>D</b> Relation d’incertitude temps-énergie</a></li><li><a href="desintegration-E.html"><b>E</b> Annexe : distribution de Poisson</a></li><li><a href="desintegration-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="desintegration-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="desintegration.html">5. Processus de désintégration</a></p>
+
+<h2 id="forme-generale-du-taux-de-desintegration"><span class="num">B</span>   <a id="x25-34000B"></a>Forme générale du taux de désintégration</h2>
+<p>Lors d’une désintégration, il existe un très grand nombre (en pratique, un continuum) d’états finaux
+possibles. Ces états ont la même énergie que l’état initial, mais sont caractérisés par des impulsions
+différentes des particules émises. La quantité pertinente est la probabilité totale par unité de temps pour
+qu’une transition se produise vers l’un des états finaux appartenant à un ensemble expérimentalement
+identifiable.
+</p><p>Considérons un processus dans lequel une particule de masse <span class="m">\(m_1\)</span> se désintègre en <span class="m">\(N-1\)</span> particules, de masses <span class="m">\(m_i\)</span> (<span class="m">\(i=2,\dots ,N\)</span>). Les
+énergies des états initial et final sont <span class="m">\(E_i = E_1\)</span> et <span class="m">\(E_f=E_2+\cdots +E_N\)</span>, respectivement. Le taux de transition de l’état initial vers un ensemble
+d’états finaux compris dans un élément d’espace des phases <span class="m">\(\dr ^3 p_2\,\dr ^3 p_3\cdots \dr ^3 p_N\)</span> est (nous adoptons la limite continue, mais pas la
+normalisation continue, des états d’impulsions) </p><div class="equation"><a id="x25-34001r5"></a>\begin{equation} \dr \Gamma = 2\pi \vol ^{N-1}|M_{fi}|^2 \mes {p_2}{}\cdots \mes {p_N}{} \delta (E_1-E_2-\cdots -E_N) \tag{5.5}\end{equation}</div>
+<p>Le facteur <span class="m">\(\vol ^{N-1}\)</span> vient de la mesure d’intégration sur les <span class="m">\(N-1\)</span> impulsions de l’état final, dans la limite continue. Dans cette
+expression, l’amplitude <span class="m">\(M_{fi}\)</span> doit être calculée dans la normalisation discrète. En général, le hamiltonien
+d’interaction <span class="m">\(V\)</span> conserve la quantité de mouvement totale, de sorte que l’amplitude de transition n’est
+non nulle que si les impulsions respectent la condition <span class="m">\(\pv _1=\pv _2+\pv _3+\cdots +\pv _N\)</span>. On peut donc écrire l’amplitude comme
+</p><div class="equation" id="eq-eq-Mcalfi"><a id="x25-34002r6"></a>\begin{equation} M_{fi} = \Mcal _{fi}\vol \delta _{\pv _1-\pv _2-\cdots -\pv _N} \tag{5.6}\end{equation}</div>
+<p>dans la normalisation discrète ND, éq. (<a href="espace_des_phases-A.html#eq-ND">4.8</a>). En fait, cette relation définit <span class="m">\(\Mcal _{fi}\)</span>, qu’on appelle aussi <em>amplitude de
+transition</em>. Au carré, cette relation est simplement </p><div class="equation" id="eq-eq-Mcalfi2"><a id="x25-34003r7"></a>\begin{equation} |M_{fi}|^2 = |\Mcal _{fi}|^2 \vol ^2\delta _{\pv _1-\pv _2-\cdots -\pv _N} \tag{5.7}\end{equation}</div>
+<p>car le carré du delta de Kronecker est encore un delta de Kronecker. Notons ici que la normalisation discrète des
+états (ND) est la plus sûre quand vient le temps de compter les états ou de calculer le carré d’un delta
+de Kronecker. En transformant le delta de Kronecker en fonction delta de Dirac, on trouve plutôt
+</p><div class="equation"><a id="x25-34004r8"></a>\begin{equation} |M_{fi}|^2 = |\Mcal _{fi}|^2 \vol (2\pi )^3\delta ^3(\pv _1-\pv _2-\cdots -\pv _N) \tag{5.8}\end{equation}</div>
+<p>On peut donc récrire le taux différentiel de désintégration ainsi : </p><div class="equation" id="eq-eq-dGammaND"><a id="x25-34005r9"></a>\begin{align} \dr \Gamma &amp;= 2\pi \vol ^N|\Mcal _{fi}|^2 \mes {p_2}{}\cdots \mes {p_N}{} \delta (E_1-E_2-\cdots -E_N) (2\pi )^3\delta ^3(\pv _1-\pv _2-\cdots -\pv _N) \notag \\ &amp;= \vol ^N|\Mcal _{fi}|^2 \mes {p_2}{}\cdots \mes {p_N}{} (2\pi )^4\delta ^4(p_1-p_2-\cdots -p_N) \Quad \mtext {(ND)} \tag{5.9}\end{align}</div>
+<p>où on a combiné les deux fonctions delta en une seule fonction delta dans l’espace-temps réciproque, avec un
+facteur combiné <span class="m">\((2\pi )^4\)</span>, et où <span class="m">\(p_i\)</span> dénote le quadrivecteur <span class="m">\((E_i,\pv _i)\)</span>.
+</p><p>Passons maintenant à la normalisation continue. L’amplitude <span class="m">\(M_{fi}\)</span> se transforme ainsi, d’une normalisation à l’autre :
+</p><div class="equation" id="eq-eq-Mcalfi3"><a id="x25-34006r10"></a>\begin{equation} M_{fi}^{\rm \scriptscriptstyle (ND)} = \vol ^{-N/2} M_{fi}^{\rm \scriptscriptstyle (NC)} \tag{5.10}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>car chaque impulsion figurant dans l’état original ou dans l’état final va contribuer un facteur de normalisation <span class="m">\(\vol ^{-1/2}\)</span>
+quand on passe de ND à NC (voir à cet effet l’éq. (<a href="espace_des_phases-B.html#eq-eq-ND2NC">4.15</a>)). En mettant au carré, on trouve donc un facteur <span class="m">\(\vol ^{-N}\)</span> qu’on
+doit inclure dans l’expression (<a href="#eq-eq-dGammaND">5.9</a>) pour obtenir une expression où les facteurs de volume ont disparu :
+</p><div class="equation" id="eq-eq-desint1"><a id="x25-34007r11"></a>\begin{equation} \dr \Gamma = |\Mcal _{fi}|^2 \mes {p_2}{}\cdots \mes {p_N}{} (2\pi )^4\delta ^4(p_1-p_2-\cdots -p_N)~~. \qquad \mtext {(NC)} \tag{5.11}\end{equation}</div>
+<p>Pour convertir cette expression en fonction de la normalisation relativiste (<a href="espace_des_phases-C.html#eq-NR">4.22</a>), on doit simplement effectuer le
+remplacement </p><div class="equation"><a id="x25-34008r12"></a>\begin{equation} |\pv _1\R _{\rm \scriptscriptstyle NC} = \frac 1{\sqrt {2E_1}}|\pv _1\R _{\rm \scriptscriptstyle NR} \tag{5.12}\end{equation}</div>
+<p>dans l’amplitude de transition, ce qui donne </p><div class="equation" id="eq-eq-NCvsNR"><a id="x25-34009r13"></a>\begin{equation} \Mcal _{fi}^{\rm \scriptscriptstyle (NC)} = \frac 1{\sqrt {2^NE_1 E_2\cdots E_N}} \Mcal _{fi}^{\rm \scriptscriptstyle (NR)} \tag{5.13}\end{equation}</div>
+<p>On obtient donc le résultat suivant (nous laissons tomber l’étiquette (NR) de l’amplitude) : </p><div class="equation" id="eq-regledorrel1"><a id="x25-34010r14"></a>\begin{equation} \boxEq {\dr \Gamma = |\Mcal _{fi}|^2 {1\over 2E_1} \mes {p_2}{2E_2}\mes {p_3}{2E_3}\cdots \mes {p_N}{2E_N} (2\pi )^4\delta ^4(p_1-p_2-p_3-\cdots p_N)}  \tag{5.14}\end{equation}</div>
+<p>L’amplitude est dans cette normalisation une quantité invariante de Lorentz, qui a les dimensions (unités) de
+l’énergie dans le cas d’une désintégration à deux corps (<span class="m">\(N=3\)</span>).
+
+</p>
+<details class="sous-section" open><summary><h4 id="exemple-desintegration-a-deux-corps"><span class="num">1</span>   <a id="x25-350001"></a>Exemple : Désintégration à deux corps</h4></summary>
+<p>Appliquons le résultat général (<a href="#eq-regledorrel1">5.14</a>) au cas d’une désintégration à deux corps. La formule est, dans ce cas,
+</p><div class="equation"><a id="x25-35001r15"></a>\begin{equation} \dr \Gamma = |\Mcal _{fi}|^2 {1\over 2E_1} \mes {p_2}{2E_2}\mes {p_3}{2E_3} (2\pi )^4\delta ^4(p_1-p_2-p_3) \tag{5.15}\end{equation}</div>
+<p>où <span class="m">\(E_2=\sqrt {\pv _2^2+m_2^2}\)</span> et <span class="m">\(E_3=\sqrt {\pv _3^2+m_3^2}\)</span>. Plaçons-nous dans le référentiel de la particule instable, de sorte que <span class="m">\(E_1=m_1\)</span> et <span class="m">\(\pv _1=0\)</span>. Le taux de désintégration total
+est obtenu en intégrant sur les états finaux possibles : </p><div class="equation"><a id="x25-35002r16"></a>\begin{equation} \Gamma = \int \mes {p_2}{2E_2}\mes {p_3}{2E_3} {|\Mcal _{fi}|^2 \over 2E_1} (2\pi )^4\delta ^4(p_1-p_2-p_3) \tag{5.16}\end{equation}</div>
+<p>Utilisons la fonction delta pour intégrer sur <span class="m">\(\pv _3\)</span> : </p><div class="equation"><a id="x25-35003r17"></a>\begin{equation} \Gamma = \int \mes {p_2}{} {|\Mcal _{fi}|^2\over 8m_1} {(2\pi )\delta \left (m_1-\sqrt {p^2+m_2^2}-\sqrt {p^2+m_3^2}\right )\over \sqrt {p^2+m_2^2}\sqrt {p^2+m_3^2}} \tag{5.17}\end{equation}</div>
+<p>où on a utilisé le fait que <span class="m">\(\pv _3^2=\pv _2^2\)</span> et où on pose simplement <span class="m">\(p=|\pv _2|\)</span>. Il est clair, par symétrie, que l’amplitude ne peut pas
+dépendre de la direction de <span class="m">\(\pv _2\)</span>. On peut donc intégrer sur les angles et on trouve </p><div class="equation"><a id="x25-35004r18"></a>\begin{equation} \Gamma = \int p^2\dr p {|\Mcal _{fi}|^2\over 8\pi m_1} {\delta \left (m_1-\sqrt {p^2+m_2^2}-\sqrt {p^2+m_3^2}\right )\over \sqrt {p^2+m_2^2}\sqrt {p^2+m_3^2}} \tag{5.18}\end{equation}</div>
+<p>La dernière intégrale se fait facilement si on procède au changement de variable suivant : on pose
+</p><div class="equation" id="eq-Edelta"><a id="x25-35005r19"></a>\begin{equation} E = \sqrt {p^2+m_2^2}+\sqrt {p^2+m_3^2}  \tag{5.19}\end{equation}</div>
+<p>alors </p><div class="equation"><a id="x25-35006r20"></a>\begin{equation} \del Ep = {p\over \sqrt {p^2+m_2^2}} + {p\over \sqrt {p^2+m_3^2}} = {Ep\over \sqrt {p^2+m_2^2}\sqrt {p^2+m_3^2}} \tag{5.20}\end{equation}</div>
+<p>On trouve ensuite </p><div class="equation" id="eq-eq-desintegration"><a id="x25-35007r21"></a>\begin{equation} \Gamma = \int _{m_2+m_3}^\infty \dr E\,p {|\Mcal _{fi}|^2\over 8\pi m_1 E} \delta (m_1-E) \quad \boxEq {= |\pv _2|{|\Mcal _{fi}|^2\over 8\pi m_1^2}} \tag{5.21}\end{equation}</div>
+<p>pourvu que les impulsions des deux produits permettent à leur énergie totale <span class="m">\(E\)</span> d’être égale à <span class="m">\(m\)</span>, c’est-à-dire que la
+                                                                                         
+                                                                                         
+désintégration soit énergétiquement possible. Dans cette formule <span class="m">\(|\pv _2|\)</span> est la quantité de mouvement de l’un ou l’autre
+des produits de la désintégration, dans le référentiel de la particule instable. Ce résultat est très simple et pourtant
+très général, car nous n’avons pas besoin de connaitre la forme détaillée de l’amplitude <span class="m">\(\Mcal _{fi}\)</span> pour le
+démontrer.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse19.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="desintegration-A.html">← Règle d’or de Fermi</a><a class="apres" href="desintegration-C.html">Loi exponentielle de désintégration →</a></nav>
+</main>
+</div>
+</body>
+</html>

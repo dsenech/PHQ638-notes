@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9.D Règles de Feynman – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a><ol><li><a href="interactions-A.html"><b>A</b> Hamiltonien d’interaction</a></li><li><a href="interactions-B.html"><b>B</b> Diffusion entre particules : exemple</a></li><li><a href="interactions-C.html"><b>C</b> Calcul de la section efficace</a></li><li><a aria-current="page" href="interactions-D.html"><b>D</b> Règles de Feynman</a></li><li><a href="interactions-E.html"><b>E</b> Potentiel de Yukawa</a></li><li><a href="interactions-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="interactions-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="interactions.html">9. Interactions et diagrammes de Feynman</a></p>
+
+<h2 id="regles-de-feynman"><span class="num">D</span>   <a id="x52-75000D"></a>Règles de Feynman</h2>
+<p>Nous avons effectué un calcul simple dans le cadre de la théorie des perturbations dépendant du temps. Il existe
+cependant une version améliorée de la théorie des perturbations, dont Feynman fut le pionnier et Freeman Dyson
+l’architecte. Cette «théorie covariante des perturbations» ne sera pas étudiée en détail dans ce cours. Par contre,
+elle peut être appliquée sans qu’il soit nécessaire d’en comprendre tous les replis, car elle est habituellement
+formulée en fonction de diagrammes de Feynman. Ses règles peuvent être résumées ainsi, si on l’applique à la
+théorie du champ scalaire :
+</p><ol><li>Les  règles  suivantes  visent  à  construire  une  expression  mathématique  pour  <span class="m">\(i\Mcal \)</span>,  <span class="m">\(\Mcal \)</span>  étant  l’amplitude
+     invariante du processus dans la normalisation relativiste.
+     </li><li>Pour un processus donné, identifier les états initial et final et dessiner les lignes correspondantes.
+     </li><li>Construire  les  diagrammes  possibles  à  l’ordre  <span class="m">\(N\)</span>  de  la  théorie  des  perturbations  en  introduisant  <span class="m">\(N\)</span>
+     vertex, auxquels sont reliées les lignes externes et des lignes internes (correspondant à des particules
+     virtuelles) introduites au besoin.
+     </li><li>Chaque ligne porte une certaine quadri-impulsion : notons-la <span class="m">\(p_i\)</span> pour les lignes externes, et <span class="m">\(q_i\)</span> pour
+     les  lignes  internes.  La  direction  de  cette  quadri-impulsion  est  arbitraire,  c’est-à-dire  affaire  de
+     convention. On peut faire une analogie avec les lois de Kirchhoff dans la théorie des circuits. La
+     quadri-impulsion est conservée à chaque vertex.
+     </li><li>À chaque vertex, insérer un facteur <span class="m">\(-ig\)</span>. Ajouter un facteur <span class="m">\((2\pi )^4\delta (k_1+k_2+k_3)\)</span>, où <span class="m">\(k_{1,2,3}\)</span> sont les quadri-impulsions <em>entrantes</em>
+     (changer le signe s’il s’agit de quadri-impulsions sortantes).
+     </li><li>À chaque ligne interne est associé un <em>propagateur</em>. Pour un boson virtuel, ce propagateur est <div class="equation">\[ -i\frac 1{q^2-m^2+i0^+} \]</div>
+     <p>où <span class="m">\(q\)</span> est la 4-impulsion du boson virtuel et le <span class="m">\(i0^+\)</span> est une partie imaginaire infinitésimale positive ajoutée
+     au dénominateur et qui sert à lever des ambiguïtés lors d’intégrales (voir aussi l’éq. (<a href="desintegration-A.html#eq-eq-MfiPT">5.4</a>)).
+     </p></li><li>Intégrer sur toute quadri-impulsion interne <span class="m">\(q_i\)</span> : <div class="equation">\[ \int \frac {\dr ^4 q_i}{(2\pi )^4}\cdots \]</div>
+     <p>En pratique, si le diagramme ne contient pas de boucle fermée, les fonctions delta qui imposent la
+     conservation de la 4-impulsion à chaque vertex rendent ces intégrales triviales. Chaque boucle du
+     diagramme correspond à une réelle intégration. Ces intégrales constituent la principale difficulté
+     calculatoire, notamment en raison de leur caractère singulier.
+                                                                                         
+                                                                                         
+     </p></li><li>La  conservation  de  la  quadri-impulsion  entre  les  états  initial  et  final  est  une  conséquence  de
+     sa  conservation  à  chaque  vertex.  Cependant,  le  facteur  global  <span class="m">\((2\pi )^4\delta (p_1+p_2+\cdot -p_n)\)</span>  associé  à  la  conservation  de
+     l’énergie-impulsion doit être amputé, pour obtenir l’amplitude <span class="m">\(\Mcal \)</span> (par opposition à <span class="m">\(M\)</span>; voir à cet effet la
+     discussion de la section <a href="desintegration-B.html#forme-generale-du-taux-de-desintegration">5.B</a>).</li></ol>
+<p>Si on applique les règles ci-dessus au processus de diffusion étudié à la section <a href="interactions-B.html#diffusion-entre-particules-exemple">9.B</a> à l’ordre deux,
+on trouve trois diagrammes suivant : les deux diagrammes de la figure <a href="interactions-B.html#fig-9.2">9.2</a>, ainsi qu’un troisième,
+obtenu du premier en permutant les indices 3 et 4. L’expression (<a href="interactions-C.html#eq-eq-scal_amplitudes">9.21</a>) pour l’amplitude totale en
+découle.
+</p><p>À l’ordre 4, le nombre de diagrammes est plus grand. Par exemple, en voici trois : <span class="marge">Prob. <a href="interactions-F.html#x54-79002x1">9.1</a></span> </p><div class="equation" id="eq-eq-scalairesO4"><a id="x52-75009r31"></a>\begin{equation} \style{background:url('figs/scalairesO4.svg') center/contain no-repeat}{\Space{37.8em}{5.13em}{4.63em}} \tag{9.31}\end{equation}</div>
+
+<a id="tailtse42.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="interactions-C.html">← Calcul de la section efficace</a><a class="apres" href="interactions-E.html">Potentiel de Yukawa →</a></nav>
+</main>
+</div>
+</body>
+</html>

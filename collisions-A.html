@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6.A Notion de section efficace – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a><ol><li><a aria-current="page" href="collisions-A.html"><b>A</b> Notion de section efficace</a></li><li><a href="collisions-B.html"><b>B</b> Diffusion par un potentiel</a></li><li><a href="collisions-C.html"><b>C</b> Forme relativiste générale de la section efficace</a></li><li><a href="collisions-D.html"><b>D</b> Résonances et masse invariante</a></li><li><a href="collisions-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="collisions-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="collisions.html">6. Collisions et section efficace</a></p>
+
+<h2 id="notion-de-section-efficace"><span class="num">A</span>   <a id="x31-41000A"></a>Notion de section efficace</h2>
+<p>La notion de <em>section efficace </em>est sans doute la plus importante de toute la physique des particules expérimentale.
+Considérons un faisceau de particules, ayant toutes la même vitesse et la même direction, se dirigeant vers une
+cible. Ce faisceau est caractérisé par un flux <span class="m">\(\Phi \)</span>, soit le nombre de particules par unité de temps et de surface
+traversant une surface perpendiculaire au faisceau. Chaque particule peut interagir avec un objet dans la cible, le
+<em>diffuseur</em>, et être déviée dans une direction particulière <span class="m">\((\t ,\p )\)</span> (adoptons un système de coordonnées sphériques, avec
+l’axe du faisceau comme axe des <span class="m">\(z\)</span>). On supposera, pour simplifier, que le diffuseur est infiniment massif en
+comparaison des particules du faisceau et qu’il n’est pas affecté par les collisions. En principe, la direction de
+diffusion <span class="m">\((\t ,\p )\)</span> est uniquement déterminée par la position <span class="m">\((x,y)\)</span> de la particule incidente par rapport à l’axe <span class="m">\(z\)</span> (le
+paramètre d’impact) et par la forme précise de son interaction avec l’objet diffuseur (comme le potentiel
+d’interaction).
+</p>
+<figure class="cote" id="fig-6.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/section.svg" alt="Figure 6.1 – Un faisceau de particules de flux \(\Phi \) et d’impulsion \(\pv _1\) est incident sur une cible. L’angle de diffusion \(\theta \) est défini par rapport à l’axe des \(z\) (la direction de \(\pv _1\))." loading="lazy" style="width:18.6em;aspect-ratio:352.485/189.518"><a id="x31-41001r1"></a>
+
+<figcaption><span class="fig-num"> Figure 6.1 – </span><span class="content">Un faisceau de particules de flux <span class="m">\(\Phi \) </span>et d’impulsion <span class="m">\(\pv _1\) </span>est incident sur une cible. L’angle de diffusion <span class="m">\(\theta \) </span>est défini par rapport à
+ l’axe des <span class="m">\(z\) </span>(la direction de <span class="m">\(\pv _1\)</span>).                                                                       </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>La <em>section différentielle de diffusion </em>est alors définie comme le nombre de particules diffusées dans la direction <span class="m">\((\t ,\p )\)</span>, par
+unité de temps et d’angle solide, divisé par le flux incident <span class="m">\(\Phi \)</span> : </p><div class="equation"><a id="x31-41002r1"></a>\begin{equation} \del \s \Om = \Frac {\hbox {\# de particules diffusées vers $(\t ,\p )$ par sec.}}{\hbox {flux incident $\times $ angle solide $\dr \Om $}} \tag{6.1}\end{equation}</div>
+<p>La section différentielle est une fonction des angles <span class="m">\((\t ,\p )\)</span> et possède les unités d’une surface. La <em>section efficace </em><span class="m">\(\s \)</span> est
+alors le nombre de particules déviées par unité de temps, divisé par le flux incident, soit l’intégrale sur les angles
+de la section différentielle : </p><div class="equation"><a id="x31-41003r2"></a>\begin{equation} \s = \int \dr \Omega \, \del \s \Om \tag{6.2}\end{equation}</div>
+<p>Autrement dit, le nombre de particules déviées par unité de temps est <span class="m">\(\s \Phi \)</span>.
+</p><p>Dans le cas d’une interaction de contact entre les particules ponctuelles et le diffuseur, ces dernières ne
+sont diffusées que si elles entrent en contact direct avec l’objet. Le nombre de particules dans cette
+situation (par unité de temps) est précisément <span class="m">\(\Phi \)</span> multiplié par l’aire transversale <span class="m">\(A\)</span> de l’objet. Donc,
+dans ce cas, on trouve <span class="m">\(\s =A\)</span>, d’où le nom de <em>section efficace</em>. En somme, dans un problème plus général
+(sans interaction de contact), la section efficace nous indique la capacité d’un diffuseur à dévier les
+particules incidentes, en donnant la superficie équivalente d’un objet qui diffuserait uniquement par
+contact.
+
+</p>
+<p><span class="paragraphHead" id="longueur-dattenuation"> <a id="x31-42000"></a><strong>Longueur d’atténuation</strong></span>
+Considérons un milieu comportant une densité <span class="m">\(\dens \)</span> de cibles (nombre par unité de volume), ainsi qu’un faisceau de
+projectiles incident sur ce milieu. Après avoir traversé une épaisseur <span class="m">\(\dr x\)</span> du milieu, la fraction de projectiles diffusés
+sera <span class="m">\(\dens \s \dr x\)</span>. On peut le voir comme suit : soit une aire <span class="m">\(A\)</span> transversale au flux incident. Dans le volume délimité par cette
+aire et par l’épaisseur <span class="m">\(\dr x\)</span> il y a <span class="m">\(\dens A\dr x\)</span> cibles. La probabilité qu’un projectile soit diffusé par une cible en particulier en
+passant dans cette aire <span class="m">\(A\)</span> est <span class="m">\(\s /A\)</span>. Donc la probabilité qu’il soit diffusé par l’une des cibles présentes est
+</p><div class="equation"><a id="x31-42001r3"></a>\begin{equation} \dens A\dr x \times {\s \over A} = \dens \s \dr x \tag{6.3}\end{equation}</div>
+<p>Cela suppose bien sûr que les différentes cibles diffusent de manière incohérente; autrement dit, que les
+ondes de matière diffusées sur des cibles différentes n’interfèrent pas entre elles. Dans ce cas, le flux <span class="m">\(\Phi (x)\)</span>
+du faisceau décroit en rapport avec la proportion de particules diffusées entre les positions <span class="m">\(x\)</span> et <span class="m">\(x+\dr x\)</span> :
+</p><div class="equation"><a id="x31-42002r4"></a>\begin{equation} \Phi (x+\dr x) = \Phi (x) - \Phi (x)\dens \s \dr x \implies \del \Phi x = -\Phi \dens \s \tag{6.4}\end{equation}</div>
+<p>Il s’ensuit que l’intensité du faisceau incident diminuera de façon exponentielle en fonction de <span class="m">\(x\)</span> :
+</p><div class="equation"><a id="x31-42003r5"></a>\begin{equation} \Phi (x) = \Phi (0) \er ^{-\dens \s x} \tag{6.5}\end{equation}</div>
+<p>On peut aussi décrire cette atténuation par une longueur caractéristique <span class="m">\(\xi =(\dens \s )^{-1}\)</span>, appelée <em>longueur d’atténuation</em>.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse24.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="collisions.html">← 6. Collisions et section efficace</a><a class="apres" href="collisions-B.html">Diffusion par un potentiel →</a></nav>
+</main>
+</div>
+</body>
+</html>

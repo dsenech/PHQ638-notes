@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12. Quantification du champ de Dirac – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a><ol><li><a href="#hamiltonien-et-relations-de-commutation"><b>A</b> Hamiltonien et relations de commutation</a></li><li><a href="#fermions-et-anticommutateurs"><b>B</b> Fermions et anticommutateurs</a></li><li><a href="#hamiltonien-de-dirac"><b>C</b> Hamiltonien de Dirac</a></li><li><a href="#antiparticules"><b>D</b> Antiparticules</a></li></ol><p class="vue"><a href="quantif_Dirac.html">Une page par section</a></p></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<h1><a id="quantification-du-champ-de-dirac"></a><a id="x67-10400012"></a><span class="num">12</span> Quantification du champ de Dirac</h1>
+
+
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+<div class="footnotes"></div> 
+<a id="tailtch12.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="hamiltonien-et-relations-de-commutation"><span class="num">A</span>   <a id="x68-105000A"></a>Hamiltonien et relations de commutation</h2></summary>
+
+
+<p>Appliquons au champ de Dirac la définition générale (<a href="champ_scalaire-B.html#eq-eq-densi_hamil">7.24</a>) du hamiltonien d’un champ : </p><div class="equation" id="eq-eq-Dirac_Ham0"><a id="x68-105001r1"></a>\begin{equation} \Hcal = \sum _\alpha \pi _\alpha \psid _\alpha - \Lcal \mtext {où} \pi _\alpha = \pdel {\Lcal }{\psid _\alpha } \tag{12.1}\end{equation}</div>
+<p>D’après l’expression (<a href="Dirac-A.html#eq-eq-lagrangien-Dirac">11.7</a>) du lagrangien, on trouve </p><div class="equation"><a id="x68-105002r2"></a>\begin{equation} \pi _\alpha = i(\psib \g ^0)_\alpha = i\psi _\alpha ^* \Quad \pi _\alpha ^* = -i\psi _\alpha \tag{12.2}\end{equation}</div>
+<p>Les règles de quantification canonique mènent alors aux relations de commutation suivantes : </p><div class="equation"><a id="x68-105003r3"></a>\begin{equation} [\psi _\alpha (\rv ),\pi _\b (\rv ')] = i\delta _{\alpha \b }\delta (\rv -\rv ') \Quad [\psi _\alpha (\rv ),\pi _\b ^\dg (\rv ')] = 0 \tag{12.3}\end{equation}</div>
+<p>car les variables dynamiques conjuguées complexes sont considérées indépendantes. Notons que la variable
+conjuguée complexe devient, après quantification, l’opérateur conjugué hermitien. Cela revient à écrire
+</p><div class="equation" id="eq-eq-psi_comm0"><a id="x68-105004r4"></a>\begin{equation} [\psi _\alpha (\rv ),\psi _\b ^\dg (\rv ')] = \delta _{\alpha \b }\delta (\rv -\rv ') \Quad [\psi _\alpha (\rv ),\psi _\b (\rv ')] = 0 \tag{12.4}\end{equation}</div>
+<p>Afin de définir l’équivalent pour le champ de Dirac des opérateurs de création et d’annihilation du
+champ scalaire, décomposons le champ de Dirac sur une base de solutions à l’équation de Dirac :
+</p><div class="equation" id="eq-eq-Dirac_mode1"><a id="x68-105005r5"></a>\begin{equation} \psi (\rv ) = \frac 1{\sqrt \vol }\sum _{\pv }\sum _{s=1}^4 c_{\pv ,s} u_{\pv ,s} \er ^{i\pv \cdot \rv } \tag{12.5}\end{equation}</div>
+<p>Cette série peut être considérée comme une définition de nouveaux opérateurs <span class="m">\(c_{\pv ,s}\)</span>. Il est plus pratique d’avoir la
+relation inverse de (<a href="#eq-eq-Dirac_mode1">12.5</a>), ce qui est simple, étant donné que les solutions figurant dans le développement (<a href="#eq-eq-Dirac_mode1">12.5</a>)
+sont orthonormées : </p><div class="equation"><a id="x68-105006r6"></a>\begin{align} c_{\pv ,s} &amp;= \frac 1{\sqrt \vol }\int \dr ^3r\; u^*_{\pv ,s,\alpha }\psi _\alpha (\rv ) \er ^{-i\pv \cdot \rv } \tag{12.6}\\ c^\dg _{\pv ,s} &amp;= \frac 1{\sqrt \vol }\int \dr ^3r\; u_{\pv ,s,\alpha }\psi ^\dg _\alpha (\rv ) \er ^{i\pv \cdot \rv } \tag{12.7}\end{align}</div>
+<p>On peut alors calculer le commutateur suivant : </p><div class="equation"><a id="x68-105007r7"></a>\begin{equation} [c_{\pv ,s}^\dgf ,c^\dg _{\pv ',s'}] = \frac 1{\vol }\int \dr ^3r\; \dr ^3r'\; u^*_{\pv ,s,\alpha } u_{\pv ',s',\b } \er ^{i(\pv '\cdot \rv '-\pv \cdot \rv )} [\psi _\alpha (\rv ),\psi ^\dg _\b (\rv ')] \tag{12.8}\end{equation}</div>
+<p>Les relations de commutation (<a href="#eq-eq-psi_comm0">12.4</a>) nous permettent de simplifier l’expression ci-dessus : </p><div class="equation"><a id="x68-105008r8"></a>\begin{equation} [c_{\pv ,s}^\dgf ,c^\dg _{\pv ',s'}] = \frac 1{\vol }\int \dr ^3r\; u^*_{\pv ,s,\alpha } u_{\pv ',s',\b }\delta _{\alpha \b } \er ^{i\rv \cdot (\pv '-\pv )} \tag{12.9}\end{equation}</div>
+<p>En utilisant les relations d’orthogonalité (<a href="Dirac-C.html#eq-eq-psi_ortho">11.36</a>) et en calculant l’intégrale, on trouve </p><div class="equation" id="eq-eq-psi_comm1"><a id="x68-105009r9"></a>\begin{equation} [c_{\pv ,s}^\dgf ,c^\dg _{\pv ',s'}] = \delta _{\pv ,\pv '} \delta _{ss'} \tag{12.10}\end{equation}</div>
+<p>De même, on déduit, plus facilement, que </p><div class="equation" id="eq-eq-psi_comm2"><a id="x68-105010r10"></a>\begin{equation} [c_{\pv ,s}^\dgf ,c_{\pv ',s'}] = 0 \tag{12.11}\end{equation}</div>
+<p>Ainsi, les règles de quantification canonique mènent à des relations de commutation pour <span class="m">\(c_{\pv ,s}\)</span> et <span class="m">\(c^\dg _{\pv ,s}\)</span> qui sont les
+mêmes que pour les opérateurs de création et d’annihilation du champ scalaire. On pourrait donc,
+logiquement, appliquer les mêmes raisonnements que précédemment et définir les états propres
+</p><div class="equation" id="eq-eq-psi_etats"><a id="x68-105011r11"></a>\begin{equation} |0\R \mtext [2]{,} c^\dg _{\pv ,s}|0\R \mtext [2]{,} c^\dg _{\pv ,s}c^\dg _{\pv ',s'}|0\R \mtext [2]{,~etc.} \tag{12.12}\end{equation}</div>
+
+<a id="tailtse55.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="fermions-et-anticommutateurs"><span class="num">B</span>   <a id="x69-106000B"></a>Fermions et anticommutateurs</h2></summary>
+
+
+<p>Les relations de commutation (<a href="#eq-eq-psi_comm1">12.10</a>), quoiqu’elles dérivent des règles de quantification habituelles, ne
+peuvent s’appliquer aux fermions. La raison en est que les états à plusieurs particules dans (<a href="#eq-eq-psi_etats">12.12</a>) sont
+symétriques lorsqu’on permute les opérateurs de création, ce qui est la marque des bosons. Pour
+que les particules soient des fermions, il faudrait plutôt que les états à plusieurs particules soient
+antisymétriques.
+</p><p>La façon d’y arriver, qui peut sembler tout à fait <em>ad hoc </em>dans le présent contexte, est de remplacer tous les
+commutateurs par des <em>anticommutateurs</em>. On définit l’anticommutateur <span class="m">\(\anti AB\)</span> de deux opérateurs <span class="m">\(A\)</span> et <span class="m">\(B\)</span> comme
+</p><div class="equation"><a id="x69-106001r12"></a>\begin{equation} \anti AB := AB+BA \tag{12.13}\end{equation}</div>
+<p>Certains auteurs utilisent plutôt la notation <span class="m">\([A,B]_+\)</span>. Nous allons donc imposer les relations suivantes au champ de Dirac :
+</p><div class="equation" id="eq-eq-psi_anticomm0"><a id="x69-106002r13"></a>\begin{equation} \boxEq {\anti {\psi _\alpha (\rv )}{\psi _\b ^\dg (\rv ')} = \delta _{\alpha \b }\delta (\rv -\rv ')} \Quad \boxEq {\anti {\psi _\alpha (\rv )}{\psi _\b (\rv ')} = 0} \tag{12.14}\end{equation}</div>
+<p>En répétant les calculs de la section précédente, on trouve alors </p><div class="equation" id="eq-eq-psi_anticomm1"><a id="x69-106003r14"></a>\begin{equation} \boxEq {\anti {c_{\pv ,s}^\dgf }{c^\dg _{\pv ',s'}} = \delta _{\pv ,\pv '} \delta _{ss'}} \Quad \boxEq {\anti {c_{\pv ,s}^\dgf }{c_{\pv ',s'}} = 0} \tag{12.15}\end{equation}</div>
+<p><span class="paragraphHead" id="oscillateur-fermionique"> <a id="x69-107000"></a><strong>Oscillateur fermionique</strong></span>
+Considérons un seul mode <span class="m">\((\pv ,s)\)</span>, et désignons provisoirement l’opérateur d’annihilation correspondant par <span class="m">\(c\)</span>. On a donc
+les relations suivantes : </p><div class="equation"><a id="x69-107001r15"></a>\begin{equation} \anti {c}{c^\dg } = 1 \Quad \anti cc = 0 \tag{12.16}\end{equation}</div>
+<p>La deuxième de ces relations est équivalente à <span class="m">\(c^2 = 0\)</span> : l’opérateur d’annihilation est nilpotent, de même, naturellement,
+que son conjugué hermitien : <span class="m">\((c^\dg )^2 = 0\)</span>. Si on définit l’état vide <span class="m">\(|0\R \)</span> par la relation <span class="m">\(c|0\R =0\)</span>, alors il n’y a qu’un seul autre état dans
+l’espace de Hilbert : l’état <span class="m">\(|1\R := c^\dg |0\R \)</span>. En effet, l’application de <span class="m">\(c^\dg \)</span> sur <span class="m">\(|1\R \)</span> donne zéro car <span class="m">\((c^\dg )^2 = 0\)</span>, et l’application de <span class="m">\(c\)</span> sur <span class="m">\(|1\R \)</span> nous redonne
+l’état <span class="m">\(|0\R \)</span> : </p><div class="equation"><a id="x69-107002r16"></a>\begin{equation} c|1\R = cc^\dg |0\R = (cc^\dg + c^\dg c)|0\R = |0\R \tag{12.17}\end{equation}</div>
+<p>(le deuxième terme entre parenthèses ne contribue pas, car <span class="m">\(c|0\R =0\)</span> par construction, et la parenthèse n’est autre que
+l’anticommutateur).
+</p><p>Les opérateurs <span class="m">\(c\)</span> et <span class="m">\(c^\dg \)</span> sont donc réalisés dans un système à deux niveaux, qu’on appelle parfois «oscillateur
+fermionique», pour accentuer la ressemblance formelle avec un oscillateur harmonique, qui décrit un mode
+individuel du champ scalaire, ou d’un boson en général. Les relations d’anticommutation imposent naturellement
+le <em>principe d’exclusion de Pauli </em>: il est impossible de construire un état à plusieurs particules contenant plus d’un
+                                                                                         
+                                                                                         
+quantum du même mode, en raison de la relation <span class="m">\((c^\dg _{\pv ,s})^2 = 0\)</span>.
+</p><p>Notons que l’opérateur <span class="m">\(N=c^\dg c\)</span> a encore l’interprétation du nombre de quanta : ses valeurs propres sont 0 et 1, comme on
+peut le voir explicitement : </p><div class="equation"><a id="x69-107003r17"></a>\begin{equation} N|0\R = c^\dg c|0\R = 0 \Quad N|1\R = c^\dg c|1\R = c^\dg |0\R = |1\R \tag{12.18}\end{equation}</div>
+<p>Remarques :
+     </p><ol><li>Les  anticommutateurs  surviennent  naturellement  si  on  impose  que  la  variable  classique  <span class="m">\(\psi _\alpha (\rv )\)</span>,  avant
+     quantification, ne soit pas un nombre complexe ordinaire, mais plutôt un nombre anticommutatif,
+     ce qu’on appelle plus précisément une <em>variable de Grassmann</em>.
+     </li><li>L’imposition  d’anticommutateurs  au  lieu  de  commutateurs  peut  aussi  être  dérivée  de  manière
+     totalement différente, par construction pour ainsi dire, en construisant le champ de Dirac à partir de
+     l’espace des états, ce qui est le contraire de la voie suivie ici.</li></ol>
+                                                                                         
+                                                                                         
+
+<a id="tailtse56.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="hamiltonien-de-dirac"><span class="num">C</span>   <a id="x70-108000C"></a>Hamiltonien de Dirac</h2></summary>
+
+
+<p>Retournons à l’éq. (<a href="#eq-eq-Dirac_Ham0">12.1</a>). Le hamiltonien, après substitution du moment conjugué <span class="m">\(\pi _\alpha = i\psi ^\dg _\alpha \)</span>, est </p><div class="equation"><a id="x70-108001r18"></a>\begin{align} H &amp;= \int \dr ^3r\; \left [ \pi _\alpha \psid _\alpha - \Lcal \right ] = \int \dr ^3r\; \left [ i\psi _\alpha ^*\psid _\alpha - i\psib \g ^\mu \d _\mu \psi + m\psib \psi \right ] \notag \\ &amp;= \int \dr ^3r\; \psi ^\dg \left [-i\sum _{k=1}^3 \g ^0\g ^k\d _k + m\g ^0\right ]\psi = \int \dr ^3r\; \psi ^\dg \Hcalt \psi \tag{12.19}\end{align}</div>
+<p>où <span class="m">\(\Hcalt \)</span> est l’opérateur différentiel introduit à l’éq. (<a href="Dirac-C.html#eq-eq-Dirac_hamil">11.21</a>), à ne pas confondre avec la densité hamiltonienne <span class="m">\(\Hcal \)</span> (sans
+accent). Or, les solutions (<a href="Dirac-C.html#eq-eq-Dirac-libre1">11.33</a>) et (<a href="Dirac-C.html#eq-eq-Dirac-libre2">11.35</a>) obéissent précisément aux équations aux valeurs propres
+</p><div class="equation"><a id="x70-108002r19"></a>\begin{align} \Hcalt u_{\pv ,s}\er ^{i\pv \cdot \rv } &amp;= \phantom {-}E_\pv u_{\pv ,s}\er ^{i\pv \cdot \rv } \Quad (s=1,2) \notag \\ \Hcalt u_{\pv ,s}\er ^{i\pv \cdot \rv } &amp;= -E_\pv u_{\pv ,s}\er ^{i\pv \cdot \rv } \Quad (s=3,4) \tag{12.20}\end{align}</div>
+<p>En substituant le développement en modes (<a href="#eq-eq-Dirac_mode1">12.5</a>), on trouve sans peine que </p><div class="equation"><a id="x70-108003r20"></a>\begin{equation} H = \sum _{\pv } E_\pv \left ( c^\dg _{\pv ,1}c^\dgf _{\pv ,1}+c^\dg _{\pv ,2}c^\dgf _{\pv ,2} - c^\dg _{\pv ,3}c^\dgf _{\pv ,3}-c^\dg _{\pv ,4}c^\dgf _{\pv ,4} \right ) \tag{12.21}\end{equation}</div>
+<p>En d’autres termes, l’opérateur d’énergie est simplement la somme sur les modes des énergies de chaque mode,
+multipliées par le nombre d’électrons dans chaque mode.
+</p><p>De même, on peut définir un opérateur de la quantité de mouvement comme suit : </p><div class="equation"><a id="x70-108004r21"></a>\begin{equation} \Pv = \sum _{\pv ,s} \pv \, c^\dg _{\pv ,s}c_{\pv ,s} \tag{12.22}\end{equation}</div>
+
+<a id="tailtse57.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="antiparticules"><span class="num">D</span>   <a id="x71-109000D"></a>Antiparticules</h2></summary>
+
+
+<p>Même après l’introduction des relations d’anticommutation, il existe un problème fondamental dans notre
+interprétation des états <span class="m">\(c^\dg _{\pv ,s}|0\R \)</span> en tant qu’électrons : l’existence des solutions à énergie négative, correspondant aux
+indices <span class="m">\(s=3,4\)</span>. Il s’agit d’un problème en apparence très sérieux, car si on peut créer des états d’énergie négative en
+appliquant <span class="m">\(c^\dg _{\pv ,3}\)</span> et <span class="m">\(c^\dg _{\pv ,4}\)</span> sur le vide <span class="m">\(|0\R \)</span>, c’est que le vide n’est pas l’état fondamental. Dans ce cas, l’état fondamental serait
+obtenu en occupant tous les états d’énergie négative, et il y en a deux pour chaque valeur de quantité de
+mouvement possible! Cet état fondamental contiendrait un nombre infini de particules et serait l’analogue de ce
+qu’on appelle la mer de Fermi en physique de l’état solide. On l’appelle de fait la <em>mer de Dirac</em>, et on le note <span class="m">\(|F\R \)</span> :
+</p><div class="equation"><a id="x71-109001r22"></a>\begin{equation} |F\R = \prod _{\pv }\prod _{s=3,4} c^\dg _{\pv ,s}|0\R \tag{12.23}\end{equation}</div>
+<p>Comment cet état peut-il être bien défini s’il y a un nombre infini de termes dans ce produit? Fondamentalement,
+il ne peut y avoir un nombre infini de termes : l’infini mathématique est toujours une approximation en physique.
+On peut supposer que l’espace est fondamentalement discret et fini, donc que les vecteurs d’onde sont en nombre
+fini.<span class="footnote-mark"><a href="#fn1x12" id="fn1x12-bk"><sup class="textsuperscript">1</sup></a></span><a id="x71-109002f1"></a>
+</p><p>Annihiler une particule d’énergie négative de la mer de Dirac revient à augmenter l’énergie du système de <span class="m">\(E_\pv \)</span> et à
+modifier la quantité de mouvement du système de <span class="m">\(-\pv \)</span>. De plus, annihiler une particule de projection de spin <span class="m">\(S_z=\hff \)</span>
+revient à ajouter au total une projection de spin <span class="m">\(S_z=-\hff \)</span>. On peut alors définir de nouveaux opérateurs ainsi :
+</p><div class="equation" id="eq-transfoPT"><a id="x71-109004r23"></a>\begin{equation} d^\dgf _{\pv ,1} = c^\dg _{-\pv ,4} \mtext {et} d^\dgf _{\pv ,2} = c^\dg _{-\pv ,3} \tag{12.24}\end{equation}</div>
+<p>Ces opérateurs obéissent aux mêmes relations d’anticommutation que les autres : </p><div class="equation"><a id="x71-109005r24"></a>\begin{equation} \anti {d^\dgf _{\pv ,s}}{d^\dg _{\pv ',s'}} = \delta _{\pv ,\pv '}\delta _{ss'} \qquad \anti {d^\dgf _{\pv ,s}}{d_{\pv ',s'}} = 0 \tag{12.25}\end{equation}</div>
+<p>(ceci ne serait pas vrai pour des bosons, car un changement de signe des commutateurs serait survenu). L’état
+fondamental <span class="m">\(|F\R \)</span> respecte alors les conditions suivantes : </p><div class="equation"><a id="x71-109006r25"></a>\begin{equation} c_{\pv ,1}|F\R = c_{\pv ,2}|F\R = d_{\pv ,1}|F\R = d_{\pv ,2}|F\R = 0 \tag{12.26}\end{equation}</div>
+<p>Le hamiltonien prend alors la forme suivante : </p><div class="equation"><a id="x71-109007r26"></a>\begin{equation} H = \sum _{\pv } E_\pv \left ( c^\dg _{\pv ,1}c^\dgf _{\pv ,1}+c^\dg _{\pv ,2}c^\dgf _{\pv ,2} - d^\dgf _{-\pv ,1}d^\dg _{-\pv ,1}-d^\dgf _{-\pv ,2}d^\dg _{-\pv ,2} \right ) \tag{12.27}\end{equation}</div>
+<p>Comme <span class="m">\(E_\pv = E_{-\pv }\)</span>, on peut changer l’indice de sommation <span class="m">\(\pv \)</span> en <span class="m">\(-\pv \)</span> dans les deux derniers termes : </p><div class="equation"><a id="x71-109008r27"></a>\begin{equation} H = \sum _{\pv } E_\pv \left ( c^\dg _{\pv ,1}c^\dgf _{\pv ,1}+c^\dg _{\pv ,2}c^\dgf _{\pv ,2} - d^\dgf _{\pv ,1}d^\dg _{\pv ,1}-d^\dgf _{\pv ,2}d^\dg _{\pv ,2} \right ) \tag{12.28}\end{equation}</div>
+<p>ce qui devient, en utilisant les relations d’anticommutation afin de changer l’ordre de <span class="m">\(d_{\pv ,s}\)</span> et <span class="m">\(d^\dg _{\pv ,s}\)</span>, </p><div class="equation"><a id="x71-109009r28"></a>\begin{equation} H = \sum _{\pv } E_\pv \left ( c^\dg _{\pv ,1}c^\dgf _{\pv ,1}+c^\dg _{\pv ,2}c^\dgf _{\pv ,2} + d^\dg _{\pv ,1}d^\dgf _{\pv ,1} + d^\dg _{\pv ,2}d^\dgf _{\pv ,2} \right ) -2\sum _{\pv } E_\pv \tag{12.29}\end{equation}</div>
+<p>Le dernier terme est une constante, en fait l’énergie de l’état fondamental <span class="m">\(|F\R \)</span>. On peut
+laisser tomber cette constante, car l’énergie est de toute manière définie à une constante
+près.<span class="footnote-mark"><a href="#fn2x12" id="fn2x12-bk"><sup class="textsuperscript">2</sup></a></span><a id="x71-109010f2"></a>
+</p>
+                                                                                         
+                                                                                         
+<figure class="cote" id="fig-12.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Dirac.svg" alt="Figure 12.1 – Schéma de la mer de Dirac." loading="lazy" style="width:15.7em;aspect-ratio:205.094/216.134"><a id="x71-109012r1"></a>
+
+<figcaption><span class="fig-num"> Figure 12.1 – </span><span class="content">Schéma de la mer de Dirac.                                                             </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Comme les définitions (<a href="#eq-transfoPT">12.24</a>) font intervenir un changement dans le signe de la quantité de mouvement, on
+préserve quand même la forme correcte de l’opérateur quantité de mouvement : </p><div class="equation"><a id="x71-109013r29"></a>\begin{align} \Pv &amp;= \sum _{\pv } \pv \left ( c^\dg _{\pv ,1}c^\dgf _{\pv ,1}+c^\dg _{\pv ,2}c^\dgf _{\pv ,2}+ d^\dgf _{-\pv ,1}d^\dg _{-\pv ,1}+d^\dgf _{-\pv ,2}d^\dg _{-\pv ,2} \right ) \notag \\ &amp;= \sum _{\pv } \pv \left ( c^\dg _{\pv ,1}c^\dgf _{\pv ,1}+c^\dg _{\pv ,2}c^\dgf _{\pv ,2}- d^\dg _{-\pv ,1}d^\dgf _{-\pv ,1}-d^\dg _{-\pv ,2}d^\dgf _{-\pv ,2} \right ) \notag \\ &amp;= \sum _{\pv } \pv \left ( c^\dg _{\pv ,1}c^\dgf _{\pv ,1}+c^\dg _{\pv ,2}c^\dgf _{\pv ,2}+ d^\dg _{\pv ,1}d^\dgf _{\pv ,1}+d^\dg _{\pv ,2}d^\dgf _{\pv ,2} \right ) \tag{12.30}\end{align}</div>
+<p>À la deuxième ligne, nous avons utilisé les relations d’anticommutation; il n’y a pas de constante additive nette
+dans ce cas car les constantes associées à <span class="m">\(\pv \)</span> et <span class="m">\(-\pv \)</span> se compensent exactement. À la troisième ligne, nous avons changé
+de variable de sommation <span class="m">\(\pv \to -\pv \)</span> pour les deux derniers termes, ce qui change leur signe en raison du préfacteur <span class="m">\(\pv \)</span> qui, lui
+aussi, change de signe.
+
+</p>
+<p><span class="paragraphHead" id="charge-electrique"> <a id="x71-110000"></a><strong>Charge électrique</strong></span>
+Passons maintenant à la charge électrique. Le quadrivecteur courant associé à un spineur de Dirac est
+nécessairement de la forme </p><div class="equation"><a id="x71-110001r30"></a>\begin{equation} j^\mu = e\psib \g ^\mu \psi \tag{12.31}\end{equation}</div>
+<p>car l’équation de continuité est alors une conséquence de l’équation de Dirac (<a href="Dirac-A.html#eq-eq-DiracEq">11.11</a>) : </p><div class="equation"><a id="x71-110002r31"></a>\begin{equation}\begin{aligned} \d _\mu j^\mu &amp;= e\d _\mu \psib \g ^\mu \psi + e\psib \g ^\mu \d _\mu \psi \\ &amp;= iem\psib \psi -iem\psib \psi = 0 \end{aligned}\tag{12.32}\end{equation}</div>
+<p>La charge électrique est alors </p><div class="equation"><a id="x71-110003r32"></a>\begin{equation} Q = \int \dr ^3r\,j^0 = e\int \dr ^3r\,\psib \g ^0\psi = e\int \dr ^3r\,\psi ^\dg \psi \tag{12.33}\end{equation}</div>
+<p>En substituant le développement en modes (<a href="#eq-eq-Dirac_mode1">12.5</a>) et en utilisant l’orthogonalité des différents spineurs, on trouve
+immédiatement l’expression suivante pour la charge électrique : </p><div class="equation"><a id="x71-110004r33"></a>\begin{equation} Q = e\sum _{\pv } \left ( c^\dg _{\pv ,1}c^\dgf _{\pv ,1}+c^\dg _{\pv ,2}c^\dgf _{\pv ,2} + c^\dg _{\pv ,3}c^\dgf _{\pv ,3}+c^\dg _{\pv ,4}c^\dgf _{\pv ,4} \right ) \tag{12.34}\end{equation}</div>
+<p>Après la transformation (<a href="#eq-transfoPT">12.24</a>), la charge électrique s’exprime plutôt comme suit : </p><div class="equation"><a id="x71-110005r34"></a>\begin{equation} Q = e\sum _{\pv } \left ( c^\dg _{\pv ,1}c^\dgf _{\pv ,1}+c^\dg _{\pv ,2}c^\dgf _{\pv ,2}- d^\dg _{\pv ,1}d^\dgf _{\pv ,1}-d^\dg _{\pv ,2}d^\dgf _{\pv ,2} \right ) + Q_0 \tag{12.35}\end{equation}</div>
+<p>où <span class="m">\(Q_0\)</span> est la constante <span class="m">\(\sum _\pv 2\)</span>, soit la charge électrique contenue dans la mer de Dirac. Or l’univers est globalement neutre :
+la somme de toutes ces constantes <span class="m">\(Q_0\)</span> sur tous les types de fermions connus (leptons et quarks) doit être
+nulle.<span class="footnote-mark"><a href="#fn3x12" id="fn3x12-bk"><sup class="textsuperscript">3</sup></a></span><a id="x71-110006f3"></a>
+</p><p>C’est ici que l’interprétation des solutions prend toute sa richesse : les particules créées par les opérateurs <span class="m">\(d^\dg _{\pv ,s}\)</span> ne sont
+pas des particules, mais des antiparticules! Elles ont les mêmes propriétés que les particules créées par les
+opérateurs <span class="m">\(c^\dg _{\pv ,s}\)</span>, mais une charge opposée. Autrement dit, les antiparticules contribuent de manière négative à la
+charge électrique.
+</p><p>La théorie de Dirac prédit donc l’existence d’antiparticules à l’électron, et en fait à toutes les particules de spin <span class="m">\(\hff \)</span>.
+L’antiélectron porte le nom de <em>positron </em>et a été identifié dès 1932 par Carl Anderson.
+</p><p>Notons enfin que, en fonction des opérateurs de création et d’annihilation, le champ de Dirac a l’expression
+suivante : </p><div class="equation" id="eq-Dirac-modes"><a id="x71-110008r35"></a>\begin{equation} \boxEq {\psi (\rv ) = {1\over \sqrt \vol }\sum _\pv \sum _{s=1,2} \left ( c_{\pv ,s} u_{\pv ,s}\er ^{i\pv \cdot \rv } + d^\dg _{\pv ,s} v_{\pv ,s}\er ^{-i\pv \cdot \rv } \right ) } \tag{12.36}\end{equation}</div>
+<p>où on a défini des spineurs appropriés aux antiparticules : </p><div class="equation" id="eq-DiracLibre2"><a id="x71-110009r36"></a>\begin{equation} v_{\pv ,1} = u_{-\pv ,4} \Quad v_{\pv ,2} = u_{-\pv ,3}  \tag{12.37}\end{equation}</div>
+<p>Prenons quelques instants pour réfléchir à la signification du développement en modes (<a href="#eq-Dirac-modes">12.36</a>). Dans cette
+                                                                                         
+                                                                                         
+expression, <span class="m">\(\psi \)</span> est à la fois un opérateur agissant dans l’espace de Hilbert de la mécanique quantique, un
+spineur et une fonction de <span class="m">\(\rv \)</span>. Ces trois qualités sont incorporées dans trois éléments différents : la
+fonction «opérateur» de <span class="m">\(\psi \)</span> est contenue dans les opérateurs de création et d’annihilation <span class="m">\(c_{\pv ,s}\)</span> et <span class="m">\(d^\dg _{\pv ,s}\)</span>. La fonction
+«spineur» est contenue dans les spineurs de base <span class="m">\(u_{\pv ,s}\)</span> et <span class="m">\(v_{\pv ,s}\)</span>, alors que la dépendance en <span class="m">\(\rv \)</span> est uniquement
+contenue dans les exponentielles <span class="m">\(\er ^{\pm i\pv \cdot \rv }\)</span>. Le tout est sommé sur les différents modes (vecteurs d’onde et
+polarisations). Il y a un parallèle formel à faire avec la technique de séparation des variables lors de la
+résolution des équations aux dérivées partielles classiques de la physique, sauf qu’ici les différentes
+coordonnées sont remplacées par des aspects différents (opérateur, spineur, fonction) du champ
+<span class="m">\(\psi \)</span>.
+</p><p>Finalement, remarquons que les spineurs définis en (<a href="#eq-DiracLibre2">12.37</a>) pourraient être multipliés par une phase arbitraire sans
+modifier leurs propriétés essentielles, mais qu’il faudrait multiplier par une phase opposée les opérateurs de
+création et d’annihilation associés.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Appliquée au lagrangien de Dirac, la définition générale (<a href="#eq-eq-Dirac_Ham0">12.1</a>) du hamiltonien d’un champ donne
+     le moment conjugué <span class="m">\(\pi _\alpha =i\psi ^*_\alpha \)</span>, d’où les relations de commutation canoniques (<a href="#eq-eq-psi_comm0">12.4</a>). Développant le champ
+     sur la base orthonormée des solutions de l’équation de Dirac (<a href="#eq-eq-Dirac_mode1">12.5</a>), on retrouve pour les coefficients
+     <span class="m">\(c_{\pv ,s}\)</span> exactement les relations (<a href="#eq-eq-psi_comm1">12.10</a>) et (<a href="#eq-eq-psi_comm2">12.11</a>) des opérateurs de création et d’annihilation du champ
+     scalaire.
+     </li><li>Or  ces  relations  sont  inapplicables  aux  fermions  :  les  états (<a href="#eq-eq-psi_etats">12.12</a>)  qu’elles  engendrent  sont
+     symétriques  sous  permutation,  donc  bosoniques.  Il  faut  remplacer  tous  les  commutateurs  par
+     des  <em>anticommutateurs</em> (<a href="#eq-eq-psi_anticomm0">12.14</a>),  ce  qui  donne (<a href="#eq-eq-psi_anticomm1">12.15</a>).  Le  procédé  parait  <em>ad  hoc  </em>ici,  mais  découle
+     naturellement  de  l’hypothèse  que  le  champ  classique  est  une  variable  de  Grassmann,  ou  d’une
+     construction inverse à partir de l’espace des états.
+     </li><li>Un mode isolé forme alors un « oscillateur fermionique » : <span class="m">\(c^2=(c^\dg )^2=0\)</span> ne laisse que deux états, <span class="m">\(|0\R \)</span> et <span class="m">\(|1\R \)</span>. L’<em>exclusion de
+     Pauli </em>n’est donc plus un postulat mais une conséquence de la nilpotence des opérateurs de création,
+     et <span class="m">\(N=c^\dg c\)</span> garde son sens de nombre de quanta, avec les seules valeurs propres 0 et 1.
+     </li><li>Le hamiltonien, une fois développé en modes, est la somme sur les modes de l’énergie de chacun
+     multipliée par son nombre d’occupation – mais avec un signe négatif pour les modes <span class="m">\(s=3,4\)</span>.
+     </li><li>Ces énergies négatives posent un problème sérieux : le vide n’est plus l’état fondamental, lequel
+     s’obtient en occupant tous les états d’énergie négative. C’est la <em>mer de Dirac </em><span class="m">\(|F\R \)</span> (fig. <a href="#fig-12.1">12.1</a>), analogue
+     de la mer de Fermi. Son nombre infini de facteurs n’est qu’une approximation : l’espace peut être
+     supposé discret et fini – hypothèse qu’on retrouvera comme première étape de la <em>renormalisation</em>.
+     </li><li>Annihiler une particule d’énergie négative revient à ajouter <span class="m">\(E_\pv \)</span> à l’énergie, <span class="m">\(-\pv \)</span> à l’impulsion et à renverser
+                                                                                         
+                                                                                         
+     la projection de spin. On définit donc de nouveaux opérateurs (<a href="#eq-transfoPT">12.24</a>), qui obéissent aux mêmes
+     relations d’anticommutation – ce qui ne serait pas vrai pour des bosons. Le hamiltonien devient
+     alors défini positif, à la constante près qu’est l’énergie de <span class="m">\(|F\R \)</span>, et l’opérateur d’impulsion garde sa forme
+     correcte grâce au renversement de <span class="m">\(\pv \)</span> dans (<a href="#eq-transfoPT">12.24</a>).
+     </li><li>Le quadricourant <span class="m">\(j^\mu =e\psib \g ^\mu \psi \)</span> obéit à l’équation de continuité en vertu de l’équation de Dirac. Exprimée avec les
+     nouveaux opérateurs, la charge <span class="m">\(Q\)</span> change de signe pour les quanta <span class="m">\(d\)</span>, à une constante <span class="m">\(Q_0\)</span> près – la charge
+     de la mer de Dirac, dont la somme sur tous les fermions doit s’annuler puisque l’univers est neutre,
+     ce que le facteur trois des couleurs assure justement dans chaque famille.
+     </li><li>L’interprétation  est  alors  complète  :  les  quanta  créés  par  <span class="m">\(d^\dg _{\pv ,s}\)</span>  ne  sont  pas  des  particules  mais  des
+     <em>antiparticules</em>, identiques aux premières hormis leur charge opposée. La théorie de Dirac prédit ainsi
+     une antiparticule à toute particule de spin <span class="m">\(\hf \)</span>; l’antiélectron, ou <em>positron</em>, fut observé par Anderson dès
+     1932.
+     </li><li>Le  développement  final  du  champ (<a href="#eq-Dirac-modes">12.36</a>)  fait  intervenir  les  spineurs  d’antiparticule (<a href="#eq-DiracLibre2">12.37</a>).  Il
+     mérite qu’on s’y arrête : <span class="m">\(\psi \)</span> y est à la fois opérateur, spineur et fonction de <span class="m">\(\rv \)</span>, chacun de ces trois rôles
+     étant porté par un facteur distinct – les opérateurs <span class="m">\(c\)</span> et <span class="m">\(d^\dg \)</span>, les spineurs de base, et les exponentielles –,
+     un peu à la manière d’une séparation de variables.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x71-109003xD"></a><span class="note-num"><a href="#fn1x12-bk" id="fn1x12">1.</a></span>Ce besoin de supposer que l’ensemble des vecteurs d’onde possibles est fini se fera également sentir lorsque la théorie
+des perturbations sera appliquée à des particules en interaction, et constitue la première étape d’une procédure appelée
+<em>renormalisation</em>.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x71-109011xD"></a><span class="note-num"><a href="#fn2x12-bk" id="fn2x12">2.</a></span>Sauf en relativité générale, où les équations d’Einstein font intervenir la valeur absolue de la densité d’énergie. Ce terme que nous
+négligeons allègrement ici contribue à ce qu’on appelle l’énergie sombre.</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x71-110007x"></a><span class="note-num"><a href="#fn3x12-bk" id="fn3x12">3.</a></span>Si on consulte le tableau des particules élémentaires à la Fig. <a href="survol-A.html#fig-2.1">2.1</a>, on constate que ce n’est apparemment pas le cas, car la somme des
+charges électriques dans chaque famille de fermions n’est pas nulle. Mais ce n’est qu’une apparence, car chaque quark
+existe en trois variétés équivalentes, qu’on appelle <em>couleurs</em>, et cela restaure l’équilibre de la charge électrique dans chaque
+famille.</p></aside> 
+                                                                                    </div> 
+<a id="tailtse58.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="Dirac-complet.html">← 11. Le champ de Dirac</a><a class="apres" href="EM-complet.html">13. Le champ électromagnétique →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>15.C Exemples de processus – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a><ol><li><a href="QED-A.html"><b>A</b> Hamiltonien d’interaction électron-photon</a></li><li><a href="QED-B.html"><b>B</b> Règles de Feynman</a></li><li><a aria-current="page" href="QED-C.html"><b>C</b> Exemples de processus</a></li><li><a href="QED-D.html"><b>D</b> Interaction de Yukawa</a></li><li><a href="QED-E.html"><b>E</b> Champ scalaire chargé</a></li><li><a href="QED-F.html"><b>F</b> Théorie de Yukawa-Stückelberg de l’interaction forte</a></li><li><a href="QED-G.html"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="QED-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="QED.html">15. L’électrodynamique quantique</a></p>
+
+<h2 id="exemples-de-processus"><span class="num">C</span>   <a id="x85-131000C"></a>Exemples de processus</h2>
+<p>Indiquons quelques processus décrits par la théorie de l’interaction électron-photon, et les diagrammes de
+Feynman associés à l’ordre le plus bas de la théorie des perturbations.
+
+</p>
+<p><span class="likeparagraphHead" id="diffusion-electronmuon"> <a id="x85-132000"></a>Diffusion électron-muon</span>
+</p>
+<div class="equation" id="eq-e-mu0"><a id="x85-132001r19"></a>\begin{equation} \style{background:url('figs/e-mu.svg') center/contain no-repeat}{\Space{10.4em}{4.73em}{4.23em}}  \tag{15.19}\end{equation}</div>
+<p>
+Dans ce processus, l’important est que les deux fermions qui diffusent l’un sur l’autre ne soient pas identiques. Les
+lignes sont étiquetées par le symbole représentant la particule quand il y a risque de confusion. Une application
+des règles de Feynman mène à l’amplitude suivante : </p><div class="equation" id="eq-e-mu1"><a id="x85-132002r20"></a>\begin{equation} \Mcal = {4\pi \alpha \over (p_1-p_3)^2}g_{\mu \nu }[\bar u_{p_3,s_3}\g ^\mu u_{p_1,s_1}] [\bar u_{p_4,s_4}\g ^\nu u_{p_2,s_2}] \qquad \left (\alpha = \frac {e^2}{4\pi }\right ) \tag{15.20}\end{equation}</div>
+<p>La somme sur les polarisations (<span class="m">\(s_1,s_2,s_3,s_4\)</span>) du carré de l’amplitude (divisée par 4 pour effectuer une moyenne sur les
+polarisations initiales), effectuée à l’aide de la formule de Casimir et des formules de traces, donne
+</p><div class="equation" id="eq-e-mu2"><a id="x85-132003r21"></a>\begin{equation}\begin{aligned} \L |\Mcal |^2\R = {8(4\pi \alpha )^2\over (p_1-p_3)^4}\Big [&amp; (p_1\cdot p_2)(p_3\cdot p_4) + (p_1\cdot p_4)(p_2\cdot p_3) \\ &amp;-m^2(p_1\cdot p_3)-M^2(p_2\cdot p_4)+2m^2 M^2 \Big ] \end{aligned}\tag{15.21}\end{equation}</div>
+<p>où <span class="m">\(m\)</span> est la masse de l’électron et <span class="m">\(M\)</span> celle du muon.
+</p><p>À partir de cette formule, on peut démontrer la formule de Mott pour la section différentielle de diffusion dans le
+repère du muon initial, en supposant que celui-ci est infiniment massif par rapport à l’électron :
+</p><div class="equation"><a id="x85-132004r22"></a>\begin{equation} \left\langle  \del \s \Om \right\rangle  = \left ({\alpha \over 2\pv ^2 \sin ^2(\t /2)}\right )^2 \left (m^2 +\pv ^2\cos ^2(\t /2)\right ) = \left ({\alpha E\over 2\pv ^2 \sin ^2\t /2}\right )^2\left (1 - \b ^2\sin ^2(\t /2)\right ) \tag{15.22}\end{equation}</div>
+<p>où <span class="m">\(\pv \)</span> et <span class="m">\(E\)</span> sont la quantité de mouvement et l’énergie du projectile, <span class="m">\(\t \)</span> est l’angle de diffusion, <span class="m">\(\beta \)</span> est la vitesse du
+projectile.
+
+</p>
+<p><span class="likeparagraphHead" id="diffusion-electronelectron-ou-diffusion-møller"> <a id="x85-133000"></a>Diffusion électron-électron ou diffusion Møller</span>
+</p>
+                                                                                         
+                                                                                         
+<div class="equation" id="eq-Moller-fig"><a id="x85-133001r23"></a>\begin{equation} \style{background:url('figs/Moller.svg') center/contain no-repeat}{\Space{19.5em}{5.04em}{4.54em}}  \tag{15.23}\end{equation}</div>
+<p>
+Dans ce cas, l’identité des deux particules en cause nous force à considérer deux diagrammes qui diffèrent par une
+permutation des lignes sortantes.
+
+</p><p><span class="likeparagraphHead" id="diffusion-electronpositron-ou-diffusion-bhabha"> <a id="x85-134000"></a>Diffusion électron-positron ou diffusion Bhabha</span>
+</p>
+<div class="equation" id="eq-Bhabha-fig"><a id="x85-134001r24"></a>\begin{equation} \style{background:url('figs/Bhabha.svg') center/contain no-repeat}{\Space{27.3em}{4.70em}{4.20em}}  \tag{15.24}\end{equation}</div>
+<p>
+Dans le référentiel du centre de masse, la section différentielle de diffusion pour des électrons ultrarelativistes (<span class="m">\(m^2\ll s\)</span>)
+est </p><div class="equation"><a id="x85-134002r25"></a>\begin{equation} \del \s \Omega = \frac {\alpha ^2}{2s}\left (u^2\left (\frac 1s+\frac 1t\right )^{2}+\left (\frac ts\right )^2+\left (\frac st\right )^2\right ) \tag{15.25}\end{equation}</div>
+<p>où <span class="m">\(s,t,u\)</span> sont les variables de Mandelstam.
+
+</p>
+<p><span class="likeparagraphHead" id="production-de-paires-de-particules-chargees"> <a id="x85-135000"></a>Production de paires de particules chargées</span>
+Le deuxième diagramme associé à la diffusion Bhabha peut aussi servir au cas où les particules produites ne sont
+pas une paire électron-positron, mais plutôt une paire muon-antimuon, ou quark-antiquark. Dans ce cas le
+diagramme de gauche ne s’applique pas et la section différentielle, dans le référentiel du centre de masse, est
+</p><div class="equation"><a id="x85-135001r26"></a>\begin{equation} \del \s \Omega = \frac {\alpha ^2}{4s} \b \left ( 1 + \cos ^2\t + (1-\b ^2)\sin ^2\t \right ) N_c Q_f^2 \tag{15.26}\end{equation}</div>
+<p>où <span class="m">\(\t \)</span> est l’angle de diffusion dans ce repère, <span class="m">\(\b \)</span> est la vitesse des particules et <span class="m">\(s\)</span> la première variable de Mandelstam. <span class="m">\(N_c\)</span> est
+égal à 3 pour des quarks, et à 1 pour des muons (ce facteur est le nombre de couleurs, voir p. <span class="renvoi-page"><a href="QCD.html#la-chromodynamique-quantique">17</a></span>). <span class="m">\(Q_f\)</span> est la charge
+électrique de la particule produite, en unités de la charge élémentaire (1 pour un muon, <span class="m">\(\frac 23\)</span> pour un quark <span class="m">\(u\)</span>, etc.).
+Dans la limite ultrarelativiste, cette expression devient </p><div class="equation"><a id="x85-135002r27"></a>\begin{equation} \del \s \Omega = \frac {\alpha ^2}{4s} \left ( 1 + \cos ^2\t \right )N_c Q_f^2 \tag{15.27}\end{equation}</div>
+<p>et la section efficace associée est </p><div class="equation"><a id="x85-135003r28"></a>\begin{equation} \s = N_c Q_f^2 \frac {4\pi }3 \frac {\alpha ^2}{s} \tag{15.28}\end{equation}</div>
+<p><span class="likeparagraphHead" id="diffusion-electronphoton-ou-diffusion-compton"> <a id="x85-136000"></a>Diffusion électron-photon ou diffusion Compton</span>
+</p>
+<div class="equation" id="eq-Compton-fig"><a id="x85-136001r29"></a>\begin{equation} \style{background:url('figs/Compton.svg') center/contain no-repeat}{\Space{27.3em}{4.70em}{4.20em}} \tag{15.29}\end{equation}</div>
+<p>
+Notons ici que deux diagrammes sont nécessaires, différant par une permutation des photons initial et final.
+L’amplitude obtenue à l’aide de ces deux diagrammes mène à la section différentielle de Klein-Nishina, exprimée
+ici dans le repère du laboratoire (l’électron initial est au repos) : </p><div class="equation"><a id="x85-136002r30"></a>\begin{equation} \del \s \Omega = \hff r_c^2 \pfrac {E'}{E}^2\left ( \frac {E'}{E} + \frac {E}{E'} -1 + \cos ^2\t \right ) \tag{15.30}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>où <span class="m">\(\t \)</span> est l’angle de diffusion, <span class="m">\(r_c=\alpha /m_e\)</span> le rayon classique de l’électron, et <span class="m">\(E,E'\)</span> sont les énergies du photon initial et final,
+respectivement. On a la relation bien connue </p><div class="equation"><a id="x85-136003r31"></a>\begin{equation} \frac 1{E'} = \frac 1{E} + \frac 1{m_e}(1-\cos \t ) \tag{15.31}\end{equation}</div>
+<p>Dans la limite non relativiste, <span class="m">\(E,E'\to m\)</span> et alors </p><div class="equation"><a id="x85-136004r32"></a>\begin{equation} \left .\del \s \Omega \right |_{\rm non~rel.} = \hff r_c^2 \left (1 + \cos ^2\t \right )~~, \tag{15.32}\end{equation}</div>
+<p>soit la section différentielle de Thomson décrivant la diffusion de la lumière sur des électrons libres. Notons que <span class="m">\(r_c^2\)</span>,
+le carré du rayon classique de l’électron, joue le rôle de la surface effective de l’électron pour un photon
+incident.
+</p>
+<figure class="dessous" id="fig-15.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/MollerO4.svg" alt="Figure 15.2 – Diagrammes contribuant à l’amplitude de diffusion électron-électron, à l’ordre 4 de la théorie des perturbations. À ces diagrammes on doit ajouter ceux dont les deux pattes supérieures sont échangées, avec une phase relative de \(-1\)." loading="lazy" style="width:32.7em;aspect-ratio:1491.4/631.4"><a id="x85-136005r2"></a>
+
+<figcaption><span class="fig-num"> Figure 15.2 – </span><span class="content">Diagrammes contribuant à l’amplitude de diffusion électron-électron, à l’ordre 4 de la théorie des perturbations. À ces
+ diagrammes on doit ajouter ceux dont les deux pattes supérieures sont échangées, avec une phase relative de <span class="m">\(-1\)</span>.                </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+                                                                                         
+                                                                                         
+
+<a id="tailtse69.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="QED-B.html">← Règles de Feynman</a><a class="apres" href="QED-D.html">Interaction de Yukawa →</a></nav>
+</main>
+</div>
+</body>
+</html>

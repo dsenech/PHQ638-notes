@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>20.C Produits tensoriels de SU(3) – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a><ol><li><a href="hadrons-A.html"><b>A</b> Étrangeté</a></li><li><a href="hadrons-B.html"><b>B</b> SU(3)</a></li><li><a aria-current="page" href="hadrons-C.html"><b>C</b> Produits tensoriels de SU(3)</a></li><li><a href="hadrons-D.html"><b>D</b> Symétrie de saveur des quarks</a></li><li><a href="hadrons-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="hadrons-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="hadrons.html">20. SU(3) et organisation des hadrons</a></p>
+
+<h2 id="produits-tensoriels-de-su3"><span class="num">C</span>   <a id="x115-222000C"></a>Produits tensoriels de SU(3)</h2>
+<p>Lorsqu’on réunit deux systèmes physiques en un seul, l’espace des états en mécanique quantique est le produit
+tensoriel des espaces associés aux deux systèmes qu’on réunit. De même, si on dispose dans chacun de ces espaces
+d’une représentation d’un groupe de symétrie, les opérateurs du groupe agissant sur l’espace produit seront des
+produits tensoriels d’opérateurs : </p><div class="equation"><a id="x115-222001r8"></a>\begin{equation} R_1 = \er ^{-i\om _a T^{(1)}_a} \mtext {et} R_2 = \er ^{-i\om _a T^{(2)}_a} \mtext {mènent à} R_1\otimes R_2 = \er ^{-i\om _a T^{\rm (tot.)}_a} \tag{20.8}\end{equation}</div>
+<p>où on a défini le générateur total </p><div class="equation"><a id="x115-222002r9"></a>\begin{equation} T^{\rm (tot.)}_a = T^{(1)}_a\otimes 1 + 1\otimes T^{(2)}_a \tag{20.9}\end{equation}</div>
+<p>La théorie de l’addition des moments cinétiques est le prototype de la théorie plus générale du produit tensoriel
+des représentations.
+</p><p>Dans le cas de SU(2), le produit tensoriel s’effectue simplement. Sans nous attarder à la question des coefficients de
+Clebsch-Gordan, étudions les valeurs propres de la somme des moments cinétiques. Supposons qu’on
+additionne deux moments cinétiques, dans les représentations <span class="m">\(j_1\)</span> et <span class="m">\(j_2\)</span>. Cette somme produira plusieurs
+représentations irréductibles de SU(2), avec des valeurs de <span class="m">\(j\)</span> allant de <span class="m">\(j_1+j_2\)</span> à <span class="m">\(|j_1-j_2|\)</span>. On peut obtenir ce résultat en
+additionnant simplement les valeurs propres de <span class="m">\(T_3\)</span> pour les deux représentations, comme indiqué à la
+figure <a href="#fig-20.3">20.3</a>.
+</p>
+<figure class="dessous" id="fig-20.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/su2prod.svg" alt="Figure 20.3 – Addition des moments cinétiques, c’est-à-dire des générateurs du groupe, dans le cas de SU(2). On combine ici une représentation de spin \(j=\ffrac 32\) à une représentation de spin \(j=1\). On ajoute à chaque valeur propre de la première représentation les valeurs propres de la deuxième, ce qui produit un ensemble de \(3\times 4=12\) valeurs propres, la plupart dégénérées. On forme la représentation \(j=\ffrac 52\) à partir de la plus élevée de ces valeurs propres. Si on enlève les valeurs propres correspondantes, il ne reste qu’une copie de la valeur propre \(m=\ffrac 32\), à partir de laquelle on sait qu’une représentation \(j=\ffrac 32\) existe dans la somme; si on enlève les valeurs propres correspondantes, il ne reste que les deux valeurs propres associées à la représentation \(j=\ffrac 12\). Donc on sait, symboliquement, que \( (\ffrac 32)\otimes (1) = (\ffrac 52)\oplus (\ffrac 32)\oplus (\ffrac 12)\)." loading="lazy" style="width:27.3em;aspect-ratio:295.103/105.491"><a id="x115-222003r3"></a>
+
+<figcaption><span class="fig-num"> Figure 20.3 – </span><span class="content">Addition des moments cinétiques, c’est-à-dire des générateurs du groupe, dans le cas de SU(2). On combine ici une
+ représentation de spin <span class="m">\(j=\ffrac 32\) </span>à une représentation de spin <span class="m">\(j=1\)</span>. On ajoute à chaque valeur propre de la première représentation les valeurs propres
+ de la deuxième, ce qui produit un ensemble de <span class="m">\(3\times 4=12\) </span>valeurs propres, la plupart dégénérées. On forme la représentation <span class="m">\(j=\ffrac 52\) </span>à partir de la plus
+ élevée de ces valeurs propres. Si on enlève les valeurs propres correspondantes, il ne reste qu’une copie de la valeur propre <span class="m">\(m=\ffrac 32\)</span>, à partir de
+ laquelle on sait qu’une représentation <span class="m">\(j=\ffrac 32\) </span>existe dans la somme; si on enlève les valeurs propres correspondantes, il ne reste que les deux
+ valeurs propres associées à la représentation <span class="m">\(j=\ffrac 12\)</span>. Donc on sait, symboliquement, que <span class="m">\( (\ffrac 32)\otimes (1) = (\ffrac 52)\oplus (\ffrac 32)\oplus (\ffrac 12)\)</span>.                                   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="cote" id="fig-20.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/su3prod.svg" alt="Figure 20.4 – Combinaison de deux copies de la représentation fondamentale de SU(3). On constate que \(\rep 3\otimes \rep 3 = \rep 6 + \rep 3^c\)." loading="lazy" style="width:15.0em;aspect-ratio:159.894/147.506"><a id="x115-222004r4"></a>
+
+<figcaption><span class="fig-num"> Figure 20.4 – </span><span class="content">Combinaison de deux copies de la représentation fondamentale de SU(3). On constate que <span class="m">\(\rep 3\otimes \rep 3 = \rep 6 + \rep 3^c\)</span>.                   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>On procède de la même manière pour les produits tensoriels de SU(3). Un exemple est illustré à la figure <a href="#fig-20.4">20.4</a>. On
+peut, en procédant à des produits tensoriels répétés, générer toutes les représentations irréductibles de
+SU(3).
+</p><p>On indique dans ce qui suit quelques produits tensoriels simples : </p><div class="equation"><a id="x115-222005r10"></a>\begin{align} \rep 3 \otimes \rep 3 &amp;= \rep 3^c \oplus \rep 6 \notag \\ \rep 3 \otimes \rep 3^c &amp;= \rep 8 \oplus \rep 1 \notag \\ \rep 3 \otimes \rep 6 &amp;= \rep 8 \oplus \rep {10} \notag \\ \rep 3^c \otimes \rep 6 &amp;= \rep 3 \oplus \rep {15} \notag \\ \rep 3 \otimes \rep 8 &amp;= \rep 3 \oplus \rep 6^c \oplus \rep {15} \notag \\ \rep 3 \otimes \rep {10} &amp;= \rep {15} \oplus \rep {15}' \tag{20.10}\end{align}</div>
+<p>où par définition la représentation <span class="m">\(\rep {15}'\)</span> est triangulaire et correspond à <span class="m">\((4,0)\)</span>. Ces produits s’écriraient plutôt comme suit
+dans la notation <span class="m">\((p,q)\)</span> : </p><div class="equation"><a id="x115-222006r11"></a>\begin{align} (1,0) \otimes (1,0) &amp;= (0,1) \oplus (2,0) \notag \\ (1,0) \otimes (0,1) &amp;= (1,1) \oplus (0,0) \notag \\ (1,0) \otimes (2,0) &amp;= (1,1) \oplus (3,0) \notag \\ (0,1) \otimes (2,0) &amp;= (1,0) \oplus (2,1) \notag \\ (1,0) \otimes (1,1) &amp;= (1,0) \oplus (0,2) \oplus (2,1) \notag \\ (1,0) \otimes (3,0) &amp;= (2,1) \oplus (4,0) \tag{20.11}\end{align}</div>
+
+<a id="tailtse94.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="hadrons-B.html">← SU(3)</a><a class="apres" href="hadrons-D.html">Symétrie de saveur des quarks →</a></nav>
+</main>
+</div>
+</body>
+</html>

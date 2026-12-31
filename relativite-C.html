@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.C Dynamique relativiste – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a><ol><li><a href="relativite-A.html"><b>A</b> Transformation de Lorentz</a></li><li><a href="relativite-B.html"><b>B</b> Exemples d’invariants et de quadrivecteurs</a></li><li><a aria-current="page" href="relativite-C.html"><b>C</b> Dynamique relativiste</a></li><li><a href="relativite-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="relativite-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="relativite.html">3. Rappels de relativité restreinte</a></p>
+
+<h2 id="dynamique-relativiste"><span class="num">C</span>   <a id="x17-23000C"></a>Dynamique relativiste</h2>
+
+<p><span class="paragraphHead" id="action-dune-particule-libre"> <a id="x17-24000"></a><strong>Action d’une particule libre</strong></span>
+En relativité, les équations du mouvement doivent être les mêmes dans tous les référentiels inertiels. Pour cela il
+faut que l’action soit invariante par rapport aux transformations de Lorentz, c’est-à-dire qu’elle ait la même forme
+dans tous les référentiels. Ainsi, si elle est stationnaire dans un référentiel, elle le sera dans tous les référentiels.
+Guidés par ce principe, essayons d’obtenir l’action d’une particule libre. Soit <span class="m">\(x^\mu (\tau )\)</span> la trajectoire de la particule
+dans l’espace-temps, en fonction du temps propre <span class="m">\(\tau \)</span>. La quantité invariante la plus simple qu’on peut
+construire avec une telle trajectoire est sa longueur propre, c’est-à-dire le temps écoulé dans le référentiel
+(non inertiel, en général) de la particule. Cette quantité doit être multipliée par une constante qui
+donne à l’action ses unités naturelles, soit celles d’une énergie fois un temps. La seule constante
+relative à la particule ayant les unités d’une énergie est sa masse <span class="m">\(m\)</span>. On suppose donc que l’action est
+</p><div class="equation"><a id="x17-24001r28"></a>\begin{equation} S_0 = -m\int \dr \tau = -m\int u_\mu \dr x^\mu \tag{3.29}\end{equation}</div>
+<p>où <span class="m">\(u_\mu \)</span> est la quadrivitesse de la particule (la constante multiplicative <span class="m">\(-1\)</span> a été ajoutée afin de retrouver le résultat non
+relativiste). Puisque <span class="m">\(\dr \tau =\dr t/\g \)</span>, on peut écrire </p><div class="equation"><a id="x17-24002r29"></a>\begin{equation} S_0 = -m\int \dr t\sqrt {1-v^2} \tag{3.30}\end{equation}</div>
+<p>Le lagrangien d’une particule libre est donc </p><div class="equation"><a id="x17-24003r30"></a>\begin{equation} L_0 = -m \sqrt {1-v^2} \tag{3.31}\end{equation}</div>
+<p>Dans l’approximation non relativiste (<span class="m">\(v\ll 1\)</span>) on a <span class="m">\(\sqrt {1-v^2}\approx 1 -v^2/2\)</span> et donc </p><div class="equation"><a id="x17-24004r31"></a>\begin{equation} L_0 \approx -m + \hf mv^2 \tag{3.32}\end{equation}</div>
+<p>On retrouve donc le lagrangien habituel, plus une constante (<span class="m">\(-m\)</span>) qui n’affecte pas les équations du
+mouvement.
+</p><p>L’impulsion généralisée <span class="m">\(\pv \)</span> est définie comme </p><div class="equation"><a id="x17-24005r32"></a>\begin{equation} \pv = \pdel {L_0}{\vv } = {m\vv \over \sqrt {1-v^2}} \tag{3.33}\end{equation}</div>
+<p>La fonction de Hamilton (hamiltonien) qui correspond à ce lagrangien est </p><div class="equation"><a id="x17-24006r33"></a>\begin{equation}\begin{aligned} H_0 &amp;= \pv \cdot \vv - L_0 \\ &amp;= {m\vv ^2\over \sqrt {1-v^2}} + m \sqrt {1-v^2} \\ &amp;= {m\over \sqrt {1-v^2}} \end{aligned}\tag{3.34}\end{equation}</div>
+<p>Le hamiltonien doit en principe être exprimé en fonction de l’impulsion conjuguée <span class="m">\(\pv \)</span>, ce qui donne dans ce cas
+</p><div class="equation"><a id="x17-24007r34"></a>\begin{equation} H = \sqrt {\pv ^2+m^2} \tag{3.35}\end{equation}</div>
+<p>Le hamiltonien est dans ce cas égal à l’énergie cinétique de la particule, modulo une constante additive. Dans
+l’approximation non relativiste, <span class="m">\(H\)</span> devient </p><div class="equation"><a id="x17-24008r35"></a>\begin{equation} H_0 \approx m + \frac {\pv ^2}{2m} \tag{3.36}\end{equation}</div>
+<p>On reconnait l’énergie cinétique usuelle, plus une constante : l’énergie au repos <span class="m">\(m\)</span>.
+
+</p>
+<p><span class="paragraphHead" id="quadriimpulsion"> <a id="x17-25000"></a><strong>quadri-impulsion</strong></span>
+On définit le quadrivecteur impulsion d’une particule massive comme la masse multipliée par la quadrivitesse :
+</p><div class="equation"><a id="x17-25001r36"></a>\begin{equation} p^\mu = mu^\mu = (m\g , m\g \vv ) \tag{3.37}\end{equation}</div>
+<p>On constate, d’après l’expression de l’énergie <span class="m">\(E\)</span> et de la quantité de mouvement <span class="m">\(\pv \)</span> de la particule, que les
+composantes de la quadri-impulsion s’expriment également ainsi : </p><div class="equation"><a id="x17-25002r37"></a>\begin{equation} p^\mu = (E,\pv ) \tag{3.38}\end{equation}</div>
+<p>et que le carré de ce quadrivecteur n’est autre que la masse au carré : <span class="m">\(p_\mu p^\mu = m^2\)</span>, ou encore </p><div class="equation" id="eq-eq-dispersion"><a id="x17-25003r38"></a>\begin{equation} \boxEq {E^2 - \pv ^2 = m^2} \tag{3.39}\end{equation}</div>
+<p>Lors d’une collision entre particules, la somme des quadrivecteurs énergie-impulsion de toutes les particules
+impliquées est conservée, c’est-à-dire qu’elle est la même après et avant la collision. Par exemple, si deux
+particules (numérotées 1 et 2) entrent en collision pour produire deux autres particules (numérotées 3 et 4) et que
+les quadri-impulsions associées sont notées <span class="m">\(p^\mu _{1,2,3,4}\)</span>, la conservation de l’énergie et de la quantité de mouvement s’écrit
+</p><div class="equation"><a id="x17-25004r39"></a>\begin{equation} p_1^\mu + p_2^\mu - p_3^\mu - p_4^\mu = 0 \tag{3.40}\end{equation}</div>
+<p>Comme l’expression ci-dessus est un quadrivecteur dont toutes les composantes sont nulles, lesdites composantes
+sont nulles dans tous les référentiels et la conservation de l’énergie-impulsion est alors valide indépendamment
+du référentiel utilisé.
+</p><p>La propagation d’une onde fait intervenir le quadrivecteur d’onde <span class="m">\(k^\mu =(\om ,\kv )\)</span>, qui ne diffère de la quadri-impulsion que par
+un facteur <span class="m">\(\hbar \)</span> (<span class="m">\(p^\mu = \hbar k^\mu \)</span>). La distinction entre quadri-impulsion et quadrivecteur d’onde n’apparait donc pas dans le système
+des unités naturelles. Une onde plane <span class="m">\(\psi \)</span> se propageant avec un quadrivecteur d’onde <span class="m">\(p^\mu \)</span> aura donc la forme suivante
+(notez le signe de la phase) : </p><div class="equation"><a id="x17-25005r40"></a>\begin{equation} \psi (\rv ,t) = \psi _0 \er ^{-ip_\mu x^\mu } = \psi _0 \er ^{i(\kv \cdot \rv -\om t)} \tag{3.41}\end{equation}</div>
+<p>la relation (<a href="#eq-eq-dispersion">3.39</a>), qui lie la fréquence au vecteur d’onde, est alors naturellement désignée sous le nom de <em>relation
+de dispersion</em>. La phase est alors un invariant de Lorentz, ce qui est naturel étant donné que les phénomènes
+d’interférence sont observés indépendamment du référentiel.
+</p><p>Notons enfin que les facteurs <span class="m">\(v\)</span> et <span class="m">\(\g \)</span> figurant dans la transformation de Lorentz peuvent être exprimés en fonction de
+l’énergie et de l’impulsion d’une particule se déplaçant à la vitesse <span class="m">\(v\)</span> : </p><div class="equation"><a id="x17-25006r41"></a>\begin{equation} \boxEq {v = \frac {|\pv |}E \Quad \g = \frac Em} \tag{3.42}\end{equation}</div>
+<p><span class="paragraphHead" id="particules-de-masse-nulle"> <a id="x17-26000"></a><strong>Particules de masse nulle</strong></span>
+La relation (<a href="#eq-eq-dispersion">3.39</a>) reste valable dans la limite d’une masse nulle. On trouve alors <span class="m">\(E=|\pv |\)</span>. Physiquement, il est impossible
+                                                                                         
+                                                                                         
+de distinguer une particule de masse exactement nulle d’une particule dont la masse est infinitésimale. En
+pratique, toute particule dont l’énergie est très grande par rapport à sa masse se comporte approximativement
+comme si sa masse était nulle : on dit alors que la particule est <em>ultrarelativiste</em>. Le prototype de particule de masse
+nulle est le photon.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Tout le manuel utilise les <em>unités naturelles </em><span class="m">\(c=\hbar =1\)</span> : il ne reste qu’une seule dimension indépendante, une
+     longueur valant un temps et une masse ou une énergie inverse. L’analyse dimensionnelle, avec le
+     facteur de conversion <span class="m">\(\hbar c={197\,\mathrm{MeV\,fm}}\)</span>, permet de restaurer les unités usuelles; la constante de structure fine s’y écrit
+     <span class="m">\(\alpha =e^2/4\pi \)</span>.
+     </li><li>L’espace-temps  est  l’ensemble  des  <em>évènements</em>,  muni  du  produit  scalaire  défini  par  le  tenseur
+     métrique (<a href="relativite-A.html#eq-metric">3.1</a>), de signature <span class="m">\((+,-,-,-)\)</span>. La norme du quadrivecteur position est l’<em>intervalle</em>, qui est un invariant.
+     </li><li>Pour  deux  référentiels  en  mouvement  relatif  selon  <span class="m">\(x\)</span>,  la  transformation  de  Lorentz  est (<a href="relativite-A.html#eq-Lorentz1">3.3</a>),  de
+     matrice (<a href="relativite-A.html#eq-LorentzC">3.7</a>).  La  <em>rapidité  </em><span class="m">\(\eta \)</span>,  définie  par  <span class="m">\(\tanh \eta =\b \)</span>,  lui  donne  la  forme  d’une  rotation  hyperbolique (<a href="relativite-A.html#eq-eq-LorentzRapidity">3.5</a>)  et
+     s’additionne simplement lors de la composition de deux transformations colinéaires.
+     </li><li>Le <em>groupe de Lorentz </em>est l’ensemble des matrices <span class="m">\(\Lambdac \)</span> qui préservent l’intervalle, c’est-à-dire qui laissent
+     le tenseur métrique invariant. Cette condition, symétrique en <span class="m">\((\mu ,\nu )\)</span>, impose 10 contraintes sur les 16
+     composantes de <span class="m">\(\Lambdac \)</span> : il reste six paramètres, soit les trois composantes de la vitesse relative et trois
+     angles de rotation. Les composantes covariantes se transforment avec la transposée de la matrice
+     inverse.
+     </li><li>Le quadrigradient <span class="m">\(\d _\mu =(\d _t,\D )\)</span> se transforme comme les composantes <em>covariantes  </em>d’un quadrivecteur, ce qui
+     justifie la position de son indice. Le <em>temps propre </em><span class="m">\(\tau \)</span>, défini par <span class="m">\(\dr \tau =\dr t/\g \)</span>, est invariant même pour une trajectoire
+     accélérée; il sert de paramètre naturel le long d’une ligne d’univers.
+     </li><li>La  quadrivitesse  <span class="m">\(u^\mu \)</span> (<a href="relativite-B.html#eq-quadriVit">3.16</a>)  est  de  norme  unité,  et  la  quadriaccélération  <span class="m">\(a^\mu \)</span>  lui  est  orthogonale,  <span class="m">\(u_\mu a^\mu =0\)</span>;  son
+     invariant est (<a href="relativite-B.html#eq-quadriA">3.21</a>). La densité de charge et la densité de courant forment le quadricourant <span class="m">\(J^\mu =(\rho ,\Jv )\)</span> (<a href="relativite-B.html#eq-eq-4courant">3.28</a>),
+     comme le montrent soit l’invariance de l’équation de continuité <span class="m">\(\d _\mu J^\mu =0\)</span>, soit l’invariance de la combinaison
+     <span class="m">\(\g \,\dr ^3r\)</span>.
+     </li><li>L’action d’une particule libre est proportionnelle à son temps propre, <span class="m">\(S_0=-m\int \dr \tau \)</span> : c’est le plus simple des
+     invariants qu’on puisse construire à partir de la trajectoire. On en tire le lagrangien <span class="m">\(L_0=-m\sqrt {1-v^2}\)</span>, l’impulsion <span class="m">\(\pv =m\g \vv \)</span> et
+     le hamiltonien <span class="m">\(H=\sqrt {\pv ^2+m^2}\)</span>, qui redonnent les expressions non relativistes à l’énergie de repos <span class="m">\(m\)</span> près.
+     </li><li>La quadri-impulsion <span class="m">\(p^\mu =mu^\mu =(E,\pv )\)</span> a pour invariant <span class="m">\(p_\mu p^\mu =m^2\)</span>, c’est-à-dire la relation (<a href="#eq-eq-dispersion">3.39</a>) entre l’énergie et l’impulsion.
+     Écrite  comme  la  nullité  d’un  quadrivecteur,  la  conservation  de  l’énergie-impulsion  lors  d’une
+     collision vaut alors dans tous les référentiels. La transformation de Lorentz elle-même s’exprime par
+                                                                                         
+                                                                                         
+     <span class="m">\(v=|\pv |/E\)</span> et <span class="m">\(\g =E/m\)</span>.
+     </li><li>Le  quadrivecteur  d’onde  <span class="m">\(k^\mu =(\om ,\kv )\)</span>  ne  diffère  de  <span class="m">\(p^\mu \)</span>  que  par  un  facteur  <span class="m">\(\hbar \)</span>  et  lui  est  donc  identique  en  unités
+     naturelles : la phase d’une onde plane est un invariant de Lorentz, comme il se doit puisque les
+     interférences sont observées dans tous les référentiels, et (<a href="#eq-eq-dispersion">3.39</a>) est la relation de dispersion.
+     </li><li>La  relation (<a href="#eq-eq-dispersion">3.39</a>)  reste  valable  pour  une  masse  nulle  et  donne  <span class="m">\(E=|\pv |\)</span>.  Une  masse  exactement  nulle
+     étant expérimentalement indiscernable d’une masse infinitésimale, toute particule d’énergie très
+     supérieure à sa masse est dite <em>ultrarelativiste </em>; le prototype de particule de masse nulle est le photon.</li></ol>
+</div>
+
+
+<a id="tailtse13.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="relativite-B.html">← Exemples d’invariants et de quadrivecteurs</a><a class="apres" href="relativite-D.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

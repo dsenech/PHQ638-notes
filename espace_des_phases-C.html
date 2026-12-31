@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4.C Normalisation relativiste des états – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a><ol><li><a href="espace_des_phases-A.html"><b>A</b> Normalisation discrète des états</a></li><li><a href="espace_des_phases-B.html"><b>B</b> Normalisation continue des états</a></li><li><a aria-current="page" href="espace_des_phases-C.html"><b>C</b> Normalisation relativiste des états</a></li></ol><p class="vue"><a href="espace_des_phases-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="espace_des_phases.html">4. États et espace des phases</a></p>
+
+<h2 id="normalisation-relativiste-des-etats"><span class="num">C</span>   <a id="x22-31000C"></a>Normalisation relativiste des états</h2>
+<p>Un élément de volume dans l’espace des quadri-impulsions </p><div class="equation"><a id="x22-31001r16"></a>\begin{equation} \dr ^4p = \dr ^3p\,\dr p^0 \tag{4.16}\end{equation}</div>
+<p>où <span class="m">\(p^0=E\)</span> est l’énergie de la particule, est invariant. En effet, la transformation de Lorentz implique une contraction des
+longueurs d’un facteur <span class="m">\(\g \)</span> et une dilatation du temps d’un même facteur, de sorte que l’élément de
+volume d’espace-temps <span class="m">\(\dr ^3r \dr t\)</span> est invariant. Il en est de même pour tout quadrivecteur, en particulier pour
+l’élément de volume de la quadri-impulsion. Nous ne pouvons cependant pas remplacer <span class="m">\(\dr ^3p\)</span> par <span class="m">\(\dr ^4p\)</span> sans autre
+forme de procès, car l’énergie <span class="m">\(p^0\)</span> est déterminée par la quantité de mouvement <span class="m">\(\pv \)</span>, en vertu de la relation
+</p><div class="equation"><a id="x22-31002r17"></a>\begin{equation} (p^0)^2 - \pv ^2 = E_\pv ^2-\pv ^2 = m^2 \mtext {ou} E_\pv = \sqrt {\pv ^2+m^2} \tag{4.17}\end{equation}</div>
+<p>On impose donc cette relation par une fonction delta supplémentaire, c’est-à-dire qu’on adopte la mesure
+d’intégration suivante : </p><div class="equation"><a id="x22-31003r18"></a>\begin{equation} \int {\dr ^3p\over (2\pi )^3} \to \int {\dr ^4p\over (2\pi )^3}\delta ((p^0)^2-E^2_\pv )\theta (p^0) \tag{4.18}\end{equation}</div>
+<p>où la fonction de Heaviside <span class="m">\(\t (p^0)\)</span> s’assure qu’on ne conserve que la racine positive, soit <span class="m">\(p^0=E_\pv \)</span>. Notons que cette mesure
+d’intégration est manifestement invariante de Lorentz, car (i) la mesure <span class="m">\(\dr ^4p\)</span> est invariante, comme noté ci-haut; (ii)
+l’argument de la fonction delta est un invariant de Lorentz et (iii) comme le quadrivecteur <span class="m">\((p^0,\pv )\)</span> est toujours de genre
+temps, si <span class="m">\(p^0&gt;0\)</span> dans un référentiel, il l’est dans tous les référentiels et donc <span class="m">\(\theta (p^0)\)</span> est un invariant. On montre dans ce qui
+suit que cette mesure peut aussi s’exprimer comme </p><div class="equation"><a id="x22-31004r19"></a>\begin{equation} \int {\dr ^4p\over (2\pi )^3}\delta ((p^0)^2-\pv ^2-m^2)\theta (p^0) = \int {\dr ^3p\over (2\pi )^3 2E_\pv } \tag{4.19}\end{equation}</div>
+<p>En effet, la fonction delta peut s’écrire comme </p><div class="equation"><a id="x22-31005r20"></a>\begin{equation} \delta ((p^0)^2-\pv ^2-m^2) = \delta ((p^0-E_\pv )(p^0+E_\pv )) \tag{4.20}\end{equation}</div>
+<p>En intégrant sur <span class="m">\(p^0\)</span>, seule la racine <span class="m">\(p^0=E_\pv \)</span> est considérée en raison du facteur <span class="m">\(\theta (p^0)\)</span>. Au voisinage de cette racine, on peut
+remplacer <span class="m">\(p^0+E_\pv \)</span> par <span class="m">\(2E_\pv \)</span> et la fonction delta se réduit à </p><div class="equation"><a id="x22-31006r21"></a>\begin{equation} \delta ((p^0-E_\pv )(p^0+E_\pv )) \to \delta (2E_\pv (p^0-E_\pv )) = {1\over 2E_\pv }\delta (p^0-E_\pv ) \tag{4.21}\end{equation}</div>
+<p>On intègre ensuite sur <span class="m">\(p^0\)</span> pour retrouver le résultat annoncé, en remplaçant partout <span class="m">\(p^0\)</span> par <span class="m">\(E_\pv \)</span>.
+</p><p>Une normalisation relativiste des états d’impulsion est donc fixée par les conditions </p><div class="equation" id="eq-NR"><a id="x22-31007r22"></a>\begin{equation} \L \pv '|\pv \R = 2E_\pv (2\pi )^3\delta ^3(\pv -\pv ') \mtext {et} \int {\dr ^3p\over (2\pi )^32E_\pv } |\pv \R \L \pv | = 1 \Quad \mtext {(NR)} \tag{4.22}\end{equation}</div>
+<p>où <span class="m">\(E_\pv =\sqrt {\pv ^2+m^2}\)</span>. Ce changement de normalisation des états peut aussi se formuler ainsi (on indique en indice NC ou NR pour
+préciser la normalisation utilisée) : </p><div class="equation" id="eq-eq-NR2NC"><a id="x22-31008r23"></a>\begin{equation} |\pv \R _{\rm NR} = \sqrt {2E_\pv } |\pv \R _{\rm NC} \tag{4.23}\end{equation}</div>
+<div class="boite sommaire"><div class="boite-titre">
+                                                                                         
+                                                                                         
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Une <em>particule </em>est un objet qui se propage assez longtemps librement pour être décrit, en première
+     approximation, par des ondes planes d’impulsion <span class="m">\(\pv \)</span> définie. La normalisation de ces états est affaire
+     de convention : trois sont utilisées dans ce manuel, discrète (ND), continue (NC) et relativiste (NR).
+     </li><li>Dans la normalisation discrète, l’espace est une boite de volume <span class="m">\(\vol \)</span> munie de conditions aux limites
+     périodiques, ce qui quantifie l’impulsion en <span class="m">\(\pv =2\pi (n_x/L_x,n_y/L_y,n_z/L_z)\)</span>. Le nombre d’états par élément de volume de l’espace
+     des impulsions est alors (<a href="espace_des_phases-A.html#eq-dndk">4.6</a>), ou encore, sous sa forme la plus mémorable, un état quantique par
+     cellule d’espace des phases de volume <span class="m">\(h^3\)</span>, soit <span class="m">\((2\pi )^3\)</span> en unités naturelles.
+     </li><li>Les valeurs de <span class="m">\(\pv \)</span> étant séparées, les états sont normalisables au sens ordinaire (<a href="espace_des_phases-A.html#eq-ND">4.8</a>) et de fonction
+     d’onde <span class="m">\(\vol ^{-1/2}\er ^{i\pv \cdot \rv }\)</span>. Cette normalisation est claire pour le décompte des états, mais fait intervenir un volume
+     artificiel dont le résultat final ne doit pas dépendre, et elle n’est pas invariante de Lorentz, puisque <span class="m">\(\vol \)</span>
+     se contracte d’un facteur <span class="m">\(\g \)</span>.
+     </li><li>Dans la limite <span class="m">\(\vol \to \infty \)</span>, la somme sur les impulsions devient une intégrale et le delta de Kronecker un delta de
+     Dirac. Supprimer le facteur de volume mène à la normalisation continue (<a href="espace_des_phases-B.html#eq-NC">4.13</a>), de fonction d’onde
+     <span class="m">\(\er ^{i\pv \cdot \rv }\)</span> et reliée à la précédente par (<a href="espace_des_phases-B.html#eq-eq-ND2NC">4.15</a>) – où le facteur <span class="m">\(\sqrt \vol \)</span> ne peut être éliminé. Elle n’est pas non plus
+     invariante de Lorentz : la mesure <span class="m">\(\dr ^3p\)</span> se contracte elle aussi d’un facteur <span class="m">\(\g \)</span>.
+     </li><li>C’est l’élément de volume <span class="m">\(\dr ^4p\)</span> qui est invariant, la contraction des longueurs compensant exactement
+     la dilatation du temps. On ne peut cependant l’utiliser tel quel, l’énergie étant fixée par <span class="m">\(\pv \)</span>; on impose
+     donc la couche de masse par une fonction delta, assortie d’une fonction <span class="m">\(\t (p^0)\)</span> pour ne retenir que la racine
+     positive. Chacun des trois facteurs étant invariant, la mesure l’est aussi, et l’intégration sur <span class="m">\(p^0\)</span> la réduit
+     à <span class="m">\(\dr ^3p/(2\pi )^32E_\pv \)</span>.
+     </li><li>La normalisation relativiste (<a href="#eq-NR">4.22</a>) en découle, avec <span class="m">\(E_\pv =\sqrt {\pv ^2+m^2}\)</span>; elle se déduit de la normalisation continue par
+     le facteur <span class="m">\(\sqrt {2E_\pv }\)</span> (<a href="#eq-eq-NR2NC">4.23</a>). C’est la seule des trois qui soit invariante de Lorentz, et c’est elle qu’on utilisera
+     pour les amplitudes de diffusion.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse17.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="espace_des_phases-B.html">← Normalisation continue des états</a><a class="apres" href="desintegration.html">5. Processus de désintégration →</a></nav>
+</main>
+</div>
+</body>
+</html>

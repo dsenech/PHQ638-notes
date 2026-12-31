@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13.D Couplage minimal – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a><ol><li><a href="EM-A.html"><b>A</b> Particule chargée dans un champ électromagnétique</a></li><li><a href="EM-B.html"><b>B</b> Action du champ électromagnétique et équations de Maxwell</a></li><li><a href="EM-C.html"><b>C</b> Invariance de jauge en mécanique quantique</a></li><li><a aria-current="page" href="EM-D.html"><b>D</b> Couplage minimal</a></li><li><a href="EM-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="EM-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="EM.html">13. Le champ électromagnétique</a></p>
+
+<h2 id="couplage-minimal"><span class="num">D</span>   <a id="x76-117000D"></a>Couplage minimal</h2>
+<p>Appliquons le couplage minimal à l’équation de Dirac <span class="m">\((i\g ^\mu \d _\mu - m)\psi =0\)</span>, c’est-à-dire remplaçons la dérivée ordinaire <span class="m">\(\d _\mu \)</span> par une
+dérivée covariante <span class="m">\(\Dcal _\mu \)</span>. Rappelons que cette prescription garantit l’invariance de jauge de la théorie considérée. On
+trouve alors </p><div class="equation" id="eq-eq-DiracEM"><a id="x76-117001r41"></a>\begin{equation} (i\g ^\mu \Dcal _\mu -m)\psi = (i\g ^\mu \d _\mu -eA_\mu \g ^\mu -m)\psi = 0 \tag{13.41}\end{equation}</div>
+<p>Le lagrangien associé à cette équation est alors </p><div class="equation"><a id="x76-117002r42"></a>\begin{equation} \Lcal _D = \psib (i\g ^\mu \Dcal _\mu - m)\psi = \psib (i\g ^\mu \d _\mu -eA_\mu \g ^\mu -m)\psi \tag{13.42}\end{equation}</div>
+<p>Le couplage du champ de Dirac avec le champ électromagnétique prend la forme </p><div class="equation"><a id="x76-117003r43"></a>\begin{equation} \Lcal _1 = -A_\mu J^\mu \Quad J^\mu = e \psib \g ^\mu \psi \tag{13.43}\end{equation}</div>
+<p>où <span class="m">\(J^\mu \)</span> est le quadrivecteur courant associé aux particules décrites par <span class="m">\(\psi \)</span>.
+
+</p>
+<p><span class="paragraphHead" id="solution-de-lequation-de-dirac-pour-latome-dhydrogene"> <a id="x76-118000"></a><strong>Solution de l’équation de Dirac pour l’atome d’hydrogène</strong></span>
+Il est possible de résoudre l’équation de Dirac en présence d’un champ électromagnétique (<a href="#eq-eq-DiracEM">13.41</a>)
+dans quelques cas, notamment en présence d’un champ coulombien, comme dans l’atome
+d’hydrogène<span class="footnote-mark"><a href="#fn1x13" id="fn1x13-bk"><sup class="textsuperscript">1</sup></a></span><a id="x76-118001f1"></a>.
+On trouve dans ce cas les niveaux d’énergie suivants : </p><div class="equation" id="eq-eq-hydrogene_Dirac"><a id="x76-118003r44"></a>\begin{equation} E_{n,j} = m\left ( 1 + \frac {\alpha ^2}{\left (n-j-\frac 12 +\sqrt {(j+1/2)^2-\alpha ^2}\right )^2}\right )^{-1/2} \tag{13.44}\end{equation}</div>
+<p>où <span class="m">\(n=\)</span> est le nombre quantique principal (un entier positif), alors que les valeurs possibles de <span class="m">\(j\)</span> sont <span class="m">\(\ffrac 12, \ffrac 32, \dots \)</span>. En fait, <span class="m">\(j=l\pm \hff \)</span> où <span class="m">\(l\in \{0,1,\dots ,n-1\}\)</span> est le
+nombre quantique orbital (la possibilité <span class="m">\(j=l-\hff \)</span> n’existe que pour <span class="m">\(l&gt;0\)</span>). Ce résultat est en excellent accord avec la
+structure fine du spectre de l’atome d’hydrogène. En développant cette expression à l’ordre <span class="m">\(\alpha ^4\)</span>, on trouve
+</p><div class="equation"><a id="x76-118004r45"></a>\begin{equation} E_{n,j} = m - \frac {m\alpha ^2}{2n^2} - \frac {m\alpha ^4}{2n^3}\left ( \frac 1{j+1/2} - \frac 3{4n} \right ) \tag{13.45}\end{equation}</div>
+<p>Le premier terme est l’énergie de masse de l’électron. Le deuxième décrit les niveaux d’énergie de l’atome de
+Bohr, et le troisième la structure fine.
+</p><p>La première déviation (petite) expérimentalement observable entre la formule (<a href="#eq-eq-hydrogene_Dirac">13.44</a>) et l’expérience
+sera le déplacement de Lamb, observé en 1946, et attribuable aux corrections radiatives (voir plus
+bas).
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+                                                                                         
+                                                                                         
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>L’interaction   d’une   particule   chargée   avec   le   champ   électromagnétique   est   décrite   par
+     l’action (<a href="EM-A.html#eq-eq-particule_chargee">13.1</a>), manifestement invariante de Lorentz. Elle est aussi <em>invariante de jauge</em> (<a href="EM-A.html#eq-eq-transfo_jauge1">13.2</a>) : la
+     transformation n’ajoute que des termes évalués aux extrémités du mouvement, lesquelles sont fixes
+     dans  le  principe  variationnel.  On  en  tire  le  hamiltonien (<a href="EM-A.html#eq-eq-hamiltonien_particule_chargee">13.7</a>),  la  force  de  Lorentz,  et  sa  forme
+     covariante <span class="m">\(m\ddot x_\mu =eF_{\mu \nu }\dot x^\nu \)</span>, où apparait le <em>tenseur de Faraday </em>– l’expression locale invariante de jauge la plus simple
+     qu’on puisse former avec <span class="m">\(A_\mu \)</span>.
+     </li><li>Pour un gaz de particules chargées, l’action d’interaction (<a href="EM-B.html#eq-eq-Sem1">13.14</a>) se récrit (<a href="EM-B.html#eq-eq-Sem2">13.15</a>) en introduisant
+     un quadricourant <span class="m">\(J^\mu \)</span> dont la composante temporelle est bien la densité de charge et la partie spatiale
+     la densité de courant.
+     </li><li>L’action propre du champ doit être au plus quadratique – les équations de Maxwell sont linéaires
+     –, invariante de Lorentz et invariante de jauge : il ne reste que <span class="m">\(\Lcal _0=-\frac 14F^{\mu \nu }F_{\mu \nu }\)</span>, le facteur fixant la normalisation
+     usuelle par rapport au courant. L’action d’interaction est elle aussi invariante de jauge, mais cette
+     fois en vertu de la conservation de la charge <span class="m">\(\d _\mu J^\mu =0\)</span>. En revanche, un terme <span class="m">\(A_\mu A^\mu \)</span>, pourtant invariant de Lorentz,
+     est interdit : sa variation de jauge n’est pas une dérivée totale – c’est ce qui interdit une masse au
+     photon.
+     </li><li>Le principe de moindre action donne alors <span class="m">\(\d _\mu F^{\mu \nu }=J^\nu \)</span>, soit les lois de Gauss et d’Ampère, tandis que la définition
+     même de <span class="m">\(F_{\mu \nu }\)</span> en fonction de <span class="m">\(A_\mu \)</span> fournit l’autre paire, <span class="m">\(\eps _{\mu \nu \la \rho }\d ^\nu F^{\la \rho }=0\)</span>, c’est-à-dire l’absence de charge magnétique et la loi
+     de Faraday.
+     </li><li>En mécanique quantique, la prescription <span class="m">\(p_\mu \to p_\mu -eA_\mu \)</span> revient à remplacer <span class="m">\(\d _\mu \)</span> par la <em>dérivée covariante </em><span class="m">\(\Dcal _\mu =\d _\mu +ieA_\mu \)</span> : c’est le
+     <em>couplage minimal</em>, qui garantit l’invariance de jauge des équations de Schrödinger et de Dirac.
+     </li><li>Il suffit pour cela que la fonction d’onde subisse le changement de phase <em>local </em><span class="m">\(\psi \to \er ^{-ie\xi }\psi \)</span> : la dérivée covariante
+     se transforme alors par ce même facteur (<a href="EM-C.html#eq-eq-covariance">13.39</a>), d’où son nom, et l’invariance est manifeste. Ainsi,
+     la phase de la fonction d’onde d’une particule chargée peut être choisie indépendamment en chaque
+     point, pourvu que les potentiels s’ajustent. C’est ce passage d’une invariance globale à une invariance
+     locale, rendu possible par les potentiels, qui fonde les <em>théories de jauge </em>des interactions forte, faible
+     et électromagnétique.
+     </li><li>Appliqué à l’équation de Dirac (<a href="#eq-eq-DiracEM">13.41</a>), le couplage minimal produit le terme d’interaction <span class="m">\(\Lcal _1=-A_\mu J^\mu \)</span> avec <span class="m">\(J^\mu =e\psib \g ^\mu \psi \)</span>.
+     </li><li>Résolue dans un champ coulombien, l’équation de Dirac donne les niveaux (<a href="#eq-eq-hydrogene_Dirac">13.44</a>), en excellent
+     accord avec la structure fine de l’atome d’hydrogène : développée à l’ordre <span class="m">\(\alpha ^4\)</span>, elle redonne l’énergie
+     de masse, les niveaux de Bohr, puis la structure fine. Le premier écart observable avec l’expérience
+     sera le déplacement de Lamb (1946), qui relève des corrections radiatives.</li></ol>
+</div>
+
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x76-118002x"></a><span class="note-num"><a href="#fn1x13-bk" id="fn1x13">1.</a></span><a href="http://rspa.royalsocietypublishing.org/content/118/780/654.full.pdf">C.G. Darwin, <em>Proc. Roy. Soc. </em><strong>A118</strong>, 654 (1928)</a> et W. Gordon, <em>Z. f. Phys. </em><strong>48</strong>, 11 (1928).</p></aside> 
+                              </div> 
+<a id="tailtse62.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="EM-C.html">← Invariance de jauge en mécanique quantique</a><a class="apres" href="EM-E.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

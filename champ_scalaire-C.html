@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7.C Équation de Klein-Gordon – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a><ol><li><a href="champ_scalaire-A.html"><b>A</b> Un modèle simple en dimension 1</a></li><li><a href="champ_scalaire-B.html"><b>B</b> Limite continue</a></li><li><a aria-current="page" href="champ_scalaire-C.html"><b>C</b> Équation de Klein-Gordon</a></li><li><a href="champ_scalaire-D.html"><b>D</b> Invariance de Lorentz de la théorie du champ scalaire</a></li><li><a href="champ_scalaire-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="champ_scalaire-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="champ_scalaire.html">7. Le champ scalaire</a></p>
+
+<h2 id="equation-de-kleingordon"><span class="num">C</span>   <a id="x39-58000C"></a>Équation de Klein-Gordon</h2>
+<p>L’équation (<a href="champ_scalaire-B.html#eq-eq-Klein-Gordon0">7.26</a>) est une modification de l’équation d’onde habituelle et porte le nom d’équation de <em>Klein-Gordon</em>.
+Elle a été proposée la première fois dans le contexte de la recherche d’une équation d’onde relativiste pour les
+ondes de matière (voir ci-dessous). On peut récrire cette équation de la manière suivante, en définissant le
+paramètre <span class="m">\(m=\Om /c^2\)</span> : </p><div class="equation" id="eq-eq-Klein-Gordon2"><a id="x39-58001r29"></a>\begin{equation} \frac 1{c^2}\pdel {^2\phi }{t^2} + m^2c^2 \phi - \lap \phi = 0 \Quad m \define \frac \Om {c^2} \tag{7.29}\end{equation}</div>
+<p>Une propriété remarquable de cette équation est qu’elle respecte l’invariance de Lorentz, si la vitesse
+caractéristique <span class="m">\(c\)</span> coïncide avec la vitesse limite (vitesse de la lumière). En effet, l’équation prend la forme suivante
+dans le langage des quadrivecteurs (on pose maintenant <span class="m">\(c=1\)</span>) : </p><div class="equation" id="eq-eq-Klein-Gordon1"><a id="x39-58002r30"></a>\begin{equation} \boxEq {\d _\mu \d ^\mu \phi + m^2 \phi = 0} \tag{7.30}\end{equation}</div>
+<p>En supposant que cette équation admette des solutions de type onde plane, qui ont la forme <span class="m">\(\phi = \phi _0\er ^{-ip_\mu x^\mu }\)</span> (<span class="m">\(\phi _0\)</span> étant une
+constante), on trouve, en substituant dans l’équation, la condition suivante sur le quadrivecteur d’onde (ou
+quadri-impulsion) : </p><div class="equation"><a id="x39-58003r31"></a>\begin{equation} (-p_\mu p^\mu + m^2)\phi _0 = 0 \mtext {ou encore} p^2 = E^2 - \pv ^2 = m^2 \tag{7.31}\end{equation}</div>
+<p>Autrement dit, l’énergie-impulsion <span class="m">\(p^\mu \)</span> de l’onde obéit à la relation de dispersion de particules relativistes de masse <span class="m">\(m\)</span>
+(d’où la notation choisie pour <span class="m">\(m\)</span>). La masse <span class="m">\(m\)</span> n’a bien sûr rien à voir avec la masse <span class="m">\(\mu \)</span> des billes du modèle
+d’origine. Elle est essentiellement reliée à la fréquence caractéristique du ressort qui maintient les billes
+autour de leur point d’ancrage. Autrement dit : dans le cas où toutes les billes sont déplacées en phase
+et d’une même distance par rapport à leur position d’équilibre, <span class="m">\(\Om \)</span> est la fréquence d’oscillation du
+système, et un quantum de cette oscillation aurait une énergie <span class="m">\(\hbar \Om \)</span>. Ce quantum est associé à une particule
+au repos dont l’énergie de masse est <span class="m">\(mc^2 = \hbar \Om \)</span> (nous allons dorénavant poser <span class="m">\(\hbar =1\)</span>, comme dans le reste de ce
+recueil).
+</p><p>Nous avons obtenu ici un résultat profond : nous sommes partis d’un système discret (le réseau de billes),
+qui ne possède pas d’invariance de Lorentz. En effet, les billes constituent une sorte d’«éther», de
+milieu de propagation, et leur référentiel au repos est privilégié. En prenant la limite continue, nous
+avons obtenu une théorie effective qui, elle, possède l’invariance de Lorentz. Autrement dit, l’une des
+symétries les plus fondamentales de la physique apparait comme un aspect émergent, approximatif,
+d’une théorie discrète plus fondamentale définie à une échelle de longueur trop petite pour être
+accessible. Il ne faut bien sûr pas conclure de cet exercice que l’univers est vraiment fait de billes
+                                                                                         
+                                                                                         
+microscopiques! Mais il faut garder à l’esprit qu’une théorie impliquant des champs continus n’est
+vraisemblablement qu’une approximation d’une théorie encore plus fondamentale, qui nous échappe pour le
+moment.
+
+</p>
+<p><span class="paragraphHead" id="motivation-originale-pour-lequation-de-kleingordon"> <a id="x39-59000"></a><strong>Motivation originale pour l’équation de Klein-Gordon</strong></span>
+L’équation de Klein-Gordon fut proposée en 1926 pour décrire les ondes de matière relativistes par plusieurs physiciens en 1926,
+notamment Klein<span class="footnote-mark"><a href="#fn2x7" id="fn2x7-bk"><sup class="textsuperscript">2</sup></a></span><a id="x39-59001f2"></a>
+et Gordon<span class="footnote-mark"><a href="#fn3x7" id="fn3x7-bk"><sup class="textsuperscript">3</sup></a></span><a id="x39-59003f3"></a>
+L’équation de Schrödinger habituelle pour les particules libres </p><div class="equation"><a id="x39-59005r32"></a>\begin{equation} i\pdel \psi t = -\frac 1{2m}\D ^2\psi \tag{7.32}\end{equation}</div>
+<p>n’est pas compatible avec la théorie de la relativité restreinte. Elle décrit des particules dont l’énergie et la
+quantité de mouvement sont reliées par <span class="m">\(E = \pv ^2/2m\)</span>. Cela se constate immédiatement par la correspondance entre énergie,
+quantité de mouvement et les opérateurs différentiels, soit </p><div class="equation"><a id="x39-59006r33"></a>\begin{equation} E \to i\pdel {}t \Quad \pv \to -i\D \mtext {ou encore} p_\mu \to i\d _\mu \tag{7.33}\end{equation}</div>
+<p>En suivant de près les idées originales de Louis de Broglie et en appliquant la relation relativiste entre énergie et
+quantité de mouvement, soit <span class="m">\(p_\mu p^\mu = m^2\)</span>, à la correspondance ci-dessus, on obtient bel et bien l’équation de
+Klein-Gordon (<a href="#eq-eq-Klein-Gordon1">7.30</a>). Cette équation est très semblable à l’équation d’onde ordinaire, sauf pour un terme
+supplémentaire impliquant la masse. Cependant, l’équation de Klein-Gordon ne peut pas correctement décrire
+les électrons relativistes. Non seulement ne contient-elle pas le spin, mais en la couplant on champ
+électromagnétique, on ne trouve pas la forme correcte de la structure fine du spectre de l’atome
+d’hydrogène.<span class="footnote-mark"><a href="#fn4x7" id="fn4x7-bk"><sup class="textsuperscript">4</sup></a></span><a id="x39-59007f4"></a>
+
+</p>
+<p><span class="paragraphHead" id="absence-de-courant-de-probabilite"> <a id="x39-60000"></a><strong>Absence de courant de probabilité</strong></span>
+Un paradoxe posé par l’équation de Klein-Gordon est que, étant du deuxième ordre dans le temps, l’énergie de la
+particule peut être à la fois négative ou positive : <span class="m">\(E = \pm \sqrt {\pv ^2+m^2}\)</span>. On ne savait pas, à l’époque, comment interpréter ces solutions
+à énergie négative. Reliée à cela est l’impossibilité d’interpréter le module carré de <span class="m">\(\psi \)</span> comme une densité de
+probabilité. En effet, si <span class="m">\(\psi \)</span> obéit à l’équation de Schrödinger, on peut définir une densité positive <span class="m">\(\rho =|\psi |^2\)</span> et une densité de
+courant <span class="m">\(\Jv = -(i/2m)(\psi ^*\D \psi -\D \psi ^*\psi )\)</span> qui respectent l’équation de continuité : </p><div class="equation"><a id="x39-60001r34"></a>\begin{equation} \pdel \rho t + \diver \Jv = 0 \tag{7.34}\end{equation}</div>
+<p>En effet, en substituant les définitions de <span class="m">\(\rho \)</span> et <span class="m">\(\Jv \)</span> dans cette dernière équation, on trouve </p><div class="equation"><a id="x39-60002r35"></a>\begin{equation}\begin{aligned} \pdel \rho t + \diver \Jv &amp;= \psid ^*\psi + \psi ^*\psid -\frac i{2m} \psi ^*\D ^2\psi + \frac i{2m} \D ^2\psi ^*\psi \\ &amp;= \big [\psid - i\frac 1{2m}\D ^2\psi \big ]^*\psi + \psi ^*\big [\psid - i\frac 1{2m}\D ^2\psi \big ] = 0 \end{aligned}\tag{7.35}\end{equation}</div>
+<p>où l’annulation provient de l’équation de Schrödinger. Dans le cas de l’équation de Klein-Gordon, l’invariance
+relativiste de l’équation nous permet de définir une densité et un courant qui forment un quadrivecteur :
+</p><div class="equation"><a id="x39-60003r36"></a>\begin{equation} J^\mu = (\rho ,\Jv ) = i\left ( \psi ^*\d ^\mu \psi - \d ^\mu \psi ^*\psi \right ) \tag{7.36}\end{equation}</div>
+<p>(le facteur <span class="m">\(i\)</span> est nécessaire afin que la densité de courant soit réelle). L’équation de continuité est alors valable en
+vertu de l’équation de Klein-Gordon : </p><div class="equation"><a id="x39-60004r37"></a>\begin{equation}\begin{aligned} \d _\mu J^\mu &amp;= i\d _\mu (\psi ^*\d ^\mu \psi - \d ^\mu \psi ^*\psi ) \\ &amp;= i\left ( \psi ^*\d _\mu \d ^\mu \psi - \d _\mu \d ^\mu \psi ^*\psi \right )\\ &amp;= i\left (-m^2\psi ^*\psi + m^2\psi ^*\psi \right ) = 0 \end{aligned}\tag{7.37}\end{equation}</div>
+<p>La densité <span class="m">\(\rho \)</span> est donc </p><div class="equation"><a id="x39-60005r38"></a>\begin{equation} \rho = i\left ( \psi ^*\psid - \psid ^*\psi \right ) \tag{7.38}\end{equation}</div>
+<p>mais cette quantité n’est pas définie positive et ne peut donc pas être interprétée comme une densité de
+probabilité.
+</p><p>En fait, la raison fondamentale pour laquelle cette équation ne peut s’appliquer aux électrons est un peu plus
+subtile : cette équation, pour être fondamentale, ne peut décrire que des bosons de spin zéro. La description
+relativiste des particules de spin <span class="m">\(1/2\)</span> est plutôt fournie par l’équation de Dirac.
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x39-59002x"></a><span class="note-num"><a href="#fn2x7-bk" id="fn2x7">2.</a></span>O. Klein, <em>Z. f. Phys. </em><strong>37</strong>, 895 (1926).</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x39-59004x"></a><span class="note-num"><a href="#fn3x7-bk" id="fn3x7">3.</a></span>W. Gordon, <em>Z. f. Phys. </em><strong>40</strong>, 117 (1926).</p></aside> 
+
+<aside class="footnotetext" role="doc-footnote">
+<p><a id="x39-59008x"></a><span class="note-num"><a href="#fn4x7-bk" id="fn4x7">4.</a></span>Dans un note non publiée de 1925, Schrödinger lui-même proposa l’équation de Klein-Gordon mais jugea qu’elle ne pouvait décrire des
+électrons, car la solution à cette équation dans un potentiel coulombien ne pouvait pas reproduire correctement la structure fine de l’atome
+d’hydrogène, ni le spin de l’électron par ailleurs.</p></aside> 
+                                                        </div> 
+<a id="tailtse31.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="champ_scalaire-B.html">← Limite continue</a><a class="apres" href="champ_scalaire-D.html">Invariance de Lorentz de la théorie du champ scalaire →</a></nav>
+</main>
+</div>
+</body>
+</html>

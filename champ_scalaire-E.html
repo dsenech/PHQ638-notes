@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7.E Problèmes – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a><ol><li><a href="champ_scalaire-A.html"><b>A</b> Un modèle simple en dimension 1</a></li><li><a href="champ_scalaire-B.html"><b>B</b> Limite continue</a></li><li><a href="champ_scalaire-C.html"><b>C</b> Équation de Klein-Gordon</a></li><li><a href="champ_scalaire-D.html"><b>D</b> Invariance de Lorentz de la théorie du champ scalaire</a></li><li><a aria-current="page" href="champ_scalaire-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="champ_scalaire-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="champ_scalaire.html">7. Le champ scalaire</a></p>
+
+<h2 id="problemes3"><span class="num">E</span>   <a id="x41-63000E"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x41-63001r1"></a>
+<a id="x41-63002x1"></a>
+<p><span class="boite-num">Problème 7.1</span> Équation de Proca
+</p>
+</div>
+<p>Considérons une théorie dans laquelle figure un champ vectoriel <span class="m">\(A_\mu \)</span>, avec la densité lagrangienne suivante :
+</p><div class="equation"><a id="x41-63003r43"></a>\begin{equation} \Lcal = -\frac 14 F_{\mu \nu }F^{\mu \nu } + \hff m^2 A_\mu A^\mu \mtext {où} F_{\mu \nu }\define \d _\mu A_\nu -\d _\nu A_\mu \tag{7.43}\end{equation}</div>
+
+<p><span class="partie">A</span> Montrez que le principe de moindre action appliqué à ce lagrangien entraine l’équation différentielle suivante,
+dite <em>équation de Proca </em>: </p><div class="equation"><a id="x41-63004r44"></a>\begin{equation} \d _\mu (\d ^\mu A^\nu - \d ^\nu A^\mu ) + m^2 A^\nu = 0 \tag{7.44}\end{equation}</div>
+
+<p><span class="partie">B</span> En supposant une solution de type onde plane : <span class="m">\(A^\nu = \epsilon ^\nu \er ^{-ik_\mu x^\mu }\)</span>, où le quadrivecteur <span class="m">\(\epsilon ^\nu \)</span> est constant, montrez que le paramètre <span class="m">\(m\)</span> a
+l’interprétation de la masse.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La variation de l’action s’exprime comme suit en fonction de la variation <span class="m">\(\delta A^\nu \)</span> : </p><div class="equation"><a id="x41-63005r84"></a>\begin{equation}\begin{aligned} \delta S &amp;= \int \dr ^4 x\,\left \{ -\frac 12 F_{\mu \nu }(\d ^\mu \delta A^\nu -\d ^\nu \delta A^\mu ) + m^2 A_\nu \delta A^\nu \right \}\\ &amp;= \int \dr ^4 x\,\left \{ -F_{\mu \nu }\d ^\mu \delta A^\nu + m^2 A_\nu \delta A^\nu \right \} \end{aligned}\tag{S.84}\end{equation}</div>
+
+<p>La deuxième ligne s’obtient en vertu de l’antisymétrie de <span class="m">\(F_{\mu \nu }\)</span>. En intégrant par parties le premier terme, on trouve, en
+ignorant le terme de surface, </p><div class="equation"><a id="x41-63006r85"></a>\begin{equation}\begin{aligned} \delta S &amp;= \int \dr ^4 x\,\left \{ \d ^\mu F_{\mu \nu } \delta A^\nu + m^2 A_\nu \delta A^\nu \right \} \\ &amp;= \int \dr ^4 x\,\left \{ \d ^\mu F_{\mu \nu } + m^2 A_\nu \right \} \delta A^\nu \end{aligned} \tag{S.85}\end{equation}</div>
+
+<p>et l’annulation de <span class="m">\(\delta S\)</span> pour une variation <span class="m">\(\delta A^\nu \)</span> arbitraire entraine l’équation de Proca : </p><div class="equation"><a id="x41-63007r86"></a>\begin{equation} \d ^\mu F_{\mu \nu } + m^2 A_\nu = \d ^\mu (\d _\mu A_\nu -\d _\nu A_\mu ) + m^2 A_\nu = 0 \tag{S.86}\end{equation}</div>
+
+<p>ce qui s’écrit aussi comme dans l’énoncé si on élève l’indice <span class="m">\(\nu \)</span>.
+</p><p><span class="partie">B</span> En posant une solution de la forme <span class="m">\(A^\nu = \epsilon ^\nu \er ^{-ik_\mu x^\mu }\)</span>, l’équation de Proca devient </p><div class="equation" id="eq-eqsol-proca2"><a id="x41-63008r87"></a>\begin{equation} -k_\mu (k^\mu \epsilon ^\nu - k^\nu \epsilon ^\mu ) + m^2 \epsilon ^\nu = 0 \tag{S.87}\end{equation}</div>
+
+<p>qu’on peut aussi écrire ainsi : </p><div class="equation">\[ \left [ k_\mu k^\nu - (k_\rho k^\rho - m^2) \delta ^\nu _\mu \right ] \epsilon ^\mu = 0 \]</div>
+                                                                                         
+                                                                                         
+<p>ou encore, dans le détail, en posant <span class="m">\(k^\mu =(E,k_x,k_y,k_z)\)</span>, </p><div class="equation"><a id="x41-63009r88"></a>\begin{equation} \matrixp {k_x^2+k_y^2+k_z^2+m^2 &amp; -E k_x &amp; -E k_y &amp; -E k_z \\ E k_x &amp; k_y^2+k_z^2+m^2-E^2 &amp; -k_x k_y &amp; -k_x k_z \\ E k_y &amp; -k_x k_y &amp; k_x^2+k_z^2+m^2-E^2 &amp; -k_y k_z \\ E k_z &amp; -k_xk_z &amp; -k_y k_z &amp; k_x^2+k_y^2+m^2-E^2 } \matrixp {\epsilon ^0\\ \epsilon ^1\\ \epsilon ^2\\ \epsilon ^3} = 0 \tag{S.88}\end{equation}</div>
+
+<p>Cette équation n’a de solution non triviale que si le déterminant de la matrice est nul. On calcule que ce
+déterminant est </p><div class="equation"><a id="x41-63010r89"></a>\begin{equation} -m^2 (k^2-m^2)^3 = -m^2(E^2-\kv ^2-m^2)^3 \tag{S.89}\end{equation}</div>
+
+<p>Donc les solutions à l’équation de Proca respectent la relation de dispersion <span class="m">\(E^2 = \kv ^2 + m^2\)</span> et <span class="m">\(m\)</span> représente bel et bien la masse des
+particules associées.
+</p><p>Une autre façon de procéder, plus courte, est la suivante : on multiplie l’éq. (<a href="#eq-eqsol-proca2">S.87</a>) par <span class="m">\(k_\nu \)</span> (en contractant) :
+</p><div class="equation">\[ -k_\mu k^\mu k_\nu \epsilon ^\nu + k^\nu k_\nu k_\mu \epsilon ^\mu + m^2 k_\nu \epsilon ^\nu = m^2 k_\nu \epsilon ^\nu = 0 \]</div>
+<p>En substituant <span class="m">\(k_\nu \epsilon ^\nu = 0\)</span> dans l’équation ci-haut, on obtient directement </p><div class="equation">\[ -k_\mu k^\mu \epsilon ^\nu + m^2 \epsilon ^\nu = (-k_\mu k^\mu + m^2) \epsilon ^\nu = 0 \]</div>
+<p>Donc <span class="m">\(k_\mu k^\mu = m^2\)</span>.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse33.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="champ_scalaire-D.html">← Invariance de Lorentz de la théorie du champ scalaire</a><a class="apres" href="quantification.html">8. Quantification du champ scalaire →</a></nav>
+</main>
+</div>
+</body>
+</html>

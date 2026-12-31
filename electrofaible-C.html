@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>22.C Courants chargé, neutre et électromagnétique – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a><ol><li><a href="electrofaible-A.html"><b>A</b> Théorie de jauge SU(2)×U(1)</a></li><li><a href="electrofaible-B.html"><b>B</b> Mécanisme de Higgs</a><ol><li><a href="electrofaible-B.html#champ-de-higgs"><b>1</b> Champ de Higgs</a></li><li><a href="electrofaible-B.html#brisure-spontanee-de-la-symetrie"><b>2</b> Brisure spontanée de la symétrie</a></li></ol></li><li><a aria-current="page" href="electrofaible-C.html"><b>C</b> Courants chargé, neutre et électromagnétique</a><ol><li><a href="electrofaible-C.html#relation-avec-la-theorie-va"><b>1</b> Relation avec la théorie V–A</a></li></ol></li><li><a href="electrofaible-D.html"><b>D</b> Problèmes</a></li></ol><p class="vue"><a href="electrofaible-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="electrofaible.html">22. Théorie électrofaible et mécanisme de Higgs</a></p>
+
+<h2 id="courants-charge-neutre-et-electromagnetique"><span class="num">C</span>   <a id="x127-245000C"></a>Courants chargé, neutre et électromagnétique</h2>
+<p>En fonction des nouveaux champs de jauge <span class="m">\(W\)</span>, <span class="m">\(Z\)</span> et <span class="m">\(A\)</span>, le lagrangien d’interaction entre les fermions et les bosons de
+jauge a une apparence différente. Pour mieux l’exprimer, nous utilisons la notion de <em>courant </em>et écrivons les termes
+d’interaction comme </p><div class="equation" id="eq-eq-courants1"><a id="x127-245001r25"></a>\begin{equation} \Lcal _I = -g J^a\cdot A^a - g'J^Y\cdot B \tag{22.25}\end{equation}</div>
+<p>où nous avons supprimé les indices d’espace-temps pour simplifier les expressions en introduisant la notation <span class="m">\(A\cdot B\define A_\mu B^\mu \)</span>, et
+où nous avons défini les courants suivants : </p><div class="equation"><a id="x127-245002r26"></a>\begin{equation}\begin{aligned} J^{a\mu } &amp;= \hff \ellb _L\g ^\mu \s ^a\ell _L + \hff \bar q_L\g ^\mu \s ^a q_L \\ J^{Y\mu } &amp;= \hff \sum _\alpha Y_\alpha \fb _\alpha \g ^\mu f_\alpha \end{aligned}\tag{22.26}\end{equation}</div>
+<p>La somme dans la deuxième équation est prise sur toutes les espèces de fermions <span class="m">\(f_\alpha \)</span> présentes, droites et gauches, et <span class="m">\(Y_\alpha \)</span>
+est l’hypercharge de chaque espèce.
+</p><p>Il est plus pratique d’exprimer le lagrangien d’interaction (<a href="#eq-eq-courants1">22.25</a>) en fonction des nouveaux champs de jauge <span class="m">\(W_\mu \)</span>, <span class="m">\(Z_\mu \)</span> et <span class="m">\(A_\mu \)</span>,
+de la manière suivante : </p><div class="equation"><a id="x127-245003r27"></a>\begin{equation} \Lcal _I = -\frac {g}{\sqrt 2} \left ( J\cdot W + J^*\cdot W^* \right ) - e J_{\rm em}\cdot A - \frac {g}{\cos \t _W} Z\cdot J_0~~. \tag{22.27}\end{equation}</div>
+<p>L’expression ci-dessus constitue en fait une définition du courant chargé <span class="m">\(J\)</span>, du courant neutre <span class="m">\(J_0\)</span> et du courant
+électromagnétique <span class="m">\(J_{\rm em}\)</span>. Ces courants sont des expressions bilinéaires en fermions qui permettent d’identifier les
+particules qui interagissent directement avec les champs <span class="m">\(W_\mu \)</span>, <span class="m">\(Z_\mu \)</span> et <span class="m">\(A_\mu \)</span>.
+
+</p>
+<p><span class="paragraphHead" id="courant-charge"> <a id="x127-246000"></a><strong>Courant chargé</strong></span>
+On voit facilement que les courants <span class="m">\(J^1\)</span> et <span class="m">\(J^2\)</span> peuvent être réorganisés en composantes complexes <span class="m">\(J = J^1 + iJ^2\)</span> et <span class="m">\(J^* = J^1 - iJ^2\)</span>, ce qui mène à un
+premier terme d’interaction </p><div class="equation" id="eq-eq-courant_charge"><a id="x127-246001r28"></a>\begin{equation} \begin{aligned} \Lcal _{\rm CC} &amp;= -\hf g(J+J^*)\cdot A^1 + i\hf g(J-J^*)\cdot A^2 \\ &amp;= -\hf g J\cdot (A^1-iA^2) - \hf gJ^*\cdot (A^1+iA^2) \\ &amp;= -\frac {g}{\sqrt 2} \left ( J\cdot W + J^*\cdot W^* \right ) \end{aligned} \tag{22.28}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Le courant <span class="m">\(J\)</span> est appelé <em>courant chargé </em>parce qu’il est couplé à un boson de jauge chargé (le <span class="m">\(W\)</span>) et parce qu’il n’est pas
+invariant lors d’une transformation de jauge électromagnétique. Développons plus en détail l’expression du
+courant chargé. On voit immédiatement que </p><div class="equation"><a id="x127-246002r29"></a>\begin{equation} J^\mu = \ellb _L \g ^\mu \s ^+ \ell _L + \bar q_L \g ^\mu \s ^+ q_L \Quad \s ^+ = \hff (\s ^1+i\s ^2) = \matrixp {0&amp;1\\ 0&amp;0} \tag{22.29}\end{equation}</div>
+<p>ou encore, en explicitant les doublets d’isospin faible, </p><div class="equation"><a id="x127-246003r30"></a>\begin{equation} J^\mu = \nubar _L \g ^\mu e_L + \bar u_L \g ^\mu d_L \tag{22.30}\end{equation}</div>
+<p>alors que </p><div class="equation"><a id="x127-246004r31"></a>\begin{equation} J^{\mu *} = \bar e_L \g ^\mu \nu _L + \bar d_L \g ^\mu u_L \tag{22.31}\end{equation}</div>
+<p>Le lagrangien d’interaction impliquant le courant chargé est donc </p><div class="equation"><a id="x127-246005r32"></a>\begin{equation} \Lcal _{\rm CC} = -\frac {g}{\sqrt {2}}\Big ( \nubar _L \g ^\mu e_L + \bar u_L \g ^\mu d_L \Big ) W_\mu ~+~ \ch \tag{22.32}\end{equation}</div>
+<p>Comme la première parenthèse décrit un objet de charge <span class="m">\(-1\)</span>, le champ <span class="m">\(W\)</span> doit décrire un objet de charge <span class="m">\(+1\)</span>, afin que le
+lagrangien soit neutre. Le champ conjugué <span class="m">\(W^*\)</span> décrit alors un objet de charge <span class="m">\(-1\)</span>.
+
+</p>
+<p><span class="paragraphHead" id="courants-neutre-et-electromagnetique"> <a id="x127-247000"></a><strong>Courants neutre et électromagnétique</strong></span>
+Considérons ensuite la partie restante de l’équation (<a href="#eq-eq-courants1">22.25</a>) : </p><div class="equation"><a id="x127-247001r33"></a>\begin{equation} \Lcal _{\rm CN} = -g J^{3}\cdot A^3 - g'J^{Y}\cdot B \tag{22.33}\end{equation}</div>
+<p>Substituons dans cette expression les champs <span class="m">\(Z\)</span> et <span class="m">\(A\)</span>, en utilisant les relations inverses </p><div class="equation"><a id="x127-247002r34"></a>\begin{equation} A^3 = \cos \t _W Z +\sin \t _W A \Quad B = -\sin \t _W Z +\cos \t _W A \tag{22.34}\end{equation}</div>
+<p>On trouve alors </p><div class="equation"><a id="x127-247003r35"></a>\begin{equation}\begin{aligned} \Lcal _{\rm CN} &amp;= -g J^3\cdot (\cos \t _W Z +\sin \t _W A) - g'J^Y\cdot (-\sin \t _W Z +\cos \t _W A) \\ &amp;= -A\cdot (g\sin \t _W J^3 + g'\cos \t _W J^Y) - Z\cdot (g\cos \t _W J^3 - g'\sin \t _W J^Y) \end{aligned}\tag{22.35}\end{equation}</div>
+<p>Notons cependant que <span class="m">\(g\sin \t _W = g'\cos \t _W\)</span>, de sorte qu’on peut également écrire </p><div class="equation"><a id="x127-247004r36"></a>\begin{equation} \Lcal _{\rm CN} = -g\sin \t _W A\cdot ( J^3 + J^Y) - \frac {g}{\cos \t _W} Z\cdot (\cos ^2\t _W J^3 - \sin ^2\t _W J^Y) \tag{22.36}\end{equation}</div>
+<p>On définit ensuite la nouvelle constante de couplage et le courant électromagnétiques : </p><div class="equation"><a id="x127-247005r37"></a>\begin{equation} \boxEq {e = g\sin \t _W \Quad J_{\rm em} = J^3 + J^Y} \tag{22.37}\end{equation}</div>
+<p>De plus, comme <span class="m">\(\cos ^2\t _W J^3 = J^3 - J^3\sin ^2\t _W\)</span>, on écrit simplement </p><div class="equation"><a id="x127-247006r38"></a>\begin{equation}\begin{aligned} \Lcal _{\rm CN} &amp;= -e A\cdot J_{\rm em} - \frac {g}{\cos \t _W} Z\cdot (J^3 - \sin ^2\t _W (J^3+J^Y)) \\ &amp;= -e A\cdot J_{\rm em} - \frac {g}{\cos \t _W} Z\cdot J_0 \end{aligned}\tag{22.38}\end{equation}</div>
+<p>où nous avons défini le courant neutre </p><div class="equation"><a id="x127-247007r39"></a>\begin{equation} \boxEq {J_0 = J^3 - \sin ^2\t _W J_{\rm em}} \tag{22.39}\end{equation}</div>
+<p>Le quotient <span class="m">\(g/\cos \t _W\)</span> représente la constante de couplage faible avec laquelle le courant neutre interagit avec le champ <span class="m">\(Z\)</span>,
+alors que les courants chargés interagissent avec <span class="m">\(W\)</span> avec une constante de couplage <span class="m">\(g\)</span>.
+</p>
+<figure class="cote" id="fig-22.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/diagWZ.svg" alt="Figure 22.3 – Diagrammes typiques résultants des interactions des bosons \(W^\pm \) et \(Z\) avec les courants chargés et neutres, respectivement. La direction de la flèche décorant le \(W\) est déterminée par la conservation de la charge électrique." loading="lazy" style="width:25.9em;aspect-ratio:300/74"><a id="x127-247008r3"></a>
+
+<figcaption><span class="fig-num"> Figure 22.3 – </span><span class="content">Diagrammes typiques résultants des interactions des bosons <span class="m">\(W^\pm \) </span>et <span class="m">\(Z\) </span>avec les courants chargés et neutres, respectivement.
+ La direction de la flèche décorant le <span class="m">\(W\) </span>est déterminée par la conservation de la charge électrique.                          </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Développons plus en détail le courant <span class="m">\(J^3\)</span> : </p><div class="equation"><a id="x127-247009r40"></a>\begin{equation} J^{3\mu } = \hff \left ( \nubar _L \g ^\mu \nu _L - \bar e_L \g ^\mu e_L + \bar u_L \g ^\mu u_L - \bar d_L \g ^\mu d_L \right ) \tag{22.40}\end{equation}</div>
+<p>Alors que le courant <span class="m">\(J^Y\)</span> est </p><div class="equation"><a id="x127-247010r41"></a>\begin{equation} J^{Y\mu } = \hff \left (-\nubar _L \g ^\mu \nu _L - \bar e_L \g ^\mu e_L + \frac 13\bar u_L \g ^\mu u_L + \frac 13 \bar d_L \g ^\mu d_L \right ) - \bar e_R \g ^\mu e_R + \frac 23\bar u_R \g ^\mu u_R - \frac 13\bar d_R \g ^\mu d_R \tag{22.41}\end{equation}</div>
+<p>Le courant électromagnétique <span class="m">\(J_{\rm em}\)</span> est alors </p><div class="equation"><a id="x127-247011r42"></a>\begin{equation} J_{\rm em} = J^{3\mu } + J^{Y\mu } = \left ( -\bar e\g ^\mu e + \ffrac 23 \bar u \g ^\mu u -\ffrac 13 \bar d \g ^\mu d \right ) \tag{22.42}\end{equation}</div>
+<p>Dans cette dernière expression, nous avons combiné les parties gauches et droites. Remarquons à cet effet que,
+pour un spineur de Dirac, </p><div class="equation"><a id="x127-247012r43"></a>\begin{equation} \psib _L\g ^\mu \psi _L + \psib _R\g ^\mu \psi _R = \psib \g ^\mu \psi \tag{22.43}\end{equation}</div>
+<p>comme on le voit facilement en substituant les définitions de <span class="m">\(\psi _L\)</span> et <span class="m">\(\psi _R\)</span> en fonction de <span class="m">\(\g ^5\)</span> et en utilisant l’anticommutation
+de <span class="m">\(\g ^5\)</span> avec les matrices de Dirac.
+</p><p>Quant au courant <span class="m">\(J_0\)</span>, il comporte des contributions des composantes gauche et droite des fermions impliqués, avec
+des coefficients différents. On pourrait l’exprimer de la manière suivante : </p><div class="equation"><a id="x127-247013r44"></a>\begin{equation} J_0^\mu = \sum _{f=\nu ,e,u,d} \kappa ^L_f \fb _L\g ^\mu f_L + \kappa ^R_f \fb _R\g ^\mu f_R \tag{22.44}\end{equation}</div>
+<p>où les constantes <span class="m">\(\kappa ^{L,R}_f\)</span> sont les suivantes :
+</p>
+<div class="equation"><a id="x127-247014r45"></a>\begin{equation} \begin{array}{lll} \hline f \qquad \qquad &amp; \kappa ^L_f &amp; \kappa ^L_f \\[3pt] \hline \nu &amp; \phantom {-}\ffrac 12 &amp; \phantom {-}0 \\ e &amp; -\ffrac 12 + \sin ^2\t _W &amp; \phantom {-}\sin ^2\t _W \\ u &amp; \phantom {-}\ffrac 12 -\ffrac 23 \sin ^2\t _W &amp; -\ffrac 23\sin ^2\t _W \\ d &amp; -\ffrac 12 +\ffrac 13 \sin ^2\t _W &amp; \phantom {-}\ffrac 13\sin ^2\t _W \\ \hline \end{array} \tag{22.45}\end{equation}</div>
+<p>Des diagrammes de Feynman typiques résultant des lagrangiens <span class="m">\(\Lcal _{\rm CC}\)</span> et <span class="m">\(\Lcal _{\rm CN}\)</span> représentant l’interaction faible sont illustrés
+à la figure <a href="#fig-22.3">22.3</a>. Notons que les courants neutres impliquent des fermions de la même espèce, car ils sont
+construits à partir de générateurs diagonaux. Par contre, les courants chargés impliquent un changement d’espèce
+de fermions, à l’intérieur d’un même doublet d’isospin faible.
+</p><p><span class="marge">Constantes de couplage</span>Résumons ici les valeurs observées des constantes de couplages de la théorie électrofaible :
+</p><div class="equation"><a id="x127-247015r46"></a>\begin{align} \frac {g^2}{4\pi } &amp;= \frac \alpha {\sin ^2\t _W} = \frac 1{31,685} \qquad \frac {g'{}^2}{4\pi } = \frac \alpha {\cos ^2\t _W} = \frac 1{105,35} \notag \\ \frac {e^2}{4\pi } &amp;= \alpha = \frac 1{137,035999139(31)}\qquad \sin ^2\t _W = 0,23122(4) \tag{22.46}\end{align}</div>
+<details class="sous-section" open><summary><h4 id="relation-avec-la-theorie-va"><span class="num">1</span>   <a id="x127-2480001"></a>Relation avec la théorie V–A</h4></summary>
+<p>Pourquoi l’interaction faible est-elle faible? Parce que les bosons de jauge associés sont massifs. Le facteur associé
+à un boson virtuel (ou propagateur) de masse <span class="m">\(m\)</span> est </p><div class="equation"><a id="x127-248001r47"></a>\begin{equation} \frac 1{q^2-m^2} \tag{22.47}\end{equation}</div>
+<p>Dans le cas des bosons <span class="m">\(W\)</span> et <span class="m">\(Z\)</span>, et de processus impliquant des transferts d’énergie et d’impulsion faibles
+devant <span class="m">\(m\)</span>, ce facteur se réduit à <span class="m">\(1/m^2\)</span>. L’amplitude de diffusion obtenue du diagramme de Feynman est donc
+de l’ordre <span class="m">\(g^2/m_W^2\)</span> pour les courants chargés, et en fait identique pour le courant neutre, étant donné que
+<span class="m">\(m_Z\cos \t _W = m_W\)</span>.
+</p><p>On pourrait en fait remplacer l’interaction de jauge par une interaction efficace courant-courant qui aurait la
+forme suivante : </p><div class="equation"><a id="x127-248002r48"></a>\begin{equation} \Lcal ^{\rm eff.}_{\rm CC} = -{g^2\over 2m_W^2}J_\mu J^{\mu *} \Quad \Lcal ^{\rm eff.}_{\rm CN} = -{g^2\over 2\cos ^2\t _W m_Z^2}J_{0\mu } J_0^\mu = -{g^2\over 2m_W^2}J_{0\mu } J_0^\mu \tag{22.48}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>On peut montrer que cette interaction (du moins la partie courants chargés) coïncide avec l’interaction V–A. La
+relation entre les constantes de couplage est </p><div class="equation"><a id="x127-248003r49"></a>\begin{equation} G_F = \frac {g^2}{4\sqrt 2 m_W^2} = {1{,}091\times 10^{-5}\,\mathrm{GeV^{-2}}} \tag{22.49}\end{equation}</div>
+<p>La dimension (les unités) de la constante <span class="m">\(G_F\)</span> et sa petite valeur trouvent ici une explication naturelle. Notons que si
+cette valeur ne coïncide pas exactement avec la valeur mesurée de la constante de Fermi (<span class="m">\({1{,}166\,39\times 10^{-5}\,\mathrm{GeV^{-2}}}\)</span>), c’est que le résultat
+ci-dessus est approximatif (théorie des perturbations aux 2e ordre).
+</p><p>En fait, l’interaction faible n’est faible qu’aux petites énergies. Dans les processus à très haute énergie, impliquant
+des transferts d’énergie et de quantité de mouvement de l’ordre de la masse <span class="m">\(m_W\)</span> ou plus grands, l’interaction faible est
+d’une force comparable à l’interaction électromagnétique. En fait, à ces grandes énergies, les masses des bosons
+intermédiaires perdent de leur importance. La constante de couplage <span class="m">\(g^2/4\pi = e^2/(4\pi \sin ^2\t _W) \approx 1/30\)</span> est en fait plus grande que la constante de
+structure fine électromagnétique, de sorte que ces interactions sont en fait plus intenses que l’interaction
+électromagnétique, mais restent tout de même dans le régime où la théorie des perturbations est
+applicable.
+</p>
+</details><div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>La théorie V–A doit être vue comme une théorie effective. <span class="nom">Glashow </span>(1961), puis <span class="nom">Weinberg </span>et <span class="nom">Salam</span>
+     (1967) proposèrent une théorie de jauge <span class="m">\(SU(2)\times U(1)\)</span> dont le vide, lui, n’est pas invariant de jauge – une <em>brisure
+     spontanée de la symétrie </em>; <span class="nom">t’Hooft </span>et <span class="nom">Veltman </span>en démontrèrent la renormalisabilité en 1971. Elle
+     comporte trois champs de jauge <span class="m">\(A^a_\mu \)</span> couplés à l’<em>isospin faible </em>et un champ <span class="m">\(B_\mu \)</span> couplé à l’<em>hypercharge faible
+     </em><span class="m">\(Y\)</span>, avec des constantes <span class="m">\(g\)</span> et <span class="m">\(g'\)</span> distinctes.
+     </li><li>Tous les fermions y sont initialement sans masse, si bien que leurs composantes droite et gauche
+     sont indépendantes et peuvent occuper des représentations différentes : les composantes gauches
+     forment des doublets, les droites des singulets insensibles au champ <span class="m">\(SU(2)\)</span>. C’est là que réside la violation
+     <em>maximale </em>de la parité. La charge électrique est la combinaison <span class="m">\(Q=\hf Y+T_3\)</span>.
+     </li><li>Sans autre ingrédient, la théorie décrirait quatre bosons de spin 1 sans masse, dont trois interagissant
+     entre eux; le lagrangien complet de la première famille est (<a href="electrofaible-B.html#eq-eq-lag1">22.13</a>). Or les bosons faibles, découverts
+     en 1983, ont des masses de \(80\) \(\mathrm {GeV}\) à \(90\) \(\mathrm {GeV}\) : c’est la brisure spontanée qui l’explique.
+     </li><li>Le <em>mécanisme de Higgs  </em>introduit un champ scalaire <span class="m">\(\Phi \)</span>, doublet complexe d’hypercharge 1, avec le
+     potentiel (<a href="electrofaible-B.html#eq-eq-Higgspotential">22.10</a>). Le terme quartique, de couplage adimensionné, préserve la renormalisabilité; le
+     signe  négatif  du  terme  quadratique  place  le  minimum  non  pas  à  l’origine  mais  sur  une  sphère
+     de rayon <span class="m">\(v/\sqrt 2\)</span> – le « chapeau mexicain » de la figure <a href="electrofaible-B.html#fig-22.1">22.1</a>. Le vide choisit alors accidentellement une
+     direction, fixée par les conditions initiales de l’Univers.
+     </li><li>La brisure spontanée exige un très grand nombre de degrés de liberté : une seule particule dans un
+                                                                                         
+                                                                                         
+     tel potentiel retrouverait un état fondamental symétrique en un temps fini, alors qu’un condensat
+     de bosons met un temps infini à s’étaler sur tout le pourtour. Une théorie des champs, ayant une
+     infinité de degrés de liberté, y a droit.
+     </li><li>En   posant   <span class="m">\(\Phi =(0,v/\sqrt 2)\)</span>   –   choix   qui   laisse   le   vide   électriquement   neutre,   donc   l’invariance   de   jauge
+     électromagnétique intacte –, les dérivées covariantes engendrent des termes quadratiques dans les
+     champs de jauge, c’est-à-dire des masses. Il faut alors diagonaliser cette forme quadratique, ce que
+     fait la rotation d’<em>angle de Weinberg </em><span class="m">\(\t _W\)</span> vers les champs <span class="m">\(Z_\mu \)</span> et <span class="m">\(A_\mu \)</span>, et la combinaison complexe <span class="m">\(W_\mu \)</span> (<a href="electrofaible-B.html#eq-massWZ1">22.21</a>).
+     </li><li>Il en résulte trois bosons massifs – le <span class="m">\(W^\pm \)</span> chargé et le <span class="m">\(Z\)</span> neutre, avec <span class="m">\(m_W/m_Z=\cos \t _W\)</span> – et un boson sans masse, le photon :
+     la combinaison électromagnétique échappe au mécanisme. L’idée fut proposée simultanément en
+     1964 par <span class="nom">Brout </span>et <span class="nom">Englert</span>, par <span class="nom">Higgs</span>, et par <span class="nom">Guralnik</span>, <span class="nom">Hagen </span>et <span class="nom">Kibble </span>– après que <span class="nom">Anderson</span>
+     l’eut formulée en matière condensée.
+     </li><li>La brisure d’une symétrie continue engendre normalement des <em>modes de Goldstone </em>d’énergie nulle
+     à grande longueur d’onde. Mais quand la symétrie brisée est une symétrie de jauge, ces modes sont
+     absorbés par les bosons de jauge : ils fournissent exactement la troisième polarisation qu’exige une
+     particule de spin 1 devenue massive, l’hélicité cessant d’être un bon nombre quantique. Ne subsiste
+     alors comme fluctuation du champ <span class="m">\(\Phi \)</span> que la direction radiale : c’est le boson de Higgs.
+     </li><li>Les termes non linéaires font interagir les bosons de jauge entre eux (fig. <a href="electrofaible-B.html#fig-22.2">22.2</a>), en vertex cubiques
+     d’ordre <span class="m">\(g\)</span> et quartiques d’ordre <span class="m">\(g^2\)</span>. Le <span class="m">\(Z\)</span> n’émet ni n’absorbe de photon – il est électriquement neutre –,
+     alors que le <span class="m">\(W\)</span> se comporte comme une particule de charge <span class="m">\(+1\)</span>, son conjugué décrivant l’antiparticule.
+     </li><li>Réécrit  dans  les  nouveaux  champs,  le  lagrangien  d’interaction (<a href="#eq-eq-courants1">22.25</a>)  se  décompose  en  trois
+     <em>courants</em>. Le <em>courant chargé</em> (<a href="#eq-eq-courant_charge">22.28</a>), couplé au <span class="m">\(W\)</span>, change l’espèce du fermion à l’intérieur d’un même
+     doublet; sa charge <span class="m">\(-1\)</span> impose au champ <span class="m">\(W\)</span> la charge <span class="m">\(+1\)</span>. Le <em>courant électromagnétique </em><span class="m">\(J_{\rm em}=J^3+J^Y\)</span>, couplé au photon
+     avec <span class="m">\(e=g\sin \t _W\)</span>, réunit les composantes gauche et droite en un courant de Dirac ordinaire. Le <em>courant neutre
+     </em><span class="m">\(J_0=J^3-\sin ^2\t _W J_{\rm em}\)</span>, couplé au <span class="m">\(Z\)</span> avec la constante <span class="m">\(g/\cos \t _W\)</span>, conserve l’espèce du fermion – les générateurs concernés étant
+     diagonaux – mais couple différemment ses composantes gauche et droite (fig. <a href="#fig-22.3">22.3</a>).
+     </li><li>L’interaction faible est faible parce que ses bosons sont massifs : à basse énergie le propagateur se
+     réduit à <span class="m">\(1/m^2\)</span>, ce qui reproduit une interaction courant-courant identique à la théorie V–A, avec <span class="m">\(G_F=g^2/4\sqrt 2m_W^2\)</span>. La
+     dimension et la petitesse de la constante de Fermi trouvent ainsi leur explication naturelle. Mais à des
+     énergies de l’ordre de <span class="m">\(m_W\)</span>, les masses cessent d’importer et le couplage <span class="m">\(g^2/4\pi \approx 1/30\)</span> dépasse en réalité la constante
+     de structure fine : l’interaction faible y est plus intense que l’électromagnétique.</li></ol>
+</div>
+
+
+<a id="tailtse104.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="electrofaible-B.html">← Mécanisme de Higgs</a><a class="apres" href="electrofaible-D.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>24.C Oscillations de neutrinos – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a><ol><li><a href="neutrinos-A.html"><b>A</b> Détection des neutrinos</a></li><li><a href="neutrinos-B.html"><b>B</b> Faisceaux de neutrinos</a></li><li><a aria-current="page" href="neutrinos-C.html"><b>C</b> Oscillations de neutrinos</a></li><li><a href="neutrinos-D.html"><b>D</b> Désintégration du pion chargé</a></li><li><a href="neutrinos-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="neutrinos-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="neutrinos.html">24. Physique des neutrinos</a></p>
+
+<h2 id="oscillations-de-neutrinos"><span class="num">C</span>   <a id="x137-269000C"></a>Oscillations de neutrinos</h2>
+<p>L’un des paradoxes les plus connus entourant le modèle standard est le phénomène de l’oscillation des neutrinos.
+Le problème est le suivant : à la fin des années 1960, Raymond <span class="nom">Davis </span>et son équipe construisirent un
+détecteur dont l’objectif était de mesurer le flux de neutrinos électroniques en provenance du Soleil. Ce
+détecteur était formé de <span class="m">\(600\,\mathrm {t}\)</span> de <span class="m">\(\rm C_2Cl_4\)</span> (perchloréthylène, le solvant utilisé dans l’industrie du nettoyage à sec). Le
+chlore naturel est composé à <span class="m">\(24{,}47\,\mathrm {\%}\)</span> de \(\ce {^{37}_{17}Cl}\), et les neutrinos participent à la réaction
+</p><div class="equation" id="eq-ClAr"><a id="x137-269001r5"></a>\begin{equation} \iso {37}{17}{Cl} + \nu _e \to e^- + \iso {37}{18}{Ar} \tag{24.5}\end{equation}</div>
+<p>Cependant, le seuil de cette réaction est de \(5\mathord {,}8\) \(\mathrm {MeV}\) et la vaste majorité des neutrinos solaires ne peuvent convenir. Les
+seuls neutrinos ayant assez d’énergie proviennent de la désintégration </p><div class="equation" id="eq-BBe"><a id="x137-269002r6"></a>\begin{equation} \iso 85B \to \iso 84{Be^*} + e^+ + \nu _e + {14{,}02\,\mathrm{MeV}} \tag{24.6}\end{equation}</div>
+<p>et le nombre de neutrinos produits par cette désintégration représente un dix-millième (<span class="m">\(10^{-4}\)</span>) du nombre total de
+neutrinos émis par le soleil. Cette fraction est cependant bien comprise dans le cadre d’un modèle très solide des
+réactions nucléaires au cœur du soleil. Le résultat essentiel de cette expérience fut que seulement un tiers des
+neutrinos attendus était observé. Ce paradoxe fut appelé par la suite le « problème des neutrinos solaires ». Une
+solution possible à ce paradoxe était une remise en question du modèle solaire, ce qui s’avéra irréaliste en
+raison de la robustesse de celui-ci. La solution retenue fut plutôt l’existence d’oscillations entre les
+trois saveurs de neutrinos (<span class="m">\(\nu _e\)</span>, <span class="m">\(\nu _\mu \)</span> et <span class="m">\(\nu _\tau \)</span>). Cela signifie qu’un neutrino, créé en tant que <span class="m">\(\nu _e\)</span>, se transforme au
+cours de sa propagation en <span class="m">\(\nu _\mu \)</span> et en <span class="m">\(\nu _\tau \)</span> (on dit qu’il « oscille » entre les trois saveurs de neutrinos). Ceci
+est possible si les états propres de la masse ne sont pas les mêmes que les états propres de jauge,
+comme pour les quarks, et requiert bien évidemment que les neutrinos aient une masse, aussi faible
+soit-elle.
+</p><p>Dans les années 1990s, grâce à des détecteurs sensibles aux trois espèces de neutrinos, tel le SNO (voir ci-haut), on
+a pu confirmer que le flux total de neutrinos est bel et bien trois fois le flux des neutrinos électroniques, ce qui
+résout de manière satisfaisante le problème des neutrinos solaires.
+</p><p>Reste à savoir d’où vient la masse des neutrinos et quelle forme précise elle prend. Voir à cet effet le problème
+<a href="electrofaible-D.html#x128-249004x2">22.2</a>.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse112.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="neutrinos-B.html">← Faisceaux de neutrinos</a><a class="apres" href="neutrinos-D.html">Désintégration du pion chargé →</a></nav>
+</main>
+</div>
+</body>
+</html>

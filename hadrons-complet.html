@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>20. SU(3) et organisation des hadrons – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a><ol><li><a href="#etrangete"><b>A</b> Étrangeté</a></li><li><a href="#su3"><b>B</b> SU(3)</a></li><li><a href="#produits-tensoriels-de-su3"><b>C</b> Produits tensoriels de SU(3)</a></li><li><a href="#symetrie-de-saveur-des-quarks"><b>D</b> Symétrie de saveur des quarks</a></li><li><a href="#problemes13"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="hadrons.html">Une page par section</a></p></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<h1><a id="su3-et-organisation-des-hadrons"></a><a id="x112-21300020"></a><span class="num">20</span> SU(3) et organisation des hadrons</h1>
+
+
+
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+<div class="footnotes"></div> 
+<a id="tailtch20.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="etrangete"><span class="num">A</span>   <a id="x113-214000A"></a>Étrangeté</h2></summary>
+
+
+<p>À partir de 1947, on découvrit des particules d’un type nouveau, qu’on qualifia de « particules étranges ».
+Ce qualificatif est dû à leur temps de vie relativement long, qui contraste avec une section efficace
+de production relativement grande. Autrement dit, ces particules sont produites en grand nombre
+lorsque des pions ou des protons frappent une cible – ce qui semble indiquer que l’interaction forte est
+responsable de la production – alors que leur long temps de vie semble indiquer que leur désintégration est
+causée par l’interaction faible seulement. La première particule étrange découverte fut plus tard
+appelée <em>kaon</em>, et existe en quatre variétés : <span class="m">\(K^+\)</span>, <span class="m">\(K^0\)</span>, <span class="m">\(\bar K^0\)</span> et <span class="m">\(K^-\)</span>, avec environ trois fois la masse du pion. Il y eut
+aussi le « lambda » (<span class="m">\(\Lambda \)</span>), particule neutre de spin <span class="m">\(\hff \)</span> et de masse \(1116\) \(\mathrm {MeV}\), manifestement un baryon comme le
+nucléon.
+</p><p>A. Pais suggéra le premier d’expliquer la stabilité de ces particules en supposant qu’elles sont produites par
+l’interaction forte, mais par paires et avec des propriétés opposées; elles se désintègrent ensuite par interaction
+faible, donc beaucoup plus lentement. <span class="nom">M. Gell-Mann </span>et <span class="nom">K. Nishijima </span>supposèrent l’existence d’un nombre
+quantique appelé <em>étrangeté </em>et noté <span class="m">\(S\)</span>, qui prendrait des valeurs entières. De manière arbitraire, on assigna une
+étrangeté <span class="m">\(S=1\)</span> au <span class="m">\(K^+\)</span> et au <span class="m">\(K^0\)</span>, ce qui impose la valeur <span class="m">\(S=-1\)</span> au <span class="m">\(K^-\)</span> et au <span class="m">\(\bar K^0\)</span>, car les particules d’étrangetés opposées sont produites
+ensemble.
+</p><p>Les hadrons connus furent organisés avec succès par Gell-Mann en 1961 (<em>the eightfold way</em>). Cette classification le
+mena ensuite à postuler que les hadrons sont constitués d’unités primitives qu’il appela <em>quarks </em>(d’après un
+passage du roman <em>Finnegans Wake </em>de James Joyce). La production associée est simple à comprendre à l’aide du
+modèle des quarks : les particules étranges contiennent un quark <span class="m">\(s\)</span> ou un antiquark <span class="m">\(\bar s\)</span>. Lorsqu’un faisceau de pions
+ou de protons frappe une cible, des paires <span class="m">\(s\bar s\)</span> sont créées copieusement, car il s’agit d’un processus gouverné par
+                                                                                         
+                                                                                         
+l’interaction forte. Cependant, le <span class="m">\(s\)</span> et le <span class="m">\(\bar s\)</span> sont séparés et se retrouvent dans des hadrons différents, ceux contenant
+le quark <span class="m">\(s\)</span> ayant une étrangeté <span class="m">\(S=-1\)</span> et ceux héritant du <span class="m">\(\bar s\)</span> ayant une étrangeté <span class="m">\(S=+1\)</span>. Ce phénomène porte le nom de
+<em>production associée</em>.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse92.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="su3"><span class="num">B</span>   <a id="x114-215000B"></a>SU(3)</h2></summary>
+
+
+<p>Voyons comment cette classification découle de l’existence des quarks. Supposons pour commencer l’existence de
+trois espèces de particules élémentaires, décrites par l’équation de Dirac, qu’on désignera par les symboles <span class="m">\(u\)</span>, <span class="m">\(d\)</span>
+et <span class="m">\(s\)</span>. On pourrait également noter les champs correspondants <span class="m">\(\psi _{1,2,3}\)</span>, comme lors de notre discussion de
+l’isospin, mais cette fois avec trois champs au lieu de deux. Le lagrangien décrivant cette théorie est
+</p><div class="equation" id="eq-eq-lagsu3"><a id="x114-215001r1"></a>\begin{equation}  \Lcal = \sum _{j=1}^3\left \{ i\psib _j\dslash \psi _j - m\psib _j\psi _j\right \} \tag{20.1}\end{equation}</div>
+<p>et jouit d’une symétrie <span class="m">\(U(3)\)</span>, car l’action est invariante par toute rotation unitaire des trois champs <span class="m">\(\psi _{1,2,3}\)</span>. Ce groupe est
+cependant le produit de deux groupes simples : <span class="m">\(U(3) = SU(3)\times U(1)\)</span>. Comme dans le cas de l’isospin, la symétrie pertinente ici
+correspond au groupe <span class="m">\(SU(3)\)</span> seulement. Comme ce groupe est de dimension <span class="m">\(3^2-1 = 8\)</span>, il compte huit générateurs <span class="m">\(T_a\)</span> (voir annexe
+<a href="Annexes-D.html#groupes-definis-par-des-matrices">27.D</a>).
+</p><p>Se pose maintenant le même problème que dans la théorie de l’isospin (ou du moment cinétique), à savoir de
+déterminer quelles sont toutes les représentations possibles de SU(3). Autrement dit, quels sont les modules <span class="m">\(V\)</span> dans
+lesquels les huit opérateurs <span class="m">\(T_a\)</span> ont une forme matricielle bien définie respectant les relations de commutation
+ci-haut. Comme pour l’isospin, il s’agit d’un problème fondamental de la théorie des groupes de Lie. Nous ne
+pourrons dans le contexte de ce cours démontrer la solution générale à ce problème; nous nous
+contenterons d’en donner la solution générale sans démonstration et de l’illustrer avec des exemples
+simples.
+</p><p>Remarquons d’abord que deux des générateurs de SU(3) commutent entre eux : <span class="m">\(T_3\)</span> et <span class="m">\(T_8\)</span>. On peut donc désigner les
+états propres d’une représentation par les valeurs propres respectives de ces deux opérateurs, notées <span class="m">\(m\)</span> et <span class="m">\(y\)</span> :
+</p><div class="equation"><a id="x114-215002r2"></a>\begin{equation} T_3|m,y\R = m|m,y\R \Quad T_8|m,y\R = y|m,y\R \tag{20.2}\end{equation}</div>
+<p>Notons que le générateur <span class="m">\(T_3\)</span> de SU(3) est souvent noté <span class="m">\(I_3\)</span>, et on introduit aussi l’opérateur d’hypercharge
+<span class="m">\(Y=(2/\sqrt 3)T_8\)</span>.
+</p>
+<figure class="cote" id="fig-20.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/su3reps.svg" alt="Figure 20.1 – Quelques représentations de SU(3), représentées sur le plan \((m,y)\) des valeurs propres de \(T_3\) et \(T_8\). Un point encerclé désigne deux états dégénérés." loading="lazy" style="width:27.3em;aspect-ratio:286.322/171.444"><a id="x114-215003r1"></a>
+
+<figcaption><span class="fig-num"> Figure 20.1 – </span><span class="content">Quelques représentations de SU(3), représentées sur le plan <span class="m">\((m,y)\) </span>des valeurs propres de <span class="m">\(T_3\) </span>et <span class="m">\(T_8\)</span>. Un point encerclé désigne deux
+ états dégénérés.                                                                              </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<p><span class="paragraphHead" id="representation-triviale"> <a id="x114-216000"></a><strong>Représentation triviale</strong></span>
+La représentation la plus simple de SU(3) est la représentation triviale, ou le <em>singulet</em>, ne comportant qu’un seul
+état <span class="m">\(|0\R \)</span>, qui n’est nullement affecté par aucun des opérateurs : <span class="m">\(T_a|0\R = |0\R \)</span>.
+
+</p>
+<p><span class="paragraphHead" id="representation-fondamentale"> <a id="x114-217000"></a><strong>Représentation fondamentale</strong></span>
+La représentation dite <em>fondamentale </em>de SU(3) est de dimension trois et est définie par les matrices de Gell-Mann
+elles-mêmes (divisées par 2). On peut lire les valeurs propres directement de la forme explicite de <span class="m">\(\lambda _3\)</span> et <span class="m">\(\lambda _8\)</span> :
+</p><div class="equation"><a id="x114-217001r3"></a>\begin{equation} (m,y) = (\hff , \ffrac 1{2\sqrt 3})~~,~~(-\hff ,\ffrac 1{2\sqrt 3})~~,~~(0,-\ffrac 1{\sqrt 3}) \tag{20.3}\end{equation}</div>
+<p>En portant ces valeurs sur un plan cartésien, on forme un triangle équilatéral inversé; voir la figure <a href="#fig-20.1">20.1</a>. Cette
+représentation fondamentale est aussi désignée par la lettre <span class="m">\(\rep 3\)</span> (un chiffre en caractères gras indiquant la dimension
+de la représentation).
+
+</p>
+<p><span class="paragraphHead" id="representation-fondamentale-conjuguee"> <a id="x114-218000"></a><strong>Représentation fondamentale conjuguée</strong></span>
+Supposons que nous ayons une certaine représentation des générateurs <span class="m">\(T_a\)</span>, de dimension quelconque, et obéissant
+donc aux relations de commutation <span class="m">\([T_a,T_b] = if_{abc}T_c\)</span>. La représentation conjuguée à celle-ci est définie en appliquant la
+conjugaison complexe et un changement de signe aux générateurs : <span class="m">\(T_a^{(c)} = -T_a^*\)</span>. Ces opérateurs conjugués forment aussi une
+représentation, car ils obéissent aux mêmes relations de commutation; cela se vérifie en appliquant la conjugaison
+complexe : </p><div class="equation"><a id="x114-218001r4"></a>\begin{equation} ([T_a,T_b])^* = -if_{abc}T_c^* \implies [-T_a^*,-T_b^*] = if_{abc}(-T_c^*) \tag{20.4}\end{equation}</div>
+<p>Dans le cas de SU(2), la représentation conjuguée est équivalente à la représentation d’origine, et le concept n’est
+pas utile. Ce n’est plus le cas dans SU(3) : la représentation conjuguée est généralement distincte, autrement dit,
+elle n’est pas reliée à la représentation d’origine par un simple changement de base. En particulier, le changement
+de signe fait que les valeurs propres de <span class="m">\((T_3,T_8)\)</span> associées à la représentation conjuguée sont opposées à celle de la
+représentation d’origine. Par exemple, la représentation conjuguée à la représentation fondamentale <span class="m">\(\rep 3\)</span> de SU(3) est
+notée <span class="m">\(\rep 3^c\)</span>, et les valeurs propres associées sont </p><div class="equation"><a id="x114-218002r5"></a>\begin{equation} (m,y) = (-\hff , -\ffrac 1{2\sqrt 3})~~,~~(\hff ,-\ffrac 1{2\sqrt 3})~~,~~(0,\ffrac 1{\sqrt 3}) \tag{20.5}\end{equation}</div>
+<p>qui forment un triangle équilatéral droit dans le plan cartésien (figure <a href="#fig-20.1">20.1</a>).
+
+</p>
+<p><span class="paragraphHead" id="operateurs-dechelle"> <a id="x114-219000"></a><strong>Opérateurs d’échelle</strong></span>
+                                                                                         
+                                                                                         
+De même qu’on introduit les opérateurs d’échelle <span class="m">\(I_\pm \)</span> dans l’étude des représentations de SU(2), on peut introduire
+les opérateurs suivants en fonction des générateurs de SU(3) : </p><div class="equation"><a id="x114-219001r6"></a>\begin{equation} I_\pm = T_1\pm iT_2 \qquad V_\pm = T_4\pm iT_5 \qquad U_\pm = T_6\pm iT_7 \tag{20.6}\end{equation}</div>
+<p>On calcule les relations de commutation suivantes avec <span class="m">\(T_3\)</span> et <span class="m">\(T_8\)</span> : </p><div class="equation" id="eq-adjsu3"><a id="x114-219002r7"></a>\begin{equation} \begin{array}{ll} [T_3,I_\pm ] = \pm I_\pm \Quad &amp; [T_8,I_\pm ] = 0 \\ {}[T_3,V_\pm ] = \pm \hff V_\pm &amp; [T_8,V_\pm ] = \pm {\sqrt 3\over 2} V_\pm \\ {}[T_3,U_\pm ] = \mp \hff U_\pm &amp; [T_8,U_\pm ] = \pm {\sqrt 3\over 2} U_\pm \end{array} \tag{20.7}\end{equation}</div>
+<p>Ces relations confirment le caractère « échelle » de ces opérateurs. Autrement dit, l’opérateur <span class="m">\(I_+\)</span> augmente la
+valeur propre de <span class="m">\(T_3\)</span> de un, sans affecter la valeur propre de <span class="m">\(T_8\)</span>. Il produit donc un déplacement dans la
+direction <span class="m">\((1,0)\)</span> dans le plan <span class="m">\((m,y)\)</span>, alors que son conjugué <span class="m">\(I_-\)</span> produit un déplacement dans la direction opposée.
+De même, <span class="m">\(V_\pm \)</span> produit un déplacement dans la direction <span class="m">\(\pm (1/2, \sqrt 3/2)\)</span> et <span class="m">\(U_\pm \)</span> un déplacement dans la direction <span class="m">\(\pm (-1/2, \sqrt 3/2)\)</span>. Ces
+opérateurs d’échelle nous permettent donc de naviguer entre les différents états propres de chaque
+représentation.
+
+</p>
+<p><span class="paragraphHead" id="representation-adjointe"> <a id="x114-220000"></a><strong>Représentation adjointe</strong></span>
+La représentation dite <em>adjointe </em>de SU(3), de dimension 8, est l’analogue pour ce groupe de la représentation
+d’isospin <span class="m">\(I=1\)</span> pour le groupe SU(2). Elle est en fait formée des différents déplacements possibles générés par les
+opérateurs d’échelle. Plus fondamentalement, le commutateur de deux générateurs <span class="m">\(T_a\)</span> est une combinaison linéaire
+des générateurs. C’est le sens de l’expression <span class="m">\([T_a,T_b] = if_{abc}T_c\)</span>. Cette linéarité signifie qu’on pourrait représenter l’action d’un
+générateur <span class="m">\(T_a\)</span> sur un autre générateur <span class="m">\(T_b\)</span> par son commutateur avec lui, et former une matrice <span class="m">\((T_a)_{cb} = if_{abc}\)</span>. Ces matrices forment
+une représentation du groupe qu’on appelle <em>représentation adjointe</em>. Les états propres de cette représentation
+sont précisément les opérateurs d’échelle définis ci-haut, ainsi que les opérateurs de base <span class="m">\(T_3\)</span> et <span class="m">\(T_8\)</span> qui
+commutent entre eux, associés tous les deux à la valeur propre <span class="m">\((0,0)\)</span>, doublement dégénérée. Voir la figure
+<a href="#fig-20.1">20.1</a>.
+</p>
+<figure class="cote" id="fig-20.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/su3-42.svg" alt="Figure 20.2 – Représentation de dimension 42. Les valeurs propres représentées par les cercles simples sont non dégénérées. Celles représentées par les cercles doubles sont dégénérées deux fois, et celles représentées par les cercles triples sont dégénérées trois fois. Cette représentation est aussi notée \((2,3)\)." loading="lazy" style="width:21.8em;aspect-ratio:231.369/229.805"><a id="x114-220001r2"></a>
+
+<figcaption><span class="fig-num"> Figure 20.2 – </span><span class="content">Représentation de dimension 42. Les valeurs propres représentées par les cercles simples sont non dégénérées. Celles
+ représentées par les cercles doubles sont dégénérées deux fois, et celles représentées par les cercles triples sont dégénérées trois fois.
+ Cette représentation est aussi notée <span class="m">\((2,3)\)</span>.                                                                 </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<p><span class="paragraphHead" id="representation-generale"> <a id="x114-221000"></a><strong>Représentation générale</strong></span>
+Une représentation générale de SU(3) a la forme d’un triangle tronqué dans le plan <span class="m">\((m,y)\)</span>, par exemple la représentation
+de dimension 42 illustrée à la figure <a href="#fig-20.2">20.2</a>. Si <span class="m">\(p+1\)</span> est le nombre de points sur le côté supérieur du diagramme et <span class="m">\(q+1\)</span> le
+nombre de points sur le côté inférieur, alors on peut désigner la représentation par le couple <span class="m">\((p,q)\)</span>. La
+figure <a href="#fig-20.2">20.2</a>, par exemple, illustre la représentation <span class="m">\((2,3)\)</span>. La représentation fondamentale est <span class="m">\((1,0)\)</span>, l’adjointe est <span class="m">\((1,1)\)</span>. Les
+représentations dites <em>triangulaires </em>sont de la forme <span class="m">\((n,0)\)</span> où <span class="m">\(n=1,2,3,\dots \)</span>, et ont la forme d’un triangle équilatéral non
+tronqué. Leur dimension est <span class="m">\(\hff n(n+1)\)</span>, c’est-à-dire 3, 6, 10, 15, 21, etc., et aucune des valeurs propres n’est
+dégénérée.
+</p><p>La représentation conjuguée à <span class="m">\((p,q)\)</span> est <span class="m">\((q,p)\)</span>. La dégénérescence des valeurs propres est déterminée par les règles
+suivantes :
+     </p><ol><li>Les valeurs propres situées sur la périphérie du diagramme sont non dégénérées.
+     </li><li>La  dégénérescence  augmente  de  1  à  mesure  qu’on  pénètre  dans  le  diagramme  à  partir  de  la
+     périphérie, mais arrête d’augmenter dès qu’on rencontre une forme triangulaire à l’intérieur.</li></ol>
+<p>Les diagrammes des valeurs propres ont tous une symétrie par rotation de <span class="m">\(120\mathrm {{}^\circ }\)</span>, qui vient d’une symétrie
+fondamentale entre les trois opérateurs d’échelle <span class="m">\(I_+\)</span>, <span class="m">\(V_+\)</span> et <span class="m">\(U_+\)</span>.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse93.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="produits-tensoriels-de-su3"><span class="num">C</span>   <a id="x115-222000C"></a>Produits tensoriels de SU(3)</h2></summary>
+
+
+<p>Lorsqu’on réunit deux systèmes physiques en un seul, l’espace des états en mécanique quantique est le produit
+tensoriel des espaces associés aux deux systèmes qu’on réunit. De même, si on dispose dans chacun de ces espaces
+d’une représentation d’un groupe de symétrie, les opérateurs du groupe agissant sur l’espace produit seront des
+produits tensoriels d’opérateurs : </p><div class="equation"><a id="x115-222001r8"></a>\begin{equation} R_1 = \er ^{-i\om _a T^{(1)}_a} \mtext {et} R_2 = \er ^{-i\om _a T^{(2)}_a} \mtext {mènent à} R_1\otimes R_2 = \er ^{-i\om _a T^{\rm (tot.)}_a} \tag{20.8}\end{equation}</div>
+<p>où on a défini le générateur total </p><div class="equation"><a id="x115-222002r9"></a>\begin{equation} T^{\rm (tot.)}_a = T^{(1)}_a\otimes 1 + 1\otimes T^{(2)}_a \tag{20.9}\end{equation}</div>
+<p>La théorie de l’addition des moments cinétiques est le prototype de la théorie plus générale du produit tensoriel
+des représentations.
+</p><p>Dans le cas de SU(2), le produit tensoriel s’effectue simplement. Sans nous attarder à la question des coefficients de
+Clebsch-Gordan, étudions les valeurs propres de la somme des moments cinétiques. Supposons qu’on
+additionne deux moments cinétiques, dans les représentations <span class="m">\(j_1\)</span> et <span class="m">\(j_2\)</span>. Cette somme produira plusieurs
+représentations irréductibles de SU(2), avec des valeurs de <span class="m">\(j\)</span> allant de <span class="m">\(j_1+j_2\)</span> à <span class="m">\(|j_1-j_2|\)</span>. On peut obtenir ce résultat en
+additionnant simplement les valeurs propres de <span class="m">\(T_3\)</span> pour les deux représentations, comme indiqué à la
+figure <a href="#fig-20.3">20.3</a>.
+</p>
+<figure class="dessous" id="fig-20.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/su2prod.svg" alt="Figure 20.3 – Addition des moments cinétiques, c’est-à-dire des générateurs du groupe, dans le cas de SU(2). On combine ici une représentation de spin \(j=\ffrac 32\) à une représentation de spin \(j=1\). On ajoute à chaque valeur propre de la première représentation les valeurs propres de la deuxième, ce qui produit un ensemble de \(3\times 4=12\) valeurs propres, la plupart dégénérées. On forme la représentation \(j=\ffrac 52\) à partir de la plus élevée de ces valeurs propres. Si on enlève les valeurs propres correspondantes, il ne reste qu’une copie de la valeur propre \(m=\ffrac 32\), à partir de laquelle on sait qu’une représentation \(j=\ffrac 32\) existe dans la somme; si on enlève les valeurs propres correspondantes, il ne reste que les deux valeurs propres associées à la représentation \(j=\ffrac 12\). Donc on sait, symboliquement, que \( (\ffrac 32)\otimes (1) = (\ffrac 52)\oplus (\ffrac 32)\oplus (\ffrac 12)\)." loading="lazy" style="width:27.3em;aspect-ratio:295.103/105.491"><a id="x115-222003r3"></a>
+
+<figcaption><span class="fig-num"> Figure 20.3 – </span><span class="content">Addition des moments cinétiques, c’est-à-dire des générateurs du groupe, dans le cas de SU(2). On combine ici une
+ représentation de spin <span class="m">\(j=\ffrac 32\) </span>à une représentation de spin <span class="m">\(j=1\)</span>. On ajoute à chaque valeur propre de la première représentation les valeurs propres
+ de la deuxième, ce qui produit un ensemble de <span class="m">\(3\times 4=12\) </span>valeurs propres, la plupart dégénérées. On forme la représentation <span class="m">\(j=\ffrac 52\) </span>à partir de la plus
+ élevée de ces valeurs propres. Si on enlève les valeurs propres correspondantes, il ne reste qu’une copie de la valeur propre <span class="m">\(m=\ffrac 32\)</span>, à partir de
+ laquelle on sait qu’une représentation <span class="m">\(j=\ffrac 32\) </span>existe dans la somme; si on enlève les valeurs propres correspondantes, il ne reste que les deux
+ valeurs propres associées à la représentation <span class="m">\(j=\ffrac 12\)</span>. Donc on sait, symboliquement, que <span class="m">\( (\ffrac 32)\otimes (1) = (\ffrac 52)\oplus (\ffrac 32)\oplus (\ffrac 12)\)</span>.                                   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="cote" id="fig-20.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/su3prod.svg" alt="Figure 20.4 – Combinaison de deux copies de la représentation fondamentale de SU(3). On constate que \(\rep 3\otimes \rep 3 = \rep 6 + \rep 3^c\)." loading="lazy" style="width:15.0em;aspect-ratio:159.894/147.506"><a id="x115-222004r4"></a>
+
+<figcaption><span class="fig-num"> Figure 20.4 – </span><span class="content">Combinaison de deux copies de la représentation fondamentale de SU(3). On constate que <span class="m">\(\rep 3\otimes \rep 3 = \rep 6 + \rep 3^c\)</span>.                   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>On procède de la même manière pour les produits tensoriels de SU(3). Un exemple est illustré à la figure <a href="#fig-20.4">20.4</a>. On
+peut, en procédant à des produits tensoriels répétés, générer toutes les représentations irréductibles de
+SU(3).
+</p><p>On indique dans ce qui suit quelques produits tensoriels simples : </p><div class="equation"><a id="x115-222005r10"></a>\begin{align} \rep 3 \otimes \rep 3 &amp;= \rep 3^c \oplus \rep 6 \notag \\ \rep 3 \otimes \rep 3^c &amp;= \rep 8 \oplus \rep 1 \notag \\ \rep 3 \otimes \rep 6 &amp;= \rep 8 \oplus \rep {10} \notag \\ \rep 3^c \otimes \rep 6 &amp;= \rep 3 \oplus \rep {15} \notag \\ \rep 3 \otimes \rep 8 &amp;= \rep 3 \oplus \rep 6^c \oplus \rep {15} \notag \\ \rep 3 \otimes \rep {10} &amp;= \rep {15} \oplus \rep {15}' \tag{20.10}\end{align}</div>
+<p>où par définition la représentation <span class="m">\(\rep {15}'\)</span> est triangulaire et correspond à <span class="m">\((4,0)\)</span>. Ces produits s’écriraient plutôt comme suit
+dans la notation <span class="m">\((p,q)\)</span> : </p><div class="equation"><a id="x115-222006r11"></a>\begin{align} (1,0) \otimes (1,0) &amp;= (0,1) \oplus (2,0) \notag \\ (1,0) \otimes (0,1) &amp;= (1,1) \oplus (0,0) \notag \\ (1,0) \otimes (2,0) &amp;= (1,1) \oplus (3,0) \notag \\ (0,1) \otimes (2,0) &amp;= (1,0) \oplus (2,1) \notag \\ (1,0) \otimes (1,1) &amp;= (1,0) \oplus (0,2) \oplus (2,1) \notag \\ (1,0) \otimes (3,0) &amp;= (2,1) \oplus (4,0) \tag{20.11}\end{align}</div>
+
+<a id="tailtse94.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="symetrie-de-saveur-des-quarks"><span class="num">D</span>   <a id="x116-223000D"></a>Symétrie de saveur des quarks</h2></summary>
+
+
+<p>Retournons maintenant aux trois quarks <span class="m">\(u\)</span>, <span class="m">\(d\)</span> et <span class="m">\(s\)</span> et au lagrangien (<a href="#eq-eq-lagsu3">20.1</a>). On considère ici ces trois quarks comme trois
+composantes d’un même objet <span class="m">\((u,d,s)\)</span>. Les interactions fortes traiteront ces trois quarks de la même manière, et si on
+néglige les différences de masses parmi ces trois quarks, alors la physique des interactions fortes devrait être
+identique pour les trois.
+</p><p>Les trois quarks <span class="m">\((u,d,s)\)</span> forment à eux trois la représentation fondamentale de SU(3), soit <span class="m">\(\rep 3=(1,0)\)</span>. Les trois antiquarks <span class="m">\((\bar u, \bar d, \bar s)\)</span>, obtenus
+par conjugaison de charge, forment la représentation conjuguée <span class="m">\(\rep 3^c=(0,1)\)</span>.
+</p><p>Les mésons sont obtenus en assemblant un quark et un antiquark. Les représentations correspondantes viennent
+du produit tensoriel de <span class="m">\(\rep 3\)</span> et de <span class="m">\(\rep 3^c\)</span>, c’est-à-dire un octet <span class="m">\(\rep 8=(1,1)\)</span> et un singulet <span class="m">\(\rep 1=(0,0)\)</span>. L’assignation des mésons à ces états est
+illustrée à la figure <a href="#fig-20.5">20.5</a>.
+</p>
+<figure class="dessous" id="fig-20.5"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/mesons.svg" alt="Figure 20.5 – La classification des mésons dans des multiplets du SU(3) de saveur. À gauche, les états de spin 0, à droite ceux de spin 1. Dans les deux cas, les octets sont illustrés. Il y a aussi un singulet \(\eta &#x27;\) de spin 0 et un singulet \(\phi \) de spin 1." loading="lazy" style="width:27.7em;aspect-ratio:320.5/138.771"><a id="x116-223001r5"></a>
+
+<figcaption><span class="fig-num"> Figure 20.5 – </span><span class="content">La classification des mésons dans des multiplets du SU(3) de saveur. À gauche, les états de spin 0, à droite ceux de spin
+ 1. Dans les deux cas, les octets sont illustrés. Il y a aussi un singulet <span class="m">\(\eta '\) </span>de spin 0 et un singulet <span class="m">\(\phi \) </span>de spin 1.                     </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Les baryons sont obtenus en assemblant trois quarks. Les représentations correspondantes viennent du triple
+produit tensoriel de <span class="m">\(\rep 3\)</span> avec lui-même, c’est-à-dire </p><div class="equation"><a id="x116-223002r12"></a>\begin{equation} \rep 3\otimes \rep 3\otimes \rep 3 = \rep 3\otimes (\rep 3^c\oplus \rep 6) = \rep 1 \oplus \rep 8 \oplus \rep 8 \oplus \rep {10} \tag{20.12}\end{equation}</div>
+<p>Le décuplet et l’octet sont illustrés à la figure <a href="#fig-20.6">20.6</a>.
+</p>
+<figure class="dessous" id="fig-20.6"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/baryons.svg" alt="Figure 20.6 – La classification des baryons dans des multiplets du SU(3) de saveur. À gauche, les états de spin \(\hff \) dans un octet; à droite ceux de spin \(\ffrac 32\) dans un décuplet." loading="lazy" style="width:30.1em;aspect-ratio:348.57/179.735"><a id="x116-223003r6"></a>
+
+<figcaption><span class="fig-num"> Figure 20.6 – </span><span class="content">La classification des baryons dans des multiplets du SU(3) de saveur. À gauche, les états de spin <span class="m">\(\hff \) </span>dans un octet; à droite
+ ceux de spin <span class="m">\(\ffrac 32\) </span>dans un décuplet.                                                                    </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<p><span class="paragraphHead" id="relation-avec-les-nombres-quantiques-b-y-s-i3-et-q"> <a id="x116-224000"></a><strong>Relation avec les nombres quantiques B, Y, S, I</strong><span class="m">\(_3\) </span><strong>et Q</strong></span>
+À l’intérieur de chaque représentation, les propriétés comme le spin et la parité doivent être identiques. Nous
+avons donc ici une généralisation de l’isospin. Ce sont ces diagrammes, obtenus en premier à l’aide des nombres
+quantiques additifs que sont <span class="m">\(I_3\)</span> et l’étrangeté <span class="m">\(S\)</span>, qui ont mené Gell-Mann à l’hypothèse des quarks. L’étrangeté est
+simplement l’opposé du nombre de quarks <span class="m">\(s\)</span>. Les quarks <span class="m">\(u\)</span> et <span class="m">\(d\)</span> forment quant à eux un doublet d’isospin avec <span class="m">\(I_3 = \pm \hf \)</span>. On
+définit aussi le nombre baryonique <span class="m">\(B\)</span>, qui vaut un pour un baryon et zéro pour un méson. Ces nombres
+peuvent facilement être exprimés en fonction des nombres entiers <span class="m">\(N_u\)</span>, <span class="m">\(N_d\)</span> et <span class="m">\(N_s\)</span> de chaque espèce de quarks :
+</p><div class="equation"><a id="x116-224001r13"></a>\begin{equation} B = \frac 13(N_u+N_d+N_s) \qquad I_3 = \frac 12(N_u-N_d) \qquad S = -N_s \tag{20.13}\end{equation}</div>
+<p>D’où on tire, par inversion, que </p><div class="equation"><a id="x116-224002r14"></a>\begin{equation} N_u = \hf (3B + 2 I_3 + S) \qquad N_d = \hf (3B - 2 I_3 + S) \tag{20.14}\end{equation}</div>
+<p>et donc que la charge électrique (en multiples de <span class="m">\(e\)</span>) est </p><div class="equation"><a id="x116-224003r15"></a>\begin{equation} Q = \frac 23 N_u - \frac 13(N_d+N_s) = \hf (B + 2 I_3 + S) \tag{20.15}\end{equation}</div>
+<p>L’hypercharge est, quant à elle, donnée par : </p><div class="equation"><a id="x116-224004r16"></a>\begin{equation} Y = (S + B) \qquad T_8 = \frac {\sqrt 3}2 Y \tag{20.16}\end{equation}</div>
+<p>Les valeurs de <span class="m">\(S\)</span>, <span class="m">\(B\)</span> et <span class="m">\(I_3\)</span> pouvaient être inférées des observations, car ces nombres sont conservés par les interactions
+fortes et sont additifs.
+</p><p>La forte symétrie des diagrammes représentant les baryons et les mésons a amené Gell-Mann à faire le lien avec
+les représentations du groupe SU(3) et à supposer que ces représentations étaient les produits tensoriels de
+représentations plus simples (la représentation fondamentale et sa représentation conjuguée), ce qui sous-entend
+que les hadrons sont formés d’unités plus simples (les quarks), même si ces représentations fondamentales ne sont
+pas observées directement.
+
+</p>
+<p><span class="paragraphHead" id="formule-de-gellmann-okubo"> <a id="x116-225000"></a><strong>Formule de Gell-Mann &amp; Okubo</strong></span>
+Comme la masse du quark <span class="m">\(s\)</span> semble assez différente de celle des quarks <span class="m">\(u\)</span> et <span class="m">\(d\)</span>, la symétrie SU(3) n’est
+qu’approximative et les différentes particules d’une même représentation n’ont pas la même masse. Cependant, la
+formule empirique suivante, dite de <em>Gell-Mann–Okubo</em>, représente les masses observées avec une précision de <span class="m">\(1\,\mathrm {\%}\)</span> :
+</p><div class="equation"><a id="x116-225001r17"></a>\begin{equation} M = M_0 + M_1 Y + M_2 \left ( I(I+1) -\frac 14 Y^2\right ) \qquad \tag{20.17}\end{equation}</div>
+<p>où les paramètres <span class="m">\(M_{0,1,2}\)</span> peuvent être déterminés par lissage des masses de toutes les particules d’un multiplet donné.
+Cependant, cette formule n’a pas vraiment de pouvoir prédictif, sauf dans le cas du décuplet de baryons, car elle
+comporte trois paramètres ajustables! Elle néglige bien sûr les différences de masses à l’intérieur de multiplets
+d’isospin, d’où son imprécision de <span class="m">\(1\,\mathrm {\%}\)</span>. La particule <span class="m">\(\Om ^-\)</span>, au bas du décuplet de baryons, a été prédite par Gell-Mann en
+1962 sur la base de cette analyse. Elle fut découverte en 1964, avec les propriétés attendues (spin, parité,
+masse).
+</p>
+                                                                                         
+                                                                                         
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Les « particules étranges » découvertes à partir de 1947 – kaons, <span class="m">\(\Lambda \)</span> – doivent leur nom au contraste
+     entre  une  grande  section  efficace  de  production,  signe  de  l’interaction  forte,  et  une  longue  vie
+     moyenne,  signe  d’une  désintégration  faible.  <span class="nom">Gell-Mann  </span>et  <span class="nom">Nishijima  </span>introduisirent  un  nombre
+     quantique entier, l’<em>étrangeté</em>, conservé par l’interaction forte, ce qui impose la <em>production associée</em>
+     par paires d’étrangetés opposées. Le modèle des quarks l’explique aussitôt : les paires <span class="m">\(s\bar s\)</span> sont créées
+     abondamment, puis leurs deux membres se retrouvent dans des hadrons différents.
+     </li><li>Trois champs de Dirac de même masse (<a href="#eq-eq-lagsu3">20.1</a>) donnent une symétrie <span class="m">\(U(3)=SU(3)\times U(1)\)</span>, dont seul le facteur <span class="m">\(SU(3)\)</span>, à huit
+     générateurs, est pertinent. Deux d’entre eux commutent, <span class="m">\(T_3\)</span> et <span class="m">\(T_8\)</span>, et leurs valeurs propres <span class="m">\((m,y)\)</span> étiquettent
+     les états d’une représentation; on pose <span class="m">\(I_3=T_3\)</span> et l’hypercharge <span class="m">\(Y=(2/\sqrt 3)T_8\)</span>.
+     </li><li>La représentation <em>fondamentale </em><span class="m">\(\rep 3\)</span> est de dimension trois et forme un triangle inversé dans le plan <span class="m">\((m,y)\)</span>
+     (fig. <a href="#fig-20.1">20.1</a>). Contrairement à ce qui se passe dans <span class="m">\(SU(2)\)</span>, la représentation <em>conjuguée </em><span class="m">\(\rep 3^c\)</span>, définie par <span class="m">\(T_a^{(c)}=-T_a^*\)</span>, en est
+     réellement distincte : ses valeurs propres sont opposées, et son triangle est à l’endroit.
+     </li><li>Trois paires d’opérateurs d’échelle, <span class="m">\(I_\pm \)</span>, <span class="m">\(V_\pm \)</span> et <span class="m">\(U_\pm \)</span>, déplacent les états selon trois directions du plan (<a href="#eq-adjsu3">20.7</a>), à <span class="m">\(120\mathrm {{}^\circ }\)</span>
+     les unes des autres. La représentation <em>adjointe</em>, de dimension 8, est celle que forment les générateurs
+     eux-mêmes par leur action de commutation; ses états sont les six opérateurs d’échelle plus <span class="m">\(T_3\)</span> et <span class="m">\(T_8\)</span>, ces
+     derniers doublement dégénérés à l’origine.
+     </li><li>Une représentation générale a la forme d’un triangle tronqué, désigné par le couple <span class="m">\((p,q)\)</span> – <span class="m">\((1,0)\)</span> pour la
+     fondamentale, <span class="m">\((1,1)\)</span> pour l’adjointe, <span class="m">\((q,p)\)</span> pour la conjuguée (fig. <a href="#fig-20.2">20.2</a>). Les valeurs propres périphériques sont
+     non dégénérées, la dégénérescence augmentant d’une unité par couche jusqu’à ce qu’on atteigne
+     une couche triangulaire. Tous ces diagrammes possèdent la symétrie de rotation de <span class="m">\(120\mathrm {{}^\circ }\)</span> héritée des trois
+     opérateurs d’échelle.
+     </li><li>Le  produit  tensoriel  de  deux  représentations  s’obtient,  comme  pour  l’addition  des  moments
+     cinétiques  (fig. <a href="#fig-20.3">20.3</a>),  en  additionnant  les  valeurs  propres  puis  en  épluchant  les  représentations
+     irréductibles  une  à  une  (fig. <a href="#fig-20.4">20.4</a>).  Des  produits  répétés  engendrent  toutes  les  représentations
+     irréductibles de <span class="m">\(SU(3)\)</span>.
+     </li><li>Les trois quarks <span class="m">\((u,d,s)\)</span> forment la représentation <span class="m">\(\rep 3\)</span> et les antiquarks la représentation <span class="m">\(\rep 3^c\)</span>. Un méson, paire
+     quark-antiquark, se range donc dans <span class="m">\(\rep 3\otimes \rep 3^c=\rep 8\oplus \rep 1\)</span> (fig. <a href="#fig-20.5">20.5</a>), et un baryon, fait de trois quarks, dans <span class="m">\(\rep 3^{\otimes 3}=\rep 1\oplus \rep 8\oplus \rep 8\oplus \rep {10}\)</span> (fig. <a href="#fig-20.6">20.6</a>).
+     </li><li>Les nombres quantiques additifs s’expriment simplement en fonction des nombres de quarks : <span class="m">\(B=\frac 13(N_u+N_d+N_s)\)</span>, <span class="m">\(I_3=\hf (N_u-N_d)\)</span>, <span class="m">\(S=-N_s\)</span>,
+     d’où <span class="m">\(Q=\hf (B+2I_3+S)\)</span> et <span class="m">\(Y=S+B\)</span>. C’est la symétrie frappante des diagrammes construits sur <span class="m">\(I_3\)</span> et <span class="m">\(S\)</span> – tous deux mesurables, car
+     conservés par l’interaction forte – qui conduisit Gell-Mann à y reconnaitre des produits tensoriels
+     de représentations plus simples, et donc à postuler des constituants jamais observés isolément.
+     </li><li>La masse du quark <span class="m">\(s\)</span> étant sensiblement différente, la symétrie <span class="m">\(SU(3)\)</span> n’est qu’approximative et les membres
+     d’un multiplet n’ont pas la même masse. La formule empirique de <em>Gell-Mann–Okubo </em>les reproduit
+     à <span class="m">\(1\,\mathrm {\%}\)</span> près, mais avec trois paramètres ajustables elle n’a de pouvoir prédictif que pour le décuplet de
+     baryons – où elle valut à Gell-Mann de prédire en 1962 la particule <span class="m">\(\Om ^-\)</span>, découverte deux ans plus tard
+     avec exactement les propriétés attendues.</li></ol>
+</div>
+
+
+<a id="tailtse95.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes13"><span class="num">E</span>   <a id="x117-226000E"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x117-226001r1"></a>
+<a id="x117-226002x1"></a>
+<p><span class="boite-num">Problème 20.1</span> Oscillateur 3D et symétrie SU(3)
+</p>
+</div>
+<p>Considérez le problème d’un oscillateur harmonique en trois dimensions, avec la même constante de ressort dans
+les trois directions. Les niveaux d’énergie de ce système sont <span class="m">\(E_{nmr} = \om (n+m+r)+E_0\)</span> où <span class="m">\(\om \)</span> est la fréquence caractéristique de l’oscillateur, <span class="m">\(E_0\)</span>
+est l’énergie du fondamental, et les entiers <span class="m">\((n,m,r)\)</span> sont les nombres quantiques entiers associés à chacune des directions
+de l’espace.
+</p><p><span class="partie">A</span> Quels sont les quatre premiers niveaux d’énergie de ce système, avec leur dégénérescence? Ces
+dégénérescences peuvent-elles être expliquées uniquement par l’invariance par rotation (c’est-à-dire par des
+multiplets de moment cinétique orbital <span class="m">\(l\)</span> entier), ou existe-t-il une dégénérescence accidentelle?
+</p><p><span class="partie">B</span> Montrez que ce système possède une symétrie SU(3). Cela est facile à voir lorsque le hamiltonien est exprimé en
+fonction des opérateurs d’échelle.
+</p><p><span class="partie">C</span> Dans cette optique, expliquez la dégénérescence des niveaux en fonction de représentations irréductibles de
+SU(3).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Le hamiltonien de l’oscillateur isotrope est </p><div class="equation"><a id="x117-226003r224"></a>\begin{equation} H = \om (a_1^\dg a_1 + a_2^\dg a_2 + a_3^\dg a_3) \tag{S.231}\end{equation}</div>
+
+<p>et les états propres de cet hamiltonien peuvent être décrits par trois entiers <span class="m">\((n_1,n_2,n_3)\)</span>, qui sont les valeurs propres des
+opérateurs de nombres <span class="m">\(a^\dg _i a_i\)</span> (<span class="m">\(i=1,2,3\)</span>).
+</p><p>Les quatre premiers niveaux d’énergie et les états correspondants sont </p><div class="equation"><a id="x117-226004r225"></a>\begin{equation} \begin{array}{ll} E = 0 \Quad &amp;(0,0,0) \\ E = \om &amp; (1,0,0)~~(0,1,0)~~(0,0,1)\\ E = 2\om &amp; (1,1,0)~~(1,0,1)~~(0,1,1)~~(2,0,0)~~(0,2,0)~~(0,0,2) \\ E = 3\om &amp; (3,0,0)~~(0,3,0)~~(0,0,3)~~(2,1,0)~~(1,2,0)~~(2,0,1)~~(1,0,2)~~(0,2,1)~~(0,1,2)~~(1,1,1)\end{array} \tag{S.232}\end{equation}</div>
+
+<p>Les dégénérescences de ces niveaux sont donc 1, 3, 6 et 10. Pour comprendre un peu mieux ces états, on peut les
+représenter comme des points <span class="m">\((n_1,n_2,n_3)\)</span> sur une grille cartésienne, où <span class="m">\(n_i\geq 0\)</span>. Rappelons que l’équation d’un plan dans
+l’espace <span class="m">\(\mathbb {R}^3\)</span> est donnée par <span class="m">\(ax+by+cz=d\)</span>, où le vecteur <span class="m">\((a,b,c)\)</span> est orthogonal au plan. L’énergie étant donnée par <span class="m">\(\om (n_1+n_2+n_3) \equiv \om n\)</span>, les points
+                                                                                         
+                                                                                         
+contenus dans un plan orthogonal à la diagonale <span class="m">\((1,1,1)\)</span> ont tous la même énergie. Ce plan, coupé par les plans
+<span class="m">\(n_i=0\)</span>, forme un ensemble triangulaire équilatéral dont le côté comporte <span class="m">\(n+1\)</span> points, et qui contient donc <span class="m">\(\hf (n+1)(n+2)\)</span>
+états.
+</p><p>Si ces dégénérescences pouvaient être expliquées uniquement par la symétrie de rotation, chaque
+niveau d’énergie serait (sauf accident) constitué d’un seul multiplet de moment cinétique orbital <span class="m">\(\ell \)</span>, de
+dimension <span class="m">\(2\ell +1\)</span>. Or ce n’est pas le cas : les états du niveau <span class="m">\(E=n\om \)</span> sont obtenus en appliquant sur le fondamental des
+polynômes homogènes de degré <span class="m">\(n\)</span> dans les <span class="m">\(a^\dg _i\)</span>, lesquels se décomposent en multiplets <span class="m">\(\ell =n, n-2, n-4,\dots \)</span> Ainsi, le niveau <span class="m">\(E=2\om \)</span> est
+constitué d’un multiplet <span class="m">\(\ell =2\)</span> (5 états) et d’un singulet <span class="m">\(\ell =0\)</span>, alors que le niveau <span class="m">\(E=3\om \)</span> est constitué d’un multiplet <span class="m">\(\ell =3\)</span>
+(7 états) et d’un triplet <span class="m">\(\ell =1\)</span>. Un même niveau contient donc plusieurs valeurs de <span class="m">\(\ell \)</span>, ce que l’invariance
+par rotation n’impose nullement : il y a ici une dégénérescence accidentelle, signe d’une symétrie
+supplémentaire.
+</p><p><span class="partie">B</span> Le hamiltonien est invariant lorsqu’on procède à la transformation suivante : </p><div class="equation"><a id="x117-226005r226"></a>\begin{equation} a_i \to a'_i = \sum _j U_{ij}a_j \tag{S.233}\end{equation}</div>
+
+<p>où <span class="m">\(U\)</span> est une matrice unitaire <span class="m">\(3\times 3\)</span>. Cela se voit en définissant un vecteur <span class="m">\(a = (a_1,a_2,a_3)\)</span> et en écrivant <span class="m">\(H\)</span> comme </p><div class="equation"><a id="x117-226006r227"></a>\begin{equation} H = \om a^\dg a \implies H' = \om (Ua)^\dg Ua = \om a^\dg U^\dg U a = \om a^\dg a = H \tag{S.234}\end{equation}</div>
+
+<p>D’autre part, les relations de commutation de l’oscillateur harmonique <span class="m">\([a_i,a_j^\dg ]=\delta _{ij}\)</span> et <span class="m">\([a_i,a_j] = 0\)</span> sont aussi invariantes lors de cette
+transformation, car par exemple </p><div class="equation"><a id="x117-226007r228"></a>\begin{equation} [a'_i,a'^\dg _j] = U_{in}U_{jm}^*[a_n,a^\dg _m] = U_{in}U_{jm}^*\delta _{mn} = U_{in}U_{jn}^* = U_{in}(U^\dg )_{nj} = \delta _{ij} \tag{S.235}\end{equation}</div>
+
+<p>Donc le hamiltonien transformé <span class="m">\(H'\)</span> est identique au hamiltonien d’origine, et les opérateurs transformés <span class="m">\(a'_i\)</span> ont les
+mêmes propriétés.
+</p><p>Notons que cette symétrie SU(3) est plus grande que la symétrie de rotation SO(3) (équivalente, elle,
+à SU(2)). Une rotation dans l’espace du vecteur position <span class="m">\(a=(a_1,a_2,a_3)\)</span> ne couvre pas toutes les transformations
+possibles, car les coefficients de la matrice de rotation sont réels, alors que la matrice <span class="m">\(U\)</span> a des composantes
+complexes.
+</p><p>Notons que l’invariance est en fait U(3) et non SU(3), car nulle part avons-nous besoin de ce que le déterminant de <span class="m">\(U\)</span>
+soit l’unité. la différence entre SU(3) et U(3) tient à une multiplication par une phase <span class="m">\(\er ^{i\t }\)</span>, la même pour les trois
+composantes. Ce groupe comporte trois sous-groupes U(1) distincts, associés à la multiplication par une phase de
+chacun des trois opérateurs <span class="m">\(a_i\)</span>. Le générateur de chacune de ces transformations n’est autre que l’opérateur <span class="m">\(n_i = a_i^\dg a_i\)</span>. Le
+générateur associé à la transformation de phase commune est alors la somme <span class="m">\(n=n_1+n_2+n_3\)</span>, soit proportionnel à l’énergie. Les
+générateurs <span class="m">\(T_3\)</span> et <span class="m">\(T_8\)</span> de SU(3) sont d’autres combinaisons linéaires des <span class="m">\(n_i\)</span> contenues dans le plan orthogonal à <span class="m">\((1,1,1)\)</span>, soit en
+fait </p><div class="equation">\[ T_8 \propto (-1,-1,2) \mtext {et} T_3 \propto (1,-1,0) \]</div>
+<p><span class="partie">C</span> Selon le lemme de Schur, les états propres de <span class="m">\(H\)</span> appartiennent à des représentations irréductibles de SU(3),
+c’est-à-dire que les niveaux d’énergie doivent correspondre à des représentations irréductibles de SU(3). Or,
+les représentations dites <em>triangulaires </em>de SU(3) sont de dimension <span class="m">\(\hf m(m+1)\)</span>, soit 1, 3, 6, 10, 15, 21, etc. On
+constate que les dégénérescences des niveaux coïncident avec les dimensions de ces représentations
+(<span class="m">\(m=n+1\)</span>).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x117-226008r2"></a>
+<a id="x117-226009x2"></a>
+<p><span class="boite-num">Problème 20.2</span> Produits tensoriels de SU(3)
+                                                                                         
+                                                                                         
+</p>
+</div>
+<p><span class="partie">A</span> Montrez que le produit tensoriel correspondant à la représentation réductible d’un ensemble de trois quarks est
+</p><div class="equation"><a id="x117-226010r18"></a>\begin{equation} \rep 3\otimes \rep 3\otimes \rep 3 = \rep 1 ~\oplus ~ \rep 8 ~\oplus ~ \rep 8 ~\oplus ~ \rep {10} \tag{20.18}\end{equation}</div>
+
+<p><span class="partie">B</span> Montrez par la même technique qu’un état neutre de couleur à quatre quarks est impossible.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span>
+</p><p>La technique graphique utilisée est simple, et difficile à reproduire sur ce solutionnaire. Il suffit cependant de faire
+les produits tensoriels un à la fois et de n’utiliser la technique graphique que pour démontrer les produits
+tensoriels simples </p><div class="equation">\[\begin{aligned} \rep 3 \otimes \rep 3 &amp;= \rep 3^c ~\oplus ~ \rep 6 \\ \rep 3 \otimes \rep 3^c &amp;= \rep 8 ~\oplus ~ \rep 1 \\ \rep 3 \otimes \rep 6 &amp;= \rep 8 ~\oplus ~ \rep {10} \\ \rep 3^c \otimes \rep 6 &amp;= \rep 3 ~\oplus ~ \rep {15} \\ \rep 3 \otimes \rep 8 &amp;= \rep 3 ~\oplus ~ \rep 6^c ~\oplus ~ \rep {15} \\ \rep 3\otimes \rep {10} &amp;= \rep {15} ~\oplus ~ \rep {15}' \end{aligned}\]</div>
+<p>Ensuite, on calcule que </p><div class="equation">\[\begin{aligned} \rep 3 \otimes \rep 3 \otimes \rep 3 &amp;= \rep 3 \otimes (\rep 3^c ~\oplus ~ \rep 6) \\ &amp;= (\rep 3\otimes \rep 3^c ) ~\oplus ~ (\rep 3\otimes \rep 6) \\ &amp;= (\rep 8 ~\oplus ~ \rep 1) ~\oplus ~ (\rep 8 ~\oplus ~ \rep {10}) \\ &amp;= \rep 1 ~\oplus ~ \rep 8 ~\oplus ~ \rep 8 ~\oplus ~ \rep {10} \end{aligned}\]</div>
+<p><span class="partie">B</span> Ajouter un facteur tensoriel supplémentaire produit : </p><div class="equation">\[\begin{aligned} \rep 3 \otimes \rep 3 \otimes \rep 3 \otimes \rep 3 &amp;= \rep 3 \otimes \left \{\rep 1 ~\oplus ~ \rep 8 ~\oplus ~ \rep 8 ~\oplus ~ \rep {10}\right \}\\ &amp;= \rep 3~\oplus ~ 2(\rep 3 ~\oplus ~ \rep 6^c ~\oplus ~ \rep {15}) ~\oplus ~ (\rep {15} ~\oplus ~ \rep {15}') \end{aligned}\]</div>
+<p>Comme cette somme directe ne contient pas de singulet, il est impossible de former un état neutre de couleur en
+assemblant quatre quarks.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse96.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="isospin-complet.html">← 19. Isospin</a><a class="apres" href="faible-complet.html">21. L’interaction faible →</a></nav>
+</main>
+</div>
+</body>
+</html>

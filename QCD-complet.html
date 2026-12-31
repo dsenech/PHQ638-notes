@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17. La chromodynamique quantique – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a><ol><li><a href="#symetrie-de-couleur"><b>A</b> Symétrie de couleur</a></li><li><a href="#theorie-de-yangmills"><b>B</b> Théorie de Yang-Mills</a></li><li><a href="#champ-de-jauge-et-generateurs"><b>C</b> Champ de jauge et générateurs</a></li><li><a href="#le-tenseur-de-faraday"><b>D</b> Le tenseur de Faraday</a></li><li><a href="#le-lagrangien-de-la-qcd"><b>E</b> Le lagrangien de la QCD</a></li><li><a href="#proprietes-de-la-qcd"><b>F</b> Propriétés de la QCD</a></li><li><a href="#problemes11"><b>G</b> Problèmes</a></li></ol><p class="vue"><a href="QCD.html">Une page par section</a></p></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<h1><a id="la-chromodynamique-quantique"></a><a id="x94-15100017"></a><span class="num">17</span> La chromodynamique quantique</h1>
+
+
+
+
+
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+<div class="footnotes"></div> 
+<a id="tailtch17.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="symetrie-de-couleur"><span class="num">A</span>   <a id="x95-152000A"></a>Symétrie de couleur</h2></summary>
+
+
+<p>Peu après que Gell-Mann et <span class="nom">G. Zweig </span>aient proposé l’existence des quarks, et malgré le succès explicatif de cette
+hypothèse dans la classification des hadrons, certaines questions se posèrent :
+     </p><ol><li>Toutes  les  combinaisons  possibles  de  quarks  ne  sont  pas  observées.  On  entend  par  là  diverses
+     combinaisons ayant toutes les valeurs de spin possible, etc. Dans le langage de la théorie des groupes
+     – voir le chapitre <a href="hadrons.html#su3-et-organisation-des-hadrons">20</a> – le modèle des quarks prédit l’existence d’un décuplet de baryons, de deux
+     octets et d’un singulet. Seul un des deux octets est observé. Pourquoi? Qu’est-ce qui fixe le spin de
+     cet octet (<span class="m">\(\hf \)</span>) et celui du décuplet (<span class="m">\(\frac 32\)</span>)? Pourquoi n’observe-t-on pas un décuplet de spin <span class="m">\(\hf \)</span> et des octets de
+     spin <span class="m">\(\frac 32\)</span>?
+     </li><li>La particule <span class="m">\(\Delta ^{++}\)</span>, au sommet du décuplet de baryons, comporte trois quarks <span class="m">\(u\)</span> et un spin <span class="m">\(\frac 32\)</span>. On doit en
+     outre présumer que les quarks y sont liés dans un état de fonction d’onde symétrique dans l’espace,
+     comme c’est généralement le cas pour un état fondamental. Ceci signifie que l’état à trois quarks <span class="m">\(u\)</span>
+     est complètement symétrique lors de l’échange de deux quarks, en contradiction avec le principe de
+     Pauli.</li></ol>
+<p>Une solution à ce dilemme fut proposée en 1964 par <span class="nom">O.W. Greenberg </span>et indépendamment par M.Y. <span class="nom">Han</span>
+                                                                                         
+                                                                                         
+and Y. <span class="nom">Nambu </span>et par <span class="nom">N. Bogolioubov</span>, <span class="nom">B. Strouminsky </span>et <span class="nom">A. Tavkhélidzé</span>. Il émit l’hypothèse
+que les quarks possèdent aussi une <em>couleur</em>, c’est-à-dire que chaque saveur de quark existe dans des
+combinaisons linéaires de trois composantes <span class="m">\(\psi _i\)</span> (<span class="m">\(i=1,2,3\)</span>) (nous utilisons des indices latins du milieu de l’alphabet
+pour désigner la couleur, comme l’indice d’isospin ou de saveur aux chapitres <a href="isospin.html#isospin">19</a> et <a href="hadrons.html#su3-et-organisation-des-hadrons">20</a>; il ne faut
+cependant pas confondre les deux concepts). Autrement dit, une symétrie supplémentaire existe, par
+laquelle les trois variétés de chaque espèce de quarks sont combinées par une transformation unitaire.
+Contrairement à la symétrie d’isospin ou à la symétrie de saveur, cette symétrie est exacte et non
+approximative.
+</p><p>Ainsi, l’existence du <span class="m">\(\Delta ^{++}\)</span> perd son mystère dès lors qu’on suppose qu’il est composé de trois quarks de couleurs
+différentes, et donc le principe de Pauli doit être appliqué en tenant compte de la couleur. Spécifiquement, on peut
+supposer que l’état quantique représentant le <span class="m">\(\Delta ^{++}\)</span> est le produit tensoriel d’une partie orbitale, d’une partie spin et
+d’une partie « couleur ». Lors d’une permutation des trois quarks, la partie orbitale et la partie spin sont
+symétriques, alors que la partie couleur est antisymétrique, en accord avec le principe de Pauli. Cette dernière
+prend la forme suivante : </p><div class="equation"><a id="x95-152003r1"></a>\begin{multline} {1\over \sqrt 6}\Big ( |R\R \otimes |G\R \otimes |B\R + |G\R \otimes |B\R \otimes |R\R + |B\R \otimes |R\R \otimes |G\R \\ - |G\R \otimes |R\R \otimes |B\R - |R\R \otimes |B\R \otimes |G\R - |B\R \otimes |G\R \otimes |R\R \Big ) \tag{17.1}\end{multline}</div>
+<p>ou encore, sous une forme un peu abrégée, </p><div class="equation" id="eq-eq-3quarks"><a id="x95-152004r2"></a>\begin{equation} {1\over \sqrt 6}\left ( |RGB\R + |GBR\R + |BRG\R - |GRB\R - |RBG\R - |BGR\R \right ) = {1\over \sqrt 6}\eps _{ijk}|ijk\R \tag{17.2}\end{equation}</div>
+<p>où les indices <span class="m">\(i,j,k\)</span> prennent indépendamment les valeurs 1, 2 et 3 (ou <span class="m">\(R\)</span>, <span class="m">\(G\)</span> et <span class="m">\(B\)</span>) et on somme, comme d’habitude, sur les
+indices répétés. On voit sans peine que cet état de couleur est complètement antisymétrique lors d’une
+permutation des trois particules, ce qui permet de respecter le principe de Pauli.
+</p>
+<figure class="cote" id="fig-17.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/R-ratio.svg" alt="Figure 17.1 – Rapport \(R\) entre les sections efficaces \(\sigma _{e^+e^-\to \mathrm {hadrons}}\) et \(\sigma _{e^+e^-\to \mu ^+\mu ^-}\), en fonction de l’énergie \(E\) dans le repère du centre de masse. Notez les échelles logarithmiques sur les deux axes." loading="lazy" style="width:29.9em;aspect-ratio:346.336/232.32"><a id="x95-152005r1"></a>
+
+<figcaption><span class="fig-num"> Figure 17.1 – </span><span class="content">Rapport <span class="m">\(R\) </span>entre les sections efficaces <span class="m">\(\sigma _{e^+e^-\to \mathrm {hadrons}}\) </span>et <span class="m">\(\sigma _{e^+e^-\to \mu ^+\mu ^-}\)</span>, en fonction de l’énergie <span class="m">\(E\) </span>dans le repère du centre de masse. Notez les échelles
+ logarithmiques sur les deux axes.                                                                   </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<p><span class="paragraphHead" id="le-rapport-r"> <a id="x95-153000"></a><strong>Le rapport R</strong></span>
+Une autre évidence expérimentale de l’existence de la couleur est le rapport <span class="m">\(R\)</span> entre la section efficace totale des
+processus <span class="m">\(e^+e^-\to \)</span> hadrons et la section efficace du processus <span class="m">\(e^+e^-\to \mu ^+\mu ^-\)</span> : </p><div class="equation"><a id="x95-153001r3"></a>\begin{equation} R = \frac {\sigma _{e^+e^-\to \mathrm {hadrons}}}{\sigma _{e^+e^-\to \mu ^+\mu ^-}} \tag{17.3}\end{equation}</div>
+<p>Chacun de ces processus peut être calculé à partir du diagramme suivant : </p><div class="equation"><a id="x95-153002r4"></a>\begin{equation} \style{background:url('figs/emep.svg') center/contain no-repeat}{\Space{9.6em}{4.49em}{3.99em}} \tag{17.4}\end{equation}</div>
+<p>où <span class="m">\(f\)</span> représente soit un muon, soit un quark, et <span class="m">\(\bar f\)</span> est son antiparticule. Il faut bien sûr que l’énergie <span class="m">\(E\)</span> de centre de
+masse de la paire <span class="m">\(e\bar e\)</span> soit suffisante pour créer la paire <span class="m">\(f\bar f\)</span>. Le vertex supérieur est proportionnel à <span class="m">\(Q\)</span>, la charge de la
+particule <span class="m">\(f\)</span>. La section efficace s’obtient du carré de l’amplitude, de sorte que le rapport <span class="m">\(R\)</span> ci-dessus devrait être égal à
+</p><div class="equation" id="eq-eq-sumq2"><a id="x95-153003r5"></a>\begin{equation} R = \sum _a Q_a^2 \tag{17.5}\end{equation}</div>
+<p>où <span class="m">\(Q_a\)</span> est la charge du quark de type <span class="m">\(a\)</span> (<span class="m">\(a=u,d,s,c,b,t\)</span>) en multiple de la charge élémentaire. Ce résultat n’est valable que pourvu
+que la théorie des perturbations soit applicable, c’est-à-dire loin des résonances qui correspondent à des états liés
+quark-antiquark. Seuls les quarks dont les masses sont suffisamment petites participent à cette somme, de sorte
+que le rapport <span class="m">\(R\)</span> augmente avec l’énergie <span class="m">\(E\)</span>.
+</p><p>La figure <a href="#fig-17.1">17.1</a> montre la valeur mesurée de ce rapport en fonction de l’énergie de centre de masse de la paire <span class="m">\(e\bar e\)</span>.
+L’escalier en noir représente la valeur de la somme (<a href="#eq-eq-sumq2">17.5</a>), qui augmente au fur et à mesure qu’une nouvelle saveur
+de quark est disponible. On constate que cette somme est insuffisante pour bien représenter les données hors des
+résonances. L’escalier rouge est obtenu en multipliant la somme (<a href="#eq-eq-sumq2">17.5</a>) par trois, pour tenir compte des
+trois couleurs de chaque saveur de quark. On constate que cette fois, l’accord avec les données est
+acceptable.
+
+</p>
+<p><span class="paragraphHead" id="la-neutralite-electrique"> <a id="x95-154000"></a><strong>La neutralité électrique</strong></span>
+Un autre argument, plus théorique cette fois, pour l’existence de la couleur est la neutralité électrique de l’univers.
+Nous avons vu à la section <a href="quantif_Dirac.html#quantification-du-champ-de-dirac">12</a> qu’à chaque espèce de fermion on peut associer une charge <span class="m">\(Q_0\)</span>, la charge contenue
+dans la mer de Dirac. Or la somme de ces charges sur toutes les espèces de fermions devrait s’annuler, par
+neutralité électrique. C’est précisément ce qui se produit, si on tient compte de la couleur : la somme des
+charges électriques des quarks dans une famille donnée est alors <span class="m">\(3\times (\frac 23-\frac 13) = 1\)</span>, ce qui compense la charge <span class="m">\(-1\)</span> de
+l’électron.
+
+</p>
+<p><span class="paragraphHead" id="etats-neutres-en-couleur"> <a id="x95-155000"></a><strong>États neutres en couleur</strong></span>
+Non seulement l’état (<a href="#eq-eq-3quarks">17.2</a>) est-il complètement antisymétrique, mais il est aussi invariant lors d’une
+transformation de couleur, c’est-à-dire d’une rotation unitaire dans l’espace des couleurs. Lors d’une telle
+                                                                                         
+                                                                                         
+transformation, chaque quark subit une rotation de couleur par une matrice unitaire <span class="m">\(U\)</span> : </p><div class="equation"><a id="x95-155001r6"></a>\begin{equation} |i\R \to U_{ij}|j\R \tag{17.6}\end{equation}</div>
+<p>L’état à trois quarks subit la même rotation pour chacun des trois quarks, ce qui se traduit par </p><div class="equation"><a id="x95-155002r7"></a>\begin{equation} |\psi \R \to |\psi '\R = {1\over \sqrt 6} \eps _{ijk}U_{il}U_{jm}U_{kn}|lmn\R \tag{17.7}\end{equation}</div>
+<p>Or, il est facile de vérifier que, pour une matrice quelconque <span class="m">\(M\)</span>, </p><div class="equation"><a id="x95-155003r8"></a>\begin{equation} \eps _{ijk} M_{il}M_{jm}M_{kn} = \eps _{lmn}\,\det M \tag{17.8}\end{equation}</div>
+<p>On trouve donc </p><div class="equation"><a id="x95-155004r9"></a>\begin{equation} |\psi '\R = \eps _{lmn}\,\det U |lmn\R = \det U |\psi \R \tag{17.9}\end{equation}</div>
+<p>Comme la matrice <span class="m">\(U\)</span> est unitaire, son déterminant est un nombre unimodulaire (<span class="m">\(|\det U=1|\)</span>) et donc <span class="m">\(|\psi '\R \)</span> est égal à <span class="m">\(|\psi \R \)</span>, à une phase
+près. De plus, si on impose une contrainte supplémentaire à la matrice <span class="m">\(U\)</span>, à savoir que son déterminant est l’unité (<span class="m">\(\det U=1\)</span>),
+alors l’état est vraiment invariant lors de cette transformation de couleur. L’ensemble des matrices
+unitaires d’ordre 3 et de déterminant unité forme un <em>groupe </em>appelé <span class="m">\(SU(3)\)</span> (voir l’annexe <a href="Annexes-D.html#groupes-definis-par-des-matrices">27.D</a> ou le chapitre
+<a href="hadrons.html#su3-et-organisation-des-hadrons">20</a>).
+</p><p>Bien que le mot « couleur » soit ici une métaphore, on la pousse un peu plus loin en parlant d’états « blancs »
+pour désigner les états neutres en couleurs, c’est-à-dire invariants lors d’une rotation dans l’espace des couleurs.
+Existe-t-il d’autres états neutres, mis à part l’état ci-dessus? On peut montrer, grâce aux techniques de la théorie
+des groupes, que :
+     </p><ol><li>l’état (<a href="#eq-eq-3quarks">17.2</a>) est le seul état neutre en couleurs composé de trois quarks.
+     </li><li>Il n’y a pas d’états neutres en couleurs composés de deux, quatre, ou cinq quarks.
+     </li><li>Des états neutres en couleurs sont évidemment possibles pour un multiple de trois quarks.
+     </li><li>Il existe un état neutre en couleur pour un objet composé d’un quark et d’un antiquark.</li></ol>
+<p>Élaborons sur ce dernier point.
+
+</p>
+<p><span class="paragraphHead" id="etat-quarkantiquark"> <a id="x95-156000"></a><strong>État quark-antiquark</strong></span>
+Lors d’une rotation dans l’espace des couleurs, un état formé d’un antiquark se transforme ainsi : <span class="m">\(|\bar \imath \R \to U_{ik}^*|\bar k\R \)</span>, où la barre sur
+l’indice (<span class="m">\(\bar \imath \)</span>) est utilisée pour insister sur le fait qu’il s’agit d’un antiquark. L’utilisation du conjugué complexe
+de la matrice <span class="m">\(U\)</span> vient du fait que le développement en modes du champ de Dirac <span class="m">\(\psi \)</span> fait intervenir les
+opérateurs d’annihilation des particules, et de création des antiparticules, de sorte que, schématiquement,
+</p><div class="equation"><a id="x95-156001r10"></a>\begin{equation} c_{\kv } \to U c_{\kv } \qquad \text {et}\qquad d^\dg _{\kv } \to U d^\dg _{\kv } \tag{17.10}\end{equation}</div>
+<p>et donc que <span class="m">\(c^\dg _\kv |0\R \)</span> se transforme avec la matrice conjuguée de celle qui transforme <span class="m">\(d^\dg _\kv |0\R \)</span>. Sachant cela, on peut écrire l’état
+suivant pour un méson (c’est-à-dire un ensemble quark-antiquark) : </p><div class="equation" id="eq-eq-2quarks"><a id="x95-156002r11"></a>\begin{equation} |\psi \R = {1\over \sqrt 3}\left (|R\bar R\R + |G\bar G\R + |B\bar B\R \right ) \tag{17.11}\end{equation}</div>
+<p>ou encore </p><div class="equation"><a id="x95-156003r12"></a>\begin{equation} |\psi \R = {1\over \sqrt 3} \sum _{i=1}^3 |i,\bar \imath \R \tag{17.12}\end{equation}</div>
+<p>La somme sur <span class="m">\(i\)</span> sera implicite ci-dessous, comme toute somme sur un indice répété. Lors d’une transformation de
+couleur, </p><div class="equation"><a id="x95-156004r13"></a>\begin{equation} |i\R \to U_{ij}|j\R \mtext {et} |\bar \imath \R \to U_{ik}^*|\bar k\R \tag{17.13}\end{equation}</div>
+<p>et donc </p><div class="equation"><a id="x95-156005r14"></a>\begin{equation} |\psi \R \to |\psi '\R = U_{ij}U_{ik}^* |j,\bar k\R \tag{17.14}\end{equation}</div>
+<p>Comme la matrice <span class="m">\(U\)</span> est unitaire, </p><div class="equation"><a id="x95-156006r15"></a>\begin{equation} U_{ij}U_{ik}^* = (U^\dg )_{ki} U_{ij} = (U^\dg U)_{kj} = \delta _{kj} \tag{17.15}\end{equation}</div>
+<p>et enfin </p><div class="equation"><a id="x95-156007r16"></a>\begin{equation} |\psi '\R = \delta _{kj} |j,\bar k\R = |j,\bar \jmath \R = |\psi \R \tag{17.16}\end{equation}</div>
+<p>Cet état est donc aussi invariant par une transformation de couleur.
+
+</p>
+<p><span class="paragraphHead" id="confinement-de-la-couleur"> <a id="x95-157000"></a><strong>Confinement de la couleur</strong></span>
+L’hypothèse de l’existence de la couleur prend un sens nouveau quand on lui ajoute la condition que seuls les
+états neutres sont observables. Ainsi, les combinaisons de quarks et/ou d’antiquarks qui sont absentes de la
+classification élaborée par Gell-Mann le seraient parce qu’elles ne peuvent pas être réalisées d’une manière neutre
+en couleur.
+</p><p>Se pose alors la question fondamentale suivante : d’où vient ce principe de la neutralité de couleur? Son origine
+doit nécessairement être dynamique, c’est-à-dire qu’il doit découler d’une théorie fondamentale des interactions
+fortes, théorie encore inconnue en 1964. Han et Nambu proposèrent qu’une théorie de l’interaction forte puisse
+justement être basée sur cette symétrie SU(3)<span class="m">\(_c\)</span>, tâche qui fut accomplie plus en détail en 1973 par
+H. <span class="nom">Fritzsch</span>, H. <span class="nom">Leutwyler </span>et Gell-Mann. La même année, D. <span class="nom">Gross</span>, F. <span class="nom">Wilczek </span>et D. <span class="nom">Politzer</span>
+découvrent une propriété de cette théorie : la liberté asymptotique (voir plus bas). Cette théorie, appelée
+<em>chromodynamique quantique </em>ou QCD, est basée sur l’idée d’une symétrie de jauge, généralisation de
+l’électrodynamique quantique, proposée par <span class="nom">Yang </span>et <span class="nom">Mills </span>en 1954, que nous allons maintenant
+expliquer.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse77.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="theorie-de-yangmills"><span class="num">B</span>   <a id="x96-158000B"></a>Théorie de Yang-Mills</h2></summary>
+
+
+<p>En 1954, Yang et Mills ont généralisé l’idée d’une symétrie de phase locale à une symétrie plus vaste
+impliquant des rotations unitaires de plusieurs champs. La théorie obtenue est appelée <em>théorie de
+jauge non abélienne</em>, car elle implique des transformations qui ne commutent pas entre elles (des
+transformations unitaires, par exemple) et que ces transformations forment un groupe non commutatif, ou
+groupe <em>non abélien</em>. Ces théories forment maintenant la base du modèle standard des interactions
+fondamentales.
+</p><p>Nous adopterons comme modèle la théorie dynamique de la couleur, ou chromodynamique, qui est la théorie
+fondamentale des interactions fortes entre quarks. Considérons donc un spineur <span class="m">\(\psi \)</span> décrivant un quark dans ses trois
+couleurs, c’est-à-dire que le spineur <span class="m">\(\psi _{\alpha i}\)</span> comporte un indice de Dirac (<span class="m">\(\alpha =1,2,3,4\)</span>) et un indice de couleur (<span class="m">\(i=1,2,3\)</span>). L’indice de Dirac
+sera toujours implicite, alors que l’indice de couleur sera implicite la plupart du temps. Les transformations de
+jauge agissant sur ce spineur sont en fait des rotations unitaires dans l’espace des couleurs, autrement dit
+</p><div class="equation"><a id="x96-158001r17"></a>\begin{equation} \psi _i \to \psi '_i = U_{ij}\psi _j \mtext {ou} \psi \to \psi ' = U\psi \tag{17.17}\end{equation}</div>
+<p>où <span class="m">\(U\)</span> est une matrice unitaire.
+</p><p>Le lagrangien de Dirac </p><div class="equation"><a id="x96-158002r18"></a>\begin{equation} \Lcal = \psib (i\g ^\mu \d _\mu - m)\psi \tag{17.18}\end{equation}</div>
+<p>est certainement invariant lors d’une transformation de couleur globale. Autrement dit, si <span class="m">\(U\)</span> est une
+matrice unitaire agissant dans l’espace des couleurs et indépendante de la position et du temps, alors le
+lagrangien est invariant lorsqu’on procède à la transformation <span class="m">\(\psi \to \psi '=U\psi \)</span>, car alors <span class="m">\(\psib ' = \psib U^\dg \)</span> et les deux facteurs <span class="m">\(U^\dg \)</span> et <span class="m">\(U\)</span> se
+combinent pour former la matrice unité. Notons bien sûr que la matrice <span class="m">\(U\)</span> agissant dans l’espace des
+couleurs seulement, commute avec toutes les matrices de Dirac, qui agissent dans l’espace des spineurs
+seulement.
+
+</p>
+<p><span class="paragraphHead" id="transformation-de-jauge"> <a id="x96-159000"></a><strong>Transformation de jauge</strong></span>
+Cependant, le lagrangien n’est plus invariant si la matrice <span class="m">\(U\)</span> dépend de la position ou du temps, en raison de la
+dérivée agissant sur <span class="m">\(\psi \)</span>. Nous devons définir encore une fois une dérivée covariante <span class="m">\(\Dcal _\mu = \d _\mu +igA_\mu \)</span>, où <span class="m">\(g\)</span> est une constante de
+couplage (l’analogue dans les interactions fortes de la charge électrique). Il faut définir la transformation de jauge
+du champ <span class="m">\(A_\mu \)</span> de manière à ce que la dérivée covariante se transforme simplement, comme le champ <span class="m">\(\psi \)</span> lui-même :
+</p><div class="equation"><a id="x96-159001r19"></a>\begin{equation} \Dcal _\mu \psi \to \Dcal '_\mu \psi ' = U(\Dcal _\mu \psi ) \tag{17.19}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Dans le détail, ceci entraine que </p><div class="equation"><a id="x96-159002r20"></a>\begin{equation} (\d _\mu +igA'_\mu )U\psi = (\d _\mu U)\psi + U\d _\mu \psi + igA'_\mu U\psi \tag{17.20}\end{equation}</div>
+<p>doit être égal à </p><div class="equation"><a id="x96-159003r21"></a>\begin{equation} U(\d _\mu + igA_\mu )\psi \tag{17.21}\end{equation}</div>
+<p>et donc que </p><div class="equation" id="eq-eq-jaugeA"><a id="x96-159004r22"></a>\begin{equation} \d _\mu U + igA'_\mu U = ig UA_\mu \implies \boxEq {A'_\mu = UA_\mu U^\dg +{i\over g} \d _\mu U U^\dg } \tag{17.22}\end{equation}</div>
+<p>Le champ <span class="m">\(A_\mu \)</span> est appelé <em>champ de jauge </em>et est manifestement une matrice du même ordre que <span class="m">\(U\)</span>.
+</p><p>L’action de Dirac invariante de jauge est alors simplement obtenue par couplage minimal, c’est-à-dire en
+remplaçant les dérivées ordinaires par des dérivées covariantes : </p><div class="equation" id="eq-LagQuarks"><a id="x96-159005r23"></a>\begin{equation} \Lcal = \psib (i\g ^\mu \Dcal _\mu - m)\psi = \psib (i\g ^\mu \d _\mu -gA_\mu \g ^\mu - m)\psi  \tag{17.23}\end{equation}</div>
+
+<a id="tailtse78.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="champ-de-jauge-et-generateurs"><span class="num">C</span>   <a id="x97-160000C"></a>Champ de jauge et générateurs</h2></summary>
+
+
+<p>L’objectif de cette section est de montrer que le champ de jauge <span class="m">\(A_\mu \)</span> figurant dans l’éq. (<a href="#eq-eq-jaugeA">17.22</a>) doit être une matrice
+hermitienne et qu’il peut s’exprimer comme une combinaison linéaire des générateurs <span class="m">\(T_a\)</span> du groupe <span class="m">\(SU(3)\)</span> (voir l’annexe
+<a href="Annexes-D.html#groupes-definis-par-des-matrices">27.D</a>) : </p><div class="equation"><a id="x97-160001r24"></a>\begin{equation} \boxEq {A_\mu = A_\mu ^a T_a } \tag{17.24}\end{equation}</div>
+<p>Nous allons maintenant montrer que l’expression <span class="m">\(i\d _\mu U U^\dg \)</span> figurant dans l’éq. (<a href="#eq-eq-jaugeA">17.22</a>) est une combinaison linéaire réelle
+des générateurs <span class="m">\(T_a\)</span>. Considérons une matrice <span class="m">\(U\)</span> appartenant à <span class="m">\(SU(n)\)</span>, ainsi qu’une légère variation de cette matrice, <span class="m">\(U+\delta U\)</span>. Cette
+nouvelle matrice peut être exprimée comme le produit d’un élément du groupe très proche de l’identité,
+postmultiplié par <span class="m">\(U\)</span> : </p><div class="equation"><a id="x97-160002r25"></a>\begin{equation} U+\delta U = \big (1+i\delta \om _a T_a\big )U \mtext {et donc} \delta U = i\delta \om _a T_a U \mtext {ou} \delta U U^\dg = i\delta \om _a T_a \tag{17.25}\end{equation}</div>
+<p>où les <span class="m">\(\delta \om _a\)</span> sont des paramètres infinitésimaux. En supposant que la variation <span class="m">\(\delta U\)</span> résulte d’un changement de position
+lors d’une transformation de jauge, on trouve simplement </p><div class="equation"><a id="x97-160003r26"></a>\begin{equation} \d _\mu U U^\dg = i\d _\mu \om _a T_a \mtext {ou} {i\over g}\d _\mu U U^\dg = -{1\over g} \d _\mu \om _a T_a \tag{17.26}\end{equation}</div>
+<p>et ce terme de la relation (<a href="#eq-eq-jaugeA">17.22</a>) est donc une combinaison linéaire des générateurs. On en conclut que le champ
+de jauge <span class="m">\(A_\mu \)</span> est lui-même une combinaison <span class="m">\(A_\mu = A_\mu ^a T_a\)</span> des générateurs, où les champs <span class="m">\(A_\mu ^a\)</span> sont maintenant des champs réels non
+matriciels.
+</p><p>Cette conclusion est compatible avec le premier terme de la relation (<a href="#eq-eq-jaugeA">17.22</a>). En effet, en posant <span class="m">\(H = -i\om _a T_a\)</span> et d’après la
+relation de Hausdorff, ce premier terme est </p><div class="equation"><a id="x97-160004r27"></a>\begin{equation} \er ^{-H} A_\mu \er ^{H} = A_\mu + [A_\mu ,H] + {1\over 2!}[[A_\mu ,H],H] + {1\over 3!}[[[A_\mu ,H],H],H] + \cdots \tag{17.27}\end{equation}</div>
+<p>Comme <span class="m">\(H\)</span> est une combinaison des générateurs <span class="m">\(T_a\)</span> et que le commutateur de deux combinaisons linéaires des <span class="m">\(T_a\)</span> est encore une
+combinaison linéaire des <span class="m">\(T_a\)</span>,<span class="footnote-mark"><a href="#fn1x17" id="fn1x17-bk"><sup class="textsuperscript">1</sup></a></span><a id="x97-160005f1"></a>
+toute l’expression ci-haut est encore une combinaison linéaire des générateurs.
+
+</p>
+<p><span class="paragraphHead" id="vertex-de-la-qcd"> <a id="x97-161000"></a><strong>Vertex de la QCD</strong></span>
+Le terme du lagrangien qui couple le champ de jauge aux quarks prend alors la forme </p><div class="equation"><a id="x97-161001r28"></a>\begin{equation} \Lcal _I = -g\psib A_\mu \g ^\mu \psi = -gA_\mu ^a\psib \g ^\mu T_a\psi = -gA_\mu ^a\psib _{\alpha i}(\g ^\mu )_{\alpha \b }(T_a)_{ij}\psi _{\b j} \tag{17.28}\end{equation}</div>
+<p>où, dans la dernière expression, nous avons explicité les indices de Dirac (<span class="m">\(\alpha ,\b \)</span>) et les indices de couleur (<span class="m">\(i,j\)</span>) qui étaient
+précédemment implicites. La règle de Feynman associée à cette interaction serait d’inclure un vertex accompagné
+des facteurs suivants : </p><div class="equation"><a id="x97-161002r29"></a>\begin{equation} \style{background:url('figs/FRQCD.svg') center/contain no-repeat}{\Space{14.4em}{4.47em}{3.97em}} \tag{17.29}\end{equation}</div>
+<p>Notez que le champ de jauge (appelé <em>gluon </em>dans la QCD) est représenté par une ligne en forme de ressort, pour le
+distinguer du photon et pour accentuer le caractère plus « fort » de l’interaction. Le gluon porte aussi de la
+couleur, mais en combinaisons de « couleurs » et d’« anticouleurs ». Il y a 9 combinaisons possibles, qui ne sont
+cependant pas linéairement indépendantes; les huit combinaisons linéairement indépendantes sont justement
+décrites par les matrices <span class="m">\(T_a\)</span>.
+                                                                                         
+                                                                                         
+</p>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x97-160006xC"></a><span class="note-num"><a href="#fn1x17-bk" id="fn1x17">1.</a></span>Le commutateur de deux matrices hermitiennes est une matrice antihermitienne, soit <span class="m">\(i\) </span>multiplié par une matrice hermitienne.</p></aside> 
+ </div> 
+<a id="tailtse79.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="le-tenseur-de-faraday"><span class="num">D</span>   <a id="x98-162000D"></a>Le tenseur de Faraday</h2></summary>
+
+
+<p>Une fois la symétrie de jauge accomplie pour le champ de Dirac et le champ de jauge <span class="m">\(A_\mu \)</span>, il faut construire une
+théorie dynamique du champ <span class="m">\(A_\mu \)</span> lui-même, modelée sur la théorie électromagnétique. Plus précisément, il faut
+construire une densité lagrangienne pour <span class="m">\(A_\mu \)</span>, en suivant autant que possible le modèle électromagnétique et en
+s’assurant que cette densité lagrangienne soit également invariante de jauge.
+</p><p>La première étape consiste à construire le tenseur de Faraday </p><div class="equation"><a id="x98-162001r30"></a>\begin{equation} F_{\mu \nu } = \d _\mu A_\nu - \d _\nu A_\mu \tag{17.30}\end{equation}</div>
+<p>Malheureusement, cette expression n’est pas invariante de jauge dans le cas non abélien. La solution est de
+remplacer les dérivées ordinaires par des dérivées covariantes : </p><div class="equation"><a id="x98-162002r31"></a>\begin{equation}\begin{aligned} F_{\mu \nu } &amp;= \Dcal _\mu A_\nu - \Dcal _\nu A_\mu \\ &amp;= \d _\mu A_\nu - \d _\nu A_\mu + ig[A_\mu ,A_\nu ] \end{aligned}\tag{17.31}\end{equation}</div>
+<p>Voyons comment cette expression se comporte lors d’une transformation de jauge : </p><div class="equation"><a id="x98-162003r32"></a>\begin{equation} F_{\mu \nu } \to F'_{\mu \nu } = \Dcal '_\mu A'_\nu - \Dcal '_\nu A'_\mu \tag{17.32}\end{equation}</div>
+<p>Calculons d’abord </p><div class="equation"><a id="x98-162004r33"></a>\begin{align} \Dcal '_\mu A'_\nu &amp;= \left (\d _\mu + igUA_\mu U^\dg -\d _\mu U U^\dg \right ) \left ( UA_\nu U^\dg +{i\over g} \d _\nu U U^\dg \right ) \notag \\ &amp;= \d _\mu UA_\nu U^\dg + U\d _\mu A_\nu U^\dg + UA_\nu \d _\mu U^\dg + {i\over g}\d _\mu \d _\nu U U^\dg \notag \\ &amp;\qquad +{i\over g}\d _\nu U \d _\mu U^\dg + ig UA_\mu A_\nu U^\dg + UA_\mu \d _\nu U^\dg -\d _\mu U A_\nu U^\dg + {i\over g} \d _\mu U\d _\nu U^\dg \tag{17.33}\end{align}</div>
+<p>où nous avons utilisé à deux reprises le fait que <span class="m">\(U^\dg \d _\mu U = \d _\mu (U^\dg U) - \d _\mu U^\dg U = - \d _\mu U^\dg U\)</span>. Notons que les premier et huitième termes se compensent
+mutuellement. D’autre part, comme nous devons soustraire de cette expression une expression équivalente où
+les indices <span class="m">\(\mu \)</span> et <span class="m">\(\nu \)</span> sont échangés, nous pouvons éliminer de cette expression tous les termes qui sont
+symétriques lors de l’échange <span class="m">\(\mu \leftrightarrow \nu \)</span>. Or, le troisième terme se combine avec le septième pour former une
+expression symétrique en <span class="m">\((\mu ,\nu )\)</span>. La même chose est vraie des cinquième et neuvième termes. Enfin, le
+quatrième terme est manifestement symétrique de lui-même. Il reste les deuxième et sixième termes :
+</p><div class="equation"><a id="x98-162005r34"></a>\begin{equation} U\d _\mu A_\nu U^\dg +ig UA_\mu A_\nu U^\dg \tag{17.34}\end{equation}</div>
+<p>En échangeant <span class="m">\(\mu \leftrightarrow \nu \)</span> et en soustrayant, on trouve </p><div class="equation"><a id="x98-162006r35"></a>\begin{equation} F'_{\mu \nu } = U(\d _\mu A_\nu -\d _\nu A_\mu )U^\dg +ig U[A_\mu , A_\nu ]U^\dg = UF_{\mu \nu }U^\dg \tag{17.35}\end{equation}</div>
+<p>Donc le tenseur de Faraday <span class="m">\(F_{\mu \nu }\)</span> n’est pas invariant de jauge, mais se transforme de manière simple.
+</p><p>En fonction des générateurs <span class="m">\(T_a\)</span>, le tenseur de Faraday s’écrit </p><div class="equation"><a id="x98-162007r36"></a>\begin{equation} F_{\mu \nu } = (\d _\mu A^a_\nu - \d _\nu A_\mu ^a)T_a + ig A_\mu ^b A_\nu ^c[T_b,T_c] \tag{17.36}\end{equation}</div>
+<p>Comme <span class="m">\([T_b,T_c]=if_{bca}T_a\)</span>, on peut écrire </p><div class="equation"><a id="x98-162008r37"></a>\begin{equation} F_{\mu \nu } = F_{\mu \nu }^a T_a \mtext {où} \boxEq {F_{\mu \nu }^a = \d _\mu A^a_\nu - \d _\nu A_\mu ^a - g f_{bca} A_\mu ^b A_\nu ^c } \tag{17.37}\end{equation}</div>
+
+<a id="tailtse80.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="le-lagrangien-de-la-qcd"><span class="num">E</span>   <a id="x99-163000E"></a>Le lagrangien de la QCD</h2></summary>
+
+
+<p>Le lagrangien du champ électromagnétique est </p><div class="equation"><a id="x99-163001r38"></a>\begin{equation} \Lcal _{\rm EM} = -{1\over 4}F_{\mu \nu } F^{\mu \nu } \tag{17.38}\end{equation}</div>
+<p>Cette forme doit être adaptée au cas non abélien, car en soi elle n’est pas invariante de jauge (en
+fait, ce n’est pas un scalaire, mais une matrice dans ce cas). La solution consiste à prendre la trace :
+</p><div class="equation"><a id="x99-163002r39"></a>\begin{equation} \Lcal _{\rm QCD} = -\frac 12\tr (F_{\mu \nu } F^{\mu \nu }) \tag{17.39}\end{equation}</div>
+<p>Ce lagrangien est bel et bien invariant de jauge, car </p><div class="equation"><a id="x99-163003r40"></a>\begin{equation} \Lcal '_{\rm QCD} = -\frac 12\tr (F'_{\mu \nu } F'^{\mu \nu }) = -\frac 12\tr (U^\dg F_{\mu \nu } UU^\dg F^{\mu \nu }U) = -\frac 12\tr (F_{\mu \nu } F^{\mu \nu }) \tag{17.40}\end{equation}</div>
+<p>en raison de la propriété cyclique de la trace d’un produit de matrices : <span class="m">\(\tr (ABC) = \tr (BCA) = \tr (CAB)\)</span>.
+</p><p>En fonction des composantes de couleur <span class="m">\(F^a_{\mu \nu }\)</span> du tenseur de Faraday, le lagrangien s’exprime ainsi : </p><div class="equation"><a id="x99-163004r41"></a>\begin{equation} \Lcal _{\rm QCD} = -\frac 12 F^a_{\mu \nu } F^{b\mu \nu } \tr (T_a T_b) \tag{17.41}\end{equation}</div>
+<p>La convention habituelle sur la normalisation des générateurs est de les choisir tels que </p><div class="equation"><a id="x99-163005r42"></a>\begin{equation} \tr (T_a T_b) = \hff \delta _{ab} \tag{17.42}\end{equation}</div>
+<p>On trouve alors </p><div class="equation" id="eq-lagQCD1"><a id="x99-163006r43"></a>\begin{equation} \Lcal _{\rm QCD} = -{1\over 4} F^a_{\mu \nu } F^{a\mu \nu }  \tag{17.43}\end{equation}</div>
+<p>Dans la limite où la constante de couplage <span class="m">\(g\)</span> tend vers zéro, <span class="m">\(F^a_{\mu \nu }\)</span> devient simplement équivalent au tenseur de Faraday
+électromagnétique, et alors on se trouve en présence d’une théorie équivalente à <span class="m">\(N\)</span> copies de l’électromagnétisme, <span class="m">\(N\)</span>
+étant le nombre de générateurs (8 pour la QCD). Ainsi, <span class="m">\(N\)</span> bosons, similaires au photon, apparaissent dans la théorie.
+En QCD, ces bosons sont appelés <em>gluons</em>, et ils transmettent l’interaction forte de la même manière que les
+photons transmettent l’interaction électromagnétique. Par exemple, les quarks pourraient diffuser l’un sur l’autre
+par l’échange d’un gluon virtuel, etc.
+</p><p>Si <span class="m">\(g\)</span> est non nul, cependant, les choses sont plus complexes. Le lagrangien comporte des termes cubiques et des
+termes quartiques en <span class="m">\(A\)</span>, comme le montre l’expression explicite suivante : </p><div class="equation" id="eq-lagQCD2"><a id="x99-163007r44"></a>\begin{equation} \Lcal _{\rm QCD} = -{1\over 4} \left (\d _\mu A^a_\nu - \d _\nu A_\mu ^a -g f_{bca} A_\mu ^b A_\nu ^c \right ) \left (\d ^\mu A^{a\nu } - \d ^\nu A^{a\mu } -g f_{dea} A^{d\mu } A^{e\nu } \right )  \tag{17.44}\end{equation}</div>
+<p>Les termes cubiques en <span class="m">\(A\)</span> sont d’ordre <span class="m">\(g\)</span>, et le terme quartique d’ordre <span class="m">\(g^2\)</span>. Ce lagrangien, ou le hamiltonien
+correspondant, est impossible à résoudre. Autrement dit, les états propres de cette théorie ne sont pas connus, et
+en tout cas ne correspondent pas à des bosons libres, comme dans le cas du champ électromagnétique. Bref, même
+en l’absence de quarks, la QCD est une théorie complexe. Si <span class="m">\(g\)</span> était petit, alors on pourrait utiliser la théorie des
+perturbations (les diagrammes de Feynman) pour décrire les effets de termes cubiques et quartiques. Des vertex
+comme ceux illustrés ci-dessous seraient des ingrédients des diagrammes de Feynman de la QCD.
+</p><div class="equation"><a id="x99-163008r45"></a>\begin{equation} \style{background:url('figs/QCD1.svg') center/contain no-repeat}{\Space{16.4em}{3.98em}{3.48em}} \tag{17.45}\end{equation}</div>
+<p>Le lagrangien complet de la QCD comporte l’expression ci-haut (<a href="#eq-lagQCD2">17.44</a>), plus les termes décrivant les quarks et leur
+interaction avec les gluons, soit l’expression (<a href="#eq-LagQuarks">17.23</a>).
+</p><p>Notons enfin que le lagrangien de la QCD ne peut pas contenir de terme en <span class="m">\(\tr (A_\mu A^\mu ) = \hff A_\mu ^a A^{a\mu }\)</span>, car celui-ci ne serait pas invariant de
+jauge, comme on peut facilement s’en rendre compte en appliquant la transformation (<a href="#eq-eq-jaugeA">17.22</a>). Conséquemment, les
+gluons n’ont pas de masse. Par contre, comme ils interagissent entre eux, ils pourraient en principe former
+des complexes (boules de glu) qui, eux, auraient une masse, même si leurs constituants n’en ont
+pas.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse81.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="proprietes-de-la-qcd"><span class="num">F</span>   <a id="x100-164000F"></a>Propriétés de la QCD</h2></summary>
+
+
+<p>Terminons ce chapitre avec quelques remarques sur la QCD et les théories de jauge en général.
+</p><p>Une propriété de la QCD, commune à toutes les théories de jauge, est la renormalisabilité. Une théorie quantique
+des champs, pour être utile et bien définie, doit être renormalisable (voir la discussion de la p. <span class="renvoi-page"><a href="renormalisation-C.html#interpretation-de-la-renormalisation">16.C</a></span>). Il se trouve
+que toutes les théories de jauge sont renormalisables. Cette propriété est reliée au caractère adimensionné de la
+constante de couplage <span class="m">\(g\)</span> : comme la constante de couplage électromagnétique <span class="m">\(e\)</span>, c’est une quantité sans unités. On
+peut ainsi définir <span class="m">\(\alpha _s = g^2/4\pi \)</span>, l’équivalent en QCD de la constante de structure fine. Cependant, <span class="m">\(\alpha _s\)</span> est beaucoup
+plus grand que <span class="m">\(\alpha \)</span> et sa dépendance en énergie est beaucoup plus prononcée à basse énergie (voir
+ci-dessous).
+</p>
+<figure class="dessous" id="fig-17.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/QCD2.svg" alt="Figure 17.2 – Diagrammes contribuant à la polarisation de couleur du vide en QCD. Celui de gauche représente l’émission de paires virtuelles quark-antiquark et les deux autres l’émission de gluons virtuels. Les deux contributions (\(q\bar q\) et gluons) ont des signes opposés." loading="lazy" style="width:32.7em;aspect-ratio:471/80"><a id="x100-164001r2"></a>
+
+<figcaption><span class="fig-num"> Figure 17.2 – </span><span class="content">Diagrammes contribuant à la polarisation de couleur du vide en QCD. Celui de gauche représente l’émission de paires
+ virtuelles quark-antiquark et les deux autres l’émission de gluons virtuels. Les deux contributions (<span class="m">\(q\bar q\) </span>et gluons) ont des signes opposés. </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<p><span class="paragraphHead" id="liberte-asymptotique"> <a id="x100-165000"></a><strong>Liberté asymptotique</strong></span>
+L’un des effets de cette procédure de renormalisation est que la constante de couplage <span class="m">\(g\)</span> n’est pas vraiment une
+constante. Elle dépend faiblement d’une échelle d’énergie <span class="m">\(q\)</span>, échelle d’énergie caractéristique des phénomènes
+étudiés. Il se trouve que la constante <span class="m">\(\alpha _s=g^2/4\pi \)</span> se comporte comme suit en fonction de l’échelle d’énergie <span class="m">\(q\)</span> :
+</p><div class="equation" id="eq-eq-running"><a id="x100-165001r46"></a>\begin{equation} \frac 1{\alpha _s(q^2)} = \frac 1{\alpha _s(q^2_0)} + \frac {33-2N_q}{12\pi }\ln \frac {q^2}{q^2_0} \tag{17.46}\end{equation}</div>
+<p>où <span class="m">\(N_q\)</span> est le nombre de saveurs de quarks (soit 6 dans le modèle standard). Ce résultat est obtenu par la théorie des
+perturbations (diagrammes de Feynman à une boucle) et n’est valable que si <span class="m">\(\alpha _s\)</span> est petit, mais indique que la
+constante de couplage tend vers zéro aux très grandes énergies. Cette propriété porte le nom de <em>liberté
+asymptotique</em>. Les diagrammes de Feynman qui mènent à cette formule sont illustrés à la figure <a href="#fig-17.2">17.2</a>. Le « 33 »
+provient de la contribution des boucles de gluons, alors que le <span class="m">\(-2N_q\)</span> provient des boucles de quarks et possède un signe
+opposé (les règles de Feynman imposent un facteur <span class="m">\(-1\)</span> aux boucles de fermions). Si les gluons n’interagissaient pas
+entre eux, le coefficient du logarithme serait négatif, ce qui entrainerait que la constante de couplage augmente
+logarithmiquement avec l’énergie. C’est effectivement ce qui se produit en électrodynamique (QED). Comme le
+nombre de familles de quarks est <span class="m">\(N_q=6\)</span>, le préfacteur <span class="m">\(33-2N_q\)</span> est positif et cela mène à la liberté asymptotique. L’une
+des conséquences de la liberté asymptotique est que lors de processus impliquant un très grand
+transfert de quantité de mouvement, comme dans les expériences de diffusion inélastique profonde, la
+constante de couplage effective est petite et les quarks se comportent comme des particules quasi
+libres.
+</p><p>Selon l’expression (<a href="#eq-eq-running">17.46</a>), il existe une échelle d’énergie <span class="m">\(\Lambda \)</span> à laquelle la constante de couplage devient infinie. On
+peut alors écrire, de manière équivalente, pour <span class="m">\(q^2&gt;\Lambda ^2\)</span>, </p><div class="equation"><a id="x100-165002r47"></a>\begin{equation} \alpha _s = {12\pi \over (33-2N_q)\ln (q^2/\Lambda ^2)} \tag{17.47}\end{equation}</div>
+<p>On estime <span class="m">\(\Lambda \)</span> à \(217(24)\) \(\mathrm {MeV}\) (la précision n’est pas énorme).
+</p>
+<figure class="cote" id="fig-17.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/QCD_phases.svg" alt="Figure 17.3 – Diagramme de phase supposé de la matière hadronique, en fonction du potentiel chimique \(\mu \) (relié à la densité) et de la température. Voir M.G. Alford et al., Rev. Mod. Phys. 80, 1455 (2008)." loading="lazy" style="width:21.8em;aspect-ratio:233.812/196.238"><a id="x100-165003r3"></a>
+
+<figcaption><span class="fig-num"> Figure 17.3 – </span><span class="content">Diagramme de phase supposé de la matière hadronique, en fonction du potentiel chimique <span class="m">\(\mu \) </span>(relié à la densité) et de la
+ température. Voir M.G. Alford et al., Rev. Mod. Phys. <strong>80</strong>, 1455 (2008).                                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Une façon de présenter la liberté asymptotique est de parler d’effet anti-écran (voir la discussion de l’effet
+d’écrantage en page <span class="renvoi-page"><a href="renormalisation-B.html#fig-16.2">16.B</a></span>). En QCD, la polarisation de couleur du vide par émission de paires virtuelles
+quark-antiquark agit dans le même sens qu’en électrodynamique, et donc contre la liberté asymptotique. Par
+contre, une polarisation de couleur dans le sens opposé (donc un anti-écrantage) est causée par les gluons (les
+deux diagrammes du bas de la figure <a href="#fig-17.2">17.2</a>), et la contribution des gluons domine. Au total, l’effet anti-écran domine
+et il y a liberté asymptotique.
+</p>
+<figure class="cote" id="fig-17.4"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/QCD_masses.svg" alt="Figure 17.4 – Masses relatives des hadrons légers calculées à l’aide de la QCD sur réseau. Les points rouges sont les prédictions de la QCD, les points bleus sont des observations, pour certaines particules, qui servent de base aux prédictions pour d’autres particules. La masse du proton et du neutron (\(N\)) est prédite à \(2\,\mathrm {\%}\) près (la différence de masse entre les deux particules n’est pas résolue dans ce calcul). Données tirées de Dürr et al., Science, 322 1224 (2008)." loading="lazy" style="width:24.6em;aspect-ratio:330.38/214.71"><a id="x100-165004r4"></a>
+
+<figcaption><span class="fig-num"> Figure 17.4 – </span><span class="content">Masses relatives des hadrons légers calculées à l’aide de la QCD sur réseau. Les points rouges sont les prédictions de la
+ QCD, les points bleus sont des observations, pour certaines particules, qui servent de base aux prédictions pour d’autres particules. La
+ masse du proton et du neutron (<span class="m">\(N\)</span>) est prédite à <span class="m">\(2\,\mathrm {\%}\) </span>près (la différence de masse entre les deux particules n’est pas résolue dans ce calcul).
+ Données tirées de Dürr <em>et al.</em>, Science, <strong>322 </strong>1224 (2008).                                                    </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<p><span class="paragraphHead" id="qcd-sur-reseau"> <a id="x100-166000"></a><strong>QCD sur réseau</strong></span>
+La contrepartie de la liberté asymptotique est l’augmentation présumée de <span class="m">\(g^2\)</span> quand l’échelle d’énergie diminue. On
+peut présumer que, en deçà d’une certaine échelle d’énergie <span class="m">\(\Lambda \)</span>, la théorie des perturbations perd toute son utilité et
+qu’il est vain de penser en termes de diagrammes de Feynman. D’autres approches théoriques, dites <em>non
+perturbatives</em>, sont requises. De telles méthodes, en particulier numériques, sont un sujet de recherche
+très actif en physique théorique des particules. L’une de ces approches, appelée <em>QCD sur réseau</em>
+(angl. <em>lattice QCD</em>), consiste à résoudre les équations de la QCD sur un maillage fini de points dans
+l’espace temps (le réseau). Le formalisme de <em>l’intégrale de chemins </em>de la mécanique quantique est
+utilisé en conjonction avec la méthode d’échantillonnage Monte-Carlo. Cette méthode requiert une
+quantité importante de ressources informatiques et elle fait face à de nombreux défis techniques.
+Cependant, elle a connu des succès importants depuis quelques années. En particulier, les masses
+relatives des hadrons légers ont pu être calculées <em>ab initio </em>avec une précision de l’ordre de <span class="m">\(2\,\mathrm {\%}\)</span>. Voir la
+figure <a href="#fig-17.4">17.4</a>.
+
+</p>
+<p><span class="paragraphHead" id="confinement-de-la-couleur1"> <a id="x100-167000"></a><strong>Confinement de la couleur</strong></span>
+Le revers de la médaille de la liberté asymptotique est le <em>confinement </em>de la couleur : on s’attend à ce que
+l’interaction forte, dans son régime non perturbatif, interdise les états de basse énergie qui ne sont pas neutres en
+couleur. En particulier, le gluon n’est pas neutre en couleur : il est affecté par une transformation de couleur,
+comme on peut le constater par la forme de la transformation de jauge du champ <span class="m">\(A_\mu ^a\)</span> (éq. (<a href="#eq-eq-jaugeA">17.22</a>)), qui est non triviale
+même quand la matrice <span class="m">\(U\)</span> est constante. Donc, le gluon, en tant que particule, ne peut exister à l’état
+libre.
+
+</p>
+<p><span class="paragraphHead" id="boules-de-glu"> <a id="x100-168000"></a><strong>Boules de glu</strong></span>
+Par contre, il est théoriquement possible que des états composés de deux ou trois gluons puissent exister. Ces
+particules composites, appelées «boules de glu» (angl. <em>glueballs</em>), auraient des masses s’échelonnant de \(1\mathord {,}4\) \(\mathrm {GeV}\) à \(5\) \(\mathrm {GeV}\) selon
+les prédictions de la QCD sur réseau. Par contre, elles seraient instables, se désintégrant très rapidement vers des
+mésons légers comme des pions. Ceci rend leur détection difficile, de sorte qu’à ce jour aucune confirmation solide
+de leur existence n’a été rapportée.
+
+</p>
+<p><span class="paragraphHead" id="diagramme-de-phase-de-la-qcd"> <a id="x100-169000"></a><strong>Diagramme de phase de la QCD</strong></span>
+Les propriétés présumées de la QCD, provenant d’un éventail de méthodes théoriques, sont résumées dans le
+<em>diagramme de phase </em>illustré sur la figure <a href="#fig-17.3">17.3</a>. Ce diagramme distingue différentes phases de la matière
+                                                                                         
+                                                                                         
+hadronique en fonction du potentiel chimique <span class="m">\(\mu \)</span> et de la température <span class="m">\(T\)</span>. Le potentiel chimique est une fonction
+monotone de la densité. Un parallèle existe entre une partie de ce diagramme de phase et celui d’une substance
+pure, comme l’eau par exemple : il comporte des changements de phase du premier ordre (comme le passage d’un
+liquide à un gaz) qui se terminent par des points critiques. La phase située en haut du diagramme est un plasma de
+quarks et gluons; c’est la phase à haute température qui prévalait dans les premières microsecondes de l’Univers
+et qui est reproduite de manière furtive dans les collisions d’ions lourds : les quarks et gluons se déplacent quasi
+librement, c’est-à-dire que la couleur n’est pas confinée. Dans le coin inférieur gauche du diagramme se
+trouve un gaz formé de « molécules » : les hadrons (baryons et mésons). La couleur est <em>confinée </em>dans
+cette phase : seuls les états neutres de couleurs peuvent exister. En augmentant la densité, toujours à
+basse température, on transite vers un liquide, soit la matière nucléaire elle-même (un ensemble de
+baryons). Les noyaux réels sont en quelque sorte des gouttelettes de cette phase, mais l’intérieur d’une
+étoile à neutrons constitue un très grand volume de cette phase. Éventuellement, en poussant la
+densité encore plus loin (peut-être comme au cœur des étoiles à neutrons), on atteint un régime où les
+interactions sont effectivement plus faibles et où on peut appliquer certaines méthodes de la physique de la
+matière condensée; ces méthodes prédisent l’apparition d’une phase supraconductrice de couleur
+(CFL) où des paires de Cooper de quarks se forment et condensent. Cette phase n’a assurément pas
+encore donné signe de vie, mais son existence est une conséquence pratiquement inévitable de la
+théorie.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Le modèle des quarks laissait deux énigmes : toutes les combinaisons prévues ne sont pas observées,
+     et le <span class="m">\(\Delta ^{++}\)</span>, fait de trois quarks <span class="m">\(u\)</span> dans un état totalement symétrique, viole le principe de Pauli. La solution,
+     proposée en 1964, est que chaque saveur existe en trois <em>couleurs </em>– symétrie exacte, contrairement
+     à l’isospin ou à la saveur. L’état de couleur (<a href="#eq-eq-3quarks">17.2</a>), complètement antisymétrique, sauve alors le
+     principe de Pauli.
+     </li><li>L’expérience confirme ce facteur trois. Le rapport <span class="m">\(R\)</span> des sections efficaces <span class="m">\(e^+e^-\to \)</span> hadrons et <span class="m">\(e^+e^-\to \mu ^+\mu ^-\)</span> devrait valoir
+     <span class="m">\(\sum _aQ_a^2\)</span> (<a href="#eq-eq-sumq2">17.5</a>),  croissant  par  paliers  à  chaque  nouveau  seuil  de  saveur;  les  données  (fig. <a href="#fig-17.1">17.1</a>)  n’y  sont
+     conformes qu’après multiplication par trois. Un second argument, théorique celui-là, est la neutralité
+     électrique de l’univers : les trois couleurs rendent la somme des charges d’une famille de quarks
+     égale à <span class="m">\(+1\)</span>, ce qui compense exactement celle de l’électron.
+     </li><li>L’état (<a href="#eq-eq-3quarks">17.2</a>) est en outre invariant sous une rotation unitaire de couleur, puisque <span class="m">\(\eps _{ijk}U_{il}U_{jm}U_{kn}=\eps _{lmn}\det U\)</span> et que <span class="m">\(\det U=1\)</span> dans <span class="m">\(SU(3)\)</span>. Un
+     état quark-antiquark (<a href="#eq-eq-2quarks">17.11</a>) l’est également, l’antiquark se transformant par la matrice conjuguée.
+     On montre que ce sont là les seuls états « blancs » : aucun avec deux, quatre ou cinq quarks.
+     </li><li>Postuler  que  seuls  les  états  neutres  sont  observables  explique  alors  l’absence  des  combinaisons
+     manquantes.  Mais  l’origine  de  ce  principe  doit  être  <em>dynamique  </em>:  ce  sera  la  <em>chromodynamique
+     quantique</em>, bâtie en 1973 sur la symétrie de jauge <span class="m">\(SU(3)_c\)</span> selon l’idée de <span class="nom">Yang </span>et <span class="nom">Mills </span>(1954).
+     </li><li>Le lagrangien de Dirac est invariant sous une rotation de couleur <em>globale</em>, mais non locale. Il faut
+     à nouveau une dérivée covariante <span class="m">\(\Dcal _\mu =\d _\mu +igA_\mu \)</span>, dont l’exigence de covariance impose au <em>champ de jauge </em>la loi
+     de transformation (<a href="#eq-eq-jaugeA">17.22</a>) – non abélienne, avec un terme inhomogène. Le couplage minimal donne
+     alors le lagrangien des quarks (<a href="#eq-LagQuarks">17.23</a>).
+     </li><li>Ce champ de jauge est une matrice hermitienne, combinaison linéaire des générateurs de <span class="m">\(SU(3)\)</span> : <span class="m">\(A_\mu =A^a_\mu T_a\)</span> (§<a href="#champ-de-jauge-et-generateurs">17.C</a>).
+     Le terme de couplage définit le vertex de la QCD, où le <em>gluon </em>est représenté par une ligne en ressort.
+     Le  gluon  porte  lui-même  de  la  couleur,  en  combinaisons  de  couleur  et  d’anticouleur  :  des  neuf
+     combinaisons possibles, huit sont indépendantes, ce que traduisent les huit matrices <span class="m">\(T_a\)</span>.
+     </li><li>Le  tenseur  de  Faraday  ordinaire  n’est  pas  invariant  de  jauge  dans  le  cas  non  abélien;  il  faut  y
+     substituer  les  dérivées  covariantes,  ce  qui  ajoute  le  terme  <span class="m">\(ig[A_\mu ,A_\nu ]\)</span>.  Le  tenseur  ainsi  construit  n’est  pas
+     invariant non plus, mais se transforme simplement, en <span class="m">\(UF_{\mu \nu }U^\dg \)</span>; ses composantes s’écrivent <span class="m">\(F^a_{\mu \nu }=\d _\mu A^a_\nu -\d _\nu A^a_\mu -gf_{bca}A^b_\mu A^c_\nu \)</span>.
+     </li><li>Le lagrangien invariant s’obtient en prenant la trace, en vertu de sa propriété cyclique, ce qui redonne
+     la forme familière (<a href="#eq-lagQCD1">17.43</a>). À couplage nul, la théorie n’est que huit copies de l’électromagnétisme,
+     avec huit bosons sans masse : les gluons. Mais à couplage non nul apparaissent des termes cubiques
+     et quartiques (<a href="#eq-lagQCD2">17.44</a>) – les gluons interagissent entre eux –, si bien que la QCD est déjà une théorie
+     insoluble  en  l’absence  même  de  quarks.  Comme  en  électromagnétisme,  un  terme  de  masse  <span class="m">\(\tr (A_\mu A^\mu )\)</span>  est
+     interdit par l’invariance de jauge : les gluons sont sans masse.
+     </li><li>Toutes  les  théories  de  jauge  sont  renormalisables,  propriété  liée  au  caractère  adimensionné  de
+     la constante de couplage. Mais l’analogue <span class="m">\(\alpha _s=g^2/4\pi \)</span> de la constante de structure fine varie beaucoup plus
+     fortement (<a href="#eq-eq-running">17.46</a>) : le coefficient <span class="m">\(33-2N_q\)</span> est positif, les boucles de gluons l’emportant sur les boucles de
+     quarks, dont le signe est opposé. La constante de couplage tend donc vers zéro à haute énergie –
+     c’est la <em>liberté asymptotique </em>(fig. <a href="#fig-17.2">17.2</a>), exactement l’inverse de ce qui se passe en QED. On la lit
+     comme un effet d’<em>anti-écran </em>: la polarisation de couleur due aux gluons domine celle, écrantante,
+     des paires de quarks.
+     </li><li>Le revers de cette propriété est qu’à basse énergie, en deçà d’une échelle <span class="m">\(\La \approx {217\,\mathrm{MeV}}\)</span>, la théorie des perturbations
+     perd  tout  sens  et  il  faut  des  méthodes  <em>non  perturbatives  </em>–  notamment  la  <em>QCD  sur  réseau</em>,  qui
+     reproduit aujourd’hui les masses des hadrons légers à <span class="m">\(2\,\mathrm {\%}\)</span> près (fig. <a href="#fig-17.4">17.4</a>). C’est aussi là qu’intervient le
+     <em>confinement </em>: le gluon lui-même n’étant pas neutre en couleur, il ne peut exister à l’état libre. Des
+     <em>boules de glu </em>à deux ou trois gluons restent possibles, mais leur désintégration rapide en mésons
+     légers en rend la détection difficile, et aucune n’a été confirmée.
+     </li><li>Le <em>diagramme de phase </em>de la matière hadronique (fig. <a href="#fig-17.3">17.3</a>) résume ces propriétés en fonction de la
+     température et du potentiel chimique. À haute température règne le plasma de quarks et de gluons,
+     celui des premières microsecondes de l’Univers, brièvement recréé dans les collisions d’ions lourds.
+     À basse température se succèdent un gaz de hadrons, puis la matière nucléaire liquide – dont les
+     noyaux sont des gouttelettes et l’intérieur d’une étoile à neutrons un vaste volume –, et enfin, aux
+     densités extrêmes, une phase supraconductrice de couleur, jamais observée mais quasi inévitable en
+     théorie.</li></ol>
+</div>
+
+
+<a id="tailtse82.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes11"><span class="num">G</span>   <a id="x101-170000G"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x101-170001r1"></a>
+<a id="x101-170002x1"></a>
+<p><span class="boite-num">Problème 17.1</span> Constantes de structure
+</p>
+</div>
+<p>Démontrez que les constantes de structure <span class="m">\(f_{abc}\)</span> du groupe <span class="m">\(SU(n)\)</span> sont complètement antisymétriques lors de permutations
+des indices. Indice : utilisez l’antisymétrie du commutateur, la propriété <span class="m">\(\tr (T_aT_b)=\hff \delta _{ab}\)</span>, ainsi que la propriété cyclique de la
+trace.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Les constantes de structure sont définies par <span class="m">\([T_a,T_b] = if_{abc}T_c\)</span>. En multipliant par <span class="m">\(T_d\)</span> et en prenant la trace, la normalisation <span class="m">\(\tr (T_cT_d) = \hff \delta _{cd}\)</span> permet
+d’isoler <span class="m">\(f_{abd}\)</span> : </p><div class="equation">\begin{equation*} \tr \left ([T_a,T_b]T_d\right ) = if_{abc}\tr (T_cT_d) = \frac i2 f_{abd} \quad \implies \quad f_{abc} = -2i\,\tr \left ([T_a,T_b]T_c\right ) = -2i\,\tr \left (T_aT_bT_c - T_bT_aT_c\right ) \end{equation*}</div>
+     <ul class="itemize1">
+     <li class="itemize"><em>Antisymétrie en </em><span class="m">\((a,b)\)</span> : elle découle directement de l’antisymétrie du commutateur, <span class="m">\([T_b,T_a] = -[T_a,T_b]\)</span>, donc <span class="m">\(f_{bac} = -f_{abc}\)</span>.
+     </li>
+     <li class="itemize">
+     <p><em>Invariance cyclique </em>: en vertu de la propriété cyclique de la trace, <span class="m">\(\tr (T_aT_bT_c) = \tr (T_bT_cT_a)\)</span> et <span class="m">\(\tr (T_bT_aT_c) = \tr (T_cT_bT_a)\)</span>. Donc </p><div class="equation">\begin{equation*} f_{abc} = -2i\,\tr \left (T_bT_cT_a - T_cT_bT_a\right ) = -2i\,\tr \left ([T_b,T_c]T_a\right ) = f_{bca} \end{equation*}</div>
+     </li>
+     <li class="itemize">
+     <p><em>Antisymétrie en </em><span class="m">\((b,c)\) </span><em>et en </em><span class="m">\((a,c)\)</span> : en combinant les deux propriétés précédentes, </p><div class="equation">\begin{equation*} f_{acb} = f_{cba} = -f_{bca} = -f_{abc} \Quad f_{cba} = -f_{bca} = -f_{abc} \end{equation*}</div>
+     </li></ul>
+<p>Comme toute permutation de trois indices est un produit de transpositions, <span class="m">\(f_{abc}\)</span> change de signe lors de toute
+permutation impaire des indices et reste inchangé lors de toute permutation paire : il est complètement
+antisymétrique. En particulier, <span class="m">\(f_{abc}\)</span> s’annule dès que deux indices sont égaux. Notons enfin que les <span class="m">\(f_{abc}\)</span> sont réels : les
+générateurs étant hermitiens, <span class="m">\(\left (\tr ([T_a,T_b]T_c)\right )^* = \tr (T_c[T_b,T_a]) = -\tr ([T_a,T_b]T_c)\)</span>, ce qui signifie que cette trace est purement imaginaire. Rien dans ce raisonnement
+                                                                                         
+                                                                                         
+ne dépend de la valeur de <span class="m">\(n\)</span> : il s’applique à <span class="m">\(SU(n)\)</span> en général (et, en fait, à tout groupe de Lie compact avec une base de
+générateurs orthonormée pour la trace).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x101-170003r2"></a>
+<a id="x101-170004x2"></a>
+<p><span class="boite-num">Problème 17.2</span> État neutre dans le cas de deux couleurs
+</p>
+</div>
+<p>Nous avons vu que le seul état de couleur neutre lorsqu’on combine trois quarks est l’état complètement
+antisymétrique (<a href="#eq-eq-3quarks">17.2</a>). Supposons qu’au lieu de trois couleurs, il n’y en ait que deux, et que les baryons soient
+composés de deux quarks, au lieu de trois, ceci afin de simplifier les choses. Dans ce cas, quelle serait la
+combinaison complètement antisymétrique? Démontrez que ce serait aussi la seule combinaison neutre possible.
+Pour guider votre imagination, notons ces deux couleurs <span class="m">\(\ups \)</span> et <span class="m">\(\dn \)</span>, de manière à profiter de l’analogie avec le spin que
+suggère la symétrie de couleur simplifiée. Cette symétrie est l’invariance par rapport à un mélange des couleurs
+via la multiplication par une matrice unitaire d’ordre 2.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Un état de deux quarks, pour ce qui est de la couleur, est une combinaison linéaire des quatre états <span class="m">\(|ij\R = |i\R \otimes |j\R \)</span>, où <span class="m">\(i,j\in \{\ups ,\dn \}\)</span> :
+</p><div class="equation"><a id="x101-170005r212"></a>\begin{equation} |\psi \R = \sum _{i,j} C_{ij}|ij\R \tag{S.215}\end{equation}</div>
+
+<p>L’échange des deux quarks revient à remplacer <span class="m">\(C_{ij}\)</span> par <span class="m">\(C_{ji}\)</span>. L’état est donc complètement antisymétrique si <span class="m">\(C_{ij}=-C_{ji}\)</span>, ce qui
+impose <span class="m">\(C_{\ups \ups }=C_{\dn \dn }=0\)</span> et <span class="m">\(C_{\dn \ups }=-C_{\ups \dn }\)</span>. Il n’y a donc qu’une combinaison complètement antisymétrique (à une constante près), qui est, une
+fois normalisée, </p><div class="equation" id="eq-eq-2couleurs"><a id="x101-170006r213"></a>\begin{equation} |\psi _0\R = {1\over \sqrt 2}\left ( |\ups \dn \R - |\dn \ups \R \right ) = {1\over \sqrt 2}\eps _{ij}|ij\R \tag{S.216}\end{equation}</div>
+
+<p>où <span class="m">\(\eps _{ij}\)</span> est le symbole antisymétrique à deux indices (<span class="m">\(\eps _{\ups \dn }=-\eps _{\dn \ups }=1\)</span>, <span class="m">\(\eps _{\ups \ups }=\eps _{\dn \dn }=0\)</span>). Dans l’analogie avec le spin, c’est l’état singulet, de spin total
+nul.
+
+</p>
+<p><span class="paragraphHead" id="invariance"> <a id="x101-171000"></a><strong>Invariance</strong></span>
+Lors d’une transformation de couleur, chaque quark subit la même transformation <span class="m">\(|i\R \to U_{ij}|j\R \)</span>, où <span class="m">\(U\)</span> est une matrice unitaire <span class="m">\(2\times 2\)</span>.
+L’état (<a href="#eq-eq-2couleurs">S.216</a>) devient </p><div class="equation"><a id="x101-171001r214"></a>\begin{equation} |\psi _0'\R = {1\over \sqrt 2}\eps _{ij}U_{ik}U_{jl}|kl\R = {1\over \sqrt 2}\eps _{kl}\det U\,|kl\R = \det U\,|\psi _0\R \tag{S.217}\end{equation}</div>
+
+<p>où on a utilisé l’identité <span class="m">\(\eps _{ij}U_{ik}U_{jl} = \eps _{kl}\det U\)</span>, version à deux dimensions de la relation utilisée dans le texte (elle se vérifie
+directement : pour <span class="m">\(k=\ups \)</span> et <span class="m">\(l=\dn \)</span>, le membre de gauche est <span class="m">\(U_{\ups \ups }U_{\dn \dn }-U_{\dn \ups }U_{\ups \dn }=\det U\)</span>, et il est antisymétrique en <span class="m">\(k,l\)</span>). Comme <span class="m">\(|\det U|=1\)</span>, l’état n’est modifié que par
+une phase; il est strictement invariant si on se restreint aux matrices de déterminant unité, c’est-à-dire au groupe <span class="m">\(SU(2)\)</span>,
+comme dans le cas de trois couleurs et du groupe <span class="m">\(SU(3)\)</span>.
+                                                                                         
+                                                                                         
+
+</p>
+<p><span class="paragraphHead" id="unicite"> <a id="x101-172000"></a><strong>Unicité</strong></span>
+Montrons qu’aucune autre combinaison n’est neutre, c’est-à-dire invariante (à une phase près) lors de toute
+transformation de couleur. Il suffit pour cela de considérer deux transformations particulières de <span class="m">\(SU(2)\)</span>. En
+notation matricielle, la transformation agit sur les coefficients comme <span class="m">\(C\to U^TCU\)</span>, car <span class="m">\(\sum _{ij}C_{ij}U_{ik}U_{jl}\)</span> est le nouveau coefficient de
+<span class="m">\(|kl\R \)</span>.
+     </p><ol><li>Prenons d’abord <span class="m">\(U=\diag (\er ^{-i\alpha /2},\er ^{i\alpha /2})\)</span> (analogue d’une rotation du spin autour de l’axe <span class="m">\(z\)</span>). Alors <div class="equation"><a id="x101-172002r215"></a>\begin{equation} C_{\ups \ups }\to \er ^{-i\alpha }C_{\ups \ups } \qquad C_{\dn \dn }\to \er ^{i\alpha }C_{\dn \dn } \qquad C_{\ups \dn }\to C_{\ups \dn } \qquad C_{\dn \ups }\to C_{\dn \ups } \tag{S.218}\end{equation}</div>
+
+     <p>Les composantes se multiplient par des phases différentes et l’état ne peut être invariant pour tout <span class="m">\(\alpha \)</span>,
+     même à une phase globale près, que si <span class="m">\(C_{\ups \ups }=C_{\dn \dn }=0\)</span>, ou bien si <span class="m">\(C_{\ups \dn }=C_{\dn \ups }=0\)</span> et que l’une des composantes <span class="m">\(C_{\ups \ups }\)</span> ou <span class="m">\(C_{\dn \dn }\)</span> est nulle.
+     Ce dernier cas (<span class="m">\(|\ups \ups \R \)</span> ou <span class="m">\(|\dn \dn \R \)</span>) est exclu par la deuxième transformation ci-dessous, qui mélange <span class="m">\(|\ups \R \)</span> et
+     <span class="m">\(|\dn \R \)</span>.
+     </p></li><li>Prenons ensuite une rotation réelle <span class="m">\(U=1+\theta J\)</span>, infinitésimale, avec <span class="m">\(J=\matrixp {0&amp;-1\\ 1&amp;0}\)</span> (analogue d’une rotation autour de l’axe <span class="m">\(y\)</span>). Au
+     premier ordre en <span class="m">\(\theta \)</span>, <span class="m">\(C\to C+\theta (J^TC+CJ)\)</span> et la condition d’invariance (à une phase près, celle-ci étant nécessairement de la forme <span class="m">\(1+i\theta \la \)</span>)
+     est <span class="m">\(J^TC+CJ = i\la C\)</span>. Avec <span class="m">\(C=\matrixp {0&amp;a\\ b&amp;0}\)</span>, on calcule <div class="equation"><a id="x101-172004r216"></a>\begin{equation} J^TC+CJ = \matrixp {0&amp;1\\ -1&amp;0}\matrixp {0&amp;a\\ b&amp;0} + \matrixp {0&amp;a\\ b&amp;0}\matrixp {0&amp;-1\\ 1&amp;0} = \matrixp {a+b &amp; 0\\ 0 &amp; -(a+b)} \tag{S.219}\end{equation}</div>
+
+     <p>Ceci doit être proportionnel à <span class="m">\(C\)</span>, dont les éléments diagonaux sont nuls; il faut donc que <span class="m">\(a+b=0\)</span>, soit <span class="m">\(C_{\dn \ups }=-C_{\ups \dn }\)</span>. De même,
+     pour <span class="m">\(|\ups \ups \R \)</span>, c’est-à-dire <span class="m">\(C=\diag (1,0)\)</span>, on trouve <span class="m">\(J^TC+CJ=\matrixp {0&amp;-1\\ -1&amp;0}\)</span>, qui n’est pas proportionnel à <span class="m">\(C\)</span> : cet état n’est pas neutre (pas plus que
+     <span class="m">\(|\dn \dn \R \)</span>).</p></li></ol>
+<p>La seule combinaison neutre est donc l’état antisymétrique (<a href="#eq-eq-2couleurs">S.216</a>).
+</p><p>Dans le langage de l’analogie avec le spin : le produit de deux doublets se décompose en un triplet (les trois états
+symétriques <span class="m">\(|\ups \ups \R \)</span>, <span class="m">\((|\ups \dn \R +|\dn \ups \R )/\sqrt 2\)</span>, <span class="m">\(|\dn \dn \R \)</span>, de spin 1) et un singulet (l’état antisymétrique, de spin 0). Les états du triplet se
+transforment entre eux lors d’une rotation, comme les composantes d’un vecteur; seul le singulet est
+invariant.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x101-172005r3"></a>
+<a id="x101-172006x3"></a>
+<p><span class="boite-num">Problème 17.3</span> Dérivée covariante du tenseur de Faraday
+</p>
+</div>
+<p>Comme le tenseur de Faraday <span class="m">\(F^{\mu \nu }\)</span> est une matrice, sa dérivée covariante doit être définie légèrement différemment
+que pour un spineur. Montrer que la définition suivante : </p><div class="equation">\[ \Dcal _\rho F^{\mu \nu } \define \d _\rho F^{\mu \nu } + ig[A_\rho , F^{\mu \nu }] \]</div>
+<p>entraine que <span class="m">\(\Dcal _\rho F^{\mu \nu }\)</span> est «covariant de jauge», comme <span class="m">\(F^{\mu \nu }\)</span> lui-même, soit </p><div class="equation">\[ \Dcal '_\rho F^{\prime \mu \nu } = U\Dcal _\rho F^{\mu \nu }U^\dg \]</div>
+<details class="solution"><summary>Solution</summary>
+<div class="equation"><a id="x101-172007r217"></a>\begin{align} \Dcal '_\rho F^{\prime \mu \nu } &amp;= \d _\rho F^{\prime \mu \nu } + ig[A'_\rho , F^{\prime \mu \nu }] \tag{S.220}\\ &amp;= \d _\rho (UF^{\mu \nu }U^\dg ) + ig[UA_\rho U^\dg + \frac ig \d _\rho UU^\dg , UF^{\mu \nu }U^\dg ] \tag{S.221}\\ &amp;= \d _\rho UF^{\mu \nu }U^\dg + U\d _\rho F^{\mu \nu }U^\dg + UF^{\mu \nu }\d _\rho U^\dg + ig[UA_\rho U^\dg , UF^{\mu \nu }U^\dg ] -[\d _\rho UU^\dg , UF^{\mu \nu }U^\dg ] \tag{S.222}\\ &amp;= \d _\rho UF^{\mu \nu }U^\dg + U\d _\rho F^{\mu \nu }U^\dg + UF^{\mu \nu }\d _\rho U^\dg + igU[A_\rho , F^{\mu \nu }]U^\dg -\d _\rho UF^{\mu \nu }U^\dg + UF^{\mu \nu }U^\dg \d _\rho UU^\dg \tag{S.223}\\ &amp;= U\left ( \d _\rho F^{\mu \nu } + ig[A_\rho , F^{\mu \nu }]\right ) U^\dg + UF^{\mu \nu }U^\dg U\d _\rho U^\dg + UF^{\mu \nu }U^\dg \d _\rho UU^\dg \tag{S.224}\end{align}</div>
+
+<p>où nous avons au besoin introduit ou simplifié <span class="m">\(UU^\dg =1\)</span>. Les deux derniers termes s’annulent mutuellement car <span class="m">\(U\d _\rho U^\dg + \d _\rho UU^\dg = \d _\rho (UU^\dg ) = 0\)</span>. On
+obtient donc le résultat annoncé.
+</p>
+</details></div>
+                                                                                         
+                                                                                         
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x101-172008r4"></a>
+<a id="x101-172009x4"></a>
+<p><span class="boite-num">Problème 17.4</span> transformations de jauge infinitésimales
+</p>
+</div>
+<p><span class="partie">A</span> Considérons une transformation de jauge <span class="m">\(SU(3)\)</span> infinitésimale, représentée par une matrice </p><div class="equation">\[ U(x) = \er ^{i\eps _a(x) T_a} \approx 1 + i\eps _a(x) T_a \]</div>
+<p>où <span class="m">\(\eps _a\)</span> est infinitésimal (<span class="m">\(a=1,\dots ,8\)</span>) et les <span class="m">\(T_a\)</span> sont les générateurs de <span class="m">\(SU(3)\)</span>. Montrez que l’effet d’une telle transformation sur le champ
+de jauge <span class="m">\(A_\mu ^a\)</span> est de lui apporter un changement infinitésimal </p><div class="equation">\[ \delta A_\mu ^a = -f_{bca}\eps _b A_\mu ^c - \frac 1g \d _\mu \eps _a \]</div>
+<p><span class="partie">B</span> Obtenez le changement <span class="m">\(\delta F^a_{\mu \nu }\)</span> par la même transformation infinitésimale.
+</p><p><span class="partie">C</span> Une boule de glu est un état hypothétique constitué de deux gluons et invariant lors d’une rotation dans
+l’espace des couleurs. L’existence d’un tel état dépend de l’existence d’une expression purement quadratique en <span class="m">\(A^a_\mu \)</span>
+qui serait elle-même invariante lors d’une telle rotation. Montrez, en appliquant une rotation infinitésimale dans
+l’espace des couleurs, que l’expression <span class="m">\(A_\mu ^a A_\nu ^a\)</span> (sommée sur <span class="m">\(a\)</span>) est invariante. Note : cette rotation infinitésimale est
+l’équivalent de la transformation infinitésimale de la sous-question précédente, mais où <span class="m">\(\eps _a\)</span> est indépendant des
+coordonnées.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> </p><div class="equation">\begin{align*} A'_\mu &amp;= UA_\mu U^{-1} +\frac ig \d _\mu U U^{-1} \\ &amp;= (1+i\eps _a T_a)A_\mu (1-i\eps _b T_b) -\frac 1g \d _\mu \eps _a T_a(1-i\eps _b T_b) \\ &amp;= A_\mu + i\eps _a[T_a,A_\mu ] -\frac 1g \d _\mu \eps _a T_a \end{align*}</div>
+<p>donc </p><div class="equation">\[ \delta A_\mu = \delta A_\mu ^a T_a = i\eps _b[T_b,A_\mu ^c T_c] -\frac 1g \d _\mu \eps _a T_a = -\eps _b A_\mu ^c f_{bca}T_a -\frac 1g \d _\mu \eps _a T_a \]</div>
+<p>En collectant les coefficients de <span class="m">\(T_a\)</span>, on trouve </p><div class="equation">\[ \delta A_\mu ^a = -f_{bca} \eps _b A_\mu ^c -\frac 1g \d _\mu \eps _a \]</div>
+<p><span class="partie">B</span> Comme </p><div class="equation">\begin{equation*} F'_{\mu \nu } = UF_{\mu \nu }U^\dg \end{equation*}</div>
+<p>on trouve immédiatement que </p><div class="equation">\begin{equation*} \delta F_{\mu \nu } = F'_{\mu \nu } - F_{\mu \nu } = i\eps _b[T_b,F_{\mu \nu }] \end{equation*}</div>
+<p>ou encore </p><div class="equation">\begin{equation*} \delta F^a_{\mu \nu }T_a = i\eps _b[T_b,T_c]F^c_{\mu \nu } = -\eps _bf_{bca}T_a F^c_{\mu \nu } \end{equation*}</div>
+<p>Donc </p><div class="equation">\begin{equation*} \delta F^a_{\mu \nu } = -\eps _b f_{bca} F^c_{\mu \nu } = -f_{abc} \eps _b F^c_{\mu \nu } \end{equation*}</div>
+<p><span class="partie">C</span> Supposons <span class="m">\(\eps _a\)</span> constant, de sorte que <span class="m">\(\delta A_\mu ^a = -f_{bca} \eps _b A_\mu ^c\)</span>. Alors </p><div class="equation">\begin{align*} \delta (A_\mu ^aA_\nu ^a) &amp;= \delta A_\mu ^a A_\nu ^a + A_\mu ^a \delta A_\nu ^a \\ &amp;= -f_{bca} \eps _b A_\mu ^c A_\nu ^a - f_{bca} \eps _b A_\nu ^c A_\mu ^a \\ &amp;= -f_{bca} \eps _b A_\mu ^c A_\nu ^a - f_{bac} \eps _b A_\nu ^a A_\mu ^c \\ &amp;= -(f_{bca} + f_{bac}) \eps _b A_\mu ^c A_\nu ^a \end{align*}</div>
+<p>À la troisième ligne, nous avons échangé les indices de sommation <span class="m">\(a\leftrightarrow c\)</span>. Comme <span class="m">\(f_{bca}\)</span> est antisymétrique dans ses
+indices, cette expression s’annule et donc la quantité <span class="m">\(A_\mu ^aA_\nu ^a\)</span> est invariante lors des rotations dans l’espace des
+                                                                                         
+                                                                                         
+couleurs.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x101-172010r5"></a>
+<a id="x101-172011x5"></a>
+<p><span class="boite-num">Problème 17.5</span> Champs de couleur
+</p>
+</div>
+<p>Dans une théorie de jauge comme la chromodynamique (QCD), on peut en principe définir des champs
+chromo-électriques et chromo-magnétiques, <span class="m">\(\Ev ^a\)</span> et <span class="m">\(\Bv ^a\)</span>, qui figurent dans le tenseur de Faraday : </p><div class="equation"><a id="x101-172012r48"></a>\begin{equation} F^a_{\mu \nu } :~ \matrixp {0&amp;E^a_x&amp;E^a_y&amp;E^a_z\\ -E^a_x&amp;0&amp;-B^a_z&amp;B^a_y\\ -E^a_y&amp;B^a_z&amp;0&amp;-B^a_x\\ -E^a_z&amp;-B^a_y&amp;B^a_x&amp;0} \qquad (a=1,2,\dots ,8) \tag{17.48}\end{equation}</div>
+
+<p><span class="partie">A</span> Écrivez l’expression explicite de ces champs en fonction des potentiels <span class="m">\(\Av ^a\)</span> et <span class="m">\(\Phi ^a\)</span> (la version « couleur » des potentiels
+vecteur et scalaire).
+</p><p><span class="partie">B</span> Les champs <span class="m">\(\Ev ^a\)</span> et <span class="m">\(\Bv ^a\)</span> sont-ils invariants de jauge, comme en électrodynamique?
+</p><p><span class="partie">C</span> L’équivalent des équations de Maxwell pour les champs de couleurs s’obtient en remplaçant les dérivées
+ordinaires par des dérivées covariantes, ce qui se traduit par l’équation suivante : </p><div class="equation">\[ \Dcal _\mu F^{\mu \nu } = J^\nu \mtext {où on a défini} \Dcal _\mu F^{\mu \nu } \define \d _\mu F^{\mu \nu } + ig[A_\mu ,F^{\mu \nu }] \]</div>
+<p>Écrivez l’équivalent de la loi de Gauss. En quoi diffère-t-elle de la loi de Gauss pour le champ électromagnétique?
+Qu’est-ce qui, selon vous, en rend la résolution difficile?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> L’expression du tenseur de Faraday est </p><div class="equation">\[ F^a_{\mu \nu } = \d _\mu A_\nu ^a - \d _\nu A_\mu ^a - g f_{abc} A^b_\mu A^c_\nu \]</div>
+<p>Concentrons-nous premièrement sur les composantes <span class="m">\(\mu =0\)</span> et laissons courir l’indice <span class="m">\(\nu \)</span> de 1 à 3, avec une notation
+vectorielle. L’expression ci-haut devient alors </p><div class="equation">\[ \boxEq {\Ev ^a = -\dot \Av ^a - \D \Phi ^a + g f_{abc} \Phi ^b \Av ^c} \]</div>
+<p>où on a introduit la notation <span class="m">\(A^{\mu a}= (\Phi ^a, \Av ^a)\)</span> et où on doit porter attention à la différence de signe entre les composantes spatiales
+covariantes et contravariantes : <span class="m">\(A^c_i = -A^{ci}\)</span>. La différence d’avec la théorie électromagnétique est le dernier terme, qui est
+non linéaire. Notez que les constantes de structure <span class="m">\(f_{abc}\)</span> sont complètement antisymétriques dans leurs
+indices.
+</p><p>Continuons avec les composantes purement spatiales de <span class="m">\(F^a_{\mu \nu }\)</span>. Le champ chromo magnétique est </p><div class="equation">\[\begin{aligned} B_i^a &amp;= -\hff \eps _{ijk}F^a_{jk} \\ &amp;= -\hff \eps _{ijk}\left (\d _j A_k^a - \d _k A_j^a - g f_{abc} A^b_j A^c_k\right ) \end{aligned}\]</div>
+<p>ou encore </p><div class="equation">\[ \boxEq {\Bv ^a = \rot \Av ^a + \hff gf_{abc} \Av ^b\pvec \Av ^c} \]</div>
+<p><span class="partie">B</span> Non. La transformation de jauge pour le tenseur de Faraday est une rotation pure dans l’espace des couleurs. Il
+en est de même de chacune de ses composantes de Lorentz : </p><div class="equation">\[ \Ev ' = U \Ev U^\dg \Quad \Bv ' = U \Bv U^\dg \mtext {où} \Ev =\Ev ^aT_a,~\Bv =\Bv ^aT_a \]</div>
+<p><span class="partie">C</span> Les équations de Maxwell inhomogènes sont </p><div class="equation">\[ \Dcal _\mu F^{\mu \nu } = \d _\mu F^{\mu \nu } + ig [A_\mu ,F^{\mu \nu }] = J^\nu \]</div>
+<p>où <span class="m">\(J^\nu \)</span> est le courant de couleur. Cette équation est matricielle. En décomposant cette équation sur la base des
+générateurs <span class="m">\(T_a\)</span>, on trouve </p><div class="equation">\[ \d _\mu F^{\mu \nu a}+ g f_{abc} A_\mu ^c F^{\mu \nu b} = J^{\nu a} \]</div>
+<p>où on a utilisé la propriété </p><div class="equation">\[ [T_c,T_b] = if_{cba}T_a = -if_{abc}T_a \]</div>
+                                                                                         
+                                                                                         
+<p>La loi de Gauss chromodynamique est obtenue en posant <span class="m">\(\nu =0\)</span> : </p><div class="equation">\[ \boxEq {\diver \Ev ^a + g f_{abc} \Av ^b\cdot \Ev ^c = \rho ^a} \]</div>
+<p>où nous avons librement utilisé les identités <span class="m">\(f_{abc} = -f_{bac} = -f_{acb}\)</span>.
+</p><p>Cette loi de Gauss diffère de la version électrodynamique par la présence du terme non linéaire, qui implique le
+potentiel <span class="m">\(\Av \)</span>, bien que l’équation elle-même soit covariante de jauge (ses deux membres se transforment de la même
+manière, comme <span class="m">\(\Ev \)</span> ci-dessus). C’est ce terme qui rend l’équation en pratique impossible à résoudre : il n’y a pas
+de méthode générale de solution des équations aux dérivées partielles non linéaires (pensons aux
+équations de la mécanique des fluides) et les champs chromodynamiques n’obéissent donc pas au
+principe de superposition. D’autre part, le terme non linéaire couple les différents champs entre
+eux.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x101-172013r6"></a>
+<a id="x101-172014x6"></a>
+<p><span class="boite-num">Problème 17.6</span> U(3) au lieu de SU(3)?
+</p>
+</div>
+<p>Supposons qu’au lieu de considérer des transformations de jauge appartenant à <span class="m">\(SU(3)\)</span>, on les pige dans <span class="m">\(U(3)\)</span>, c’est-à-dire
+qu’on relaxe la condition de déterminant unité. Comment la théorie élaborée dans ce chapitre (la QCD) est-elle
+modifiée?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Le groupe <span class="m">\(U(3)\)</span> peut être vu comme <span class="m">\(SU(3)\times U(1)\)</span>, c’est-à-dire que toute transformation appartenant à <span class="m">\(U(3)\)</span> peut être vue comme le
+produit d’une transformation appartenant à <span class="m">\(SU(3)\)</span>, multipliée par un facteur de phase <span class="m">\(\er ^{i\t }\)</span> constituant un élément du
+groupe <span class="m">\(U(1)\)</span>. Le générateur <span class="m">\(T_0\)</span> associé à la transformation de phase est simplement la matrice identité. Il commute donc
+avec les 8 générateurs de <span class="m">\(SU(3)\)</span>. De ce fait, la composante correspondante de <span class="m">\(F_{\mu \nu }\)</span> (appelons-la logiquement <span class="m">\(F^0_{\mu \nu }\)</span>) n’est pas
+couplée aux 8 autres composantes. Il n’y a donc pas nécessité pour la constante de couplage <span class="m">\(g\)</span> d’être la même pour
+la composante <span class="m">\(U(1)\)</span> de la transformation que pour les autres. On a donc affaire à deux théories séparées : la partie <span class="m">\(SU(3)\)</span> et la
+partie <span class="m">\(U(1)\)</span>. Cette dernière pourrait simplement être l’électromagnétisme, appliqué aux quarks, ce qu’elle est en
+réalité.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x101-172015r7"></a>
+<a id="x101-172016x7"></a>
+<p><span class="boite-num">Problème 17.7</span> Transformations de jauge distinctes pour leptons et quarks
+</p>
+</div>
+<p>Qu’arriverait-il si on décrétait que la transformation de jauge électromagnétique sur les leptons n’était pas la
+                                                                                         
+                                                                                         
+même que sur les quarks, c’est-à-dire qu’au fond ces deux transformations sont indépendantes?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>L’Univers serait très différent! Il faudrait alors deux copies de l’électromagnétisme : une pour les
+leptons, une autre pour les quarks (et donc pour les hadrons en général). De ce fait, les électrons
+n’interagiraient pas électriquement avec les quarks (donc pas d’atomes, en passant). De plus, la neutralité
+électrique de chaque famille de particules élémentaires ne serait pas respectée, ce qui cause d’autres
+problèmes.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x101-172017r8"></a>
+<a id="x101-172018x8"></a>
+<p><span class="boite-num">Problème 17.8</span> Couplage de Yukawa d’un scalaire coloré
+</p>
+</div>
+<p>Supposons qu’il existe une particule scalaire portant les mêmes couleurs que les quarks (<span class="m">\(R,G,B\)</span>). Le champ
+correspondant serait noté <span class="m">\(\phi _i\)</span>, où <span class="m">\(i\)</span> est l’indice de couleur.
+</p><p><span class="partie">A</span> Écrivez un lagrangien possible de type Yukawa qui couple cette particule à deux quarks de saveurs différentes,
+par exemple <span class="m">\(u\)</span> et <span class="m">\(d\)</span>, et qui soit à la fois invariant de Lorentz et neutre en couleur. Indice : utilisez le spineur conjugué
+de charge <span class="m">\(\psi ^c\)</span> d’un des deux quarks.
+</p><p><span class="partie">B</span> Quelles sont la charge électrique de la particule <span class="m">\(\phi \)</span> et sa représentation de couleur (triplet ou antitriplet)?
+</p><p><span class="partie">C</span> Montrez qu’un couplage de ce type est identiquement nul si les deux quarks sont de la même
+saveur.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Un choix possible est </p><div class="equation">\begin{equation*} \Lcal = -g\eps _{ijk}\phi _i\bar u^c_j d_k + \mbox {c.h.} \end{equation*}</div>
+<p>Notez le conjugué de charge sur le second champ. En effet, lors d’une transformation de couleur, les champs de
+quarks se transforment comme <span class="m">\(u_k\to U_{kn}u_n\)</span> et <span class="m">\(d_k\to U_{kn}d_n\)</span>, donc <span class="m">\(\bar u_j\to U^*_{jm}\bar u_m\)</span> et, comme <span class="m">\(\psi ^c = \Ccal \psib ^T\)</span>, <span class="m">\(u^c_j\to U^*_{jm}u^c_m\)</span>. Il s’ensuit que <span class="m">\(\bar u^c_j\to U_{jm}\bar u^c_m\)</span>. Si on suppose que <span class="m">\(\phi \)</span> se transforme comme les
+quarks, on a donc </p><div class="equation">\begin{equation*} \phi _i\to U_{il}\phi _l \Quad d_k\to U_{kn}d_n \Quad \bar u^c_j\to U_{jm}\bar u^c_m \end{equation*}</div>
+<p>Ensuite, </p><div class="equation">\begin{equation*} \Lcal ' = -g\eps _{ijk}U_{il}U_{jm}U_{kn}\phi _l\bar u^c_m d_n + \mbox {c.h.} = -g\eps _{lmn}(\det U)\phi _l\bar u^c_m d_n + \mbox {c.h.} = \Lcal \end{equation*}</div>
+<p>car <span class="m">\(\det U=1\)</span> dans <span class="m">\(SU(3)\)</span>. Notez que sans le conjugué de charge, on aurait plutôt <span class="m">\(\bar u_j\to U^*_{jm}\bar u_m\)</span>, ce qui gâche l’invariance de couleur, car la
+formule du déterminant ne peut plus alors être utilisée. Plus généralement, un produit <span class="m">\(\phi _i\bar u_j d_k\)</span> contient un antitriplet et
+deux triplets, et on ne peut en tirer aucune combinaison invariante. Quant à l’invariance de Lorentz, elle
+découle de ce que <span class="m">\(\bar u^c\)</span> se transforme comme <span class="m">\(\psib \)</span>, de sorte que <span class="m">\(\bar u^c d\)</span> est un scalaire de Lorentz, au même titre que
+<span class="m">\(\psib \psi \)</span>.
+                                                                                         
+                                                                                         
+</p><p>Ce lagrangien n’est cependant pas le seul possible. On peut aussi utiliser la structure pseudoscalaire <span class="m">\(\bar u^c_j\g ^5 d_k\)</span>, ou, de
+manière équivalente, coupler séparément les composantes gauche et droite : </p><div class="equation">\begin{equation*} \Lcal = -\eps _{ijk}\phi _i\,\bar u^c_j\left (g_L P_L + g_R P_R\right ) d_k + \mbox {c.h.} \Quad P_{L,R} = \hff (1\mp \g ^5) \end{equation*}</div>
+<p>En revanche, la combinaison <span class="m">\(\bar d^c_j u_k\)</span> n’est pas nouvelle : on montre (voir la dernière partie) que <span class="m">\(\bar u^c_j d_k = \bar d^c_k u_j\)</span>, de sorte que <span class="m">\(\eps _{ijk}\phi _i\bar d^c_j u_k = -\eps _{ijk}\phi _i\bar u^c_j d_k\)</span>. Enfin,
+le même champ <span class="m">\(\phi \)</span> pourrait se coupler à d’autres paires de saveurs de même charge totale (<span class="m">\(u\)</span> et <span class="m">\(s\)</span>, <span class="m">\(c\)</span> et <span class="m">\(d\)</span>,
+etc.).
+</p><p><span class="partie">B</span> La charge électrique de <span class="m">\(\phi \)</span> découle de l’invariance du lagrangien par une transformation de phase
+électromagnétique <span class="m">\(\psi \to \er ^{-iQ\alpha }\psi \)</span>, où <span class="m">\(Q\)</span> est la charge du champ. Comme <span class="m">\(\bar u^c = u^T\Ccal \)</span> (voir la dernière partie), le champ <span class="m">\(\bar u^c\)</span> se transforme
+comme <span class="m">\(u\)</span> et non comme <span class="m">\(\bar u\)</span> : <span class="m">\(\bar u^c\to \er ^{-iQ_u\alpha }\bar u^c\)</span>. Le produit <span class="m">\(\bar u^c d\)</span> porte donc la phase <span class="m">\(\er ^{-i(Q_u+Q_d)\alpha }\)</span>, qui doit être compensée par celle de <span class="m">\(\phi \)</span>. Donc
+</p><div class="equation">\begin{equation*} Q_\phi = -(Q_u+Q_d) = -\left (\frac 23-\frac 13\right ) = -\frac 13 \end{equation*}</div>
+<p>En termes de processus, le terme <span class="m">\(\phi \,\bar u^c d\)</span> annihile simultanément un <span class="m">\(\phi \)</span>, un quark <span class="m">\(u\)</span> et un quark <span class="m">\(d\)</span> (ou crée les
+antiparticules correspondantes), ce qui exige bien <span class="m">\(Q_\phi +Q_u+Q_d=0\)</span>. La particule <span class="m">\(\phi \)</span> porte en outre le nombre baryonique
+<span class="m">\(-\frac 23\)</span>.
+</p><p>Quant à la couleur, <span class="m">\(\phi _i\)</span> se transforme comme un triplet (<span class="m">\(\phi \to U\phi \)</span>), comme les quarks, ce qui est conforme à l’énoncé : les trois
+champs du produit <span class="m">\(\eps _{ijk}\phi _i\bar u^c_jd_k\)</span> sont des triplets, et <span class="m">\(3\otimes 3\otimes 3\)</span> contient un singulet, comme dans un baryon. L’antiparticule de <span class="m">\(\phi \)</span> (champ <span class="m">\(\phi ^*\)</span>)
+est un antitriplet de charge <span class="m">\(+\frac 13\)</span> : elle a les nombres quantiques d’un diquark <span class="m">\(ud\)</span> et peut se désintégrer en <span class="m">\(u+d\)</span>, alors que <span class="m">\(\phi \)</span> peut
+se désintégrer en <span class="m">\(\bar u+\bar d\)</span>.
+</p><p><span class="partie">C</span> Avec <span class="m">\(\Ccal = i\g ^2\g ^0\)</span> et <span class="m">\(\psi ^c = \Ccal \psib ^T = i\g ^2\psi ^*\)</span>, on trouve <span class="m">\(\psib ^c = (\psi ^c)^\dg \g ^0 = \psi ^T\Ccal \)</span>. La matrice <span class="m">\(\Ccal \)</span> est antisymétrique : <span class="m">\(\Ccal ^T = -\Ccal \)</span>. Pour deux champs de Dirac <span class="m">\(\psi \)</span> et <span class="m">\(\chi \)</span> quelconques (indices
+spinoriels <span class="m">\(a,b\)</span>), l’anticommutation des opérateurs de champ fermioniques donne </p><div class="equation">\begin{equation*} \psib ^c\chi = \psi _a\Ccal _{ab}\chi _b = -\chi _b\Ccal _{ab}\psi _a = \chi _b\Ccal _{ba}\psi _a = \bar \chi ^c\psi \end{equation*}</div>
+<p>(les composantes du champ, et non de son conjugué, anticommutent exactement). Si les deux quarks sont de la
+même saveur, <span class="m">\(\psi _j\)</span> et <span class="m">\(\chi _k\)</span> sont deux composantes de couleur du même champ <span class="m">\(\psi \)</span>, et ce résultat devient <span class="m">\(\psib ^c_j\psi _k = \psib ^c_k\psi _j\)</span> : le produit est
+symétrique en <span class="m">\((j,k)\)</span>. Sa contraction avec le tenseur antisymétrique <span class="m">\(\eps _{ijk}\)</span> est donc nulle : </p><div class="equation">\begin{equation*} \eps _{ijk}\phi _i\psib ^c_j\psi _k = 0 \end{equation*}</div>
+<p>Le même argument s’applique à la structure pseudoscalaire, car <span class="m">\(\Ccal \g ^5\)</span> est aussi antisymétrique (<span class="m">\(\g ^5\)</span> commute avec <span class="m">\(\g ^2\g ^0\)</span>, et <span class="m">\((\g ^5)^T=\g ^5\)</span>
+dans la représentation de Dirac), et donc aussi aux couplages chiraux <span class="m">\(\psib ^c_jP_{L,R}\psi _k\)</span>. Seules les structures <span class="m">\(\Ccal \g ^\mu \)</span> et <span class="m">\(\Ccal \s ^{\mu \nu }\)</span>, qui sont
+symétriques, survivraient, mais elles ne forment pas des scalaires de Lorentz et ne peuvent pas être couplées à un
+champ scalaire sans dérivée. Un couplage de Yukawa d’un scalaire triplet de couleur à deux quarks requiert donc
+deux saveurs différentes.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse83.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="renormalisation-complet.html">← 16. Corrections radiatives et renormalisation</a><a class="apres" href="CPT-complet.html">18. Les symétries P, C et T →</a></nav>
+</main>
+</div>
+</body>
+</html>

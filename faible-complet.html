@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>21. L’interaction faible – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a><ol><li><a href="#emission-beta"><b>A</b> Émission bêta</a></li><li><a href="#premiere-theorie-de-linteraction-faible"><b>B</b> Première théorie de l’interaction faible</a></li><li><a href="#brisure-de-la-parite-par-linteraction-faible"><b>C</b> Brisure de la parité par l’interaction faible</a></li><li><a href="#theorie-va"><b>D</b> <span>Théorie V\(-\)A</span></a></li><li><a href="#problemes14"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="faible.html">Une page par section</a></p></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<h1><a id="linteraction-faible"></a><a id="x118-22700021"></a><span class="num">21</span> L’interaction faible</h1>
+
+
+
+
+
+
+
+
+
+                                                                                         
+                                                                                         
+<div class="footnotes"></div> 
+<a id="tailtch21.html"></a>  
+ 
+
+<details class="section" open><summary><h2 id="emission-beta"><span class="num">A</span>   <a id="x119-228000A"></a>Émission bêta</h2></summary>
+
+
+<p>La première manifestation de l’interaction faible en physique subatomique fut l’émission bêta, c’est-à-dire la
+désintégration d’un noyau instable avec émission d’un électron. L’émission bêta a longtemps été un mystère, du
+fait que, contrairement à l’émission alpha ou gamma, l’énergie du rayon bêta n’est pas constante, mais suit plutôt
+un spectre continu (voir Fig. <a href="#fig-21.1">21.1</a>). Ce comportement est incompréhensible si on suppose que la désintégration
+n’implique que deux produits : l’électron et le noyau final. En effet, la conservation de l’énergie et de la quantité
+de mouvement entraine forcément que, dans une désintégration à deux corps, les deux produits ont des énergies
+bien définies dans le référentiel du noyau initial. Un paradoxe tout aussi important est la non-conservation du
+moment cinétique : en effet, les noyaux initial et final ont tous les deux un spin entier ou tous les deux un spin
+demi-entier, alors que l’électron a un spin <span class="m">\(\frac 12\)</span>, ce qui est incompatible avec les règles d’addition du moment
+cinétique.
+</p>
+<figure class="dessous" id="fig-21.1"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/beta_spectrum_Ellis.svg" alt="Figure 21.1 – Spectre d’énergie des rayons bêta (électrons) émis par le radium. Tiré de C.D. Ellis and WA Wooster, Proceedings of the Royal Society of London. Series A 117 (1927) 109–123." loading="lazy" style="width:27.3em;aspect-ratio:311.635/223.076"><a id="x119-228001r1"></a>
+
+<figcaption><span class="fig-num"> Figure 21.1 – </span><span class="content">Spectre d’énergie des rayons bêta (électrons) émis par le radium. Tiré de C.D. Ellis and WA Wooster, Proceedings of the
+ Royal Society of London. Series A <strong>117 </strong>(1927) 109–123.                                                    </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>La solution à ce paradoxe fut proposée par Pauli en 1930 : la désintégration bêta est en réalité un processus à trois
+corps, dont l’un est une particule électriquement neutre de spin <span class="m">\(\frac 12\)</span> et de très faible masse que Fermi appela <em>neutrino</em>.
+Cette particule est normalement non détectée, car elle n’interagit que très faiblement avec les nucléons et
+les électrons. Les vies moyennes relativement longues associées à l’émission bêta (par rapport à
+l’émission gamma) s’expliquent justement par la faiblesse de l’interaction responsable du processus. Cette
+interaction, qui n’a rien à voir avec la force nucléaire, est justement connue sous le nom d’<em>interaction
+faible</em>. <span class="marge">Prob. <a href="desintegration-F.html#x29-39002x1">5.1</a></span> <span class="marge">Chap. <a href="neutrinos.html#physique-des-neutrinos">24</a></span> La répartition de l’énergie entre l’électron et le neutrino dépend de l’angle
+entre les deux particules, qui est variable. Ceci explique le spectre d’énergie continu de l’électron.
+Il faudra attendre les années 1950 avant que des signes plus tangibles du neutrino en confirment
+l’existence.
+</p><p>Une forme simple d’émission bêta est la désintégration du neutron libre : </p><div class="equation"><a id="x119-228002r1"></a>\begin{equation} n \to p + e^- + \nubar _e \Quad (\tau ={886\,\mathrm{s}}) \tag{21.1}\end{equation}</div>
+<p>Ce processus implique 4 particules : le neutron, le proton, l’électron et le neutrino. Un processus équivalent peut
+se produire lors d’une réaction, par exemple </p><div class="equation"><a id="x119-228003r2"></a>\begin{equation} p + e^- \leftrightarrow n + \nu _e \tag{21.2}\end{equation}</div>
+<p>Lorsqu’une particule participe à un processus dans un état initial, un autre processus est possible
+dans lequel l’antiparticule existe dans l’état final, ou vice-versa. Ainsi, la réaction <span class="m">\(n + \nu _e \to p + e^-\)</span> correspond à la
+désintégration <span class="m">\(n \to p + e^- + \nubar _e\)</span>, où le neutrino initial est devenu un antineutrino dans l’état final. De même, ce pourrait
+être l’électron qui change de rôle et on pourrait en principe observer la désintégration du proton
+</p><div class="equation"><a id="x119-228004r3"></a>\begin{equation} p \to n + e^+ + \nu _e \tag{21.3}\end{equation}</div>
+<p>sauf, évidemment, que la masse du neutron est plus élevée que celle du proton et donc ce processus est impossible
+par conservation de l’énergie. Par contre, il se produit dans certains noyaux instables, dont la structure altère le
+bilan énergétique, et est dans ce cas appelé <em>émission </em><span class="m">\(\beta ^+\)</span>.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse97.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="premiere-theorie-de-linteraction-faible"><span class="num">B</span>   <a id="x120-229000B"></a>Première théorie de l’interaction faible</h2></summary>
+
+
+<p>La première théorie de l’interaction faible a été proposée par E. <span class="nom">Fermi </span>en 1933. Elle est basée sur le lagrangien
+d’interaction suivant : </p><div class="equation" id="eq-eq-Fermifaible"><a id="x120-229001r4"></a>\begin{equation} \Lcal _I = {2\sqrt 2 G_F}\left \{ (\bar p\g ^\mu n)(\bar e\g _\mu \nu ) + (\bar n\g ^\mu p)(\bar \nu \g _\mu e) \right \} \tag{21.4}\end{equation}</div>
+<p>où nous avons défini <span class="m">\(\g _\mu = g_{\mu \nu }\g ^\nu \)</span>. Dans cette expression, les symboles <span class="m">\(p\)</span>, <span class="m">\(n\)</span>, <span class="m">\(e\)</span> et <span class="m">\(\nu \)</span> désignent des spineurs de Dirac décrivant
+respectivement un proton, un neutron, un électron et un neutrino. Le deuxième terme est le conjugué complexe
+du premier. Cette théorie fut la première où le concept de création et d’annihilation de particules matérielles fit
+son apparition.
+</p><p>Ce lagrangien d’interaction mène aux vertex suivants : </p><div class="equation"><a id="x120-229002r5"></a>\begin{equation} \style{background:url('figs/4Fermi.svg') center/contain no-repeat}{\Space{19.1em}{4.29em}{3.79em}} \tag{21.5}\end{equation}</div>
+<p>De manière équivalente, on pourrait remplacer le proton par un quark <span class="m">\(u\)</span> et le neutron par un quark <span class="m">\(d\)</span> (les deux autres
+quarks du nucléon ne jouant aucun rôle dans le processus). La désintégration <span class="m">\(\beta \)</span> s’explique dans cette théorie par un
+diagramme de Feynman simple avec un neutron comme état initial et un proton, un électron et un antineutrino
+dans l’état final. La constante de couplage <span class="m">\(G_F\)</span>, appelée constante de couplage de Fermi, a les unités d’une masse
+inverse au carré, et vaut </p><div class="equation"><a id="x120-229003r6"></a>\begin{equation} G_F = {1{,}166\,39\times 10^{-5}\,\mathrm{GeV^{-2}}} \tag{21.6}\end{equation}</div>
+<p>La théorie de Fermi, cependant, ne brise pas la parité et donc ne peut pas bien représenter tous les processus
+causés par l’interaction faible, en particulier les processus dans lesquels la polarisation des particules n’est pas
+moyennée.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse98.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="brisure-de-la-parite-par-linteraction-faible"><span class="num">C</span>   <a id="x121-230000C"></a>Brisure de la parité par l’interaction faible</h2></summary>
+
+
+<p>L’une des propriétés les plus remarquables de l’interaction faible est qu’elle ne respecte pas la symétrie de parité.
+Cette propriété est apparue premièrement dans la désintégration (faible) des kaons. Les kaons peuvent se
+désintégrer parfois en des produits ayant une parité paire, parfois en des produits ayant une parité impaire, ce qui
+contredit la loi de conservation de la parité. Tsung-Dao <span class="nom">Lee </span>(1926/2024) et Chen-Ning <span class="nom">Yang </span>(1922/2025) ont
+proposé que l’interaction faible brisait peut-être la parité. Une expérience menée par Mme Chien-Shiung <span class="nom">Wu </span>en
+1956 confirma cette hypothèse.
+</p>
+<figure class="dessous" id="fig-21.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/parite.svg" alt="Figure 21.2 – Schéma de l’expérience de Wu sur la violation de la parité. À gauche, le schéma direct; au centre, celui obtenu par inversion de l’espace; à droite, celui obtenu du précédent par une rotation de \(180\mathrm {{}^\circ }\)." loading="lazy" style="width:32.7em;aspect-ratio:363.255/138.041"><a id="x121-230001r2"></a>
+
+<figcaption><span class="fig-num"> Figure 21.2 – </span><span class="content">Schéma de l’expérience de Wu sur la violation de la parité. À gauche, le schéma direct; au centre, celui obtenu par inversion
+ de l’espace; à droite, celui obtenu du précédent par une rotation de <span class="m">\(180\mathrm {{}^\circ }\)</span>.                                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<figure class="cote" id="fig-21.3"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/Wu.svg" alt="Figure 21.3 – Résultats de l’expérience de Wu. Avant que le système nucléaire ne se réchauffe, le nombre de rayons bêta détectés dépend de l’orientation du spin nucléaire. [Illustration tirée de : C.S. Wu et al., Phys. Rev. 105, 1413 (1957). (Tous droits réservés)]" loading="lazy" style="width:27.3em;aspect-ratio:1037/591"><a id="x121-230002r3"></a>
+
+<figcaption><span class="fig-num"> Figure 21.3 – </span><span class="content">Résultats de l’expérience de Wu. Avant que le système nucléaire ne se réchauffe, le nombre de rayons bêta détectés
+ dépend de l’orientation du spin nucléaire.  [Illustration tirée de : <a href="https://journals.aps.org/pr/abstract/10.1103/PhysRev.105.1413">C.S. Wu et al., Phys. Rev. 105, 1413 (1957).</a> (Tous droits réservés)]          </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Dans cette expérience, on étudie la désintégration d’un noyau de <span class="m">\({}^{60}{\rm Co}\) </span>en présence d’un champ magnétique :
+</p><div class="equation"><a id="x121-230003r7"></a>\begin{equation} {}^{60}{\rm Co} \to {}^{60}{\rm Ni} + e^- + \nubar + 2\gamma \tag{21.7}\end{equation}</div>
+<p>Le champ magnétique permet d’imposer au noyau de cobalt une orientation fixe de son spin, pourvu que la température soit
+suffisamment basse pour que l’orientation du spin ne soit pas désordonnée par les fluctuations thermiques. Ceci
+nécessite des températures de l’ordre de \(10\) \(\mathrm {mK}\) et un processus de désaimantation adiabatique, nouveau pour l’époque.
+L’émission bêta résulte en un état excité du noyau de nickel, qui retourne à son état fondamental en émettant deux
+rayons gamma. Comme l’émission gamma est régie par l’interaction électromagnétique, la parité est conservée
+lors de ce processus et la dépendance angulaire de l’émission gamma, qui n’est pas isotrope en raison des
+règles de sélection associées aux spins des noyaux, peut servir de contrôle du degré de polarisation des spins
+nucléaires.
+</p><p>Considérons maintenant le schéma de la fig. <a href="#fig-21.2">21.2</a>. À gauche, on détecte les électrons <span class="m">\(e\) </span>à un certain angle par
+rapport à la polarisation <span class="m">\(\mathbf {S}\)</span>, elle-même déterminée par le champ magnétique appliqué. Au centre, on applique une
+inversion de l’espace, qui n’affecte pas <span class="m">\(\mathbf {S}\)</span>, mais inverse la direction des électrons. À droite, on applique une rotation
+ordinaire de <span class="m">\(180\mathrm {{}^\circ }\) </span>qui ramène les électrons dans la même direction qu’avant, mais inverse le spin. En pratique, on
+procède à l’inversion du spin en changeant le sens du champ magnétique appliqué. La situation à droite devrait
+mener au même taux de détection d’électrons que celle de gauche si la parité était conservée. Par contre, si
+l’interaction faible ne conserve pas la parité, les deux situations sont physiquement différentes et le taux de
+détection sera différent. C’est effectivement ce qui est observé (voir Fig.<a href="#fig-21.3">21.3</a>). Notons cependant que le taux de
+détection des rayons gamma dans une direction donnée (le contrôle) sera le même avant et après l’inversion du
+spin.
+                                                                                         
+                                                                                         
+</p>
+
+<a id="tailtse99.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="theorie-va"><span class="num">D</span>   <a id="x122-231000D"></a>Théorie V<span class="m">\(-\)</span>A</h2></summary>
+
+
+<p>E.C.G. <span class="nom">Sudarshan </span>et R. <span class="nom">Marshak </span>(1958) ont formé les quadricourants à caractère polaire et axial suivants :
+</p><div class="equation"><a id="x122-231001r8"></a>\begin{equation} \bar p\g ^\mu n\qquad \bar p\g ^\mu \g ^5 n \qquad \bar e\g ^\mu \nu \qquad \bar e\g ^\mu \g ^5\nu \tag{21.8}\end{equation}</div>
+<p>et ont proposé le lagrangien suivant pour l’interaction faible : </p><div class="equation"><a id="x122-231002r9"></a>\begin{equation} \Lcal = {G_F\over \sqrt 2} (\bar p\g ^\mu n - \bar p\g ^\mu \g ^5 n)(\bar e\g _\mu \nu - \bar e\g _\mu \g ^5\nu ) + \ch \tag{21.9}\end{equation}</div>
+<p>appelé communément V<span class="m">\(-\)</span>A, car il provient de la soustraction d’un vecteur axial (A) d’un vecteur polaire (V). Ce
+lagrangien peut aussi être vu comme un couplage identique à celui qui apparait dans la théorie de Fermi, mais
+seulement avec la composante gauche du neutron et du neutrino : </p><div class="equation"><a id="x122-231003r10"></a>\begin{equation} \Lcal = 2\sqrt 2 G_F (\bar p\g ^\mu n_L)(\bar e\g _\mu \nu _L) + \ch \tag{21.10}\end{equation}</div>
+<p>La théorie V<span class="m">\(-\)</span>A corrige les imperfections de la théorie de Fermi, c’est-à-dire qu’elle contient une brisure
+explicite de la parité, et est conforme à tous les phénomènes impliquant l’interaction faible connus à
+l’époque.<span class="footnote-mark"><a href="#fn1x21" id="fn1x21-bk"><sup class="textsuperscript">1</sup></a></span><a id="x122-231004f1"></a>
+
+</p>
+<p><span class="paragraphHead" id="insuffisance-de-la-theorie-va"> <a id="x122-232000"></a><strong>Insuffisance de la théorie V</strong><span class="m">\(-\)</span><strong>A</strong></span>
+La théorie V–A, comme la théorie de Fermi originale, ne peut pas être considérée comme une théorie
+fondamentale de l’interaction faible. La raison en est qu’elle n’est pas renormalisable. Autrement dit, tous les
+calculs perturbatifs qui sont faits au-delà de l’ordre le plus bas n’ont pas de sens. L’une des conséquences de ce
+fait, assez simple à démontrer, est la violation de l’unitarité. Expliquons. Considérons la section efficace pour la
+diffusion par interaction faible entre un électron et un neutrino. Ce processus doit être très peu probable. Dans le
+référentiel du centre d’impulsion des deux particules, la section efficace doit être proportionnelle à <span class="m">\(|\Mcal |^2/E^2\)</span>, où <span class="m">\(\Mcal \)</span> est
+l’amplitude du processus et <span class="m">\(E\)</span> la masse invariante des réactants (voir Prob. <a href="collisions-E.html#x35-50026x3">6.3</a>). L’amplitude <span class="m">\(\Mcal \)</span> est sans unités et, au
+premier ordre de la théorie des perturbations, doit être proportionnelle à <span class="m">\(G_F\)</span>, qui a les unités <span class="m">\([E]^{-2}\)</span>. L’amplitude doit donc
+aussi être proportionnelle à <span class="m">\(E^2\)</span>, et donc la section efficace doit être proportionnelle à <span class="m">\(E^4/E^2 = E^2\)</span>. En somme, l’amplitude
+doit croitre comme le carré <span class="m">\(s\)</span> de la masse invariante. Ceci signifie que la section efficace va croitre
+sans borne avec l’énergie, ce qui est absurde. À un moment donné, la probabilité de collision d’un
+électron avec un neutrino sera plus grande que un! C’est ce qu’on appelle une violation de l’unitarité,
+en somme une non-conservation de la probabilité. Le problème est que les ordres supérieurs de la
+théorie des perturbations devraient être inclus, et qu’ils ne peuvent l’être parce que la théorie n’est pas
+renormalisable.
+</p><p>Résumons ici les propriétés les plus notables de l’interaction faible :
+                                                                                         
+                                                                                         
+     </p><ol><li>Elles affectent toutes les particules matérielles connues.
+     </li><li>Leur portée est très courte, et leur intensité est très faible.
+     </li><li>Elles peuvent changer la saveur des quarks. Par exemple, les particules comportant un quark <span class="m">\(s\)</span> se
+     désintègrent par interaction faible.
+     </li><li>Elles ne respectent pas l’invariance par inversion de l’espace (parité).</li></ol>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>L’émission   bêta   présente   un   spectre   d’énergie   <em>continu   </em>(fig. <a href="#fig-21.1">21.1</a>),   incompatible   avec   une
+     désintégration à deux corps, et un bilan de moment cinétique impossible, les noyaux initial et final
+     ayant des spins de même parité alors que l’électron a un spin <span class="m">\(\hf \)</span>. <span class="nom">Pauli </span>résolut les deux paradoxes en
+     1930 en postulant un troisième produit neutre de spin <span class="m">\(\hf \)</span> et de très faible masse, le <em>neutrino </em>: le partage
+     variable de l’énergie explique le spectre continu, et la faiblesse de l’interaction responsable explique
+     les longues vies moyennes.
+     </li><li>Toute  particule  d’un  état  initial  peut  être  remplacée  par  son  antiparticule  dans  l’état  final  :  la
+     désintégration du neutron libre, la capture <span class="m">\(p+e^-\to n+\nu _e\)</span> et l’émission <span class="m">\(\beta ^+\)</span> ne sont que des versions différentes du
+     même processus – cette dernière n’étant possible que dans un noyau, dont la structure altère le bilan
+     énergétique.
+     </li><li>La première théorie, due à <span class="nom">Fermi </span>en 1933, repose sur le lagrangien à quatre fermions (<a href="#eq-eq-Fermifaible">21.4</a>), où pour
+     la première fois des particules de matière sont créées et annihilées. La constante <span class="m">\(G_F={1{,}166\times 10^{-5}\,\mathrm{GeV^{-2}}}\)</span> a les unités d’une
+     masse inverse au carré. Cette théorie ne brise cependant pas la parité et ne peut donc décrire les
+     processus où la polarisation n’est pas moyennée.
+     </li><li>Or l’interaction faible viole la parité. L’indice vint des kaons, qui se désintègrent tantôt vers des
+     produits de parité paire, tantôt impaire; <span class="nom">Lee </span>et <span class="nom">Yang </span>en firent l’hypothèse, et l’expérience de <span class="nom">Wu</span>
+     (1956) la confirma. Dans un <span class="m">\({}^{60}\)</span>Co polarisé à <span class="m">\(\sim {10\,\mathrm{mK}}\)</span>, on compare le taux d’électrons émis avant et après
+     inversion du champ magnétique (fig. <a href="#fig-21.2">21.2</a>) : la parité conservée les rendrait égaux, et ils ne le sont
+     pas (fig. <a href="#fig-21.3">21.3</a>). L’émission gamma qui suit, régie par l’électromagnétisme, sert de contrôle du degré
+     de polarisation.
+     </li><li><span class="nom">Sudarshan </span>et <span class="nom">Marshak </span>(1958) construisirent alors la théorie V<span class="m">\(-\)</span>A, qui soustrait un courant axial d’un
+     courant polaire. De façon équivalente, c’est le couplage de Fermi restreint aux seules composantes
+     <em>gauches </em>du neutron et du neutrino. Elle contient donc une violation explicite de la parité et rendait
+     compte de tous les phénomènes faibles connus.
+     </li><li>Elle n’est cependant pas fondamentale, faute d’être renormalisable : aucun ordre au-delà du premier
+                                                                                         
+                                                                                         
+     n’y a de sens. La conséquence la plus visible est une violation de l’<em>unitarité</em>. L’analyse dimensionnelle
+     suffit à la voir : <span class="m">\(\Mcal \)</span> étant sans unités et proportionnelle à <span class="m">\(G_F\)</span>, elle doit croitre comme <span class="m">\(E^2\)</span>, si bien que la section
+     efficace <span class="m">\(\s \sim |\Mcal |^2/E^2\)</span> croit comme <span class="m">\(E^2\)</span> – sans borne, jusqu’à une probabilité supérieure à un.
+     </li><li>En résumé, les interactions faibles affectent toutes les particules de matière, sont de très courte
+     portée et de très faible intensité, peuvent changer la saveur des quarks, et ne respectent pas la parité.</li></ol>
+</div>
+
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x122-231005xD"></a><span class="note-num"><a href="#fn1x21-bk" id="fn1x21">1.</a></span>La théorie V<span class="m">\(-\)</span>A est souvent attribuée à Feynman et Gell-Mann, mais ceux-ci ont plus contribué à sa propagation, alors que Sudarshan et
+Marshak en sont les véritables auteurs.</p></aside> 
+                                                              </div> 
+<a id="tailtse100.html"></a>  
+ 
+</details>
+<details class="section" open><summary><h2 id="problemes14"><span class="num">E</span>   <a id="x123-233000E"></a>Problèmes</h2></summary>
+
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x123-233001r1"></a>
+<a id="x123-233002x1"></a>
+<p><span class="boite-num">Problème 21.1</span> Formules des traces avec <span class="m">\(\g ^5\)</span>
+</p>
+</div>
+<p>Appliquer la théorie <span class="m">\(V-A\)</span> requiert de calculer des traces de matrices de Dirac impliquant la matrice <span class="m">\(\g ^5\)</span>. Démontrez que
+</p><div class="equation">\[\begin{aligned} &amp;\tr (\g ^5\g ^\mu ) = 0 &amp;\qquad&amp; \tr (\g ^5\g ^\mu \g ^\nu ) = 0 \\ &amp;\tr (\g ^5\g ^\mu \g ^\nu \g ^\rho ) = 0 &amp;\qquad&amp; \tr (\g ^5\g ^\mu \g ^\nu \g ^\rho \g ^\lambda ) = 4i\epsilon ^{\mu \nu \rho \lambda } \end{aligned}\]</div>
+<details class="solution"><summary>Solution</summary>
+<p>On utilise les propriétés (<a href="CPT-B.html#eq-eq-gamma5prop">18.9</a>), <span class="m">\(\{\g ^5,\g ^\mu \}=0\)</span> et <span class="m">\((\g ^5)^2=1\)</span>, la relation <span class="m">\(\{\g ^\mu ,\g ^\nu \} = 2g^{\mu \nu }\)</span>, la propriété cyclique de la trace et la définition <span class="m">\(\g ^5 = i\g ^0\g ^1\g ^2\g ^3\)</span>. Notons aussi que <span class="m">\(\tr \g ^5 = 0\)</span>
+(dans la représentation chirale, <span class="m">\(\g ^5 = \mathrm {diag}(-1,-1,1,1)\)</span>).
+
+</p>
+<p><span class="paragraphHead" id="nombre-impair-de-matrices-"> <a id="x123-234000"></a><strong>Nombre impair de matrices </strong><span class="m">\(\g ^\mu \)</span><strong>.</strong></span>
+Soit <span class="m">\(X\)</span> un produit d’un nombre impair <span class="m">\(n\)</span> de matrices <span class="m">\(\g ^\mu \)</span>. Alors <span class="m">\(\g ^5X = (-1)^nX\g ^5 = -X\g ^5\)</span>, et </p><div class="equation">\begin{equation*} \tr (\g ^5X) = \tr \left (\g ^5X(\g ^5)^2\right ) = -\tr \left (\g ^5\g ^5X\g ^5\right ) = -\tr \left (\g ^5X\right ) \end{equation*}</div>
+<p>(on a utilisé la cyclicité de la trace à la dernière étape). Donc <span class="m">\(\tr (\g ^5X)=0\)</span>, ce qui démontre </p><div class="equation">\begin{equation*} \tr (\g ^5\g ^\mu ) = 0 \Quad \tr (\g ^5\g ^\mu \g ^\nu \g ^\rho ) = 0 \end{equation*}</div>
+
+<p><span class="paragraphHead" id="deux-matrices-"> <a id="x123-235000"></a><strong>Deux matrices </strong><span class="m">\(\g ^\mu \)</span><strong>.</strong></span>
+Si <span class="m">\(\mu =\nu \)</span>, alors <span class="m">\(\g ^\mu \g ^\mu = g^{\mu \mu }\)</span> (sans sommation) et <span class="m">\(\tr (\g ^5\g ^\mu \g ^\mu ) = g^{\mu \mu }\tr \g ^5 = 0\)</span>. Si <span class="m">\(\mu \neq \nu \)</span>, choisissons un indice <span class="m">\(\alpha \)</span> différent de <span class="m">\(\mu \)</span> et de <span class="m">\(\nu \)</span>; alors <span class="m">\((\g ^\alpha )^2 = g^{\alpha \alpha } = \pm 1\)</span>, et <span class="m">\(\g ^\alpha \)</span> anticommute avec <span class="m">\(\g ^\mu \)</span>, <span class="m">\(\g ^\nu \)</span> et <span class="m">\(\g ^5\)</span>.
+Donc </p><div class="equation">\begin{align*} \tr (\g ^5\g ^\mu \g ^\nu ) &amp;= g^{\alpha \alpha }\tr (\g ^5\g ^\mu \g ^\nu \g ^\alpha \g ^\alpha ) = -g^{\alpha \alpha }\tr (\g ^\alpha \g ^5\g ^\mu \g ^\nu \g ^\alpha ) \\ &amp;= -g^{\alpha \alpha }\tr (\g ^5\g ^\mu \g ^\nu \g ^\alpha \g ^\alpha ) = -\tr (\g ^5\g ^\mu \g ^\nu ) \end{align*}</div>
+<p>(trois anticommutations, puis la cyclicité). Cette trace est donc nulle aussi.
+                                                                                         
+                                                                                         
+
+</p>
+<p><span class="paragraphHead" id="quatre-matrices-"> <a id="x123-236000"></a><strong>Quatre matrices </strong><span class="m">\(\g ^\mu \)</span><strong>.</strong></span>
+Si deux des indices <span class="m">\(\mu ,\nu ,\rho ,\la \)</span> sont égaux, on peut, à l’aide de la relation d’anticommutation, ramener les deux matrices
+correspondantes côte à côte; chaque anticommutation produit soit un changement de signe, soit
+un terme proportionnel à <span class="m">\(g^{\alpha \b }\)</span> qui ne contient plus que deux matrices <span class="m">\(\g \)</span>. Le produit des deux matrices
+égales se réduit lui aussi à un nombre. Dans tous les cas, on se ramène à des traces du type <span class="m">\(\tr (\g ^5\g ^\alpha \g ^\b )\)</span>, qui sont
+nulles. La trace est donc non nulle seulement si <span class="m">\((\mu ,\nu ,\rho ,\la )\)</span> est une permutation de <span class="m">\((0,1,2,3)\)</span>. Dans ce cas, les quatre
+matrices anticommutent entre elles, de sorte que la trace change de signe lors de l’échange de deux
+indices : elle est complètement antisymétrique, et donc proportionnelle au tenseur de Levi-Civita :
+</p><div class="equation">\begin{equation*} \tr (\g ^5\g ^\mu \g ^\nu \g ^\rho \g ^\la ) = C\,\epsilon ^{\mu \nu \rho \la } \end{equation*}</div>
+<p>Pour trouver la constante <span class="m">\(C\)</span>, il suffit de calculer un cas particulier. Comme <span class="m">\(\g ^5 = i\g ^0\g ^1\g ^2\g ^3\)</span>, on a <span class="m">\(\g ^0\g ^1\g ^2\g ^3 = -i\g ^5\)</span>, et donc </p><div class="equation">\begin{equation*} \tr (\g ^5\g ^0\g ^1\g ^2\g ^3) = -i\tr \left ((\g ^5)^2\right ) = -4i \end{equation*}</div>
+<p>On obtient donc le résultat demandé, </p><div class="equation">\begin{equation*} \tr (\g ^5\g ^\mu \g ^\nu \g ^\rho \g ^\la ) = 4i\epsilon ^{\mu \nu \rho \la } \end{equation*}</div>
+<p>à condition d’adopter la convention <span class="m">\(\epsilon ^{0123} = -1\)</span> (ou, de manière équivalente, <span class="m">\(\epsilon _{0123}=+1\)</span>), puisque le calcul ci-dessus donne <span class="m">\(4i\epsilon ^{0123}=-4i\)</span>. Avec la
+convention opposée, <span class="m">\(\epsilon ^{0123}=+1\)</span>, le résultat s’écrit plutôt <span class="m">\(\tr (\g ^5\g ^\mu \g ^\nu \g ^\rho \g ^\la ) = -4i\epsilon ^{\mu \nu \rho \la }\)</span>. Le signe dépend aussi de la définition de <span class="m">\(\g ^5\)</span>; le choix <span class="m">\(\g ^5 = i\g ^0\g ^1\g ^2\g ^3\)</span> est celui du
+texte.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x123-236001r2"></a>
+<a id="x123-236002x2"></a>
+<p><span class="boite-num">Problème 21.2</span> Théorie de Fermi de l’interaction faible
+</p>
+</div>
+<p><span class="partie">A</span> Partez du lagrangien (<a href="#eq-eq-Fermifaible">21.4</a>) de la théorie de Fermi de l’interaction faible et utilisez la règle d’or pour calculer
+l’amplitude associée au processus suivant : </p><div class="equation">\[ p + e \to n + \nu _e \]</div>
+<p>Utilisez la normalisation discrète des états, comme ce qui a été fait au chapitre <a href="interactions.html#interactions-et-diagrammes-de-feynman">9</a>.
+</p><p><span class="partie">B</span> Utilisez cette amplitude pour justifier l’expression suivante du vertex associé à cette théorie dans les règles de
+Feynman :
+</p>
+<div class="rangee">
+<img src="figs/4Fermi_vertex.svg" alt="Figure" loading="lazy" style="width:7.4em;aspect-ratio:128.423/113.756">
+
+</div>
+<p>(plus un vertex correspondant au processus où les particules finales et initiales sont échangées).
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Le hamiltonien associé au lagrangien de Fermi est </p><div class="equation">\[ H_I = -2\sqrt 2 G_F \int \dr ^3 r \left \{ (\bar p\g ^\mu n)(\bar e\g _\mu \nu ) + (\bar n\g ^\mu p)(\bar \nu \g _\mu e) \right \} \]</div>
+<p>En principe, il faut substituer dans le hamiltonien le développement en opérateurs de création et d’annihilation
+pour chacun des quatre champs de Dirac (<span class="m">\(p\)</span>, <span class="m">\(n\)</span>, <span class="m">\(e\)</span> et <span class="m">\(\nu \)</span>). On obtient alors <span class="m">\(2^4=16\)</span> termes différents, comportant chacun 4
+opérateurs de création ou d’annihilation de particules ou d’antiparticules. Le seul de ces termes qui contribue ici
+est celui qui peut compenser les opérateurs qui créent les états initial et final à partir du vide. Autrement dit, les
+états initial et final sont </p><div class="equation"><a id="x123-236003r229"></a>\begin{equation} |i\R = c^{\dg (p)}(\pv _p,s_p) c^{\dg (e)}(\pv _e,s_e)|0\R \Quad |f\R = c^{\dg (\nu )}(\pv _\nu ,s_\nu )c^{\dg (n)}(\pv _n,s_n)|0\R \tag{S.236}\end{equation}</div>
+
+<p>où le type de particule créée est indiqué entre parenthèses; l’indice <span class="m">\(s_p\)</span> indique la polarisation de spin du proton, etc.
+Le seul terme du hamiltonien qui permet une compensation de tous les opérateurs de création par leur conjugué
+hermitien dans l’élément de matrice <span class="m">\(\L f|H_I|i\R \)</span> est </p><div class="equation"><a id="x123-236004r230"></a>\begin{equation} -{2\sqrt 2 G_F}{1\over \vol } g_{\mu \nu } c^{\dg (n)}(\pv _n,s_n)c^{(p)}(\pv _p,s_p) \bar u(\pv _n,s_n) \g ^\mu u(\pv _p,s_p) c^{\dg (\nu )}(\pv _\nu ,s_\nu ) c^{(e)}(\pv _e,s_e) \bar u(\pv _\nu ,s_\nu ) \g ^\nu u(\pv _e,s_e) \tag{S.237}\end{equation}</div>
+
+<p>Dans le calcul de l’amplitude <span class="m">\(\L f|H_I|i\R \)</span>, les opérateurs disparaissent et il reste simplement le produit des spineurs :
+</p><div class="equation"><a id="x123-236005r231"></a>\begin{equation} \L f|H_I|i\R = -{2\sqrt 2 G_F}{1\over \vol }g_{\mu \nu } [\bar u(\pv _n,s_n) \g ^\mu u(\pv _p,s_p)][\bar u(\pv _\nu ,s_\nu ) \g ^\nu u(\pv _e,s_e)] \tag{S.238}\end{equation}</div>
+
+<p>Il reste à substituer ce que valent les impulsions et les polarisations.
+</p><p><span class="partie">A</span> La solution est immédiate. Le passage à la normalisation relativiste permet d’enlever le facteur de volume et les
+spineurs doivent dorénavant prendre la forme qu’ils ont dans cette normalisation. On doit aussi expliciter les
+indices des spineurs dans les produits : </p><div class="equation">\[ -{2\sqrt 2 G_F} g_{\mu \nu } \bar u_\g (\pv _n,s_n) \g ^\mu _{\g \alpha } u_\alpha (\pv _p,s_p) \bar u_\delta (\pv _\nu ,s_\nu ) \g ^\nu _{\delta \b } u_\b (\pv _e,s_e) \]</div>
+<p>Enfin, le facteur <span class="m">\(-i\)</span> supplémentaire est le même qui apparait dans les règles de Feynman associées aux autres
+théories étudiées jusqu’ici, en particulier celle du champ scalaire.
+</p>
+</details></div>
+                                                                                         
+                                                                                         
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x123-236006r3"></a>
+<a id="x123-236007x3"></a>
+<p><span class="boite-num">Problème 21.3</span> Désintégration du muon
+</p>
+</div>
+<p>Le muon se désintègre par interaction faible en un électron et deux neutrinos : </p><div class="equation">\[ \mu \to \nu _\mu + \bar \nu _e + e \]</div>
+<p>(on peut également considérer la désintégration d’un muon positif en changeant toutes les particules en
+antiparticules).
+</p><p><span class="partie">A</span> Justifiez l’emploi du lagrangien suivant dans le cadre de l’interaction <span class="m">\(V-A\)</span> : </p><div class="equation"><a id="x123-236008r11"></a>\begin{equation} \Lcal = {G_F\over \sqrt 2} g_{\mu \nu } [\bar \mu \g ^\mu (1-\g ^5)\nu _\mu ][\bar \nu _e\g ^\nu (1-\g ^5)e] + \ch \tag{21.11}\end{equation}</div>
+
+<p>où les symboles <span class="m">\(e\)</span>, <span class="m">\(\mu \)</span>, <span class="m">\(\nu _e\)</span> et <span class="m">\(\nu _\mu \)</span> représente les champs de Dirac associés aux particules désignées habituellement par ces
+symboles.
+</p><p><span class="partie">B</span> Expliquez pourquoi les règles de Feynman pour ce processus contiennent l’expression suivante pour le
+vertex :
+</p>
+                                                                                         
+                                                                                         
+<div class="rangee">
+<img src="figs/4Fermi_vertex2.svg" alt="Figure" loading="lazy" style="width:7.4em;aspect-ratio:128.423/113.756">
+
+</div>
+<p>(ainsi qu’une expression correspondante pour le processus où les particules initiales et finales sont
+échangées).
+</p><p><span class="partie">C</span> Calculez l’amplitude <span class="m">\(\mathcal {M}\)</span> associée ainsi que l’amplitude au carré moyenne <span class="m">\(\L |\mathcal {M}|^2\R \)</span>. Les relations de Casimir sont utiles,
+ainsi que les formules de trace impliquant la matrice <span class="m">\(\g ^5\)</span>. Montrez que </p><div class="equation">\[ \L |\mathcal {M}|^2\R = 64 G_F^2 (p_1\cdot p_2)(p_3\cdot p_4) \]</div>
+<p>où les particules impliquées sont numérotées ainsi : <span class="m">\(\mu :1\)</span>, <span class="m">\(\nu _e:2\)</span>, <span class="m">\(\nu _\mu :3\)</span>, <span class="m">\(e:4\)</span>.
+</p><p><span class="partie">D</span> Placez-vous dans le référentiel du muon. Montrez que, dans ce référentiel, </p><div class="equation">\[ \L |\mathcal {M}|^2\R = 32 G_F^2 m_1^2 E_2(m_1-2E_2-m_4^2/m_1) \]</div>
+<p>où <span class="m">\(E_i\)</span> représente l’énergie de la particule n<span class="m">\(^{\rm \underline o}\)</span> <span class="m">\(i\)</span>.
+</p><p><span class="partie">E</span> Dorénavant, vous pouvez négliger la masse de l’électron par rapport à celle du muon. Montrez
+que, dans ce référentiel et dans cette approximation, les énergies <span class="m">\(E_i\)</span> (<span class="m">\(i=2,3,4\)</span>) doivent respecter la contrainte
+<span class="m">\(E_i &lt; m_\mu /2\)</span>.
+</p><p><span class="partie">F</span> Montrez que le taux de désintégration du muon peut s’exprimer ainsi : </p><div class="equation">\[ \Gamma = \frac {G_F^2}{4\pi ^3}m_\mu \int _0^{m_\mu /2} \dr E_4\; E_4^2(m_\mu - \frac 43 E_4) \]</div>
+<p>Indice : la formule générale du taux de désintégration doit être utilisée. Commencez par intégrer sur <span class="m">\(\pv _3\)</span>,
+ensuite sur <span class="m">\(\pv _2\)</span>. En intégrant sur <span class="m">\(\pv _2\)</span>, choisissez l’axe des <span class="m">\(z\)</span> dans la direction de <span class="m">\(\pv _4\)</span> et définissez la variable
+</p><div class="equation">\[ u = \sqrt {E_2^2 + E_4^2 + 2E_2E_4\cos \t } \]</div>
+<p>pour faciliter l’intégration de la fonction delta associée à la conservation de l’énergie. Faites un graphique du taux
+de désintégration différentiel <span class="m">\(\dr \Gamma /\dr E_4\)</span> en fonction de <span class="m">\(E_4\)</span>.
+</p><p><span class="partie">G</span> Calculez le taux de désintégration du muon, ainsi que sa vie moyenne (en secondes), connaissant la valeur de sa
+masse et de la constante de Fermi.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La théorie V<span class="m">\(-\)</span>A décrit la désintégration bêta par le produit de deux courants, l’un hadronique (<span class="m">\(\bar p\g ^\mu (1-\g ^5)n\)</span>), l’autre
+leptonique (<span class="m">\(\bar e\g _\mu (1-\g ^5)\nu \)</span>), avec la constante <span class="m">\(G_F/\sqrt 2\)</span>. La désintégration du muon ne fait intervenir que des leptons; on remplace donc
+le courant hadronique par un second courant leptonique, de même forme, qui relie le muon à son neutrino. Ce
+lagrangien se justifie ainsi :
+     </p><ol><li>Chaque courant <span class="m">\(\bar \psi _a\g ^\mu (1-\g ^5)\psi _b\)</span> est la différence d’un quadrivecteur polaire (V) et d’un quadrivecteur axial (A). La
+     contraction des deux courants par <span class="m">\(g_{\mu \nu }\)</span> donne un scalaire de Lorentz (plus un pseudoscalaire, qui brise
+     la parité, comme l’exige l’expérience).
+     </li><li>Comme <span class="m">\(\g ^\mu (1-\g ^5)\psi = 2\g ^\mu \psi _L\)</span>, seules les composantes gauches des champs participent à l’interaction, comme dans le cas
+     de la désintégration bêta.
+     </li><li>Le principe d’<em>universalité </em>veut que la même constante <span class="m">\(G_F\)</span> régisse tous les processus faibles; c’est ce
+     que confirme le calcul de la vie moyenne du muon effectué plus bas.
+                                                                                         
+                                                                                         
+     </li><li>Chaque courant relie un lepton chargé à son propre neutrino (<span class="m">\(\mu \)</span> avec <span class="m">\(\nu _\mu \)</span>, <span class="m">\(e\)</span> avec <span class="m">\(\nu _e\)</span>) : les nombres leptoniques
+     électronique et muonique sont conservés séparément. Chaque courant change la charge électrique
+     d’une unité, en sens opposés, de sorte que la charge totale est conservée.
+     </li><li>Le terme hermitique conjugué ( c.h.) est nécessaire pour que le lagrangien soit réel. C’est lui qui décrit la
+     désintégration <span class="m">\(\mu ^-\to \nu _\mu +e+\bar \nu _e\)</span>. En effet, comme <span class="m">\(\g ^0\left [\g ^\mu (1-\g ^5)\right ]^\dg \g ^0 = \g ^0(1-\g ^5)\g ^{\mu \dg }\g ^0 = (1+\g ^5)\g ^\mu = \g ^\mu (1-\g ^5)\)</span>, on a <div class="equation"><a id="x123-236014r232"></a>\begin{equation} \left [\bar \psi _a\g ^\mu (1-\g ^5)\psi _b\right ]^\dg = \bar \psi _b\g ^\mu (1-\g ^5)\psi _a \tag{S.239}\end{equation}</div>
+
+     <p>et donc </p><div class="equation"><a id="x123-236015r233"></a>\begin{equation} \ch = {G_F\over \sqrt 2} g_{\mu \nu } [\bar \nu _\mu \g ^\mu (1-\g ^5)\mu ][\bar e\g ^\nu (1-\g ^5)\nu _e] \tag{S.240}\end{equation}</div>
+
+     <p>Ce terme annihile un muon (champ <span class="m">\(\mu \)</span>), crée un neutrino muonique (champ <span class="m">\(\bar \nu _\mu \)</span>), crée un électron
+     (champ <span class="m">\(\bar e\)</span>) et crée un antineutrino électronique (champ <span class="m">\(\nu _e\)</span>, qui contient l’opérateur de création <span class="m">\(d^\dg \)</span> de
+     l’antiparticule).</p></li></ol>
+<p><span class="partie">B</span> Comme en QED, où le terme d’interaction <span class="m">\(-e\psib \g ^\mu \psi A_\mu \)</span> mène au facteur de vertex <span class="m">\(-ie\g ^\mu \)</span>, le facteur associé à un vertex est <span class="m">\(i\)</span> fois le
+coefficient du terme correspondant dans le lagrangien d’interaction, une fois les champs retirés. Dans le
+terme <span class="m">\([\bar \mu \g ^\mu (1-\g ^5)\nu _\mu ][\bar \nu _e\g ^\nu (1-\g ^5)e]\)</span>, chaque champ <span class="m">\(\psi \)</span> annihile une particule entrante (ou crée une antiparticule sortante) et chaque
+champ <span class="m">\(\psib \)</span> crée une particule sortante (ou annihile une antiparticule entrante). L’indice de Dirac de
+gauche de la matrice <span class="m">\(\g ^\mu (1-\g ^5)\)</span> est attaché au champ <span class="m">\(\psib \)</span> (ligne dont la flèche sort du vertex) et l’indice de droite au
+champ <span class="m">\(\psi \)</span> (ligne dont la flèche entre dans le vertex). Avec les indices de la figure (<span class="m">\(e\)</span> : <span class="m">\(\alpha \)</span>, <span class="m">\(\nu _\mu \)</span> : <span class="m">\(\b \)</span>, <span class="m">\(\nu _e\)</span> : <span class="m">\(\g \)</span>, <span class="m">\(\mu \)</span> : <span class="m">\(\delta \)</span>), on obtient
+</p><div class="equation"><a id="x123-236016r234"></a>\begin{equation} i{G_F\over \sqrt 2} g_{\mu \nu } [\g ^\mu (1-\g ^5)]_{\g \alpha } [\g ^\nu (1-\g ^5)]_{\delta \beta } \tag{S.241}\end{equation}</div>
+
+<p>Comme les quatre champs sont distincts, il n’y a qu’une seule façon de relier les quatre lignes au vertex, et aucun
+facteur combinatoire n’apparait. Contrairement à la QED, aucune ligne de boson n’est reliée au vertex :
+l’interaction est ponctuelle (c’est la limite de basse énergie de l’échange d’un <span class="m">\(W\)</span>). Le terme hermitique conjugué
+mène au vertex où toutes les flèches sont inversées (<span class="m">\(\mu \)</span> et <span class="m">\(\nu _e\)</span> entrants, <span class="m">\(\nu _\mu \)</span> et <span class="m">\(e\)</span> sortants), avec le facteur <span class="m">\(i(G_F/\sqrt 2)g_{\mu \nu }[\g ^\mu (1-\g ^5)]_{\b \delta }[\g ^\nu (1-\g ^5)]_{\alpha \g }\)</span>. C’est ce
+dernier qui sert à décrire la désintégration du muon négatif, alors que le premier décrit celle du muon
+positif.
+</p><p><span class="partie">C</span> Pour la désintégration <span class="m">\(\mu ^-(p_1,s_1)\to \bar \nu _e(p_2,s_2)+\nu _\mu (p_3,s_3)+e(p_4,s_4)\)</span>, on a un seul diagramme, et les règles de Feynman donnent </p><div class="equation"><a id="x123-236017r235"></a>\begin{equation} i\Mcal = i{G_F\over \sqrt 2}\,[\bar u(p_3,s_3)\g ^\mu (1-\g ^5)u(p_1,s_1)]\,[\bar u(p_4,s_4)\g _\mu (1-\g ^5)v(p_2,s_2)] \tag{S.242}\end{equation}</div>
+
+<p>On doit faire la moyenne sur le spin du muon (facteur <span class="m">\(\hf \)</span>) et sommer sur les spins des trois particules finales. Les
+relations de Casimir s’appliquent avec <span class="m">\(\Gamma = \g ^\mu (1-\g ^5)\)</span>, pour lequel <span class="m">\(\bar \Gamma = \g ^0\Gamma ^\dg \g ^0 = \Gamma \)</span> (voir ci-dessus) : </p><div class="equation"><a id="x123-236018r236"></a>\begin{equation} \sum _{s_a,s_b}[\bar u_a\Gamma ^\mu u_b][\bar u_a\Gamma ^\nu u_b]^* = \tr \left [\Gamma ^\mu (\pslash _b+m_b)\Gamma ^\nu (\pslash _a+m_a)\right ] \tag{S.243}\end{equation}</div>
+
+<p>avec <span class="m">\(\pslash _b-m_b\)</span> au lieu de <span class="m">\(\pslash _b+m_b\)</span> si <span class="m">\(u_b\)</span> est remplacé par <span class="m">\(v_b\)</span>. Les neutrinos étant de masse nulle, </p><div class="equation"><a id="x123-236019r237"></a>\begin{equation} \L |\Mcal |^2\R = \hf {G_F^2\over 2}\,T_1^{\mu \nu }\,T_{2\mu \nu } \mtext {où} \begin{aligned} T_1^{\mu \nu } &amp;= \tr \left [\g ^\mu (1-\g ^5)(\pslash _1+m_1)\g ^\nu (1-\g ^5)\pslash _3\right ] \\ T_{2\mu \nu } &amp;= \tr \left [\g _\mu (1-\g ^5)\pslash _2\g _\nu (1-\g ^5)(\pslash _4+m_4)\right ] \end{aligned} \tag{S.244}\end{equation}</div>
+
+<p>Simplifions ces traces. D’abord, les termes de masse disparaissent, car <span class="m">\(\g ^5\)</span> anticommute avec <span class="m">\(\g ^\nu \)</span> et <span class="m">\((1+\g ^5)(1-\g ^5) = 1-(\g ^5)^2 = 0\)</span> : </p><div class="equation"><a id="x123-236020r238"></a>\begin{equation} (1-\g ^5)\g ^\nu (1-\g ^5) = \g ^\nu (1+\g ^5)(1-\g ^5) = 0 \tag{S.245}\end{equation}</div>
+
+<p>Ensuite, en faisant passer <span class="m">\((1-\g ^5)\)</span> à travers deux matrices de Dirac, on trouve <span class="m">\((1-\g ^5)\pslash _1\g ^\nu (1-\g ^5) = \pslash _1\g ^\nu (1-\g ^5)^2 = 2\pslash _1\g ^\nu (1-\g ^5)\)</span>. Donc </p><div class="equation"><a id="x123-236021r239"></a>\begin{equation} T_1^{\mu \nu } = 2\tr \left [\g ^\mu \pslash _1\g ^\nu \pslash _3\right ] - 2\tr \left [\g ^5\pslash _3\g ^\mu \pslash _1\g ^\nu \right ] \tag{S.246}\end{equation}</div>
+
+<p>(on a utilisé la propriété cyclique de la trace dans le deuxième terme). Les formules de trace habituelles et celles du
+problème <a href="#x123-233002x1">21.1</a> donnent alors </p><div class="equation"><a id="x123-236022r240"></a>\begin{equation} T_1^{\mu \nu } = 8\left [p_1^\mu p_3^\nu + p_1^\nu p_3^\mu - g^{\mu \nu }(p_1\cdot p_3)\right ] - 8i\epsilon ^{\alpha \mu \b \nu }p_{3\alpha }p_{1\b } \tag{S.247}\end{equation}</div>
+
+<p>et, de la même manière (avec <span class="m">\(p_1\to p_2\)</span> et <span class="m">\(p_3\to p_4\)</span>), </p><div class="equation"><a id="x123-236023r241"></a>\begin{equation} T_{2\mu \nu } = 8\left [p_{2\mu } p_{4\nu } + p_{2\nu } p_{4\mu } - g_{\mu \nu }(p_2\cdot p_4)\right ] - 8i\epsilon _{\g \mu \delta \nu }p_4^\g p_2^\delta \tag{S.248}\end{equation}</div>
+                                                                                         
+                                                                                         
+
+<p>Dans le produit <span class="m">\(T_1^{\mu \nu }T_{2\mu \nu }\)</span>, les termes croisés (symétrique fois antisymétrique en <span class="m">\(\mu \nu \)</span>) s’annulent. Le produit des parties
+symétriques donne </p><div class="equation"><a id="x123-236024r242"></a>\begin{equation} 64\left [2(p_1\cdot p_2)(p_3\cdot p_4) + 2(p_1\cdot p_4)(p_2\cdot p_3)\right ] \tag{S.249}\end{equation}</div>
+
+<p>(les termes en <span class="m">\(g^{\mu \nu }\)</span> se compensent, car <span class="m">\(g^{\mu \nu }g_{\mu \nu }=4\)</span>). Le produit des parties antisymétriques s’obtient de l’identité
+</p><div class="equation"><a id="x123-236025r243"></a>\begin{equation} \epsilon ^{\alpha \mu \b \nu }\epsilon _{\g \mu \delta \nu } = -2\left (\delta ^\alpha _\g \delta ^\b _\delta - \delta ^\alpha _\delta \delta ^\b _\g \right ) \tag{S.250}\end{equation}</div>
+
+<p>et vaut </p><div class="equation"><a id="x123-236026r244"></a>\begin{equation} (-8i)^2(-2)\left [(p_3\cdot p_4)(p_1\cdot p_2) - (p_3\cdot p_2)(p_1\cdot p_4)\right ] = 128\left [(p_1\cdot p_2)(p_3\cdot p_4) - (p_1\cdot p_4)(p_2\cdot p_3)\right ] \tag{S.251}\end{equation}</div>
+
+<p>Les termes en <span class="m">\((p_1\cdot p_4)(p_2\cdot p_3)\)</span> se compensent et il reste <span class="m">\(T_1^{\mu \nu }T_{2\mu \nu } = 256(p_1\cdot p_2)(p_3\cdot p_4)\)</span>, donc </p><div class="equation"><a id="x123-236027r245"></a>\begin{equation} \L |\mathcal {M}|^2\R = 64 G_F^2 (p_1\cdot p_2)(p_3\cdot p_4) \tag{S.252}\end{equation}</div>
+
+<p><span class="partie">D</span> Dans le référentiel du muon, <span class="m">\(p_1=(m_1,\mathbf {0})\)</span> et donc <span class="m">\(p_1\cdot p_2 = m_1E_2\)</span>. D’autre part, la conservation de la quadri-impulsion donne <span class="m">\(p_1-p_2 = p_3+p_4\)</span>. En mettant
+au carré, avec <span class="m">\(p_2^2=p_3^2=0\)</span> et <span class="m">\(p_4^2=m_4^2\)</span> : </p><div class="equation"><a id="x123-236028r246"></a>\begin{equation} m_1^2 - 2m_1E_2 = m_4^2 + 2p_3\cdot p_4 \implies p_3\cdot p_4 = \hf \left (m_1^2-2m_1E_2-m_4^2\right ) \tag{S.253}\end{equation}</div>
+
+<p>Donc </p><div class="equation"><a id="x123-236029r247"></a>\begin{equation} \L |\mathcal {M}|^2\R = 32 G_F^2 m_1E_2\left (m_1^2-2m_1E_2-m_4^2\right ) = 32 G_F^2 m_1^2 E_2(m_1-2E_2-m_4^2/m_1) \tag{S.254}\end{equation}</div>
+
+<p><span class="partie">E</span> Si on néglige la masse de l’électron, les trois particules finales sont de masse nulle et <span class="m">\(E_i=|\pv _i|\)</span>. La conservation
+de la quantité de mouvement, <span class="m">\(\pv _2+\pv _3+\pv _4=0\)</span>, et l’inégalité du triangle donnent, par exemple pour la particule 2,
+</p><div class="equation"><a id="x123-236030r248"></a>\begin{equation} E_2 = |\pv _2| = |\pv _3+\pv _4| \le |\pv _3|+|\pv _4| = E_3+E_4 = m_\mu -E_2 \tag{S.255}\end{equation}</div>
+
+<p>d’où <span class="m">\(E_2\le m_\mu /2\)</span>. Le même raisonnement s’applique à <span class="m">\(E_3\)</span> et <span class="m">\(E_4\)</span>. La borne <span class="m">\(m_\mu /2\)</span> n’est atteinte que dans la configuration limite
+où les deux autres particules sont émises dans la même direction, opposée à celle de la particule
+considérée.
+</p><p><span class="partie">F</span> La formule générale (<a href="desintegration-B.html#eq-regledorrel1">5.14</a>) donne, dans le référentiel du muon (<span class="m">\(E_1=m_\mu \equiv m\)</span>), </p><div class="equation"><a id="x123-236031r249"></a>\begin{equation} \Gamma = {1\over 2m}\int \mes {p_2}{2E_2}\mes {p_3}{2E_3}\mes {p_4}{2E_4}\, \L |\Mcal |^2\R \,(2\pi )^4\delta ^4(p_1-p_2-p_3-p_4) \tag{S.256}\end{equation}</div>
+
+<p>où, d’après la partie précédente (avec <span class="m">\(m_4=0\)</span>), <span class="m">\(\L |\Mcal |^2\R = 32G_F^2m^2E_2(m-2E_2)\)</span> ne dépend que de <span class="m">\(E_2\)</span>. L’intégrale sur <span class="m">\(\pv _3\)</span> se fait à l’aide de la partie spatiale de la
+fonction delta, qui impose <span class="m">\(\pv _3 = -\pv _2-\pv _4\)</span>, et donc <span class="m">\(E_3 = |\pv _2+\pv _4|\)</span> : </p><div class="equation"><a id="x123-236032r250"></a>\begin{equation} \Gamma = {1\over 16m(2\pi )^5}\int {\dr ^3p_2\,\dr ^3p_4\over E_2E_3E_4}\, \L |\Mcal |^2\R \,\delta (m-E_2-E_3-E_4) \tag{S.257}\end{equation}</div>
+
+<p>Intégrons ensuite sur <span class="m">\(\pv _2\)</span>, en choisissant l’axe des <span class="m">\(z\)</span> dans la direction de <span class="m">\(\pv _4\)</span>. Alors <span class="m">\(\dr ^3p_2 = 2\pi E_2^2\,\dr E_2\,\dr (\cos \t )\)</span> et </p><div class="equation"><a id="x123-236033r251"></a>\begin{equation} E_3 = u = \sqrt {E_2^2+E_4^2+2E_2E_4\cos \t } \implies u\,\dr u = E_2E_4\,\dr (\cos \t ) \tag{S.258}\end{equation}</div>
+
+<p>L’intégrale sur l’angle est alors immédiate : </p><div class="equation"><a id="x123-236034r252"></a>\begin{equation} \int _{-1}^1 \dr (\cos \t )\,{\delta (m-E_2-E_4-u)\over u} = {1\over E_2E_4}\int _{|E_2-E_4|}^{E_2+E_4}\dr u\,\delta (m-E_2-E_4-u) = {1\over E_2E_4} \tag{S.259}\end{equation}</div>
+
+<p>pourvu que <span class="m">\(|E_2-E_4|\le m-E_2-E_4\le E_2+E_4\)</span>, c’est-à-dire que <span class="m">\(E_2\le m/2\)</span>, <span class="m">\(E_4\le m/2\)</span> et <span class="m">\(E_2+E_4\ge m/2\)</span> (l’intégrale est nulle autrement). On retrouve les contraintes de la partie
+précédente. Comme <span class="m">\(\dr ^3p_4 = 4\pi E_4^2\,\dr E_4\)</span>, il reste </p><div class="equation"><a id="x123-236035r253"></a>\begin{equation} \Gamma = {2\pi \cdot 4\pi \over 16m(2\pi )^5}\int _0^{m/2}\dr E_4\int _{m/2-E_4}^{m/2}\dr E_2\,\L |\Mcal |^2\R = {G_F^2m\over 2\pi ^3}\int _0^{m/2}\dr E_4\int _{m/2-E_4}^{m/2}\dr E_2\,E_2(m-2E_2) \tag{S.260}\end{equation}</div>
+
+<p>L’intégrale sur <span class="m">\(E_2\)</span> est élémentaire : </p><div class="equation"><a id="x123-236036r254"></a>\begin{equation} \int _{m/2-E_4}^{m/2}\dr E_2\,E_2(m-2E_2) = \left [\hf mE_2^2-\frac 23E_2^3\right ]_{m/2-E_4}^{m/2} = \hf E_4^2\left (m-\frac 43E_4\right ) \tag{S.261}\end{equation}</div>
+
+<p>et on trouve </p><div class="equation"><a id="x123-236037r255"></a>\begin{equation} \Gamma = \frac {G_F^2}{4\pi ^3}m_\mu \int _0^{m_\mu /2} \dr E_4\; E_4^2(m_\mu - \frac 43 E_4) \tag{S.262}\end{equation}</div>
+
+                                                                                         
+                                                                                         
+<p>Le taux différentiel </p><div class="equation"><a id="x123-236038r256"></a>\begin{equation} \del \Gamma {E_4} = \frac {G_F^2}{4\pi ^3}m_\mu E_4^2\left (m_\mu - \frac 43 E_4\right ) \tag{S.263}\end{equation}</div>
+
+<p>est la distribution en énergie de l’électron émis. En fonction de <span class="m">\(x=2E_4/m_\mu \)</span>, on a <span class="m">\((m_\mu /\Gamma )\,\dr \Gamma /\dr E_4 = 4x^2(3-2x)\)</span>, où <span class="m">\(\Gamma \)</span> est le taux total calculé
+ci-dessous :
+</p>
+<div class="rangee">
+<img src="figs/muon_desintegration_SOL.svg" alt="Figure" loading="lazy" style="width:21.8em;aspect-ratio:226.08/155.52">
+
+</div>
+<p>Le spectre est continu, comme celui de la désintégration bêta, et maximal à l’énergie maximale <span class="m">\(E_4=m_\mu /2\)</span>, qui correspond à
+un électron émis dans la direction opposée aux deux neutrinos.
+</p><p><span class="partie">G</span> L’intégrale restante donne </p><div class="equation"><a id="x123-236039r257"></a>\begin{equation} \int _0^{m_\mu /2} \dr E_4\; E_4^2\left (m_\mu - \frac 43 E_4\right ) = \frac {m_\mu ^4}{24}-\frac {m_\mu ^4}{48} = \frac {m_\mu ^4}{48} \tag{S.264}\end{equation}</div>
+
+<p>et donc </p><div class="equation"><a id="x123-236040r258"></a>\begin{equation} \Gamma = \frac {G_F^2m_\mu ^5}{192\pi ^3} \tag{S.265}\end{equation}</div>
+
+<p>Avec <span class="m">\(m_\mu = {105{,}658\,\mathrm{MeV}}\)</span> et <span class="m">\(G_F = {1{,}166\,38\times 10^{-5}\,\mathrm{GeV^{-2}}}\)</span>, on trouve </p><div class="equation"><a id="x123-236041r259"></a>\begin{equation} \Gamma = {3{,}009\times 10^{-19}\,\mathrm{GeV}} \mtext {et} \tau = \frac {\hbar }{\Gamma } = \frac {{6{,}582\times 10^{-25}\,\mathrm{GeV\,s}}}{{3{,}009\times 10^{-19}\,\mathrm{GeV}}} = {2{,}187\times 10^{-6}\,\mathrm{s}} \tag{S.266}\end{equation}</div>
+
+<p>La valeur mesurée est <span class="m">\(\tau ={2{,}1970\,\mathrm{\mu  s}}\)</span>. L’écart (<span class="m">\(0{,}4\,\mathrm {\%}\)</span>) provient surtout des corrections radiatives (échange et émission de photons), et
+dans une moindre mesure de la masse de l’électron, négligée ici. En pratique, c’est d’ailleurs la vie moyenne du
+muon, corrigée de ces effets, qui sert à déterminer la valeur de <span class="m">\(G_F\)</span>.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse101.html"></a>  
+ 
+</details>
+<nav class="pages"><a class="avant" href="hadrons-complet.html">← 20. SU(3) et organisation des hadrons</a><a class="apres" href="electrofaible-complet.html">22. Théorie électrofaible et mécanisme de Higgs →</a></nav>
+</main>
+</div>
+</body>
+</html>

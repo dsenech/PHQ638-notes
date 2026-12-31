@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>19.C Théorème de Noether – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a><ol><li><a href="isospin-A.html"><b>A</b> Le nucléon</a></li><li><a href="isospin-B.html"><b>B</b> Représentations de l’isospin</a></li><li><a aria-current="page" href="isospin-C.html"><b>C</b> Théorème de Noether</a></li></ol><p class="vue"><a href="isospin-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="isospin.html">19. Isospin</a></p>
+
+<h2 id="theoreme-de-noether"><span class="num">C</span>   <a id="x111-210000C"></a>Théorème de Noether</h2>
+<p>Voyons comment la symétrie d’isospin se manifeste dans le contexte d’une théorie définie par un lagrangien.
+Considérons deux champs de Dirac, <span class="m">\(\psi _1\)</span> et <span class="m">\(\psi _2\)</span>, représentant des espèces de particules différentes, par exemple le proton
+et le neutron. On suppose cependant que ces deux particules ont exactement la même masse. Le lagrangien de
+cette théorie est </p><div class="equation" id="eq-eq-lagsu2"><a id="x111-210001r8"></a>\begin{equation}  \Lcal = \sum _{j=1,2}\left \{ i\psib _j\dslash \psi _j - m\psib _j\psi _j\right \} \tag{19.8}\end{equation}</div>
+<p>Ce lagrangien est invariant lorsqu’on procède à une rotation unitaire des deux champs : <span class="m">\(\psi _j\to \psi '_j = U_{jk}\psi _k\)</span> (sommé sur <span class="m">\(k\)</span>) où <span class="m">\(U\)</span> est une
+matrice unitaire d’ordre 2. En effet, le spineur conjugué se transforme alors comme <span class="m">\(\psib '_j = U_{jk}^*\psib _k\)</span> et donc, par exemple,
+l’expression <span class="m">\(\psib _j\psi _j\)</span> (sommée sur <span class="m">\(j\)</span>) est invariante : </p><div class="equation"><a id="x111-210002r9"></a>\begin{equation} \psib _j\psi _j \to U_{jk}U_{lj}^*\psib _l\psi _k \mtext {mais} U_{kj}U_{lj}^* = (UU^\dg )_{kl} = \delta _{kl} \tag{19.9}\end{equation}</div>
+<p>en vertu de l’unitarité de la matrice <span class="m">\(U\)</span>, ce qui nous ramène à l’expression d’origine. Donc le lagrangien jouit d’une
+symétrie par toute transformation unitaire appartenant au groupe <span class="m">\(U(2)\)</span>.
+</p><p>L’existence d’une symétrie continue se traduit par une quantité conservée. Ceci est une conséquence du <em>théorème
+de Noether</em>, que nous allons maintenant énoncer, puis démontrer pour des symétries particulièrement simples
+comme la transformation unitaire définie ci-haut. Considérons une théorie exprimée en fonction d’un champ ou
+d’une collection de champs qu’on désigne par <span class="m">\(\psi \)</span>. Par exemple, <span class="m">\(\psi \)</span> pourrait être un doublet de champs de Dirac <span class="m">\((\psi _1,\psi _2)\)</span>,
+comme introduit dans le contexte de l’isospin; dans ce cas, <span class="m">\(\psi \)</span> possède deux indices (<span class="m">\(\psi _{\alpha i}\)</span>) : un indice de spineur <span class="m">\(\alpha \)</span> prenant
+quatre valeurs et un indice d’isospin <span class="m">\(i\)</span> prenant deux valeurs. Nous allons supposer que la densité lagrangienne <span class="m">\(\Lcal \)</span>, qui
+est une fonction de <span class="m">\(\psi \)</span> et de ses dérivées <span class="m">\(\d _\mu \psi \)</span>, est invariante lors d’une certaine transformation continue
+</p><div class="equation"><a id="x111-210003r10"></a>\begin{equation} \psi (x)\to \psi '(x) = \Fcal (\psi )(x) \tag{19.10}\end{equation}</div>
+<p>et que cette transformation n’affecte pas les coordonnées d’espace-temps <span class="m">\(x\)</span> (le théorème de Noether s’applique
+aussi au cas de transformations qui affectent les coordonnées, mais nous n’aborderons pas cet aspect). Par
+exemple, la transformation unitaire introduite plus haut correspond à </p><div class="equation" id="eq-eq-Noether1"><a id="x111-210004r11"></a>\begin{equation} \Fcal (\psi ) = U\psi \tag{19.11}\end{equation}</div>
+<p>où <span class="m">\(U\)</span> est une matrice unitaire d’ordre 2 agissant sur le doublet <span class="m">\(\psi =(\psi _1,\psi _2)\)</span>. Comme la transformation <span class="m">\(\Fcal \)</span> est continue, elle existe
+en version infinitésimale, c’est-à-dire qu’on peut considérer une transformation arbitrairement proche de
+l’identité et la noter comme suit : </p><div class="equation" id="eq-eq-Noether2"><a id="x111-210005r12"></a>\begin{equation} \psi \to \psi ' = \psi + i\delta \om _a \Tc _a \psi \tag{19.12}\end{equation}</div>
+<p>où <span class="m">\(\delta \om _a\)</span> est un paramètre infinitésimal, <span class="m">\(\Tc _a\)</span> représente une certaine opération linéaire sur <span class="m">\(\psi \)</span> et <span class="m">\(a\)</span> est un indice représentant
+différents degrés de liberté dans la transformation. Considérons par exemple une transformation définie par une
+matrice unitaire d’ordre <span class="m">\(n\)</span>, donc appartenant au groupe <span class="m">\(U(n)\)</span>. Toute matrice unitaire peut être représentée par
+l’exponentielle complexe d’une matrice hermitienne : </p><div class="equation"><a id="x111-210006r13"></a>\begin{equation} U = \er ^{iH} \mtext {où} H^\dg = H \mtext {car} U^\dg = \er ^{-iH} \mtext {et donc} U^\dg U = 1 \tag{19.13}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>Une matrice unitaire arbitrairement proche de la matrice identité peut donc s’écrire </p><div class="equation"><a id="x111-210007r14"></a>\begin{equation} U = 1 + i\delta \om _a T_a \tag{19.14}\end{equation}</div>
+<p>où les <span class="m">\(\delta \om _a\)</span> sont des paramètres infinitésimaux, et les matrices <span class="m">\(T_a\)</span> sont appelées les <em>générateurs </em>du groupe <span class="m">\(U(n)\)</span> (voir l’annexe
+<a href="Annexes-D.html#groupes-definis-par-des-matrices">27.D</a> pour plus de détails). Dans le cas de <span class="m">\(U(2)\)</span>, cette expression devient </p><div class="equation"><a id="x111-210008r15"></a>\begin{equation} U = 1 + i\delta \om _0\idmatrix + i\hff \sum _{a=1}^3\delta \om _a\s _a \qquad \s _a : \text {matrices de Pauli} \tag{19.15}\end{equation}</div>
+<p>Notons à cet effet que toute matrice hermitienne d’ordre deux est une combinaison réelle des trois matrices de
+Pauli et de la matrice identité. En général, le nombre de matrices hermitiennes d’ordre <span class="m">\(n\)</span> et linéairement
+indépendantes est <span class="m">\(n^2\)</span>, soit exactement le même nombre de paramètres nécessaire pour spécifier une matrice unitaire
+d’ordre <span class="m">\(n\)</span>.
+</p><p>Le théorème de Noether stipule que si l’action est invariante par une transformation (<a href="#eq-eq-Noether1">19.11</a>), alors il existe des
+quantités conservées, décrites par des quadricourants définis par </p><div class="equation"><a id="x111-210009r16"></a>\begin{equation} J_a^\mu = -i\frac {\d \Lcal }{\d \d _\mu \psi }\Tc _a\psi \tag{19.16}\end{equation}</div>
+<p>Ces courants sont conservés, c’est-à-dire qu’ils obéissent à l’équation de continuité <span class="m">\(\d _\mu J^\mu _a=0\)</span>. On peut donc leur associer
+une charge totale, qui est l’intégrale de la densité : </p><div class="equation"><a id="x111-210010r17"></a>\begin{equation} Q_a = \int \dr ^3 x\,J^0_a \tag{19.17}\end{equation}</div>
+<p>Dans le cas de la symétrie <span class="m">\(U(2)\)</span> décrite ci-dessus, il existe quatre courants conservés : </p><div class="equation"><a id="x111-210011r18"></a>\begin{equation} J_0^\mu = \psib \g ^\mu \psi \mtext {et} J_a^\mu = \psib \g ^\mu \s _a\psi \tag{19.18}\end{equation}</div>
+<p>Le premier (<span class="m">\(J_0\)</span>) décrit simplement le courant et la charge électrique (ou simplement le nombre total
+de particules, les antiparticules comptant négativement), alors que les trois autres correspondent à
+l’isospin. Si <span class="m">\(N_1\)</span> et <span class="m">\(N_2\)</span> désignent le nombre de particules de type 1 et 2, le nombre total de particules est <span class="m">\(N=N_1+N_2\)</span> et la
+troisième composante de l’isospin est <span class="m">\(I_3=(N_1-N_2)/2\)</span>. Les deux autres composantes de l’isospin ne s’expriment pas
+en fonction de <span class="m">\(N_1\)</span> et <span class="m">\(N_2\)</span> directement. En fait, on montre sans difficulté qu’en fonction des opérateurs de
+création et d’annihilation des fermions, l’opérateur d’isospin a l’expression suivante (on pose <span class="m">\(\s _0=\idmatrix \)</span>) :
+</p><div class="equation"><a id="x111-210012r19"></a>\begin{equation} I_a = \hf \sum _{\kv }\sum _{s=1,2}\sum _{j,k}\left \{ c_{j,s,\kv }^\dg (\s _a)_{jk}c_{k,s,\kv } - d_{j,s,\kv }^\dg (\s _a)_{jk}d_{k,s,\kv } \right \} \tag{19.19}\end{equation}</div>
+<p><span class="paragraphHead" id="preuve-du-theoreme-de-noether"> <a id="x111-211000"></a><strong>Preuve du théorème de Noether</strong></span>
+Appliquons une transformation infinitésimale (<a href="#eq-eq-Noether2">19.12</a>) à l’action. Supposons en outre que les paramètres <span class="m">\(\delta \om _a\)</span> ne sont
+pas constants, mais dépendent de la position et du temps d’une manière quelconque. La variation correspondante
+de l’action est : </p><div class="equation"><a id="x111-211001r20"></a>\begin{equation} \delta S = \int \dr ^4x\left \{ \pdel \Lcal \psi \delta \psi + \pdel \Lcal {\d _\mu \psi } \delta (\d _\mu \psi ) \right \} \tag{19.20}\end{equation}</div>
+<p>où </p><div class="equation"><a id="x111-211002r21"></a>\begin{equation} \delta \psi = i\delta \om _a \Tc _a \psi \mtext {et} \d _\mu \delta \psi = i\d _\mu \delta \om _a \Tc _a \psi + i\delta \om _a \Tc _a \d _\mu \psi \tag{19.21}\end{equation}</div>
+<p>Mais l’action est invariante par rapport à une transformation de type (<a href="#eq-eq-Noether2">19.12</a>), pourvu que les paramètres <span class="m">\(\delta \om _a\)</span> soient
+constants. Autrement dit, la symétrie en question est <em>globale </em>(la même transformation partout), et non <em>locale</em>
+(indépendante d’une position à l’autre). Donc tous les termes qui n’impliquent pas <span class="m">\(\d _\mu \delta \om _a\)</span> dans <span class="m">\(\delta S\)</span> doivent s’annuler pour
+cette raison. Il reste donc </p><div class="equation"><a id="x111-211003r22"></a>\begin{equation} \delta S = i\int \dr ^4x\ \pdel \Lcal {\d _\mu \psi } \Tc _a \psi \, \d _\mu \delta \om _a(x) \tag{19.22}\end{equation}</div>
+<p>En intégrant cette variation par parties, on obtient </p><div class="equation"><a id="x111-211004r23"></a>\begin{equation} \delta S = -i\int \dr ^4x\ \d _\mu \left \{ \pdel \Lcal {\d _\mu \psi } \Tc _a \psi \right \} \delta \om _a(x) \tag{19.23}\end{equation}</div>
+                                                                                         
+                                                                                         
+<p>On utilise ensuite le principe de moindre action qui stipule que la variation <span class="m">\(\delta S\)</span> doit s’annuler pour toute variation du
+champ, si ce dernier obéit aux équations du mouvement. Ceci entraine que l’expression qui multiplie <span class="m">\(\delta \om _a(x)\)</span> doit
+s’annuler identiquement : </p><div class="equation"><a id="x111-211005r24"></a>\begin{equation} -i\d _\mu \left \{ \pdel \Lcal {\d _\mu \psi }\Tc _a \psi \right \} = 0 \mtext {ou} \d _\mu J^\mu _a = 0 \mtext {avec} J^\mu _a = -i\pdel \Lcal {\d _\mu \psi }\Tc _a \psi \tag{19.24}\end{equation}</div>
+<p>ce qui démontre le théorème de Noether.
+
+</p>
+<p><span class="paragraphHead" id="u2-vs-su2"> <a id="x111-212000"></a><strong>U(2) vs SU(2)</strong></span>
+La symétrie <span class="m">\(U(2)\)</span> mène à l’existence de 4 quantités conservées, qui sont le nombre de particules <span class="m">\(N\)</span> et les trois
+composantes <span class="m">\(I_a\)</span> de l’isospin. Il se trouve que la conservation de <span class="m">\(N\)</span> est indépendante de celle de l’isospin. Par cela on
+veut dire que <span class="m">\(N\)</span> commute avec les trois opérateurs <span class="m">\(I_{1,2,3}\)</span>, de même que la matrice unitaire <span class="m">\(\idmatrix \)</span> commute avec les trois
+matrices de Pauli. Cela a pour conséquence que les valeurs propres de <span class="m">\(N\)</span> ne sont pas affectées par les opérateurs <span class="m">\(I_a\)</span> (en
+particulier les opérateurs d’échelle <span class="m">\(I_\pm \)</span>) et qu’à l’intérieur d’un espace <span class="m">\(V\)</span> associé à une valeur donnée de <span class="m">\(\Iv ^2\)</span>, la valeur
+propre de <span class="m">\(N\)</span> doit être constante. À la rigueur, on peut avoir plusieurs copies de cet espace avec des valeurs propres
+différentes de <span class="m">\(N\)</span>.
+</p><p>La raison mathématique de cet état de fait est que le groupe <span class="m">\(U(2)\)</span> n’est pas <em>simple</em>, mais est plutôt le produit de deux
+groupes simples : <span class="m">\(U(2) = SU(2)\times U(1)\)</span>. Un groupe <span class="m">\(G\)</span> est dit <em>simple </em>si ses seuls sous-groupes normaux sont le groupe entier et l’élément
+identité. Un sous-groupe <span class="m">\(H\)</span> est dit <em>normal </em>si chacun de ses éléments <span class="m">\(h\)</span> est transformé en un autre de ses éléments par
+tout élément <span class="m">\(g\)</span> de <span class="m">\(G\)</span> : <span class="m">\(ghg^{-1}\in H\)</span>. En pratique, cette définition signifie que les générateurs du sous-groupe normal commutent
+avec ceux du groupe complet.
+</p><p>Étudions la question en fonction d’une représentation exponentielle des éléments du groupe. Nous avons vu que
+toute matrice unitaire <span class="m">\(U\)</span> peut s’exprimer comme </p><div class="equation"><a id="x111-212001r25"></a>\begin{equation} U = \er ^{i\om _a T_a} \tag{19.25}\end{equation}</div>
+<p>où les <span class="m">\(n\)</span> paramètres <span class="m">\(\om _a\)</span> servent à spécifier un élément particulier du groupe, alors que les matrices hermitiennes <span class="m">\(T_a\)</span> sont
+les <em>générateurs </em>du groupe (voir annexe <a href="Annexes-D.html#groupes-definis-par-des-matrices">27.D</a>). Les relations de commutations des matrices <span class="m">\(T_a\)</span> déterminent à elles
+seules la structure du groupe. En général, on peut les écrire comme </p><div class="equation"><a id="x111-212002r26"></a>\begin{equation} [T_a,T_b] = if_{abc} T_c \mtext {(sommé sur $c$)} \tag{19.26}\end{equation}</div>
+<p>où les constantes réelles <span class="m">\(f_{abc}\)</span> sont appelées <em>constantes de structure</em>. Dans le cas du groupe <span class="m">\(U(2)\)</span>, on a </p><div class="equation"><a id="x111-212003r27"></a>\begin{equation} f_{abc} = \eps _{abc} \mtext {si} a,b,c \ne 0 \mtext {et} f_{abc} = 0 \mtext {si l'un des indices est 0} \tag{19.27}\end{equation}</div>
+<p>L’opérateur <span class="m">\(I_0\)</span> commute donc complètement avec les trois autres et son spectre (l’ensemble de ses valeurs propres)
+est déterminé de manière indépendante de celui de <span class="m">\(I_{1,2,3}\)</span>.
+</p><p>L’opérateur <span class="m">\(I_0\)</span> est en fait associé aux transformations de phase pure <span class="m">\(\psi ' = \er ^{i\t }\psi \)</span>. Ces transformations commutent avec les
+transformations unitaires <span class="m">\(\psi ' = U\psi \)</span> définies par des matrices de déterminant unité (et donc appartenant à <span class="m">\(SU(2)\)</span>). La théorie
+définie par le lagrangien (<a href="#eq-eq-lagsu2">19.8</a>) serait invariante par une transformation de phase pure même si les masses des
+deux espèces de fermions <span class="m">\(\psi _1\)</span> et <span class="m">\(\psi _2\)</span> étaient différentes et n’a donc rien à voir avec la symétrie particulière qui nous
+intéresse ici, qui est liée à l’égalité des masses.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+                                                                                         
+                                                                                         
+</p>
+</div>
+<ol><li><span class="nom">Heisenberg  </span>proposa  en  1932  de  voir  le  proton  et  le  neutron  –  de  masses  presque  égales  et  de
+     comportement  identique  sous  l’interaction  forte  –  comme  deux  états  d’une  même  particule,  le
+     <em>nucléon</em>, distingués par la valeur <span class="m">\(\pm \hf \)</span> d’une nouvelle propriété, l’<em>isospin</em>. L’interaction électromagnétique
+     joue alors le rôle d’un « effet Zeeman » qui lève cette dégénérescence; abstraction faite d’elle, les
+     phénomènes forts sont invariants par rotation dans l’espace d’isospin.
+     </li><li>Une telle rotation superpose donc proton et neutron : seule une mesure de <span class="m">\(I_3\)</span> tranche. Les isospins
+     s’additionnent comme des moments cinétiques, deux nucléons formant un triplet symétrique et
+     un  singulet  antisymétrique,  dont  les  projections  se  séparent  en  énergie  (fig. <a href="isospin-A.html#fig-19.1">19.1</a>).  Presque  tous
+     les hadrons se voient attribuer un isospin et se rangent en multiplets de charges différentes mais
+     de masses voisines et de spin-parité identiques : les trois pions forment un triplet <span class="m">\(I=1\)</span>, les quatre <span class="m">\(\Delta \)</span> un
+     quadruplet <span class="m">\(I=\frac 32\)</span>.
+     </li><li>Le formalisme est identique à celui du moment cinétique : un module de dimension <span class="m">\(2I+1\)</span>, une base d’états
+     propres de <span class="m">\(I_3\)</span>, des opérateurs d’échelle <span class="m">\(I_\pm \)</span> (<a href="isospin-B.html#eq-eq-Ipm">19.3</a>) dont l’action s’arrête aux extrémités du spectre. Pour
+     <span class="m">\(I=\hf \)</span> on retrouve les matrices de Pauli divisées par deux. C’est ce qu’on appelle une <em>représentation </em>de
+     l’isospin – terme qui désigne indifféremment le sous-espace ou la forme explicite des matrices.
+     </li><li>Le lagrangien (<a href="#eq-eq-lagsu2">19.8</a>) de deux champs de Dirac de <em>même masse </em>est invariant sous toute transformation
+     unitaire <span class="m">\(U(2)\)</span> mélangeant les deux champs, l’unitarité assurant l’annulation des facteurs <span class="m">\(U^\dg U\)</span>.
+     </li><li>Le  <em>théorème  de  Noether  </em>associe  à  chaque  symétrie  continue  un  quadricourant  conservé  <span class="m">\(J^\mu _a=-i(\d \Lcal /\d \d _\mu \psi )\Tc _a\psi \)</span>.  La
+     démonstration consiste à rendre le paramètre <span class="m">\(\delta \om _a\)</span> dépendant de la position : l’invariance globale annule
+     tous les termes sans dérivée de <span class="m">\(\delta \om _a\)</span>, et le principe de moindre action appliqué au reste donne directement
+     <span class="m">\(\d _\mu J^\mu _a=0\)</span>.
+     </li><li>Pour <span class="m">\(U(2)\)</span>, il en résulte quatre courants : <span class="m">\(J_0^\mu =\psib \g ^\mu \psi \)</span>, qui compte le nombre total de particules – les antiparticules
+     négativement  –,  et  les  trois  <span class="m">\(J^\mu _a=\psib \g ^\mu \s _a\psi \)</span>  de  l’isospin,  dont  seule  la  composante  <span class="m">\(I_3=(N_1-N_2)/2\)</span>  s’exprime  en  nombres
+     d’occupation.
+     </li><li>Ces deux conservations sont indépendantes, <span class="m">\(I_0\)</span> commutant avec les trois autres générateurs : la valeur
+     propre de <span class="m">\(N\)</span> est constante à l’intérieur d’un multiplet d’isospin. La raison mathématique en est que <span class="m">\(U(2)\)</span>
+     n’est pas <em>simple</em>, mais se factorise en <span class="m">\(SU(2)\times U(1)\)</span>.
+     </li><li>Cela se lit sur les <em>constantes de structure </em><span class="m">\([T_a,T_b]=if_{abc}T_c\)</span>, nulles dès qu’un indice vaut 0. Le facteur <span class="m">\(U(1)\)</span> correspond
+     aux transformations de phase pure, lesquelles laisseraient le lagrangien invariant même si les deux
+     masses différaient : il n’a donc rien à voir avec la symétrie qui nous occupe, laquelle tient précisément
+     à leur égalité.</li></ol>
+</div>
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse91.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="isospin-B.html">← Représentations de l’isospin</a><a class="apres" href="hadrons.html">20. SU(3) et organisation des hadrons →</a></nav>
+</main>
+</div>
+</body>
+</html>

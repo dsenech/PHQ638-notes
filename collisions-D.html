@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6.D Résonances et masse invariante – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a><ol><li><a href="collisions-A.html"><b>A</b> Notion de section efficace</a></li><li><a href="collisions-B.html"><b>B</b> Diffusion par un potentiel</a></li><li><a href="collisions-C.html"><b>C</b> Forme relativiste générale de la section efficace</a></li><li><a aria-current="page" href="collisions-D.html"><b>D</b> Résonances et masse invariante</a></li><li><a href="collisions-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="collisions-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="collisions.html">6. Collisions et section efficace</a></p>
+
+<h2 id="resonances-et-masse-invariante"><span class="num">D</span>   <a id="x34-49000D"></a>Résonances et masse invariante</h2>
+<p>Le processus de collision de deux particules peut en principe mener à la création de nouvelles particules.
+L’apparition d’une particule de masse <span class="m">\(m\)</span> est possible d’un point de vue énergétique si l’énergie totale des particules
+entrant en collision est au moins égale à <span class="m">\(m\)</span> dans le référentiel du centre d’impulsion. En fait, quel que soit le
+référentiel utilisé, l’énergie disponible peut être obtenue en calculant la <em>masse invariante </em>associée aux impulsions
+et énergies des particules impliquées. Expliquons de quoi il s’agit. Si <span class="m">\(E_1\)</span> et <span class="m">\(E_2\)</span> désignent les énergies des deux
+particules, et <span class="m">\(\pv _1\)</span> et <span class="m">\(\pv _2\)</span> leurs impulsions, alors on appelle <em>masse invariante </em><span class="m">\(M\)</span> l’invariant associé au quadrivecteur <span class="m">\((E_1+E_2, \pv _1+\pv _2)\)</span>, soit
+</p><div class="equation"><a id="x34-49001r33"></a>\begin{equation} M^2 = (E_1+E_2)^2 - (\pv _1+\pv _2)^2 \tag{6.33}\end{equation}</div>
+<p>Dans le référentiel du centre d’impulsion, <span class="m">\(\pv _1+\pv _2=0\)</span> et la masse invariante est simplement la somme des énergies
+des particules, soit l’énergie disponible pour la création d’une particule de masse <span class="m">\(M\)</span> (en supposant
+que les particules 1 et 2 sont annihilées). L’invariant <span class="m">\(M^2\)</span> est aussi noté <span class="m">\(s\)</span> et appelé <em>première variable de
+Mandelstam</em>.
+</p><p>S’il est possible de créer une particule de masse <span class="m">\(m\)</span> en annihilant deux particules de masses <span class="m">\(m_1\)</span> et <span class="m">\(m_2\)</span>, alors la section
+efficace <span class="m">\(\s \)</span>, si on la considère comme une fonction de la masse invariante <span class="m">\(M\)</span>, devrait comporter un maximum évident à
+<span class="m">\(M=m\)</span>, car à cette énergie une nouvelle possibilité de transition quantique apparait, qui n’existait pas à plus faible
+énergie. Cette possibilité s’ajoute à la possibilité de diffusion élastique, où les produits de la collision sont
+les particules initiales, quoique dans des états différents. D’autre part, la possibilité de création de
+cette nouvelle particule n’existe qu’à cette valeur de <span class="m">\(M\)</span> et à aucune autre, car elle ne peut pas avoir
+d’autre énergie que <span class="m">\(m\)</span> dans son propre référentiel. Donc, si cette particule était stable, un pic delta
+apparaitrait dans la section efficace <span class="m">\(\s \)</span> à une valeur de l’énergie incidente telle que la masse invariante <span class="m">\(M\)</span> vaut
+<span class="m">\(m\)</span>.
+</p><p>Or, la particule ainsi créée ne peut être stable. En effet, s’il est possible de la créer, il est également possible
+qu’elle se désintègre, par le processus inverse qui a mené à sa création, à savoir l’émission de deux
+particules. Cette particule possède donc une vie moyenne <span class="m">\(\tau = \Gamma ^{-1}\)</span>, <span class="m">\(\Gamma \)</span> étant le taux de désintégration (parfois noté
+<span class="m">\(\om \)</span>).
+</p><p>Par le principe d’incertitude temps-énergie, cela implique que son énergie dans son propre référentiel n’est pas
+bien définie, mais comporte une incertitude <span class="m">\(\Delta E \sim \Gamma \)</span>. La densité d’états <span class="m">\(\rho (E)\)</span> associée n’est plus une fonction delta <span class="m">\(\delta (E-m)\)</span>, mais plutôt
+une lorentzienne, comme justifié à la section <a href="desintegration-D.html#relation-dincertitude-tempsenergie">5.D</a> : </p><div class="equation"><a id="x34-49002r34"></a>\begin{equation} \rho (E) = {1\over 2\pi } {\Gamma \over (E-m)^2+(\Gamma /2)^2} \tag{6.34}\end{equation}</div>
+<p>Il est donc possible, par une mesure de la largeur du pic lorentzien apparaissant dans la section efficace, de
+mesurer le temps de vie d’une particule créée lors d’un processus de collision. Ces considérations sont à la base de
+toutes les découvertes expérimentales de la physique des particules, mais s’appliquent aussi à des domaines en
+apparence aussi éloignés que la physique du solide, car les mêmes principes de base sont en jeu (exception faite de
+l’invariance relativiste).
+                                                                                         
+                                                                                         
+</p><p>La notion de masse invariante est aussi utilisée dans l’analyse des produits d’une réaction, afin de déterminer si
+une particule instable n’aurait pas été produite lors de la réaction, même si elle n’est pas détectée dans les
+produits finaux en raison de sa désintégration subséquente. Par exemple, considérons une réaction où deux
+particules (1 et 2) donnent lieu à trois produits (3, 4 et 5) détectés : </p><div class="equation"><a id="x34-49003r35"></a>\begin{equation} \style{background:url('figs/masse_invariante.svg') center/contain no-repeat}{\Space{27.3em}{2.99em}{2.49em}} \tag{6.35}\end{equation}</div>
+<p>Les techniques de détection nous donnent accès à la quantité de mouvement et à l’énergie des produits et on peut
+former la masse invariante <span class="m">\(M=\sqrt {(E_4+E_5)^2-(\pv _4+\pv _5)^2}\)</span>. Si la section efficace, portée en fonction de <span class="m">\(M\)</span>, présente un pic significatif à une valeur
+précise (appelons-la <span class="m">\(m^*\)</span>), c’est qu’on peut interpréter la réaction comme donnant naissance à deux
+particules, de masses <span class="m">\(m_3\)</span> et <span class="m">\(m^*\)</span>. Cette réaction particulière ne peut se produire que si la masse invariante
+<span class="m">\(M\)</span> est égale à <span class="m">\(m^*\)</span> (modulo l’incertitude reliée au temps de vie de la particule de masse <span class="m">\(m^*\)</span>). <span class="marge">Prob. <a href="collisions-E.html#x35-50005x2">6.2</a></span> Par
+contre, dans un canal de réaction différent, les particules 4 et 5 pourraient être produites directement
+(sans passer par la résonance <span class="m">\(m^*\)</span>) et alors la section efficace ne serait pas piquée à <span class="m">\(M=m^*\)</span>, mais affecterait une
+forme étendue (appelée <em>fond d’espace de phase</em>). En réalité, on assiste à une superposition de ces deux
+processus.
+</p>
+<figure class="cote" id="fig-6.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/pion_nucleon_Hagopian.svg" alt="Figure 6.2 – Spectre de la masse invariante de la paire \(\pi ^+\pi ^-\) dans la réaction \(p+\pi ^- \to n + \pi ^+ + \pi ^-\). [Illustration tirée de : Hagopian et al., Phys. Rev. 145, 1128 (1966). (Tous droits réservés)]" loading="lazy" style="width:24.6em;aspect-ratio:178.734/166.636"><a id="x34-49004r2"></a>
+
+<figcaption><span class="fig-num"> Figure 6.2 – </span><span class="content">Spectre de la masse invariante de la paire <span class="m">\(\pi ^+\pi ^-\) </span>dans la réaction <span class="m">\(p+\pi ^- \to n + \pi ^+ + \pi ^-\)</span>.  [Illustration tirée de : <a href="https://journals.aps.org/pr/pdf/10.1103/PhysRev.145.1128">Hagopian et al., Phys. Rev. 145, 1128
+ (1966).</a> (Tous droits réservés)]                                                                        </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+<p>Un exemple est illustré à la figure <a href="#fig-6.2">6.2</a>. La réaction étudiée est </p><div class="equation"><a id="x34-49005r36"></a>\begin{equation} p+\pi ^- \to n + \pi ^+ + \pi ^- \tag{6.36}\end{equation}</div>
+<p>et le spectre de la masse invariante de la paire <span class="m">\(\pi ^+\pi ^-\)</span> est illustré. Ce spectre comporte un composante continue, décrite
+par un fond d’espace des phases, superposé à la présence manifeste de résonances, dont la plus importante se
+situe autour de <span class="m">\(m^*\sim {770\,\mathrm{MeV}}\)</span> et correspond au méson <span class="m">\(\rho \)</span>. D’autres résonances, plus faibles, sont visibles autour de \(1250\) \(\mathrm {MeV}\) et de \(1400\) \(\mathrm {MeV}\) et
+correspondent à d’autres mésons.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+     <ol><li>La <em>section différentielle </em><span class="m">\(\dr \s /\dr \Om \)</span> est le nombre de particules diffusées vers <span class="m">\((\t ,\p )\)</span> par unité de temps et d’angle
+     solide, divisé par le flux incident; son intégrale sur les angles est la <em>section efficace </em><span class="m">\(\s \)</span>. Elle a les unités
+     d’une surface, et pour une interaction de contact elle vaut exactement l’aire transversale du diffuseur
+     – d’où son nom : elle mesure la capacité d’un diffuseur à dévier, exprimée comme la surface d’un
+     objet équivalent.
+     </li><li>Dans un milieu de densité <span class="m">\(\dens \)</span> de cibles diffusant de façon incohérente, la fraction diffusée sur une
+     épaisseur <span class="m">\(\dr x\)</span> est <span class="m">\(\dens \s \,\dr x\)</span>, d’où l’atténuation exponentielle <span class="m">\(\Phi (x)=\Phi (0)\er ^{-\dens \s x}\)</span> et la <em>longueur d’atténuation </em><span class="m">\(\xi =(\dens \s )^{-1}\)</span>.
+     </li><li>Pour un projectile non relativiste diffusé par un potentiel fixe (§<a href="collisions-B.html#diffusion-par-un-potentiel">6.B</a>), la règle d’or (<a href="desintegration-A.html#eq-regledor">5.2</a>) sommée sur
+     les états finaux, puis divisée par le flux <span class="m">\(\Phi =p/m\vol \)</span>, donne <span class="m">\(\dr \s /\dr \Om =(m/2\pi )^2|\tilde V(\qv )|^2\)</span>, où <span class="m">\(\tilde V\)</span> est la transformée de Fourier du potentiel évaluée
+     au transfert d’impulsion <span class="m">\(\qv =\pv _2-\pv _1\)</span>. Les facteurs de volume artificiels ont disparu du résultat.
+     </li><li>Pour le potentiel de Coulomb (<a href="collisions-B.html#eq-eq-potentiel_Coulomb">6.14</a>), l’isotropie et l’analyse dimensionnelle imposent à elles seules
+     la forme (<a href="collisions-B.html#eq-eq-TdeF_coulomb">6.15</a>); l’équation de Poisson fixe la constante à l’unité. Le calcul direct de la transformée
+     de Fourier, lui, diverge – symptôme du rayon d’action infini du potentiel – et il faut passer par le
+     potentiel de Yukawa <span class="m">\(\er ^{-\mu r}/4\pi r\)</span>, de transformée <span class="m">\(e_1e_2/(q^2+\mu ^2)\)</span>, puis prendre <span class="m">\(\mu \to 0\)</span>.
+     </li><li>Avec <span class="m">\(q^2=4p^2\sin ^2(\t /2)\)</span>, on retrouve la formule de Rutherford (<a href="collisions-B.html#eq-eq-Rutherford">6.26</a>). La section efficace totale est infinie, l’intégrant
+     divergeant  comme  <span class="m">\(\t ^{-3}\)</span>  à  l’avant,  toujours  en  raison  de  la  portée  infinie  du  potentiel;  en  pratique
+     l’écrantage par les électrons – sur <span class="m">\(\sim 10^{-10}\)</span> m pour un atome d’or – rend la singularité intégrable.
+     </li><li>Dans le cas général relativiste, le taux de transition divisé par la vitesse du projectile donne (<a href="collisions-C.html#eq-eq-section1">6.30</a>)
+     dans  le  référentiel  du  laboratoire.  La  section  efficace  étant  un  invariant  de  Lorentz  –  c’est  une
+     aire  transversale  à  l’impulsion,  et  la  dilatation  du  temps  affecte  également  le  numérateur  et  le
+     dénominateur –, il suffit de remplacer le seul facteur non invariant <span class="m">\(m_2|\pv _1|\)</span> par <span class="m">\(\sqrt {(p_1\cdot p_2)^2-(m_1m_2)^2}\)</span> pour obtenir la forme
+     générale (<a href="collisions-C.html#eq-section2">6.32</a>).
+     </li><li>La <em>masse invariante </em><span class="m">\(M\)</span>, définie par <span class="m">\(M^2=(E_1+E_2)^2-(\pv _1+\pv _2)^2\)</span> et notée <span class="m">\(s\)</span> (première variable de Mandelstam), est l’énergie disponible
+     pour créer de nouvelles particules; elle se réduit à la somme des énergies dans le référentiel du
+     centre d’impulsion. Une particule de masse <span class="m">\(m\)</span> ouvre un canal de transition supplémentaire à <span class="m">\(M=m\)</span> et à cette
+                                                                                         
+                                                                                         
+     valeur seulement, d’où un pic dans la section efficace.
+     </li><li>Ce pic n’est pas une fonction delta : la particule créée peut se désintégrer par le processus inverse et
+     possède donc une largeur <span class="m">\(\Gamma \)</span>, la densité d’états prenant la forme lorentzienne établie au §<a href="desintegration-D.html#relation-dincertitude-tempsenergie">5.D</a>. Mesurer
+     la largeur du pic, c’est mesurer la vie moyenne – principe à la base de toutes les découvertes de la
+     physique des particules, et transposable à d’autres domaines comme la physique du solide.
+     </li><li>La masse invariante d’un sous-ensemble des produits révèle les particules intermédiaires que leur
+     désintégration soustrait à la détection. Un pic à <span class="m">\(M=m^*\)</span> signe le passage par une résonance, tandis que
+     la production directe des mêmes produits donne un <em>fond d’espace de phase </em>étendu; on observe en
+     général la superposition des deux, comme dans le spectre <span class="m">\(\pi ^+\pi ^-\)</span> de la figure <a href="#fig-6.2">6.2</a>, où se détache le méson <span class="m">\(\rho \)</span>
+     à <span class="m">\(\sim {770\,\mathrm{MeV}}\)</span>.</li></ol>
+</div>
+
+
+<a id="tailtse27.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="collisions-C.html">← Forme relativiste générale de la section efficace</a><a class="apres" href="collisions-E.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

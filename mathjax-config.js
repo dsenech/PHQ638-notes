@@ -1,0 +1,573 @@
+window.MathJax = {
+ "loader": {
+  "load": [
+   "[tex]/mhchem",
+   "[tex]/bbox",
+   "[tex]/boldsymbol",
+   "[tex]/textmacros",
+   "[tex]/color"
+  ]
+ },
+ "tex": {
+  "macros": {
+   "arraystretch": "1.2",
+   "arctanh": "\\operatorname{arctanh}",
+   "arccoth": "\\operatorname{arccoth}",
+   "tr": "\\operatorname{tr}",
+   "Tr": "\\operatorname{Tr}",
+   "arcosh": "\\operatorname{arcosh}",
+   "arsinh": "\\operatorname{arcsinh}",
+   "sgn": "\\operatorname{sgn}",
+   "sign": "\\operatorname{sgn}",
+   "diag": "\\operatorname{diag}",
+   "proj": "\\operatorname{proj}",
+   "Prob": "\\operatorname{Prob}",
+   "var": "\\operatorname{var}",
+   "ARG": "\\operatorname{arg}",
+   "IM": "\\operatorname{Im}",
+   "RE": "\\operatorname{Re}",
+   "symsfup": [
+    "\\mathsf{#1}",
+    1
+   ],
+   "mathbfit": [
+    "\\boldsymbol{#1}",
+    1
+   ],
+   "mathbfcal": [
+    "\\boldsymbol{\\mathcal{#1}}",
+    1
+   ],
+   "mbfalpha": "\\bm{\\alpha}",
+   "mbfbeta": "\\bm{\\beta}",
+   "mbfgamma": "\\bm{\\gamma}",
+   "mbfdelta": "\\bm{\\delta}",
+   "mbfepsilon": "\\bm{\\epsilon}",
+   "mbfvarepsilon": "\\bm{\\varepsilon}",
+   "mbfzeta": "\\bm{\\zeta}",
+   "mbfeta": "\\bm{\\eta}",
+   "mbftheta": "\\bm{\\theta}",
+   "mbfvartheta": "\\bm{\\vartheta}",
+   "mbfiota": "\\bm{\\iota}",
+   "mbfkappa": "\\bm{\\kappa}",
+   "mbfvarkappa": "\\bm{\\varkappa}",
+   "mbflambda": "\\bm{\\lambda}",
+   "mbfmu": "\\bm{\\mu}",
+   "mbfnu": "\\bm{\\nu}",
+   "mbfxi": "\\bm{\\xi}",
+   "mbfomicron": "\\bm{o}",
+   "mbfpi": "\\bm{\\pi}",
+   "mbfvarpi": "\\bm{\\varpi}",
+   "mbfrho": "\\bm{\\rho}",
+   "mbfvarrho": "\\bm{\\varrho}",
+   "mbfsigma": "\\bm{\\sigma}",
+   "mbfvarsigma": "\\bm{\\varsigma}",
+   "mbftau": "\\bm{\\tau}",
+   "mbfupsilon": "\\bm{\\upsilon}",
+   "mbfphi": "\\bm{\\phi}",
+   "mbfvarphi": "\\bm{\\varphi}",
+   "mbfchi": "\\bm{\\chi}",
+   "mbfpsi": "\\bm{\\psi}",
+   "mbfomega": "\\bm{\\omega}",
+   "mbfAlpha": "\\mathbf{A}",
+   "mbfBeta": "\\mathbf{B}",
+   "mbfGamma": "\\bm{\\Gamma}",
+   "mbfDelta": "\\bm{\\Delta}",
+   "mbfEpsilon": "\\mathbf{E}",
+   "mbfZeta": "\\mathbf{Z}",
+   "mbfEta": "\\mathbf{H}",
+   "mbfTheta": "\\bm{\\Theta}",
+   "mbfIota": "\\mathbf{I}",
+   "mbfKappa": "\\mathbf{K}",
+   "mbfLambda": "\\bm{\\Lambda}",
+   "mbfMu": "\\mathbf{M}",
+   "mbfNu": "\\mathbf{N}",
+   "mbfXi": "\\bm{\\Xi}",
+   "mbfOmicron": "\\mathbf{O}",
+   "mbfPi": "\\bm{\\Pi}",
+   "mbfRho": "\\mathbf{P}",
+   "mbfSigma": "\\bm{\\Sigma}",
+   "mbfTau": "\\mathbf{T}",
+   "mbfUpsilon": "\\bm{\\Upsilon}",
+   "mbfPhi": "\\bm{\\Phi}",
+   "mbfChi": "\\mathbf{X}",
+   "mbfPsi": "\\bm{\\Psi}",
+   "mbfOmega": "\\bm{\\Omega}",
+   "pvec": "\\wedge",
+   "rot": "{\\nabla\\pvec}",
+   "diver": "{\\nabla\\cdot}",
+   "grad": "\\nabla",
+   "lap": "{\\nabla^2}",
+   "laplace": [
+    "\\nabla^2_{\\!#1}",
+    1
+   ],
+   "D": "\\nabla",
+   "vol": "\\mathcal{V}",
+   "trans": [
+    "#1^T",
+    1
+   ],
+   "nom": [
+    "\\text{#1}",
+    1
+   ],
+   "Ylm": [
+    "Y{}_{#1}^{#2}{}",
+    2
+   ],
+   "vect": "\\overrightarrow",
+   "R": "\\rangle",
+   "L": "\\langle",
+   "DISP": "\\displaystyle",
+   "matrixp": [
+    "\\begin{pmatrix}#1\\end{pmatrix}",
+    1
+   ],
+   "matrixv": [
+    "\\begin{vmatrix}#1\\end{vmatrix}",
+    1
+   ],
+   "idmatrix": "\\,\\mathsf{1}\\,",
+   "ver": [
+    "{\\left.#1\\right\\vert}",
+    1
+   ],
+   "integral": [
+    "\\int_{#1}^{#2}\\dr #3\\,",
+    3
+   ],
+   "bra": [
+    "\\langle #1\\vert",
+    1
+   ],
+   "ket": [
+    "\\vert #1\\rangle",
+    1
+   ],
+   "moy": [
+    "\\langle #1\\rangle",
+    1
+   ],
+   "Moy": [
+    "\\left\\langle #1\\right\\rangle",
+    1
+   ],
+   "braket": [
+    "\\langle #1|#2\\rangle",
+    2
+   ],
+   "Braket": [
+    "\\left\\langle #1\\Big|#2\\right\\rangle",
+    2
+   ],
+   "paren": [
+    "\\left(#1\\right)",
+    1
+   ],
+   "dist": [
+    "\\overline{#1}",
+    1
+   ],
+   "goesto": [
+    "\\quad\\overset{#1}{\\longrightarrow}\\quad",
+    1
+   ],
+   "comm": [
+    "\\left[#1\\right]",
+    1
+   ],
+   "norm": [
+    "\\left\\|#1\\right\\|",
+    1
+   ],
+   "anglais": [
+    "(angl. \\textit{#1})",
+    1
+   ],
+   "allemand": [
+    "(all. \\textit{#1})",
+    1
+   ],
+   "ffrac": [
+    "{\\textstyle\\frac{#1}{#2}}",
+    2
+   ],
+   "hf": "\\frac12",
+   "hff": "\\ffrac12",
+   "Frac": [
+    "{\\displaystyle\\frac{\\displaystyle #1}{\\displaystyle #2}}",
+    2
+   ],
+   "pfrac": [
+    "\\left(\\frac{#1}{#2}\\right)",
+    2
+   ],
+   "pFrac": [
+    "\\left(\\Frac{#1}{#2}\\right)",
+    2
+   ],
+   "del": [
+    "\\Frac{\\mathrm{d} #1}{\\mathrm{d} #2}",
+    2
+   ],
+   "pdel": [
+    "\\Frac{\\partial #1}{\\partial #2}",
+    2
+   ],
+   "ppdel": [
+    "\\left(\\pdel{#1}{#2}\\right)",
+    2
+   ],
+   "ddel": [
+    "\\Frac{\\delta #1}{\\delta #2}",
+    2
+   ],
+   "dr": "\\mathrm{d}",
+   "er": "\\mathrm{e}",
+   "cst": "\\mathrm{cst}",
+   "Acal": "\\mathcal{A}",
+   "Bcal": "\\mathcal{B}",
+   "Ccal": "\\mathcal{C}",
+   "Dcal": "\\mathcal{D}",
+   "Dcalv": "\\mathbfcal{D}",
+   "Ecal": "\\mathcal{E}",
+   "Fcal": "\\mathcal{F}",
+   "Gcal": "\\mathcal{G}",
+   "Hcal": "\\mathcal{H}",
+   "Kcal": "\\mathcal{K}",
+   "Lcal": "\\mathcal{L}",
+   "Mcal": "\\mathcal{M}",
+   "Ocal": "\\mathcal{O}",
+   "Pcal": "\\mathcal{P}",
+   "Rcal": "\\mathcal{R}",
+   "Scal": "\\mathcal{S}",
+   "Tcal": "\\mathcal{T}",
+   "Ucal": "\\mathcal{V}",
+   "Vcal": "\\mathcal{V}",
+   "Hcalt": "\\hat{\\mathcal{H}}",
+   "vectori": [
+    "\\boldsymbol{#1}",
+    1
+   ],
+   "aq": "\\vectori{a}",
+   "Aq": "\\vectori{A}",
+   "Bq": "\\vectori{B}",
+   "Cq": "\\vectori{C}",
+   "Dq": "\\vectori{D}",
+   "eq": "\\vectori{e}",
+   "fq": "\\vectori{f}",
+   "Fq": "\\vectori{F}",
+   "Jq": "\\vectori{J}",
+   "kq": "\\vectori{k}",
+   "Kq": "\\vectori{K}",
+   "Lq": "\\vectori{L}",
+   "Mq": "\\vectori{M}",
+   "nq": "\\vectori{n}",
+   "Oq": "\\vectori{O}",
+   "pq": "\\vectori{p}",
+   "Pq": "\\vectori{P}",
+   "qq": "\\vectori{q}",
+   "Qq": "\\vectori{Q}",
+   "Rq": "\\vectori{R}",
+   "Sq": "\\vectori{S}",
+   "sq": "\\vectori{s}",
+   "Tq": "\\vectori{T}",
+   "tq": "\\vectori{t}",
+   "uq": "\\vectori{u}",
+   "Uq": "\\vectori{U}",
+   "vq": "\\vectori{v}",
+   "Wq": "\\vectori{W}",
+   "wq": "\\vectori{w}",
+   "xq": "\\vectori{x}",
+   "Xq": "\\vectori{X}",
+   "yq": "\\vectori{y}",
+   "omc": "\\symsfup{\\omega}",
+   "Omc": "\\symsfup{\\Omega}",
+   "Lambdac": "\\symsfup{\\Lambda}",
+   "Ic": "\\,\\mathtt{I}\\,",
+   "ac": "\\mathsf{a}",
+   "Ac": "\\mathsf{A}",
+   "Bc": "\\mathsf{B}",
+   "Cc": "\\mathsf{C}",
+   "Dc": "\\mathsf{D}",
+   "ec": "\\mathsf{e}",
+   "fc": "\\mathsf{f}",
+   "Fc": "\\mathsf{F}",
+   "gc": "\\mathsf{g}",
+   "Gc": "\\mathsf{G}",
+   "Jc": "\\mathsf{J}",
+   "Kc": "\\mathsf{K}",
+   "Lc": "\\mathsf{L}",
+   "Mc": "\\mathsf{M}",
+   "nc": "\\mathsf{n}",
+   "Oc": "\\mathsf{O}",
+   "pc": "\\mathsf{p}",
+   "Pc": "\\mathsf{P}",
+   "qc": "\\mathsf{q}",
+   "Qc": "\\mathsf{Q}",
+   "rc": "\\mathsf{r}",
+   "Rc": "\\mathsf{R}",
+   "Sc": "\\mathsf{S}",
+   "Tc": "\\mathsf{T}",
+   "uc": "\\mathsf{u}",
+   "Uc": "\\mathsf{U}",
+   "vc": "\\mathsf{v}",
+   "Wc": "\\mathsf{W}",
+   "xc": "\\mathsf{x}",
+   "yc": "\\mathsf{y}",
+   "av": "\\mathbf{a}",
+   "Av": "\\mathbf{A}",
+   "bv": "\\mathbf{b}",
+   "Bv": "\\mathbf{B}",
+   "cv": "\\mathbf{c}",
+   "Cv": "\\mathbf{C}",
+   "dv": "\\mathbf{d}",
+   "Dv": "\\mathbf{D}",
+   "ev": "\\mathbf{e}",
+   "ellv": "\\mathbf{\\ell}",
+   "Ev": "\\mathbf{E}",
+   "fv": "\\mathbf{f}",
+   "Fv": "\\mathbf{F}",
+   "gv": "\\mathbf{g}",
+   "Gv": "\\mathbf{G}",
+   "Hv": "\\mathbf{H}",
+   "iv": "\\mathbf{i}",
+   "Iv": "\\mathbf{I}",
+   "jv": "\\mathbf{j}",
+   "Jv": "\\mathbf{J}",
+   "kv": "\\mathbf{k}",
+   "Kv": "\\mathbf{K}",
+   "lv": "\\mathbf{l}",
+   "Lv": "\\mathbf{L}",
+   "mv": "\\mathbf{m}",
+   "Mv": "\\mathbf{M}",
+   "nv": "\\mathbf{n}",
+   "Nv": "\\mathbf{N}",
+   "Ov": "\\mathbf{O}",
+   "pv": "\\mathbf{p}",
+   "Pv": "\\mathbf{P}",
+   "qv": "\\mathbf{q}",
+   "Qv": "\\mathbf{Q}",
+   "rv": "\\mathbf{r}",
+   "Rv": "\\mathbf{R}",
+   "sv": "\\mathbf{s}",
+   "Sv": "\\mathbf{S}",
+   "tv": "\\mathbf{t}",
+   "Tv": "\\mathbf{T}",
+   "uv": "\\mathbf{u}",
+   "Uv": "\\mathbf{U}",
+   "vv": "\\mathbf{v}",
+   "Vv": "\\mathbf{V}",
+   "wv": "\\mathbf{w}",
+   "Wv": "\\mathbf{W}",
+   "xv": "\\mathbf{x}",
+   "Xv": "\\mathbf{X}",
+   "yv": "\\mathbf{y}",
+   "Yv": "\\mathbf{Y}",
+   "alphav": "\\mbfalpha",
+   "betav": "\\mbfbeta",
+   "deltav": "\\mbfdelta",
+   "Deltav": "\\mbfDelta",
+   "epsilonv": "\\mbfepsilon",
+   "epsv": "\\mbfvarepsilon",
+   "etav": "\\mbfeta",
+   "gammav": "\\mbfgamma",
+   "Gammav": "\\mbfGamma",
+   "Lambdav": "\\mbfLambda",
+   "muv": "\\mbfmu",
+   "omv": "\\mbfomega",
+   "Omv": "\\mbfOmega",
+   "piv": "\\mbfpi",
+   "rhov": "\\mbfrho",
+   "sigmav": "\\mbfsigma",
+   "Sigmav": "\\mbfSigma",
+   "thetav": "\\mbftheta",
+   "Thetav": "\\mbfTheta",
+   "varphiv": "\\mbfvarphi",
+   "eh": "\\hat\\ev",
+   "kh": "\\hat\\kv",
+   "mh": "\\hat\\mv",
+   "nh": "\\hat\\nv",
+   "qh": "\\hat\\qv",
+   "rh": "\\hat\\rv",
+   "Rh": "\\hat\\Rv",
+   "vh": "\\hat\\vv",
+   "xh": "\\mathbf{\\hat x}",
+   "yh": "\\mathbf{\\hat y}",
+   "zh": "\\mathbf{\\hat z}",
+   "varphih": "{\\hat\\varphiv}",
+   "ph": "{\\bf \\hat p}",
+   "thetah": "{\\hat\\thetav}",
+   "rhoh": "{\\hat\\rhov}",
+   "a": "\\alpha",
+   "b": "\\beta",
+   "ep": "\\epsilon",
+   "eps": "\\varepsilon",
+   "g": "\\gamma",
+   "la": "\\lambda",
+   "La": "\\Lambda",
+   "om": "\\omega",
+   "Om": "\\Omega",
+   "p": "\\varphi",
+   "s": "\\sigma",
+   "t": "\\theta",
+   "II": "\\mathbb{I}",
+   "ZZ": "\\mathbb{Z}",
+   "RR": "\\mathbb{R}",
+   "CC": "\\mathbb{C}",
+   "ab": "{\\bar\\a}",
+   "bb": "{\\bar\\b}",
+   "beb": "{\\bar b}",
+   "db": "{\\bar\\d}",
+   "hb": "{\\skew2\\bar h}",
+   "zb": "{\\bar z}",
+   "Jb": "{\\bar J}",
+   "Jvb": "{\\bar\\Jv}",
+   "tb": "{\\bar\\theta}",
+   "chib": "\\bar\\chi",
+   "xib": "{\\bar\\xi}",
+   "epsb": "{\\bar\\eps}",
+   "taub": "{\\bar\\tau}",
+   "Qcdd": "\\mathsf{\\ddot Q}",
+   "pcd": "\\mathsf{\\dot p}",
+   "qcd": "\\mathsf{\\dot q}",
+   "pd": "\\skew1\\dot\\varphi",
+   "pdd": "\\skew1\\ddot\\varphi",
+   "phid": "\\skew5\\dot\\phi",
+   "phidd": "\\skew5\\ddot\\phi",
+   "psid": "\\skew5\\dot\\psi",
+   "psidd": "\\skew5\\ddot\\psi",
+   "td": "\\skew3\\dot\\theta",
+   "tdd": "\\skew3\\ddot\\theta",
+   "phit": "\\skew6\\tilde\\phi",
+   "psit": "\\skew5\\tilde\\psi",
+   "xit": "\\tilde\\xi",
+   "phat": "\\skew4\\hat p",
+   "psib": "\\skew5\\bar\\psi",
+   "phib": "\\skew5\\bar\\phi",
+   "fb": "{\\skew5\\bar f}",
+   "ellb": "\\skew5\\bar\\ell",
+   "At": "\\skew5\\tilde A",
+   "ft": "\\skew5\\tilde f",
+   "pt": "{\\tilde p}",
+   "ut": "{\\tilde u}",
+   "St": "\\tilde S",
+   "kslash": "\\slashed{k}",
+   "pslash": "\\slashed{p}",
+   "qslash": "\\slashed{q}",
+   "dslash": "\\slashed{\\partial}",
+   "Aslash": "\\slashed{A}",
+   "epsslash": "\\slashed{\\varepsilon}",
+   "numero": "n$^{\\rm \\underline o}$\\ ",
+   "numeros": "n$^{\\rm \\underline{os}}$\\ ",
+   "Quad": "\\qquad\\qquad",
+   "ups": "\\uparrow",
+   "dn": "\\downarrow",
+   "Ups": "\\!\\uparrow\\!",
+   "Dn": "\\!\\downarrow\\!",
+   "upst": "\\textit{up}",
+   "dnt": "\\textit{down}",
+   "dg": "\\dagger",
+   "dgf": "{\\vphantom\\dg}",
+   "deg": "^\\circ ",
+   "d": "\\partial",
+   "define": "\\mathrel{:=}",
+   "defini": "\\overset{\\mathrm{def}}{=}",
+   "ch": "~\\mathrm{c.h.}",
+   "cqfd": "{~~\\em C.Q.F.D.}",
+   "mcqfd": "\\mtext[5]{$\\Box$ C.Q.F.D.}",
+   "cad": "c'est-à-dire\\ ",
+   "mtext": [
+    "\\hskip #1ex\\text{#2}\\hskip #1ex",
+    2,
+    "2"
+   ],
+   "journal": [
+    "\\textit{#1} \\textbf{#2}, #3 (#4)",
+    4
+   ],
+   "atops": [
+    "\\genfrac{}{}{0pt}{2}{#1}{#2}",
+    2
+   ],
+   "anti": [
+    "\\{{#1},{#2}\\}",
+    2
+   ],
+   "com": [
+    "\\lbrack{#1},{#2}\\rbrack",
+    2
+   ],
+   "ala": [
+    "\\times 10^{#1}",
+    1
+   ],
+   "isitequal": "~\\overset{?}{=}~",
+   "ve": [
+    "{\\overrightarrow\\mathrm{#1}}",
+    2
+   ],
+   "dens": "\\varrho",
+   "iso": [
+    "\\ce{^{#1}_{#2}#3}",
+    3
+   ],
+   "mathremarkunder": [
+    "{\\color{#1}\\underbrace{\\color{black}#2}_{#3}}",
+    3,
+    "Red"
+   ],
+   "mathremarkover": [
+    "{\\color{#1}\\overbrace{\\color{black}#2}^{#3}}",
+    3,
+    "Red"
+   ],
+   "problems": "\\newpage\\section{Problèmes}",
+   "rep": [
+    "{\\bf #1}",
+    1
+   ],
+   "mes": [
+    "{\\dr^3 #1\\over(2\\pi)^3 #2}",
+    2
+   ],
+   "bigstrut": "\\vrule width 0pt height 12pt depth 5pt",
+   "nubar": "\\skew5\\bar\\nu",
+   "uket": "|\\kern-0.2em\\uparrow\\rangle",
+   "ubra": "\\langle\\uparrow\\kern-0.2em|",
+   "dket": "|\\kern-0.2em\\downarrow\\rangle",
+   "dbra": "\\langle\\downarrow\\kern-0.2em|",
+   "Em": "\\mathsf{e}",
+   "gm": "\\mathsf{g}",
+   "xm": "\\mathsf{x}",
+   "bm": [
+    "\\boldsymbol{#1}",
+    1
+   ],
+   "slashed": [
+    "\\not{#1}",
+    1
+   ],
+   "boxEq": [
+    "\\bbox[6px, border: 2px solid royalblue]{\\displaystyle #1}",
+    1
+   ],
+   "lambdabar": "\\mathord{\\unicode{x19B}}",
+   "gram": "\\mathrm{g}",
+   "ieme": "^{\\text{e}}"
+  },
+  "tags": "none",
+  "packages": {
+   "[+]": [
+    "mhchem",
+    "bbox",
+    "boldsymbol",
+    "textmacros",
+    "color"
+   ]
+  }
+ }
+};
+// virgule décimale
+MathJax.tex.numberPattern = MathJax.tex.digits = /^(?:[0-9]+(?:(?:,|\{,\}|\.)[0-9]+)?|\.[0-9]+)/;

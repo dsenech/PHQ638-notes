@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>14.C Problèmes – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a><ol><li><a href="photons-A.html"><b>A</b> Quantification du champ électromagnétique</a></li><li><a href="photons-B.html"><b>B</b> Photons</a></li><li><a aria-current="page" href="photons-C.html"><b>C</b> Problèmes</a></li></ol><p class="vue"><a href="photons-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="photons.html">14. Photons</a></p>
+
+<h2 id="problemes9"><span class="num">C</span>   <a id="x81-126000C"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x81-126001r1"></a>
+<a id="x81-126002x1"></a>
+<p><span class="boite-num">Problème 14.1</span> Quantités physiques et opérateurs de nombre
+</p>
+</div>
+<p><span class="partie">A</span> La densité d’impulsion du champ électromagnétique est proportionnelle au vecteur de Poynting :
+</p><div class="equation"><a id="x81-126003r25"></a>\begin{equation} \piv = \Ev \pvec \Bv \tag{14.25}\end{equation}</div>
+
+<p>Montrez qu’on peut exprimer l’impulsion totale du champ de la manière suivante : </p><div class="equation"><a id="x81-126004r26"></a>\begin{equation} \Pv = \sum _{j,\kv } \kv a^\dg _{j\kv }a_{j\kv } \tag{14.26}\end{equation}</div>
+
+<p><span class="partie">B</span> Étant donné l’expression de la densité d’impulsion du champ électromagnétique, il est naturel de poser que le
+moment cinétique du champ est donné par l’expression suivante : </p><div class="equation"><a id="x81-126005r27"></a>\begin{equation} \Jv = \int \dr ^3r~~\rv \pvec (\Ev \pvec \Bv ) \tag{14.27}\end{equation}</div>
+
+<p>Montrez que cette expression est équivalente à l’expression suivante, si on ne tient compte que de la partie
+transverse du champ électrique : </p><div class="equation"><a id="x81-126006r28"></a>\begin{equation} \Jv = \int \dr ^3r~ \left \{ \Ev \pvec \Av + \sum _i E_i(\rv \pvec \D )A_i \right \} \tag{14.28}\end{equation}</div>
+
+<p>On associe le dernier terme au moment cinétique orbital du champ, alors que le premier terme est le moment
+cinétique intrinsèque (spin). Indice : utilisez la notation indicielle et la formule du double produit vectoriel dans
+cette notation. Une intégration par partie est nécessaire.
+</p><p><span class="partie">C</span> Exprimez le premier terme en fonction des opérateurs de création et d’annihilation. Utilisez à cette fin une base
+de polarisations circulaires, c’est-à-dire </p><div class="equation"><a id="x81-126007r29"></a>\begin{equation} \ev _1 = {\xh +i\yh \over \sqrt 2} \Quad \ev _2 = {\xh -i\yh \over \sqrt 2} \tag{14.29}\end{equation}</div>
+
+<p>où l’axe des <span class="m">\(z\)</span> est dans la direction du vecteur d’onde. Interprétez votre résultat : quel est le spin du
+photon?
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Partons du développement de Fourier </p><div class="equation"><a id="x81-126008r135"></a>\begin{equation} \Ev ^\bot (\rv ) = i\sum _{\kv } \sqrt {\om _k\over 2\vol } \left ( \av _\kv \er ^{i\kv \cdot \rv } - \av ^\dg _\kv \er ^{-i\kv \cdot \rv } \right ) \Quad \Bv (\rv ) = i\sum _{\kv } \sqrt {\om _k\over 2\vol } \kh \pvec \left (\av _\kv \er ^{i\kv \cdot \rv } - \av ^\dg _\kv \er ^{-i\kv \cdot \rv } \right ) \tag{S.135}\end{equation}</div>
+                                                                                         
+                                                                                         
+
+<p>Comme on s’intéresse ici à la contribution des ondes électromagnétiques quantifiées, on peut supposer que le
+courant et la charge s’annulent et donc ne considérer que la partie transverse de <span class="m">\(\Ev \)</span>. En substituant, on trouve
+</p><div class="equation"><a id="x81-126009r136"></a>\begin{equation} \Pv = -{1\over 2\vol }\int \dr ^3r \sum _{\kv ,\kv '}\sqrt {\om _k\om _{k'}} \left ( \av _\kv \er ^{i\kv \cdot \rv } - \av ^\dg _\kv \er ^{-i\kv \cdot \rv } \right )\pvec \left ( \kh '\pvec \av _{\kv '}\er ^{i\kv '\cdot \rv } - \kh '\pvec \av ^\dg _{\kv '}\er ^{-i\kv '\cdot \rv } \right ) \tag{S.136}\end{equation}</div>
+
+<p>Calculons d’abord l’intégrale sur les positions, qui donne un delta de Kronecker sur les vecteurs d’onde :
+</p><div class="equation"><a id="x81-126010r137"></a>\begin{equation} \int \dr ^3r \er ^{i(\kv -\kv ')\cdot \rv } = \vol \delta _{\kv ,\kv '} \tag{S.137}\end{equation}</div>
+
+<p>Ceci nous permet de simplifier le résultat comme suit : </p><div class="equation"><a id="x81-126011r138"></a>\begin{equation} \Pv = -{1\over 2} \sum _{\kv }\om _k \left ( \av _{\kv }\pvec (-\kh \pvec \av _{-\kv }) -\av _{\kv }\pvec (\kh \pvec \av ^\dg _{\kv }) -\av ^\dg _\kv \pvec (\kh \pvec \av _\kv ) +\av ^\dg _\kv \pvec (-\kh \pvec \av ^\dg _{-\kv })\right ) \tag{S.138}\end{equation}</div>
+
+<p>Simplifions ensuite les doubles produits vectoriels. Comme <span class="m">\(\av _\kv \)</span> est un opérateur transverse, il est orthogonal à <span class="m">\(\pm \kv \)</span> et
+donc, par exemple, <span class="m">\(\av _{\kv }\pvec (-\kh \pvec \av _{-\kv }) = -\kh \av _\kv \cdot \av _{-\kv }\)</span>. On trouve enfin </p><div class="equation"><a id="x81-126012r139"></a>\begin{equation} \Pv = {1\over 2} \sum _{\kv }\kv \left ( \av _{\kv }\cdot \av _{-\kv } +\av _{\kv }\cdot \av ^\dg _{\kv } + \av ^\dg _\kv \cdot \av _\kv +\av ^\dg _\kv \cdot \av ^\dg _{-\kv }\right ) \tag{S.139}\end{equation}</div>
+
+<p>où on a utilisé le fait que <span class="m">\(\om _k\kh =\kv \)</span>. Les termes en <span class="m">\(aa\)</span> et en <span class="m">\(a^\dg a^\dg \)</span> disparaissent de la somme sur <span class="m">\(\kv \)</span> parce qu’ils sont symétriques lors
+de l’échange <span class="m">\(\kv \to -\kv \)</span> : </p><div class="equation"><a id="x81-126013r140"></a>\begin{equation} \av _{\kv }\cdot \av _{-\kv } \to \av _{-\kv }\cdot \av _{\kv } = \av _{\kv }\cdot \av _{-\kv } \tag{S.140}\end{equation}</div>
+
+<p>ceci en raison de la commutation des deux opérateurs. Comme le préfacteur <span class="m">\(\kv \)</span> de la parenthèse change de signe lors
+de la même opération, l’expression est antisymétrique en fonction de <span class="m">\(\kv \)</span> et la somme s’annule. Il reste
+</p><div class="equation"><a id="x81-126014r141"></a>\begin{equation} \Pv = {1\over 2}\sum _{\kv }\kv \left (\av _{\kv }\cdot \av ^\dg _{\kv } + \av ^\dg _\kv \cdot \av _\kv \right ) \tag{S.141}\end{equation}</div>
+
+<p>C’est le moment d’introduire la décomposition des opérateurs sur les différentes polarisations : </p><div class="equation"><a id="x81-126015r142"></a>\begin{equation} \Pv = {1\over 2}\sum _{j,\kv }\kv \left (a_{j\kv }a^\dg _{j\kv } + a^\dg _{j\kv }a_{j\kv }\right ) \tag{S.142}\end{equation}</div>
+
+<p>En mettant à profit dans ce cas les relations de commutation, on trouve </p><div class="equation"><a id="x81-126016r143"></a>\begin{equation} \Pv = \sum _{j,\kv } \kv \left (\hf +a^\dg _{j\kv }a_{j\kv }\right ) = \sum _{j,\kv } \kv \, a^\dg _{j\kv }a_{j\kv } \tag{S.143}\end{equation}</div>
+
+<p>(car le <span class="m">\(\hf \)</span> est aussi symétrique lors de la transformation <span class="m">\(\kv \to -\kv \)</span>). Ceci démontre qu’un photon créé par <span class="m">\(a_{j\kv }^\dg \)</span> porte bien une
+quantité de mouvement <span class="m">\(\kv \)</span>.
+</p><p><span class="partie">B</span> Le moment cinétique total, en fonction du champ électrique et du potentiel vecteur, est </p><div class="equation"><a id="x81-126017r144"></a>\begin{equation} \Jv = \integral {}{}{^3r} \rv \pvec (\Ev \pvec (\rot \Av )) \tag{S.144}\end{equation}</div>
+
+<p>et donc, en notation indicielle, </p><div class="equation"><a id="x81-126018r145"></a>\begin{equation} \begin{aligned} J_i &amp;= \integral {}{}{^3r} \eps _{ijk}\eps _{klm}\eps _{mrs} x_j E_l \d _r A_s \\ &amp;= \integral {}{}{^3r} \eps _{ijk}(\delta _{kr}\delta _{ls}-\delta _{ks}\delta _{lr}) x_j E_l \d _r A_s \\ &amp;= \integral {}{}{^3r} \eps _{ijk}(x_j E_l \d _k A_l-x_j E_l \d _l A_k) \\ &amp;= \integral {}{}{^3r} \eps _{ijk}(x_j E_l \d _k A_l-\d _l [x_j E_l A_k] + \delta _{lj} E_l A_k + x_j \d _lE_l A_k) \\ &amp;= \integral {}{}{^3r} \eps _{ijk}(x_j E_l \d _k A_l + E_j A_k) \\ \end{aligned} \tag{S.145}\end{equation}</div>
+
+<p>Dans la deuxième ligne, nous avons développé le double produit vectoriel en notation indicielle. Dans la
+quatrième ligne, nous avons intégré par parties le deuxième terme. Pour passer à la cinquième ligne, nous avons
+éliminé le terme de surface, et utilisé la relation <span class="m">\(\diver \Ev = \d _l E_l=0\)</span>. En notation vectorielle à présent, ceci devient :
+</p><div class="equation"><a id="x81-126019r146"></a>\begin{equation} \Jv = \integral {}{}{^3r} E_l(\rv \pvec \grad )A_l + \integral {}{}{^3r} \Ev \pvec \Av \tag{S.146}\end{equation}</div>
+
+<p><span class="partie">C</span> Le moment cinétique intrinsèque est </p><div class="equation"><a id="x81-126020r147"></a>\begin{equation} \Sv = \int \dr ^3r~ \Ev \pvec \Av \tag{S.147}\end{equation}</div>
+
+<p>En substituant les développements en mode </p><div class="equation"><a id="x81-126021r148"></a>\begin{equation} \Ev ^\bot (\rv ) = i\sum _{\kv } \sqrt {\om _k\over 2\vol } \left ( \av _\kv \er ^{i\kv \cdot \rv } -\av ^\dg _\kv \er ^{-i\kv \cdot \rv } \right ) \Quad \Av (\rv ) = \sum _{\kv } \frac 1{\sqrt {2\om _k\vol }} \left ( \av _\kv \er ^{i\kv \cdot \rv } + \av ^\dg _\kv \er ^{-i\kv \cdot \rv } \right ) \tag{S.148}\end{equation}</div>
+
+<p>on trouve </p><div class="equation"><a id="x81-126022r149"></a>\begin{equation} \Sv = {i\over 2\vol }\int \dr ^3r\sum _{\kv ,\kv '}\sqrt {\om _k\over \om _{k'}} \left ( \av _\kv \er ^{i\kv \cdot \rv } -\av ^\dg _\kv \er ^{-i\kv \cdot \rv } \right ) \pvec \left ( \av _{\kv '}\er ^{i\kv '\cdot \rv } + \av ^\dg _{\kv '}\er ^{-i\kv '\cdot \rv } \right ) \tag{S.149}\end{equation}</div>
+                                                                                         
+                                                                                         
+
+<p>On calcule aussi l’intégrale sur la position : </p><div class="equation"><a id="x81-126023r150"></a>\begin{equation} \Sv = {i\over 2}\sum _{\kv } \left ( \av _\kv \pvec \av _{-\kv } + \av _\kv \pvec \av ^\dg _{\kv } - \av ^\dg _\kv \pvec \av _{\kv } - \av ^\dg _\kv \pvec \av ^\dg _{-\kv } \right ) \tag{S.150}\end{equation}</div>
+
+<p>(notez que les facteurs <span class="m">\(\om _k\)</span> et <span class="m">\(\om _{k'}\)</span> se compensent alors mutuellement). Encore une fois, les termes en <span class="m">\(aa\)</span> et <span class="m">\(a^\dg a^\dg \)</span> ne contribuent
+pas à la somme en raison de l’antisymétrie : lorsque <span class="m">\(\kv \to -\kv \)</span>, on a </p><div class="equation"><a id="x81-126024r151"></a>\begin{equation} \av _\kv \pvec \av _{-\kv } \to \av _{-\kv }\pvec \av _{\kv } = -\av _\kv \pvec \av _{-\kv } \tag{S.151}\end{equation}</div>
+
+<p>(nous avons utilisé ici la commutation des opérateurs <span class="m">\(\av \)</span> et l’anticommutation du produit vectoriel). Il reste
+</p><div class="equation"><a id="x81-126025r152"></a>\begin{equation} \Sv = {i\over 2}\sum _{\kv } \left (\av _\kv \pvec \av ^\dg _\kv - \av ^\dg _\kv \pvec \av _\kv \right ) \tag{S.152}\end{equation}</div>
+
+<p>C’est le moment d’introduire les polarisations : </p><div class="equation"><a id="x81-126026r153"></a>\begin{equation} \Sv = {i\over 2}\sum _{j,j',\kv } \left (a_{j\kv }a^\dg _{j'\kv }\,\ev _{j\kv }\pvec \ev ^*_{j'\kv } - a^\dg _{j\kv }a_{j'\kv }\,\ev ^*_{j\kv }\pvec \ev _{j'\kv } \right ) \tag{S.153}\end{equation}</div>
+
+<p>La base de polarisations la plus pratique ici est celle des polarisations circulaires : </p><div class="equation"><a id="x81-126027r154"></a>\begin{equation} \ev _1 = {\xh +i\yh \over \sqrt 2} \Quad \ev _2 = {\xh -i\yh \over \sqrt 2} \tag{S.154}\end{equation}</div>
+
+<p>On trouve alors </p><div class="equation"><a id="x81-126028r155"></a>\begin{equation} \ev _1\pvec \ev _1^* = -\ev _2\pvec \ev _2^* = -i\kh \qquad \ev _1\pvec \ev _2^* = \ev _2\pvec \ev _1^* = 0 \tag{S.155}\end{equation}</div>
+
+<p>et donc </p><div class="equation"><a id="x81-126029r156"></a>\begin{equation} \Sv = {1\over 2}\sum _{\kv }\kh \left (a_{1\kv }a^\dg _{1\kv } - a_{2\kv }a^\dg _{2\kv } + a^\dg _{1\kv }a_{1\kv } -a^\dg _{2\kv }a_{2\kv }\right ) \tag{S.156}\end{equation}</div>
+
+<p>En utilisant les relations de commutation, on trouve </p><div class="equation"><a id="x81-126030r157"></a>\begin{equation} \Sv = \sum _{\kv }\kh \left (a^\dg _{1\kv }a_{1\kv } - a^\dg _{2\kv }a_{2\kv }\right ) \tag{S.157}\end{equation}</div>
+
+<p>On note plus souvent </p><div class="equation"><a id="x81-126031r158"></a>\begin{equation} \ev _+ = {\xh +i\yh \over \sqrt 2} \Quad \ev _- = {\xh -i\yh \over \sqrt 2} \tag{S.158}\end{equation}</div>
+
+<p>De sorte qu’on pourrait plutôt écrire </p><div class="equation"><a id="x81-126032r159"></a>\begin{equation} \Sv = \sum _{\kv }\kh \left (a^\dg _{\kv +}a_{\kv +} - a^\dg _{\kv -}a_{\kv -}\right ) \tag{S.159}\end{equation}</div>
+
+<p>(on place l’indice <span class="m">\(\pm \)</span> à droite du vecteur d’onde, pour éviter toute confusion). Le vecteur <span class="m">\(\ev _+\)</span> décrit une polarisation
+circulaire gauche (ou lévogyre) : le champ électrique tourne dans le sens antihoraire pour un observateur qui voit
+venir l’onde vers lui. Le vecteur <span class="m">\(\ev _-\)</span> décrit plutôt une polarisation circulaire droite (ou dextrogyre). L’opérateur <span class="m">\(a^\dg _{\kv +}\)</span> crée
+un photon lévogyre, qui a un moment cinétique intrinsèque <span class="m">\(\kh \)</span> (une unité de <span class="m">\(\hbar \)</span>), alors que <span class="m">\(a^\dg _{\kv -}\)</span> crée un photon dextrogyre
+de moment cinétique intrinsèque <span class="m">\(-\kh \)</span>.
+</p><p>Le photon a donc un spin 1. Cependant, il y a une différence importante entre le spin du photon et celui d’une
+particule massive : la composante <span class="m">\(m=0\)</span> du moment cinétique n’existe pas; seules les composantes extrêmes existent (<span class="m">\(m=\pm 1\)</span>).
+C’est un résultat général pour les particules sans masse. Comme elles se propagent toujours à la vitesse de la
+lumière, leur référentiel de repos n’existe pas. Il est donc impossible de se représenter le moment cinétique
+intrinsèque comme le moment cinétique dans le repère de la particule. On parle plutôt dans ce cas d’<em>hélicité </em>: la
+projection du spin dans la direction de l’impulsion (<span class="m">\(\Sv \cdot \kh \)</span>). On distingue donc les états d’hélicité positive des états
+d’hélicité négative.
+</p>
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse66.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="photons-B.html">← Photons</a><a class="apres" href="QED.html">15. L’électrodynamique quantique →</a></nav>
+</main>
+</div>
+</body>
+</html>

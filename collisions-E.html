@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6.E Problèmes – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a><ol><li><a href="collisions-A.html"><b>A</b> Notion de section efficace</a></li><li><a href="collisions-B.html"><b>B</b> Diffusion par un potentiel</a></li><li><a href="collisions-C.html"><b>C</b> Forme relativiste générale de la section efficace</a></li><li><a href="collisions-D.html"><b>D</b> Résonances et masse invariante</a></li><li><a aria-current="page" href="collisions-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="collisions-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="collisions.html">6. Collisions et section efficace</a></p>
+
+<h2 id="problemes2"><span class="num">E</span>   <a id="x35-50000E"></a>Problèmes</h2>
+<div class="boite probleme"><div class="boite-titre">
+<a id="x35-50001r1"></a>
+<a id="x35-50002x1"></a>
+<p><span class="boite-num">Problème 6.1</span> Variables de Mandelstam
+</p>
+</div>
+<p>Considérons un processus de diffusion <span class="m">\(1+2\to 3+4\)</span> où les réactants et les produits sont étiquetés de 1 à 4 comme indiqué. On
+définit les variables de Mandelstam <span class="m">\(s\)</span>, <span class="m">\(t\)</span> et <span class="m">\(u\)</span> en fonction des quadrivecteurs impulsion des particules
+impliquées :
+</p>
+<div class="rangee">
+<img src="figs/P-Mandelstam.svg" alt="Figure" loading="lazy" style="width:10.3em;aspect-ratio:134.169/51.359">
+
+</div>
+<p>On suppose que l’énergie et la quantité de mouvement sont conservées (<span class="m">\(p_1+p_2 = p_3+p_4\)</span>). Dans un processus de collision
+élastique, on suppose en outre, par convention, que les particules 1 et 3 sont du même type.
+</p><p><span class="partie">A</span> Démontrez que les trois variables de Mandelstam ne sont pas indépendantes, mais respectent la contrainte
+</p><div class="equation">\[ s+t+u = m_1^2 + m_2^2 + m_3^2 + m_4^2 \]</div>
+<p><span class="partie">B</span> Lors d’une collision élastique, exprimez <span class="m">\(t\)</span> en fonction du transfert de quantité de mouvement <span class="m">\(\qv \)</span> de la particule 1 à
+la particule 3 dans le repère du centre d’impulsion (ou centre de masse).
+</p><p><span class="partie">C</span> Comme la section efficace est un invariant de Lorentz (tout comme les variables de Mandelstam), la quantité <span class="m">\(\dr \s /\dr t\)</span> est
+aussi un invariant de Lorentz. Montrez que, lors d’une collision élastique entre deux particules de même masse
+<span class="m">\(m\)</span>, cette quantité est reliée à la section différentielle définie dans le repère du centre de masse par
+</p><div class="equation">\[\del \s \Om = \frac {s-4m^2}{4\pi }\left | \del \s t \right | \]</div>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> </p><div class="equation">\[\begin{aligned} s+t+u &amp;= (p_1+p_2)^2 + (p_1-p_3)^2 + (p_1-p_4)^2 \\ &amp;= 3p_1^2 + p_2^2 + p_3^2 + p_4^2 + 2p_1\cdot (p_2 - p_3 - p_4) \\ &amp;= 3p_1^2 + p_2^2 + p_3^2 + p_4^2 + 2p_1\cdot (-p_1) \\ &amp;= p_1^2 + p_2^2 + p_3^2 + p_4^2 \\ &amp;= m_1^2 + m_2^2 + m_3^2 + m_4^2 \end{aligned}\]</div>
+<p><span class="partie">B</span> Dans le repère du centre de masse et pour une collision élastique, l’énergie de chaque particule est la même
+                                                                                         
+                                                                                         
+avant et après la collision : <span class="m">\(E_1=E_3\)</span> et <span class="m">\(E_2=E_4\)</span>. En effet, comme <span class="m">\(\pv _1=-\pv _2\define \pv \)</span>, l’énergie totale est </p><div class="equation"><a id="x35-50003r34"></a>\begin{equation} E = E_1+E_2 = \sqrt {m_1^2+\pv ^2} + \sqrt {m_2^2+\pv ^2} \tag{S.34}\end{equation}</div>
+
+<p>Comme l’énergie est conservée et que la même expression s’applique à <span class="m">\(E_3+E_4\)</span>, la valeur de <span class="m">\(\pv ^2\)</span> est la même avant et après la
+collision, donc <span class="m">\(E_1=E_3\)</span> et <span class="m">\(E_2=E_4\)</span>.
+</p><p>Il s’ensuit que </p><div class="equation">\[\begin{aligned} t &amp;= (p_1-p_3)^2 = (E_1-E_3,\pv _1-\pv _3)^2 \\ &amp;= (0,-\qv )^2 \\ &amp;= -\qv ^2 \end{aligned}\]</div>
+<p>où <span class="m">\(\qv =\pv _3-\pv _1\)</span> est le transfert de quantité de mouvement.
+</p><p><span class="partie">C</span> Dans le repère du centre de masse, </p><div class="equation">\[ \qv ^2 = (\pv _3-\pv _1)^2 = \pv _1^2 + \pv _3^2 -2|\pv _1||\pv _3|\cos \t \]</div>
+<p>Comme la collision est élastique, <span class="m">\(|\pv _1| = |\pv _3|\)</span> et donc </p><div class="equation">\[ t = -\qv ^2 = -2\pv _1^2 (1-\cos \t ) = -2(E_1^2-m^2)(1-\cos \t ) \]</div>
+<p>Mais dans ce cas <span class="m">\(s=(E_1+E_2,0)^2 = 4E_1^2\)</span> car <span class="m">\(E_1=E_2\)</span> dans ce repère si les masses sont égales (<span class="m">\(m_1=m_2=m\)</span>). Donc <span class="m">\(t = (-s/2+2m^2)(1-\cos \t )\)</span>. En prenant la différentielle, on obtient
+</p><div class="equation">\[ \dr t = (-s/2+2m^2)\sin \t \dr \t \]</div>
+<p>La différentielle d’angle solide associée à une différentielle <span class="m">\(\dr \t \)</span> est justement </p><div class="equation">\[ \dr \Om = |2\pi \sin \t \dr \t | = \frac {2\pi |\dr t|}{s/2-2m^2}\]</div>
+<p>Donc </p><div class="equation">\[ \del \s \Om = \frac {s-4m^2}{4\pi }\left | \del \s t \right | \]</div>
+<p>(<span class="m">\(s\)</span> est toujours plus grand que <span class="m">\(4m^2\)</span>).
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x35-50004r2"></a>
+<a id="x35-50005x2"></a>
+<p><span class="boite-num">Problème 6.2</span> Espace des phases
+</p>
+</div>
+<p>Considérons une collision de deux particules (1 et 2) qui mène à un état final formé de trois particules
+(numérotées 3, 4 et 5). Le problème est de déterminer la distribution de la masse invariante <span class="m">\(m = \sqrt {(p_4+p_5)^2}\)</span> des deux dernières
+particules. Autrement dit, quelle est la densité d’états finaux <span class="m">\(\rho (m)\)</span> pour lesquels la masse invariante <span class="m">\(M_{45}\)</span> est
+égale à <span class="m">\(m\)</span>? La réaction <span class="m">\(p\pi ^- \to n\pi ^+\pi ^-\)</span> est un exemple de ce processus. Dans ce cas, les masses sont <span class="m">\(m_1={938\,\mathrm{MeV}}\)</span>, <span class="m">\(m_3={939\,\mathrm{MeV}}\)</span> et <span class="m">\(m_2=m_4=m_5={140\,\mathrm{MeV}}\)</span>. Considérez
+cependant que les masses <span class="m">\(m_i\)</span> des particules sont des paramètres généraux, comme la masse invariante <span class="m">\(s=(p_1+p_2)^2\)</span> des
+réactants.
+</p><p>La distribution <span class="m">\(\rho (m)\)</span> s’obtient en faisant la somme sur tous les états finaux possibles, avec la contrainte que l’énergie et
+la quantité de mouvement sont conservées et que la masse invariante des particules 4 et 5 vaut <span class="m">\(m\)</span>. D’où l’expression
+</p><div class="equation"><a id="x35-50006r37"></a>\begin{equation} \rho (m) = \int \mes {p_3}{2E_3}\mes {p_4}{2E_4}\mes {p_5}{2E_5} (2\pi )^4\delta ^4(p_1+p_2-p_3-p_4-p_5) \delta (m-\sqrt {(p_4+p_5)^2}) \tag{6.37}\end{equation}</div>
+
+<p><span class="partie">A</span> Pour des valeurs données de <span class="m">\(s\)</span> et des masses, quelle est la valeur maximale que <span class="m">\(m\)</span> peut admettre? Justifiez votre
+réponse sans calcul complexe.
+</p><p><span class="partie">B</span> Quelle est sa valeur minimale? Justifiez votre réponse sans calcul complexe.
+</p><p><span class="partie">C</span> Démontrez que </p><div class="equation"><a id="x35-50007r38"></a>\begin{equation} \rho (m) = {1\over 32\pi ^3} \Frac {\sqrt {[m^2-(m_4+m_5)^2][m^2-(m_4-m_5)^2]}}{m \sqrt s} \sqrt {\left (s +m_3^2 - m^2 \over 2\sqrt s\right )^2 - m_3^2} \tag{6.38}\end{equation}</div>
+
+<p>Indice : commencez par évaluer l’intégrale sur <span class="m">\(\pv _4\)</span> et <span class="m">\(\pv _5\)</span>, pour une valeur fixe de <span class="m">\(\pv _3\)</span>, et pour ce faire placez-vous dans le
+                                                                                         
+                                                                                         
+référentiel où <span class="m">\(\pv _1+\pv _2-\pv _3=0\)</span>. Une fois cette partie de l’intégrale effectuée, il faut exprimer le résultat de manière invariante de
+Lorentz en fonction des variables restantes (<span class="m">\(\pv _3\)</span>) et procéder à l’intégrale sur <span class="m">\(\pv _3\)</span>. Cette dernière intégrale se fait
+facilement dans le référentiel où <span class="m">\(\pv _1+\pv _2=0\)</span>. Aucune évaluation de primitive (c.-à-d. d’intégrale indéfinie) n’est requise dans
+ce calcul. Tout se fait par le jeu des fonctions delta et l’invariance par rotation dans des référentiels bien
+choisis.
+</p><p><span class="partie">D</span> Portez cette fonction <span class="m">\(\rho (m)\)</span> en graphique (à l’aide de Mathematica, par exemple) en utilisant les masses ci-haut pour
+la réaction <span class="m">\(p\pi ^- \to n\pi ^+\pi ^-\)</span> et une valeur d’énergie initiale de <span class="m">\(E={1950\,\mathrm{MeV}}\)</span> dans le référentiel du centre de masse des particules 1 et
+2.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> La valeur maximale de <span class="m">\(m\)</span> est un invariant de Lorentz. Pour la calculer, plaçons-nous dans le repère du centre
+d’impulsion des réactants (<span class="m">\(\pv _1+\pv _2=0\)</span>). Dans ce référentiel, <span class="m">\(s=E^2\)</span>, où <span class="m">\(E\)</span> désigne l’énergie totale des réactants. Par conservation de
+l’énergie, on a </p><div class="equation"><a id="x35-50008r35"></a>\begin{equation} m^2 = (p_4+p_5)^2 = (p_1+p_2-p_3)^2 = (E - E_3)^2 - \pv _3^2 = E^2 + m_3^2 - 2EE_3 \tag{S.35}\end{equation}</div>
+
+<p>Pour maximiser <span class="m">\(m\)</span>, on doit minimiser <span class="m">\(E_3\)</span>, donc choisir <span class="m">\(\pv _3=0\)</span> (donc <span class="m">\(E_3=m_3\)</span>). Il reste donc </p><div class="equation"><a id="x35-50009r36"></a>\begin{equation} m_{\rm max.} = E - m_3 = \sqrt s - m_3 \tag{S.36}\end{equation}</div>
+
+<p>Ceci est intuitivement clair : dans ce référentiel, si on veut maximiser la masse invariante de l’objet qui
+accompagne la particule 3, il faut que les deux soient au repos (pas d’énergie cinétique inutile) et dans ce cas
+<span class="m">\(E = m_3+m\)</span>.
+</p><p><span class="partie">B</span> La masse invariante <span class="m">\(m\)</span> est l’énergie totale des particules 4 et 5 dans le référentiel du centre d’impulsion de ces
+deux particules. Ceci est minimisé quand ces deux particules sont immobiles dans ce référentiel, et que leur
+énergie est simplement <span class="m">\(m_4+m_5\)</span>. Donc </p><div class="equation"><a id="x35-50010r37"></a>\begin{equation} m_{\rm min.} = m_4+m_5 \tag{S.37}\end{equation}</div>
+
+<p><span class="partie">C</span> Nous devons calculer </p><div class="equation"><a id="x35-50011r38"></a>\begin{equation} \rho (m) = \int \mes {p_3}{2E_3}\left \{ \mes {p_4}{2E_4}\mes {p_5}{2E_5} (2\pi )^4\delta ^4(p_1+p_2-p_3-p_4-p_5)\right \} \delta (m-\sqrt {(p_1+p_2-p_3)^2}) \tag{S.38}\end{equation}</div>
+
+<p>Nous avons utilisé la conservation de l’énergie-impulsion, imposée par la première fonction delta, dans la seconde
+fonction delta, pour ensuite concentrer notre attention sur les facteurs entre accolades. Pour une valeur fixe de <span class="m">\(\pv _3\)</span>,
+plaçons-nous dans le référentiel où <span class="m">\(\pv _1+\pv _2-\pv _3 = 0\)</span> (ou <span class="m">\(\pv _4+\pv _5=0\)</span>). L’expression entre accolades est un invariant de Lorentz. Évaluons-la
+dans ce référentiel, et ensuite donnons au résultat une forme invariante. Pour évaluer l’expression, on commence
+par intégrer sur <span class="m">\(\pv _5\)</span> et on trouve </p><div class="equation"><a id="x35-50012r39"></a>\begin{equation} \int \mes {p_4}{2E_4}{1\over 2E_5} 2\pi \delta (E-E_3-E_4-E_5) \tag{S.39}\end{equation}</div>
+
+<p>Rien ici ne dépend de la direction de <span class="m">\(\pv _4\)</span>, car <span class="m">\(E_4\)</span> et <span class="m">\(E_5\)</span> sont fonction de la grandeur <span class="m">\(p\)</span> de <span class="m">\(\pv _4\)</span> : <span class="m">\(E_4=\sqrt {p^2+m_4^2}\)</span> et <span class="m">\(E_5=\sqrt {p^2+m_5^2}\)</span>. Donc on trouve
+</p><div class="equation"><a id="x35-50013r40"></a>\begin{equation} \int {p^2 \dr p \over \pi }{1\over 4E_4 E_5} \delta (E-E_3-E_4-E_5) \tag{S.40}\end{equation}</div>
+
+<p>On définit la variable </p><div class="equation"><a id="x35-50014r41"></a>\begin{equation} u = E_4+E_5\mtext {telle que} \del pu = {E_4 E_5\over up} \tag{S.41}\end{equation}</div>
+
+<p>et donc l’expression entre accolades devient </p><div class="equation"><a id="x35-50015r42"></a>\begin{equation} \int {p\dr u \over 4\pi u}\delta (E-E_3-u) = {p\over 4\pi u}\bigg |_{u=E-E_3} \tag{S.42}\end{equation}</div>
+
+<p>où <span class="m">\(p\)</span> doit être exprimé en fonction de <span class="m">\(u\)</span> en inversant la relation <span class="m">\(u=E_4+E_5\)</span>. L’inversion est simple et donne, après simplification,
+</p><div class="equation"><a id="x35-50016r43"></a>\begin{equation} p = {1\over 2u}\sqrt {[u^2-(m_4+m_5)^2][u^2-(m_4-m_5)^2]} \tag{S.43}\end{equation}</div>
+                                                                                         
+                                                                                         
+
+<p>D’où l’expression </p><div class="equation"><a id="x35-50017r44"></a>\begin{equation} \left \{\cdots \right \} = {1\over 8\pi u^2}\sqrt {[u^2-(m_4+m_5)^2][u^2-(m_4-m_5)^2]}\bigg |_{u=E-E_3} \tag{S.44}\end{equation}</div>
+
+<p>Pour que cette expression soit invariante de Lorentz, il faudrait que <span class="m">\(u^2\)</span> soit remplacé par un invariant de Lorentz et
+non par <span class="m">\((E-E_3)^2\)</span>. La seule possibilité est <span class="m">\((E-E_3)^2 \to (p_1+p_2-p_3)^2\)</span>, qui coïncide avec <span class="m">\((E-E_3)^2\)</span> dans le référentiel choisi. Gardons dorénavant en tête que <span class="m">\(u^2\)</span>
+doit être remplacé par l’invariant <span class="m">\((p_1+p_2-p_3)^2\)</span>. La densité <span class="m">\(\rho (m)\)</span> devient alors </p><div class="equation"><a id="x35-50018r45"></a>\begin{equation} \rho (m) = \int \mes {p_3}{2E_3}{1\over 8\pi u^2}\sqrt {[u^2-(m_4+m_5)^2][u^2-(m_4-m_5)^2]}~\delta (m-u) \tag{S.45}\end{equation}</div>
+
+<p>Plaçons-nous maintenant dans le référentiel du centre de masse (<span class="m">\(\pv _1+\pv _2=0\)</span>). Dans ce référentiel, </p><div class="equation"><a id="x35-50019r46"></a>\begin{equation} u^2 = (p_1+p_2-p_3)^2 = (E-E_3)^2 - \pv _3^2 = E^2 -2EE_3 + m_3^2 \tag{S.46}\end{equation}</div>
+
+<p>où il est sous-entendu que <span class="m">\(E_3\)</span> est exprimé en fonction de <span class="m">\(p=|\pv _3|\)</span>. Rien dans l’expression de <span class="m">\(\rho (m)\)</span> ne dépend de la direction de <span class="m">\(\pv _3\)</span>.
+Nous pouvons donc intégrer sur les angles facilement et </p><div class="equation"><a id="x35-50020r47"></a>\begin{equation} \rho (m) = \int \dr p {p^2\over 32\pi ^3 E_3 u^2}\sqrt {[u^2-(m_4+m_5)^2][u^2-(m_4-m_5)^2]}~\delta (m-u) \tag{S.47}\end{equation}</div>
+
+<p>Nous devons, pour mettre à profit la fonction delta, procéder au changement de variable <span class="m">\(p\to u\)</span>, avec </p><div class="equation"><a id="x35-50021r48"></a>\begin{equation} u^2 = E^2 -2E\sqrt {p^2+m_3^2} + m_3^2 \implies \left |\del pu\right | = {u\over (E-E_3)\del {E_3}{p} + p} = {u\over (E-E_3)(p/E_3) + p} = {uE_3\over pE} \tag{S.48}\end{equation}</div>
+
+<p>On trouve </p><div class="equation">\[\begin{aligned} \rho (m) &amp;= \int \dr u {p\over 32\pi ^3 uE}\sqrt {[u^2-(m_4+m_5)^2][u^2-(m_4-m_5)^2]}~\delta (m-u) \\ &amp;= {p\over 32\pi ^3 mE}\sqrt {[m^2-(m_4+m_5)^2][m^2-(m_4-m_5)^2]} \end{aligned}\]</div>
+<p>où <span class="m">\(p\)</span> est une fonction de <span class="m">\(m\)</span>, déterminée par l’équation </p><div class="equation"><a id="x35-50022r49"></a>\begin{equation} m^2 = E^2 -2E\sqrt {p^2+m_3^2} + m_3^2 \implies p^2 = \left (E^2 +m_3^2 - m^2 \over 2E\right )^2 - m_3^2 \tag{S.49}\end{equation}</div>
+
+<p>Nous avons obtenu ce résultat dans le référentiel du centre d’impulsion. Pour le rendre invariant
+de Lorentz, il suffit de remplacer <span class="m">\(E^2\)</span> par <span class="m">\(s\)</span>, qui vaut <span class="m">\(E^2\)</span> précisément dans ce référentiel. On obtient donc
+</p><div class="equation"><a id="x35-50023r50"></a>\begin{equation} \rho (m) = {1\over 32\pi ^3} \Frac {\sqrt {[m^2-(m_4+m_5)^2][m^2-(m_4-m_5)^2]}}{m \sqrt s} \sqrt {\left (s +m_3^2 - m^2 \over 2\sqrt s\right )^2 - m_3^2} \tag{S.50}\end{equation}</div>
+
+<p><span class="partie">D</span> </p><div class="equation"><a id="x35-50024r51"></a>\begin{equation} \style{background:url('figs/phase-space.svg') center/contain no-repeat}{\Space{27.3em}{9.80em}{9.30em}} \tag{S.51}\end{equation}</div>
+
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x35-50025r3"></a>
+<a id="x35-50026x3"></a>
+<p><span class="boite-num">Problème 6.3</span> Section différentielle dans le référentiel du centre d’impulsion
+</p>
+</div>
+<p>La forme générale de la section différentielle est </p><div class="equation"><a id="x35-50027r39"></a>\begin{equation} \dr \s = {|\Mcal _{fi}|^2\over 4\sqrt {( p_1\cdot p_2)^2 - (m_1m_2)^2}} \mes {p_3}{2E_3}\cdots \mes {p_N}{2E_N} (2\pi )^4\delta ^4( p_1+ p_2- p_3-\cdots p_N) \tag{6.39}\end{equation}</div>
+
+<p>Considérons maintenant une collision à deux réactants et deux produits. Plaçons-nous dans le référentiel du
+centre d’impulsion des réactants, de sorte que <span class="m">\(\pv _1+\pv _2=0\)</span>.
+</p><p><span class="partie">A</span> Démontrez que, dans ce référentiel, </p><div class="equation"><a id="x35-50028r40"></a>\begin{equation} \sqrt {( p_1\cdot p_2)^2 - (m_1m_2)^2} = |\pv _1|(E_1+E_2) \tag{6.40}\end{equation}</div>
+
+<p><span class="partie">B</span> Démontrez que la section différentielle dans ce référentiel est </p><div class="equation"><a id="x35-50029r41"></a>\begin{equation} \del \s \Om = {|\Mcal _{fi}|^2\over (8\pi )^2}\frac {|\pv _3|}{|\pv _1|}{1\over E^2} \tag{6.41}\end{equation}</div>
+
+                                                                                         
+                                                                                         
+<p>où <span class="m">\(E\)</span> l’énergie totale des réactants. Montrez en outre que </p><div class="equation"><a id="x35-50030r42"></a>\begin{equation} \frac {|\pv _3|}{|\pv _1|} = \frac {\sqrt {(E-m_3-m_4)(E-m_3+m_4)(E+m_3-m_4)(E+m_3+m_4)}}{\sqrt {(E-m_1-m_2)(E-m_1+m_2)(E+m_1-m_2)(E+m_1+m_2)}} \tag{6.42}\end{equation}</div>
+
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Dans ce référentiel, <span class="m">\(\pv _1 = -\pv _2\)</span> et donc <span class="m">\(\pv _1^2 = \pv _2^2\)</span>. Donc </p><div class="equation"><a id="x35-50031r52"></a>\begin{equation} p_1\cdot p_2 = E_1E_2-\pv _1\cdot \pv _2 = E_1E_2 + \pv _1^2 \tag{S.52}\end{equation}</div>
+
+<p>(rappel : <span class="m">\(E^2=p^2+m^2\)</span>). On a donc le développement suivant : </p><div class="equation">\[\begin{aligned} ( p_1\cdot p_2)^2 - (m_1m_2)^2 &amp;= (E_1E_2 + \pv _1^2)^2-m_1^2 m_2^2\\ &amp;= (E_1E_2 + \pv _1^2)^2-(E_1^2-\pv _1^2)(E_2^2-\pv _1^2)\\ &amp;= 2E_1E_2\pv _1^2 + \pv _1^2(E_1^2+E_2^2) \\ &amp;= \pv _1^2(E_1+E_2)^2 \end{aligned}\]</div>
+<p>d’où le résultat annoncé.
+</p><p><span class="partie">B</span> La formule de section différentielle se réduit, dans ce cas, à </p><div class="equation"><a id="x35-50032r53"></a>\begin{equation} \dr \s = {|\Mcal _{fi}|^2\over 4|\pv _1|(E_1+E_2)} \mes {p_3}{2E_3}\mes {p_4}{2E_4} (2\pi )^4\delta ^4( p_1+ p_2- p_3- p_4) \tag{S.53}\end{equation}</div>
+
+<p>On se sert de la fonction delta en impulsion pour intégrer sur <span class="m">\(\dr ^3p_4\)</span>. Dans ce référentiel, <span class="m">\(\pv _1+\pv _2=0\)</span> et donc aussi <span class="m">\(\pv _3+\pv _4=0\)</span> et <span class="m">\(|\pv _3|=|\pv _4|\)</span>. En
+rassemblant les facteurs de <span class="m">\(2\pi \)</span> et les autres, il reste </p><div class="equation"><a id="x35-50033r54"></a>\begin{equation} \dr \s = {|\Mcal _{fi}|^2\over |\pv _1|(E_1+E_2)}{1\over (8\pi )^2 E_3E_4} \dr ^3 p_3~ \delta (E_1+E_2-E_3-E_4) \tag{S.54}\end{equation}</div>
+
+<p>En passant en coordonnées polaires, <span class="m">\(\dr ^3 p_3 = \pv _3^2 \dr |\pv _3|\,\dr \Om \)</span> et donc </p><div class="equation"><a id="x35-50034r55"></a>\begin{equation} \del \s \Om = {|\Mcal _{fi}|^2\over |\pv _1|(E_1+E_2)}{1\over (8\pi )^2 E_3E_4} \pv _3^2\dr |\pv _3|~\delta (E_1+E_2-E_3-E_4) \tag{S.55}\end{equation}</div>
+
+<p>Il est sous-entendu ici que <span class="m">\(|\pv _3|\)</span> est la seule variable indépendante, c’est-à-dire que </p><div class="equation"><a id="x35-50035r56"></a>\begin{equation} E_3 = \sqrt {\pv _3^2+m_3^2} \mtext {et} E_4 = \sqrt {\pv _3^2+m_4^2} \tag{S.56}\end{equation}</div>
+
+<p>L’argument de la fonction delta est donc compliqué en fonction de <span class="m">\(|\pv _3|\)</span>. Pour simplifier, on effectue le même
+changement de variables que lors de notre calcul du taux de désintégration total : </p><div class="equation"><a id="x35-50036r57"></a>\begin{equation} E = E_3+E_4 = \sqrt {\pv _3^2+m_3^2}+\sqrt {\pv _3^2+m_4^2} \tag{S.57}\end{equation}</div>
+
+<p>De sorte que </p><div class="equation"><a id="x35-50037r58"></a>\begin{equation} \del E{|\pv _3|} = {E|\pv _3|\over E_3 E_4} \tag{S.58}\end{equation}</div>
+
+<p>Alors, en intégrant sur <span class="m">\(E\)</span>, </p><div class="equation">\[\begin{aligned} \del \s \Om &amp;= {|\Mcal _{fi}|^2\over |\pv _1|(E_1+E_2)}{1\over (8\pi )^2 E_3E_4} \pv _3^2\dr E {E_3 E_4\over E |\pv _3|} \delta (E_1+E_2-E) \\ &amp;= {|\Mcal _{fi}|^2\over |\pv _1| E}{1\over (8\pi )^2 E}|\pv _3| \\ &amp;= {|\Mcal _{fi}|^2\over (8\pi )^2}{|\pv _3|\over |\pv _1|}{1\over E^2} \end{aligned}\]</div>
+<p>Il s’agit maintenant d’exprimer <span class="m">\(|\pv _1|^2\)</span> et <span class="m">\(|\pv _3|^2\)</span> en fonction de <span class="m">\(E\)</span>. On part de </p><div class="equation"><a id="x35-50038r59"></a>\begin{equation} E = \sqrt {\pv _3^2+m_3^2} + \sqrt {\pv _3^2+m_4^2} \tag{S.59}\end{equation}</div>
+
+<p>ou encore </p><div class="equation"><a id="x35-50039r60"></a>\begin{equation} (E - \sqrt {\pv _3^2+m_3^2})^2 = \pv _3^2+m_4^2 = E^2 + \pv _3^2+m_3^2 - 2E\sqrt {\pv _3^2+m_3^2} \tag{S.60}\end{equation}</div>
+
+<p>En isolant la racine carrée restante et en mettant au carré : </p><div class="equation">\begin{align*} (E^2-m_4^2+m_3^2)^2 &amp;= 4E^2(\pv _3^2+m_3^2) \implies \\ \pv _3^2 &amp;= \frac {(E^2-m_4^2+m_3^2)^2}{4E^2} - m_3^2 \\ &amp;= \frac 1{4E^2}(E^2-m_4^2+m_3^2-2Em_3)(E^2-m_4^2+m_3^2+2Em_3) \\ &amp;= \frac 1{4E^2}((E-m_3)^2-m_4^2)((E+m_3)^2-m_4^2) \\ &amp;= \frac 1{4E^2}(E-m_3-m_4)(E-m_3+m_4)(E+m_3-m_4)(E+m_3+m_4) \\ \end{align*}</div>
+<p>Donc finalement </p><div class="equation"><a id="x35-50040r61"></a>\begin{equation} |\pv _3|= \frac {\sqrt {(E-m_3-m_4)(E-m_3+m_4)(E+m_3-m_4)(E+m_3+m_4)}}{2E} \tag{S.61}\end{equation}</div>
+
+<p>et de même </p><div class="equation"><a id="x35-50041r62"></a>\begin{equation} |\pv _1|= \frac {\sqrt {(E-m_1-m_2)(E-m_1+m_2)(E+m_1-m_2)(E+m_1+m_2)}}{2E} \tag{S.62}\end{equation}</div>
+
+<p>La section différentielle est donc </p><div class="equation"><a id="x35-50042r63"></a>\begin{equation} \del \s \Om = {|\Mcal _{fi}|^2\over (8\pi )^2 E^2} \frac {\sqrt {(E-m_3-m_4)(E-m_3+m_4)(E+m_3-m_4)(E+m_3+m_4)}}{\sqrt {(E-m_1-m_2)(E-m_1+m_2)(E+m_1-m_2)(E+m_1+m_2)}} \tag{S.63}\end{equation}</div>
+
+<p>ce qui est bien le résultat annoncé. Remarquons que, contrairement au cas d’une désintégration, l’amplitude <span class="m">\(\Mcal _{fi}\)</span>
+dépend en général de la direction de l’angle solide, donc de la direction de <span class="m">\(\pv _3\)</span>, ce qui fait que toute la dépendance
+directionnelle est en fait contenue dans l’amplitude dans ce référentiel.
+                                                                                         
+                                                                                         
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x35-50043r4"></a>
+<a id="x35-50044x4"></a>
+<p><span class="boite-num">Problème 6.4</span> Section différentielle dans le référentiel du laboratoire
+</p>
+</div>
+<p>Considérons une collision <span class="m">\(1+2\to 3+4\)</span>, dans le référentiel du laboratoire (particule 2 au repos) et supposons que les produits
+sont les mêmes que les réactants (<span class="m">\(m_3=m_1\)</span> et <span class="m">\(m_4=m_2\)</span>).
+</p><p><span class="partie">A</span> En partant de la relation (<a href="collisions-C.html#eq-section2">6.32</a>), démontrez que la section différentielle de diffusion (par unité d’angle solide de
+la particule 3, c’est-à-dire du projectile diffusé) est </p><div class="equation"><a id="x35-50045r43"></a>\begin{equation} \del \s \Om = {1\over (8\pi )^2}{\pv _3^2 |\Mcal _{fi}|^2\over m_2 |\pv _1|\left ( |\pv _3|(E_1+m_2) - |\pv _1| E_3\cos \t \right )} \tag{6.43}\end{equation}</div>
+
+<p>où <span class="m">\(E_i\)</span> désigne l’énergie de la particule <span class="m">\(i\)</span>. Notez qu’un changement de variable semblable à celui effectué en (<a href="desintegration-B.html#eq-Edelta">5.19</a>) est
+requis.
+</p><p><span class="partie">B</span> Montrez que, dans le cas d’un projectile de masse nulle (<span class="m">\(m_1=0\)</span>), comme dans l’effet Compton, on a la relation
+</p><div class="equation"><a id="x35-50046r44"></a>\begin{equation} {1\over E_3} = {1\over E_1} + {1\over m_2}(1-\cos \t ) \tag{6.44}\end{equation}</div>
+
+<p>et que la formule ci-haut se réduit à </p><div class="equation"><a id="x35-50047r45"></a>\begin{equation} \del \s \Om = |\Mcal _{fi}|^2 \left ({E_3\over 8\pi E_1 m_2}\right )^2 \tag{6.45}\end{equation}</div>
+
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span> Le point de départ est la formule (<a href="collisions-C.html#eq-section2">6.32</a>) des notes, adaptée au cas <span class="m">\(N=4\)</span> : </p><div class="equation"><a id="x35-50048r64"></a>\begin{equation} \dr \s = {|\Mcal _{fi}|^2\over 4\sqrt {( p_1\cdot p_2)^2 - (m_1m_2)^2}} \mes {p_3}{2E_3}\mes {p_4}{2E_4} (2\pi )^4\delta ^4( p_1+ p_2- p_3- p_4) \tag{S.64}\end{equation}</div>
+
+<p>Considérons maintenant le cas où <span class="m">\( p_1 = (E_1,\pv _1)\)</span> (projectile) et <span class="m">\( p_2 = (m_2,0)\)</span> (cible). Dans ce cas </p><div class="equation"><a id="x35-50049r65"></a>\begin{equation} ( p_1\cdot p_2)^2 - (m_1m_2)^2 = \pv _1^2 m_2^2 \tag{S.65}\end{equation}</div>
+
+<p>En utilisant la fonction delta pour éliminer l’intégrale sur <span class="m">\(\dr ^3 p_4\)</span>, on trouve donc </p><div class="equation"><a id="x35-50050r66"></a>\begin{equation} \dr \s = {|\Mcal _{fi}|^2\over 16|\pv _1| m_2 E_3 E_4} \mes {p_3}{} (2\pi ) \delta (E_1+m_2-E_3-E_4) \tag{S.66}\end{equation}</div>
+
+<p>où <span class="m">\(\pv _4 = \pv _1 - \pv _3\)</span>, <span class="m">\(E_4=\sqrt {\pv _4^2+m_2^2}\)</span> et <span class="m">\(E_3=\sqrt {\pv _3^2+m_1^2}\)</span>. Notons ensuite que </p><div class="equation"><a id="x35-50051r67"></a>\begin{equation} \pv _4^2 = (\pv _1 - \pv _3)^2 = \pv _1^2 + \pv _3^2 - 2|\pv _1||\pv _3|\cos \t \tag{S.67}\end{equation}</div>
+
+<p>où <span class="m">\(\t \)</span> est l’angle de diffusion (c’est-à-dire l’angle de déviation du projectile après la collision, <span class="m">\(\t =0\)</span> correspondant à
+l’absence de collision). En écrivant <span class="m">\(\dr ^3 p_3 = \pv _3^2 \dr |\pv _3| \dr \Om \)</span>, où <span class="m">\(\Om \)</span> est l’angle solide associé à <span class="m">\(\pv _3\)</span> (le projectile dévié), on trouve la section
+différentielle </p><div class="equation"><a id="x35-50052r68"></a>\begin{equation} \del \s \Om = {|\Mcal _{fi}|^2\over (8\pi )^2 |\pv _1| m_2 E_3 E_4} \pv _3^2 \dr |\pv _3| \delta (E_1+m_2-E_3-E_4) \tag{S.68}\end{equation}</div>
+
+<p>Pour mettre à profit la fonction delta, on définit une nouvelle variable <span class="m">\(E\)</span> : </p><div class="equation"><a id="x35-50053r69"></a>\begin{equation} E = E_3+E_4 = \sqrt {\pv _4^2+m_2^2} + \sqrt {\pv _3^2+m_1^2} \tag{S.69}\end{equation}</div>
+
+<p>Ce qui entraine </p><div class="equation"><a id="x35-50054r70"></a>\begin{equation} \del E{|\pv _3|} = {|\pv _3|\over E_3} + {|\pv _3|-|\pv _1|\cos \t \over E_4} = {E_4 |\pv _3| + E_3(|\pv _3|-|\pv _1|\cos \t )\over E_3 E_4} \tag{S.70}\end{equation}</div>
+
+                                                                                         
+                                                                                         
+<p>et on trouve </p><div class="equation"><a id="x35-50055r71"></a>\begin{equation} \del \s \Om = {|\Mcal _{fi}|^2\over (8\pi )^2 |\pv _1| m_2} {\pv _3^2\over E_4 |\pv _3| + E_3(|\pv _3|-|\pv _1|\cos \t )} \tag{S.71}\end{equation}</div>
+
+<p>Comme <span class="m">\(E_4 = E_1 + m_2 - E_3\)</span>, le dénominateur s’exprime comme </p><div class="equation"><a id="x35-50056r72"></a>\begin{equation} E_4 |\pv _3| + E_3(|\pv _3|-|\pv _1|\cos \t ) = (E_1+m_2) |\pv _3| - E_3 |\pv _1|\cos \t \tag{S.72}\end{equation}</div>
+
+<p>et finalement </p><div class="equation"><a id="x35-50057r73"></a>\begin{equation} \del \s \Om = {|\Mcal _{fi}|^2\over (8\pi )^2 |\pv _1| m_2} {\pv _3^2\over (E_1+m_2) |\pv _3| - E_3 |\pv _1|\cos \t } \tag{S.73}\end{equation}</div>
+
+<p>soit le résultat annoncé.
+</p><p><span class="partie">B</span> Posons maintenant <span class="m">\(m_1=0\)</span>, ce qui nous permet d’écrire <span class="m">\(E_1=|\pv _1|\)</span> et <span class="m">\(E_3=|\pv _3|\)</span>. Le dénominateur figurant dans l’expression ci-haut devient
+</p><div class="equation"><a id="x35-50058r74"></a>\begin{equation} (E_1+m_2) |\pv _3| - E_3 |\pv _1|\cos \t \rightarrow (E_1+m_2)E_3 - E_3 E_1\cos \t = m_2E_3 + E_1E_3(1-\cos \t ) \tag{S.74}\end{equation}</div>
+
+<p>Mais ceci peut être simplifié davantage. En effet, la conservation de l’énergie-impulsion nous dit que <span class="m">\( p_4 = p_1+ p_2- p_3\)</span>. En mettant
+au carré, on trouve <span class="m">\( p_4^2 = m_2^2\)</span>, ou encore </p><div class="equation"><a id="x35-50059r75"></a>\begin{equation} m_2^2 = ( p_1+ p_2- p_3)^2 = p_1^2 + p_2^2 + p_3^2 + 2 p_1\cdot p_2 - 2 p_1\cdot p_3 - 2 p_2\cdot p_3 = m_2^2 + 2( p_1\cdot p_2 - p_1\cdot p_3 - p_2\cdot p_3) \tag{S.75}\end{equation}</div>
+
+<p>donc </p><div class="equation"><a id="x35-50060r76"></a>\begin{equation} p_1\cdot p_2 - p_1\cdot p_3 - p_2\cdot p_3 = 0 \tag{S.76}\end{equation}</div>
+
+<p>Mais <span class="m">\( p_1\cdot p_2 = m_2E_1\)</span>, <span class="m">\( p_2\cdot p_3 = m_2E_3\)</span> et <span class="m">\( p_1\cdot p_3= E_1E_3-E_1E_3\cos \t \)</span> et alors la condition ci-haut devient </p><div class="equation"><a id="x35-50061r77"></a>\begin{equation} 0 = m_2(E_1-E_3) -E_1E_3(1-\cos \t ) \implies m_2E_3 + E_1E_3(1-\cos \t ) = m_2E_1 \tag{S.77}\end{equation}</div>
+
+<p>et la section différentielle devient alors </p><div class="equation"><a id="x35-50062r78"></a>\begin{equation} \del \s \Om = {|\Mcal _{fi}|^2\over (8\pi )^2 E_1 m_2} {E_3^2\over m_2 E_1} = |\Mcal _{fi}|^2 \left ({E_3\over 8\pi E_1 m_2}\right )^2 \tag{S.78}\end{equation}</div>
+
+<p>tel qu’annoncé.
+</p><p>Notons que la relation <span class="m">\(m_2E_3 + E_1E_3(1-\cos \t ) = m_2E_1\)</span> trouvée ci-haut n’est rien d’autre que la formule bien connue de l’effet Compton. En effet,
+en divisant par <span class="m">\(m_2E_1E_3\)</span>, on trouve </p><div class="equation"><a id="x35-50063r79"></a>\begin{equation} {1\over E_3} = {1\over E_1} + {1\over m_2}(1-\cos \t ) \tag{S.79}\end{equation}</div>
+
+<p>Dans le cas d’un photon diffusant sur un électron au repos, <span class="m">\(2\pi E_3^{-1} = \lambda '\)</span> est la longueur d’onde du photon diffusé, <span class="m">\(2\pi E_1^{-1} = \lambda \)</span> la
+longueur d’onde du photon incident et <span class="m">\(2\pi m_2^{-1}=\lambda _c\)</span> la longueur d’onde de Compton de l’électron et on écrit
+</p><div class="equation"><a id="x35-50064r80"></a>\begin{equation} \lambda ' = \lambda + \lambda _c(1-\cos \t ) \tag{S.80}\end{equation}</div>
+
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x35-50065r5"></a>
+<a id="x35-50066x5"></a>
+<p><span class="boite-num">Problème 6.5</span> Diffusion d’un neutron de basse énergie
+</p>
+</div>
+<p>Un neutron de basse énergie (\(1\) \(\mathrm {keV}\)) est incident sur un noyau de rayon <span class="m">\(a={5\,\mathrm{fm}}\)</span>. Expliquez pourquoi on doit s’attendre,
+dans ce cas, à ce que la section différentielle de diffusion soit pratiquement isotrope, c’est-à-dire
+indépendante de l’angle de diffusion <span class="m">\(\t \)</span>. Vous pouvez supposer que l’interaction entre le neutron et
+le noyau prend la forme d’un puits de potentiel sphérique de rayon <span class="m">\(a\)</span> et de profondeur constante
+<span class="m">\(V_0\)</span>.
+                                                                                         
+                                                                                         
+</p>
+<details class="solution"><summary>Solution</summary>
+<p>Le neutron diffuse sur un potentiel central <span class="m">\(V(r)\)</span> qu’on peut modéliser approximativement comme un puits sphérique
+de rayon <span class="m">\(a\)</span> et de profondeur <span class="m">\(V_0\)</span>. La section différentielle serait alors proportionnelle à <span class="m">\(|\tilde V(\qv )|^2\)</span>, où <span class="m">\(\qv \)</span> est le transfert d’impulsion,
+relié à l’angle de diffusion par la relation suivante : </p><div class="equation"><a id="x35-50067r81"></a>\begin{equation} q^2 = 4p^2\sin ^2\frac \t 2 \tag{S.81}\end{equation}</div>
+
+<p>où <span class="m">\(p\)</span> est la quantité de mouvement du neutron incident. La valeur maximale que <span class="m">\(q\)</span> peut atteindre est donc <span class="m">\(2p\)</span>. La
+transformée de Fourier d’un puits carré tridimensionnel se calcule aisément. On adopte les coordonnées
+sphériques avec l’axe des <span class="m">\(z\)</span> le long du vecteur <span class="m">\(\qv \)</span>. Dès lors <span class="m">\(\qv \cdot \rv = qr\cos \t \)</span> et </p><div class="equation"><a id="x35-50068r82"></a>\begin{align} \tilde V(q) &amp;= -V_0\int _0^a \dr r\;r^2 \int _0^\pi \dr \t \,\sin \t \int _0^{2\pi }\dr \p \; \er ^{iqr\cos \t } \notag \\ &amp;= -2\pi V_0\int _0^a \dr r\;r^2 \int _{-1}^1 \dr z \; \er ^{iqrz} \Quad (z=\cos \t )\notag \\ &amp;= -\frac {4\pi }{q} V_0\int _0^a \dr r\;r \sin qr \notag \\ &amp;= -\frac {4\pi }{q^3} V_0\int _0^{qa} \dr u\;u \sin u \Quad (u=qr)\notag \\ &amp;= -4\pi V_0 a^3 \frac {\sin x-x\cos x }{x^3} \Quad x\define qa \tag{S.82}\end{align}</div>
+
+<p>Si le neutron a une énergie de \(1\) \(\mathrm {keV}\), alors on montre facilement que <span class="m">\(x&lt;0,07\)</span>, c’est-à-dire est un nombre relativement petit. En
+effet, si <span class="m">\(T_n\)</span> est l’énergie cinétique du neutron et <span class="m">\(m_n\)</span> sa masse, la valeur maximale de <span class="m">\(x\)</span> est </p><div class="equation"><a id="x35-50069r83"></a>\begin{equation} 2pa = 2a\sqrt {2m_nT_n} = 2\cdot {5\,\mathrm{fm}}\cdot \sqrt {2\cdot {939\,\mathrm{MeV}}\cdot {0{,}001\,\mathrm{MeV}}}\div {197\,\mathrm{MeV\,fm}} \sim 0,07 \tag{S.83}\end{equation}</div>
+
+<p>Pour de petites valeurs de <span class="m">\(x\)</span>, la fonction <span class="m">\(\tilde V(q)\)</span> ci-dessus est pratiquement égale à sa valeur à <span class="m">\(x=0\)</span>, qui est finie dans ce cas <span class="m">\((\tilde V(0)=-\frac {4\pi }{3}a^3V_0)\)</span>,
+comme on peut le voir en développant le numérateur en série de puissances de <span class="m">\(x\)</span>. Cette conclusion est valable pour
+tout potentiel diffuseur menant à une section efficace finie (cela exclut le potentiel de Coulomb) dont la seule
+longueur caractéristique est le rayon <span class="m">\(a\)</span> du noyau. Donc la dépendance en <span class="m">\(q\)</span> est négligeable à faible énergie : tous les
+processus de ce genre se comportent comme des collisions entre sphères dures classiques (c’est-à-dire qu’ils sont
+isotropes). Une autre façon d’affirmer la même chose est que le potentiel diffuseur, quand sa longueur
+caractéristique <span class="m">\(a\)</span> est beaucoup plus petite que la longueur d’onde du projectile (<span class="m">\(pa\ll 1\)</span>), est l’équivalent d’une fonction
+delta : <span class="m">\(V(\rv )=V_0\delta (\rv )\)</span> et que la transformée de Fourier d’une fonction delta est une constante, indépendante de
+<span class="m">\(\qv \)</span>.
+</p>
+</details></div>
+
+<div class="boite probleme"><div class="boite-titre">
+<a id="x35-50070r6"></a>
+<a id="x35-50071x6"></a>
+<p><span class="boite-num">Problème 6.6</span> Limite de Greisen-Zatsepin-Kuzmin
+</p>
+</div>
+<p>Environ <span class="m">\(90\,\mathrm {\%}\)</span> des rayons cosmiques sont des protons. Certains ont des énergies colossales, de l’ordre de \(1\times 10^{19}\) \(\mathrm {eV}\).
+Ces rayons cosmiques sont, d’après certaines théories, émis par les noyaux actifs des galaxies (pas
+nécessairement la nôtre). Comme l’espace n’est pas vraiment vide, mais peuplé de photons formant le
+rayonnement fossile, ces protons peuvent en principe réagir avec ces photons via la réaction suivante :
+</p><div class="equation" id="eq-eq-GZK"><a id="x35-50072r46"></a>\begin{equation} p + \gamma \to \Delta ^+ \tag{6.46}\end{equation}</div>
+
+<p>où la particule <span class="m">\(\Delta ^+\)</span>, de masse <span class="m">\(m_\Delta ={1232\,\mathrm{MeV}}\)</span>, a la même composition en quarks que le proton (<span class="m">\(uud\)</span>) mais dans un arrangement différent,
+avec un spin <span class="m">\(\frac 32\)</span>. Suite à sa formation, le <span class="m">\(\Delta ^+\)</span> se désintègre typiquement comme suit : </p><div class="equation">\[ \Delta ^+ \to p+\pi ^0 \Quad \Delta ^+ \to n + \pi ^+ \]</div>
+<p>Un proton cosmique d’énergie suffisante pour participer à la réaction (<a href="#eq-eq-GZK">6.46</a>) serait donc dégradé énergétiquement
+par cette réaction. Il serait caractérisé par une longueur d’atténuation, ce qui rendrait improbable son impact sur
+                                                                                         
+                                                                                         
+Terre.
+</p><p><span class="partie">A</span> Considérons à cette fin un proton d’énergie <span class="m">\(E_p\)</span>, incident sur un photon d’énergie <span class="m">\(E_\g \)</span> du rayonnement fossile. En
+supposant que <span class="m">\(E_\g \)</span> soit l’énergie associée à la température du rayonnement fossile (<span class="m">\(T = {2{,}7\,\mathrm{K}}\)</span>), trouver l’énergie de seuil (la
+valeur minimale de <span class="m">\(E_p\)</span>) pour que la réaction (<a href="#eq-eq-GZK">6.46</a>) ait lieu. Exprimez votre réponse en fonction de <span class="m">\(m_p\)</span>, <span class="m">\(m_\Delta \)</span> et <span class="m">\(E_\g \)</span>, et aussi en
+eV.
+</p><p><span class="partie">B</span> Cette énergie de seuil porte le nom de limite de Greisen-Zatsepin-Kuzmin. La limite GZK reconnue est de <span class="m">\({5\times 10^{19}\,\mathrm{eV}}\)</span>.
+Quelle devrait être l’énergie <span class="m">\(E_\g \)</span> du photon pour coller à cette limite? Est-ce raisonnable? Raisonnez à partir de la
+forme de la distribution du corps noir en fonction de <span class="m">\(E/T\)</span>, de sa moyenne et de son écart-type. On rappelle que la
+probabilité qu’un photon de cette distribution ait une énergie <span class="m">\(E=xT\)</span> est proportionnelle à <span class="m">\(x^2/(e^x-1)\)</span>. Vous pouvez calculer les
+propriétés de cette distribution numériquement.
+</p>
+<details class="solution"><summary>Solution</summary>
+<p><span class="partie">A</span>
+</p><p>Le seuil d’une réaction s’évalue simplement à l’aide de la masse invariante. La masse invariante doit ici être égale
+à celle du <span class="m">\(\Delta ^+\)</span>, <span class="m">\(m_\Delta \)</span>. En fonction des énergies <span class="m">\(E_p\)</span> du proton et <span class="m">\(E_\g \)</span> du photon et des composantes en <span class="m">\(x\)</span> des impulsions <span class="m">\(p_p = \sqrt {E_p^2-m_p^2}\)</span> et <span class="m">\(p_\g = -E_\g \)</span> la masse
+invariante est </p><div class="equation">\[\begin{aligned} m_\Delta ^2 &amp;= (E_p+E_\g )^2 - (p_p-E_\g )^2 \\ &amp;= E_p^2+E_\g ^2 + 2E_pE_\g - p_p^2 - E_\g ^2 + 2p_p E_\g \\ &amp;= m_p^2 + 2E_\g (E_p+p_p) \end{aligned}\]</div>
+<p>Comme on s’attend à une énergie <span class="m">\(E_p\)</span> très grande devant la masse <span class="m">\(m_p\)</span>, on peut faire l’approximation <span class="m">\(p_p\approx E_p\)</span>, et donc
+</p><div class="equation">\[ m_\Delta ^2 = m_p^2 + 4E_\g E_p \implies E_p = \frac {m_\Delta ^2-m_p^2}{4E_\g } \]</div>
+<p>Comme l’énergie associée à une température de \(2\mathord {,}7\) \(\mathrm {K}\) est de \(2\mathord {,}327\times 10^{-4}\) \(\mathrm {eV}\), on trouve numériquement une énergie de seuil de
+\(6\mathord {,}85\times 10^{20}\) \(\mathrm {eV}\).
+</p><p><span class="partie">B</span> La valeur acceptée de la limite GZK demande plutôt une énergie du photon <span class="m">\(E_\g \)</span> environ 13,7 fois plus élevée que la
+température caractéristique de la distribution thermique. Rappelons que la distribution de probabilité de l’énergie <span class="m">\(E\)</span>
+du photon (exprimée en fonction de <span class="m">\(x=E/T\)</span>) est </p><div class="equation">\[ n(x) = \frac 1{2\zeta (3)}\frac {x^2}{e^x -1} \]</div>
+<p>où <span class="m">\(\zeta ()\)</span> représente la fonction zêta de Riemann. Par contre, la valeur moyenne de la distribution de probabilité du
+corps noir n’est pas à <span class="m">\(x=1\)</span> (ou <span class="m">\(E=T\)</span>) mais à <span class="m">\(x=\pi ^4/30\zeta (3) = 2,701\)</span>. De plus, l’écart-type est <span class="m">\(\sigma =1,748\)</span>. La valeur <span class="m">\(x=13,7\)</span> se situe donc à <span class="m">\((13,7-2,701)/1,748 \approx 6,3\)</span> écarts-types au-dessus
+de la moyenne. Comme la queue de la distribution décroit exponentiellement (et non comme une
+gaussienne), il vaut mieux calculer directement la fraction des photons dont l’énergie dépasse cette valeur :
+</p><div class="equation">\[ \int _{13,7}^\infty \dr x\; n(x) \approx {1{,}0\times 10^{-4}} \]</div>
+<p>C’est une petite fraction, mais la densité totale de photons fossiles est d’environ \(411\) \(\mathrm {cm}^{-3}\), ce qui laisse environ \(0\mathord {,}04\) \(\mathrm {cm}^{-3}\) photons
+suffisamment énergétiques. Avec une section efficace de photoproduction de l’ordre de <span class="m">\(\sigma _{p\g }\sim {0{,}5\,\mathrm{mb}}\)</span> près de la résonance <span class="m">\(\Delta \)</span>, le
+libre parcours moyen serait <span class="m">\(\lambda = 1/(n\sigma _{p\g }) \sim {5\times 10^{28}\,\mathrm{cm}}\)</span>, soit une dizaine de Gpc. Mais la résonance <span class="m">\(\Delta \)</span> est large (<span class="m">\(\Gamma \approx {117\,\mathrm{MeV}}\)</span>) et la production de pions est
+possible dès que la masse invariante atteint <span class="m">\(m_p+m_\pi \approx {1073\,\mathrm{MeV}}\)</span>, ce qui ne demande que <span class="m">\(x\approx 5,8\)</span> à <span class="m">\(E_p={5\times 10^{19}\,\mathrm{eV}}\)</span>; la fraction de photons concernés est alors
+de l’ordre de <span class="m">\(6\,\mathrm {\%}\)</span>. De plus, les collisions ne sont pas toutes frontales. Un calcul numérique qui intègre sur la
+distribution de Planck, sur les angles d’incidence et sur une section efficace de type Breit-Wigner (maximum de \(0\mathord {,}5\) \(\mathrm {mb}\) à
+<span class="m">\(m_\Delta \)</span>) donne un libre parcours moyen d’environ \(500\) \(\mathrm {Mpc}\) à <span class="m">\(E_p={5\times 10^{19}\,\mathrm{eV}}\)</span>, \(30\) \(\mathrm {Mpc}\) à \(1\times 10^{20}\) \(\mathrm {eV}\) et moins de \(10\) \(\mathrm {Mpc}\) au-delà de \(2\times 10^{20}\) \(\mathrm {eV}\). Comme les sources potentielles
+sont à des distances de l’ordre de \(100\) \(\mathrm {Mpc}\) ou plus, et que chaque collision fait perdre au proton environ <span class="m">\(20\,\mathrm {\%}\)</span> de
+son énergie, le flux de protons chute abruptement au-delà de quelques \(1\times 10^{19}\) \(\mathrm {eV}\). C’est la queue de haute
+énergie de la distribution de Planck, combinée à l’immensité des distances cosmiques, qui explique que
+la coupure observée soit plus basse que notre estimation première, basée sur un photon d’énergie
+typique.
+</p>
+                                                                                         
+                                                                                         
+</details></div>
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+
+<a id="tailtse28.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="collisions-D.html">← Résonances et masse invariante</a><a class="apres" href="champ_scalaire.html">7. Le champ scalaire →</a></nav>
+</main>
+</div>
+</body>
+</html>

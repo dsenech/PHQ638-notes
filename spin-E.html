@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10.E Hélicité – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a><ol><li><a href="spin-A.html"><b>A</b> Rappel sur les rotations</a></li><li><a href="spin-B.html"><b>B</b> Spineurs</a></li><li><a href="spin-C.html"><b>C</b> Spin et invariance de Lorentz</a></li><li><a href="spin-D.html"><b>D</b> Spineurs droits et gauches : équations de Weyl</a></li><li><a aria-current="page" href="spin-E.html"><b>E</b> Hélicité</a></li><li><a href="spin-F.html"><b>F</b> Problèmes</a></li></ol><p class="vue"><a href="spin-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="spin.html">10. Spin et transformations de Lorentz</a></p>
+
+<h2 id="helicite"><span class="num">E</span>   <a id="x60-94000E"></a>Hélicité</h2>
+<p>On définit l’<em>hélicité </em>comme la composante du spin <span class="m">\(\sv \)</span> le long de la quantité de mouvement : </p><div class="equation"><a id="x60-94001r72"></a>\begin{equation} h = \sv \cdot \ph \tag{10.72}\end{equation}</div>
+<p>L’hélicité d’une particule sans masse est un invariant. En effet, la combinaison <span class="m">\(\sv \cdot \ph \)</span> est un produit scalaire, et donc
+déjà invariant par rotation dans l’espace. Il suffit de montrer ici qu’elle est aussi invariante par rapport aux
+transformations de Lorentz dans la direction du mouvement de la particule. Posons justement que la particule se
+dirige le long de l’axe des <span class="m">\(z\)</span>, de sorte que <span class="m">\(\ph = \zh \)</span>. Dans ce cas, <span class="m">\(h = s_z\)</span>. Mais lors d’une transformation de Lorentz dans la direction
+<span class="m">\(z\)</span>, le moment cinétique dans cette direction reste inchangé, car en général son expression est <span class="m">\(L_z = xp_y-yp_x\)</span> et les composantes de
+<span class="m">\(\rv \)</span> et de <span class="m">\(\pv \)</span> perpendiculaires à la direction de la transformation ne sont pas affectées par la transformation. Cette
+propriété du moment cinétique s’étend aussi au moment cinétique intrinsèque (spin), même si celui-ci n’est pas
+exprimé en fonction de la position et de la quantité de mouvement. La seule manière de changer
+l’hélicité serait de changer la direction de <span class="m">\(\ph \)</span>, ce qui peut se faire si la transformation de Lorentz nous
+permet de « dépasser » la particule, de sorte que <span class="m">\(h=\sv \cdot \ph \)</span> change de signe. Mais une particule sans masse se
+déplace toujours à la vitesse de la lumière et ne peut être dépassée. Donc l’hélicité <span class="m">\(h\)</span> est un invariant de
+Lorentz.
+</p><p>Les solutions trouvées ci-haut montrent que le spineur <span class="m">\(\psi _L\)</span> a une hélicité négative, soit un spin antiparallèle à sa
+vitesse. On dit que ceci correspond à une polarisation circulaire gauche, d’où le qualificatif <em>gauche </em>associé à ce
+type de spineur. Le contraire prévaut pour le spineur <span class="m">\(\psi _R\)</span>.
+</p>
+<div class="boite sommaire"><div class="boite-titre">
+<p>Sommaire du chapitre
+</p>
+</div>
+<ol><li>Un <em>vecteur </em>est, par définition, une quantité à trois composantes qui se transforme comme la position
+     lors d’une rotation des axes (<a href="spin-A.html#eq-rotex1">10.4</a>). Les matrices orthogonales unimodulaires forment le groupe <span class="m">\(SO(3)\)</span>,
+     à trois paramètres. Une rotation infinitésimale s’écrit <span class="m">\(1+\delta \t \,n_iS_i\)</span> avec <span class="m">\(S_i\)</span> antisymétrique, et une rotation finie
+                                                                                         
+                                                                                         
+     s’obtient par exponentiation, <span class="m">\(\Rcal =\er ^{\t n_iS_i}\)</span>. Appliquée à une fonction des coordonnées, la même construction fait
+     apparaitre l’opérateur du moment cinétique orbital et donne <span class="m">\(f'=\er ^{-i\t \nv \cdot \Lv }f\)</span>.
+     </li><li>Abstraitement, les représentations du moment cinétique sont indexées par <span class="m">\(j\)</span> entier ou demi-entier et
+     de dimension <span class="m">\(2j+1\)</span>, la rotation y agissant par (<a href="spin-B.html#eq-eq-rotJ">10.15</a>). Le cas non trivial le plus simple est <span class="m">\(j=\hf \)</span>, où <span class="m">\(\Jv =\hff \sigmav \)</span>. Un <em>spineur</em>
+     est un objet à deux composantes qui se transforme par la matrice (<a href="spin-B.html#eq-rotspin">10.19</a>) selon (<a href="spin-B.html#eq-eq-spineurDef">10.20</a>). Le signe de
+     l’exposant y est opposé à celui de (<a href="spin-B.html#eq-rotspin0">10.18</a>), exactement comme la translation agit en sens inverse sur
+     l’argument d’une fonction d’onde et sur l’état lui-même.
+     </li><li>Ces matrices sont unitaires et unimodulaires : elles forment le groupe <span class="m">\(SU(2)\)</span>, également à trois paramètres,
+     ce qui rend sa correspondance avec les rotations exhaustive. De deux spineurs on tire un singulet
+     <span class="m">\(\psi ^\dg \chi \)</span>,  invariant,  et  un  triplet  <span class="m">\(\psi ^\dg \sigmav \chi \)</span>,  qui  se  transforme  comme  un  vecteur  –  propriété  équivalente  à  la
+     relation (<a href="spin-B.html#eq-eq-spineurRot">10.28</a>) entre matrices de Pauli et matrice de rotation, vérifiée explicitement en (<a href="spin-B.html#eq-eq-spineurRot2">10.31</a>). Elle
+     autorise l’ajout à l’équation de Schrödinger de termes invariants comme le couplage spin-orbite ou
+     l’interaction Zeeman.
+     </li><li>On  peut  aussi  représenter  un  vecteur  par  la  matrice  hermitienne  <span class="m">\(X=\rv \cdot \sigmav \)</span>,  qui  se  transforme  en  <span class="m">\(RXR^\dg \)</span>;  son
+     déterminant, égal à <span class="m">\(-\rv ^2\)</span>, est manifestement invariant.
+     </li><li>La généralisation aux transformations de Lorentz associe au quadrivecteur <span class="m">\(x^\mu \)</span> la matrice hermitienne
+     <span class="m">\(X=x_\mu \s ^\mu \)</span>, la plus générale d’ordre 2, de déterminant <span class="m">\(x_\mu x^\mu \)</span>. Une matrice complexe unimodulaire <span class="m">\(N\)</span> agissant par <span class="m">\(N^\dg X'N=X\)</span>
+     préserve donc l’invariant. Le compte des paramètres concorde : une matrice de <span class="m">\(SL(2,\CC )\)</span> en a six, comme une
+     transformation de Lorentz générale. Il en résulte que <span class="m">\(\s ^\mu \)</span> se comporte comme un quadrivecteur (<a href="spin-C.html#eq-eq-spineurRotN">10.45</a>);
+     le raisonnement mené avec <span class="m">\(\tilde \s ^\mu =(\idmatrix ,-\sigmav )\)</span> donne une seconde matrice <span class="m">\(M\)</span> (<a href="spin-C.html#eq-eq-spineurRotM">10.48</a>), reliée à la première par <span class="m">\(M=(N^\dg )^{-1}\)</span>.
+     </li><li>Les  rotations  correspondent  à  <span class="m">\(N=M=R\)</span>  et  n’affectent  pas  la  composante  temporelle.  Un  changement  de
+     référentiel  de  rapidité  <span class="m">\(\eta \)</span>  correspond  à  <span class="m">\(N=P(\vh ,\eta )=\cosh \eta /2-\vh \cdot \sigmav \sinh \eta /2\)</span>,  et  alors  <span class="m">\(M=P^{-1}\)</span>  :  c’est  là  que  <span class="m">\(N\)</span>  et  <span class="m">\(M\)</span>  cessent  de  coïncider.  Une
+     transformation générale s’écrit <span class="m">\(N=PR\)</span>.
+     </li><li>On distingue donc un <em>spineur droit  </em>et un <em>spineur gauche </em>selon qu’ils se transforment par <span class="m">\(N\)</span> ou par
+     <span class="m">\(M\)</span> (<a href="spin-D.html#eq-psiLRtransfo">10.54</a>), distinction sans objet tant qu’on se limite aux rotations. Les combinaisons <span class="m">\(\psi _R^\dg \s ^\mu \psi _R\)</span> et <span class="m">\(\psi _L^\dg \tilde \s ^\mu \psi _L\)</span> sont des
+     quadrivecteurs, tandis que <span class="m">\(\psi _R^\dg \psi _L\)</span> est un invariant, précisément parce que <span class="m">\(M=(N^\dg )^{-1}\)</span>.
+     </li><li>Les termes (<a href="spin-D.html#eq-LagDirac1">10.59</a>) sont donc les briques d’une densité lagrangienne; le facteur <span class="m">\(i\)</span> des deux premiers
+     assure que l’action est réelle, à une dérivée totale près. Les termes à deux dérivées sont écartés
+     au nom de la renormalisabilité. Le principe variationnel appliqué au lagrangien d’un seul type de
+     spineur donne les <em>équations de Weyl </em><span class="m">\(\s ^\mu \d _\mu \psi _R=0\)</span> et <span class="m">\(\tilde \s ^\mu \d _\mu \psi _L=0\)</span>.
+     </li><li>Les solutions d’onde plane imposent <span class="m">\(E=|\pv |\)</span> : les objets décrits sont de masse nulle, avec une projection
+     de spin négative pour <span class="m">\(\psi _L\)</span> et positive pour <span class="m">\(\psi _R\)</span> (les solutions d’énergie négative, de spin inversé, décriront
+     des antiparticules). Un spineur seul ne peut donc décrire que des particules sans masse comme les
+     neutrinos; il faudra combiner un spineur droit et un spineur gauche pour décrire l’électron.
+     </li><li>L’<em>hélicité </em><span class="m">\(h=\sv \cdot \ph \)</span> est un invariant pour une particule sans masse : c’est déjà un produit scalaire, invariant
+     par rotation, et le moment cinétique le long de la direction du mouvement n’est pas affecté par
+     une transformation de Lorentz dans cette direction. Le seul moyen d’en changer le signe serait de
+     dépasser la particule, ce qu’interdit sa vitesse. Le spineur <span class="m">\(\psi _L\)</span>, d’hélicité négative, correspond à une
+                                                                                         
+                                                                                         
+     polarisation circulaire gauche – d’où son nom.</li></ol>
+</div>
+
+
+<a id="tailtse49.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="spin-D.html">← Spineurs droits et gauches : équations de Weyl</a><a class="apres" href="spin-F.html">Problèmes →</a></nav>
+</main>
+</div>
+</body>
+</html>

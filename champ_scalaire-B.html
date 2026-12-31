@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7.B Limite continue – Physique subatomique</title>
+<link rel="stylesheet" href="style.css">
+<script src="mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+<script defer src="ndc.js"></script>
+</head>
+<body>
+<div class="cadre">
+<details class="tdm" open><summary>Table des matières</summary>
+<p class="cours"><a href="index.html">Physique subatomique</a><br><small>David Sénéchal</small></p>
+<ol class="tdm-chs"><li><a href="panorama.html"><b>1</b> Panorama historique</a></li><li><a href="survol.html"><b>2</b> Le modèle standard : survol</a></li><li><a href="relativite.html"><b>3</b> Rappels de relativité restreinte</a></li><li><a href="espace_des_phases.html"><b>4</b> États et espace des phases</a></li><li><a href="desintegration.html"><b>5</b> Processus de désintégration</a></li><li><a href="collisions.html"><b>6</b> Collisions et section efficace</a></li><li><a href="champ_scalaire.html"><b>7</b> Le champ scalaire</a><ol><li><a href="champ_scalaire-A.html"><b>A</b> Un modèle simple en dimension 1</a></li><li><a aria-current="page" href="champ_scalaire-B.html"><b>B</b> Limite continue</a></li><li><a href="champ_scalaire-C.html"><b>C</b> Équation de Klein-Gordon</a></li><li><a href="champ_scalaire-D.html"><b>D</b> Invariance de Lorentz de la théorie du champ scalaire</a></li><li><a href="champ_scalaire-E.html"><b>E</b> Problèmes</a></li></ol><p class="vue"><a href="champ_scalaire-complet.html">Tout le chapitre sur une page</a></p></li><li><a href="quantification.html"><b>8</b> Quantification du champ scalaire</a></li><li><a href="interactions.html"><b>9</b> Interactions et diagrammes de Feynman</a></li><li><a href="spin.html"><b>10</b> Spin et transformations de Lorentz</a></li><li><a href="Dirac.html"><b>11</b> Le champ de Dirac</a></li><li><a href="quantif_Dirac.html"><b>12</b> Quantification du champ de Dirac</a></li><li><a href="EM.html"><b>13</b> Le champ électromagnétique</a></li><li><a href="photons.html"><b>14</b> Photons</a></li><li><a href="QED.html"><b>15</b> L’électrodynamique quantique</a></li><li><a href="renormalisation.html"><b>16</b> Corrections radiatives et renormalisation</a></li><li><a href="QCD.html"><b>17</b> La chromodynamique quantique</a></li><li><a href="CPT.html"><b>18</b> Les symétries P, C et T</a></li><li><a href="isospin.html"><b>19</b> Isospin</a></li><li><a href="hadrons.html"><b>20</b> SU(3) et organisation des hadrons</a></li><li><a href="faible.html"><b>21</b> L’interaction faible</a></li><li><a href="electrofaible.html"><b>22</b> Théorie électrofaible et mécanisme de Higgs</a></li><li><a href="masses.html"><b>23</b> Masses des fermions</a></li><li><a href="neutrinos.html"><b>24</b> Physique des neutrinos</a></li><li><a href="CP.html"><b>25</b> La symétrie CP et sa brisure</a></li><li><a href="unification.html"><b>26</b> L’unification des forces</a></li><li><a href="Annexes.html"><b>27</b> Annexes</a></li></ol><ul class="tdm-autres"><li><a href="problemes.html">Table des problèmes</a></li></ul>
+</details>
+<main>
+<p class="fil"><a href="champ_scalaire.html">7. Le champ scalaire</a></p>
+
+<h2 id="limite-continue"><span class="num">B</span>   <a id="x38-53000B"></a>Limite continue</h2>
+<p>Supposons que le pas de réseau <span class="m">\(a\)</span> soit très petit par rapport à nos moyens d’observation, de sorte qu’on puisse
+traiter approximativement le système de billes comme un continuum. Nous allons remplacer la variable <span class="m">\(u_r\)</span> par une
+fonction <span class="m">\(u(x)\)</span>, où <span class="m">\(x\)</span> est une variable continue dans l’intervalle <span class="m">\([0,L]\)</span> qui prend les valeurs <span class="m">\(x=ra\)</span> dans le cas discret (<span class="m">\(Na=\ell \)</span> et <span class="m">\(r=1,2,\dots ,N\)</span>). La
+différence finie <span class="m">\(u_{r+1}-u_r\)</span> sera alors remplacée par une dérivée : <span class="m">\(a\d _x u\)</span>. Le lagrangien (<a href="champ_scalaire-A.html#eq-eq-phonons1">7.1</a>) peut alors être remplacé par
+l’expression suivante : </p><div class="equation"><a id="x38-53001r8"></a>\begin{equation} L = \hf \mu \integral {0}{\ell }{x}\frac 1a \left [ \dot u^2 - \Om ^2 u^2 - \Gamma ^2 a^2(\d _x u)^2 \right ] \tag{7.8}\end{equation}</div>
+<p>Il est alors pratique de définir un champ <span class="m">\(\phi (x) = u(x)\sqrt {\mu /a}\)</span>, de sorte que </p><div class="equation" id="eq-eq-phonons3"><a id="x38-53002r9"></a>\begin{equation} L = \hf \integral {0}{\ell }{x} \left [ \phid ^2 - \Om ^2\phi ^2 - c^2 (\d _x\phi )^2 \right ] \tag{7.9}\end{equation}</div>
+<p>où nous avons également introduit la vitesse caractéristique <span class="m">\(c = \Gamma a\)</span>. On définit habituellement une densité lagrangienne <span class="m">\(\Lcal \)</span>
+telle que </p><div class="equation"><a id="x38-53003r10"></a>\begin{equation} L = \int \dr x\;\Lcal \Quad \Lcal = \frac 12\left ( \phid ^2 - \Om ^2\phi ^2 - c^2 (\d _x\phi )^2 \right ) \tag{7.10}\end{equation}</div>
+<p><span class="paragraphHead" id="equation-de-lagrange"> <a id="x38-54000"></a><strong>Équation de Lagrange</strong></span>
+On peut également appliquer la limite continue directement aux équations de Lagrange (<a href="champ_scalaire-A.html#eq-eq-phonons2">7.2</a>) : </p><div class="equation"><a id="x38-54001r11"></a>\begin{equation} \pdel {^2u}{t^2} + \Om ^2 u - a^2\Gamma ^2 \pdel {^2u}{x^2} = 0 \tag{7.11}\end{equation}</div>
+<p>où nous avons utilisé la représentation discrète de la dérivée seconde (à l’ordre le plus bas en <span class="m">\(a\)</span>) :
+</p><div class="equation"><a id="x38-54002r12"></a>\begin{equation} \pdel {^2u}{x^2} \approx \frac {u_{r+1}+u_{r-1}-2u_r}{a^2} \tag{7.12}\end{equation}</div>
+<p>En fonction du champ <span class="m">\(\phi \)</span>, l’équation de Lagrange demeure la même : </p><div class="equation"><a id="x38-54003r13"></a>\begin{equation} \pdel {^2\phi }{t^2} + \Om ^2 \phi - c^2 \pdel {^2\phi }{x^2} = 0 \tag{7.13}\end{equation}</div>
+<figure class="dessous" id="fig-7.2"> 
+
+                                                                                         
+                                                                                         
+                                                                                         
+                                                                                         
+<img src="figs/dispersion_phonons.svg" alt="Figure 7.2 – À droite : relation de dispersion (7.6). À gauche : élargissement de la partie basse énergie; les droites correspondent à la dispersion linéaire de particules sans masse." loading="lazy" style="width:36.2em;aspect-ratio:444.4/192.4"><a id="x38-54004r2"></a>
+
+<figcaption><span class="fig-num"> Figure 7.2 – </span><span class="content">À droite : relation de dispersion (<a href="champ_scalaire-A.html#eq-eq-om_q">7.6</a>). À gauche : élargissement de la partie basse énergie; les droites correspondent à la
+ dispersion linéaire de particules sans masse.                                                            </span></figcaption>
+                                                                                         
+                                                                                         
+</figure>
+
+<p><span class="paragraphHead" id="relation-de-dispersion"> <a id="x38-55000"></a><strong>Relation de dispersion</strong></span>
+Prenons maintenant la limite continue de la relation de dispersion (<a href="champ_scalaire-A.html#eq-eq-om_q">7.6</a>). Nous devons pour cela supposer que le
+nombre d’onde <span class="m">\(q\)</span> est très petit par rapport à <span class="m">\(\pi \)</span>. On trouve alors </p><div class="equation"><a id="x38-55001r14"></a>\begin{equation} \om _q = \sqrt {\Om ^2+4\Gamma ^2\sin ^2(q/2)} \approx \sqrt {\Om ^2+\Gamma ^2 q^2} = \sqrt {m^2c^4 + c^2p^2} \qquad p\define \frac qa~~,~~m\define \frac \Om {c^2} \tag{7.14}\end{equation}</div>
+<p>On a introduit ici un véritable vecteur d’onde <span class="m">\(p\)</span> et la masse <span class="m">\(m\)</span>, ayant les unités voulues. L’approximation du
+continuum revient à demander que <span class="m">\(p\)</span> soit petit en comparaison de <span class="m">\(a^{-1}\)</span>, le pas de réseau inverse. On trouve en tout cas
+l’expression relativiste de l’énergie <span class="m">\(E(p)\)</span> d’une particule d’impulsion <span class="m">\(p\)</span> et de masse <span class="m">\(m\)</span>. La relation de dispersion du système
+discret, et sa limite de faible vecteur d’onde sont illustrées à la figure <a href="#fig-7.2">7.2</a>. Les ondes qui se propagent dans ce
+modèle peuvent donc être assimilées à des particules de masse <span class="m">\(m\)</span>. Cette interprétation sera clarifiée plus
+bas.
+
+</p>
+<p><span class="paragraphHead" id="hamiltonien"> <a id="x38-56000"></a><strong>Hamiltonien</strong></span>
+Dans le système discret d’origine, la relation entre le lagrangien et le hamiltonien est la suivante :
+</p><div class="equation"><a id="x38-56001r15"></a>\begin{equation} H = \sum _r p_r\dot u_r - L \mtext {où} p_r = \pdel L{\dot u_r} \tag{7.15}\end{equation}</div>
+<p>Comment ce passage est-il réalisé dans la limite continue? Dans le cas quasi continu, mais encore discret, on
+pourrait généralement écrire </p><div class="equation"><a id="x38-56002r16"></a>\begin{equation} L = \sum _r a\Lcal (\phi (x_r),\phid (x_r)) \tag{7.16}\end{equation}</div>
+<p>où les différentes valeurs <span class="m">\(x_r=ra\)</span> de la coordonnée spatiale sont espacées régulièrement. Le moment conjugué à la
+variable <span class="m">\(\phi (x_r)\)</span> est alors </p><div class="equation"><a id="x38-56003r17"></a>\begin{equation} \pdel L{\phid (x_r)} = a \pi (x_r) \mtext {où} \pi (x) \define \pdel \Lcal {\phid (x)} \tag{7.17}\end{equation}</div>
+<p>et le crochet de Poisson associé est </p><div class="equation"><a id="x38-56004r18"></a>\begin{equation} [\phi (x_r),\pi (x_s)]_P = \frac 1a\delta _{rs} \tag{7.18}\end{equation}</div>
+<p>Dans la limite continue, l’expression <span class="m">\(\delta _{rs}/a\)</span> devient équivalente à une fonction delta de
+Dirac :<span class="footnote-mark"><a href="#fn1x7" id="fn1x7-bk"><sup class="textsuperscript">1</sup></a></span><a id="x38-56005f1"></a>
+</p><div class="equation"><a id="x38-56009r21"></a>\begin{equation} \frac 1a \delta _{rs} \rightarrow \delta (x_r-x_s) \tag{7.21}\end{equation}</div>
+<p>Donc, le crochet de Poisson prend la forme suivante pour un système continu : </p><div class="equation"><a id="x38-56010r22"></a>\begin{equation} [\phi (x),\pi (x')]_P = \delta (x-x') \tag{7.22}\end{equation}</div>
+<p>Le hamiltonien prend alors la forme suivante : </p><div class="equation"><a id="x38-56011r23"></a>\begin{equation} H = \sum _r a\pi (x_r)\phid (x_r) - L = \int \dr x\Big [ \pi (x)\phid (x) - \Lcal \Big ] \tag{7.23}\end{equation}</div>
+<p>On peut donc le représenter comme l’intégrale d’une densité hamiltonienne <span class="m">\(\Hcal \)</span> : </p><div class="equation" id="eq-eq-densi_hamil"><a id="x38-56012r24"></a>\begin{equation} H = \int \dr x\,\Hcal \mtext {où} \boxEq {\Hcal = \pi (x)\phid (x) - \Lcal } \tag{7.24}\end{equation}</div>
+<p><span class="paragraphHead" id="generalisation-a-trois-dimensions"> <a id="x38-57000"></a><strong>Généralisation à trois dimensions</strong></span>
+Le modèle ci-dessus peut se généraliser à trois dimensions d’espace en supposant que le champ <span class="m">\(\phi \)</span> dépend
+maintenant de la position <span class="m">\(\rv \)</span> et que le lagrangien associé prend la forme suivante : </p><div class="equation" id="eq-eq-action_scalaire1"><a id="x38-57001r25"></a>\begin{equation} L = \hf \int \dr ^3r \left \{ \phid ^2 - \Om ^2\phi ^2 - c^2 (\grad \phi )^2 \right \} \tag{7.25}\end{equation}</div>
+<p>L’équation de Lagrange devient alors </p><div class="equation" id="eq-eq-Klein-Gordon0"><a id="x38-57002r26"></a>\begin{equation} \pdel {^2\phi }{t^2} + \Om ^2 \phi - c^2 \lap \phi = 0 \tag{7.26}\end{equation}</div>
+<p>Notons que dans cette généralisation à trois dimensions, on perd quelque peu l’interprétation originale : le champ <span class="m">\(\phi \)</span>
+peut toujours être interprété comme une mise à l’échelle du déplacement des billes, mais dans une direction
+seulement. Un modèle de vibrations plus réaliste permettrait aux billes de se déplacer dans toutes les directions, ce
+qui n’est pas le cas ici. Gardons à l’esprit que le modèle des billes n’est utile ici que pour motiver l’apparition de
+modes collectifs de vibration.
+</p><p>En trois dimensions, le passage vers le hamiltonien se fait de la manière suivante : </p><div class="equation"><a id="x38-57003r27"></a>\begin{equation} H = \int \dr ^3x\;\Hcal \Quad \boxEq {\Hcal = \pi (\rv )\phid (\rv ) - \Lcal } \mtext {où} \boxEq {\pi (\rv ) = \pdel \Lcal {\phid (\rv )}} \tag{7.27}\end{equation}</div>
+<p>De plus, on a le crochet de Poisson suivant : </p><div class="equation"><a id="x38-57004r28"></a>\begin{equation} \boxEq {[\phi (\rv ), \pi (\rv ')]_P = \delta (\rv -\rv ')} \tag{7.28}\end{equation}</div>
+<div class="footnotes"><aside class="footnotetext" role="doc-footnote">
+<p><a id="x38-56006x"></a><span class="note-num"><a href="#fn1x7-bk" id="fn1x7">1.</a></span>On le voit facilement en constatant que </p><div class="equation"><a id="x38-56007r19"></a>\begin{equation} \sum _s a \left (\frac 1a \delta _{rs}\right ) f(x_s) = f(x_r) \tag{7.19}\end{equation}</div>
+
+<p>   et que cette expression prend également la forme suivante dans la limite continue : </p><div class="equation"><a id="x38-56008r20"></a>\begin{equation} \int \dr x_s\, \delta (x_r-x'_s) f(x'_s) = f(x_r) \tag{7.20}\end{equation}</div>
+
+   </aside> 
+                                                                                      </div> 
+<a id="tailtse30.html"></a>  
+ 
+
+<nav class="pages"><a class="avant" href="champ_scalaire-A.html">← Un modèle simple en dimension 1</a><a class="apres" href="champ_scalaire-C.html">Équation de Klein-Gordon →</a></nav>
+</main>
+</div>
+</body>
+</html>
